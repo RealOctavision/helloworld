@@ -1,0 +1,70 @@
+{
+  "deadline_teacher_seed_confirmation/summary.json": {
+    "bytes": 1354872,
+    "sha256": "be2fa1426a9b5f424484231425dc8ecca57ca4aef3d2444c71c3c731a27f4273"
+  },
+  "scaled_size_mixture/seed43/mix25/runs/seed43_n5000/Deadline_teacher_1000ms/best.pt": {
+    "bytes": 3661447,
+    "sha256": "75ccc8218b98adc9328ea2ca5a9610aed28f3c3a7b1c2d0bf49d7a5a500452ad"
+  },
+  "scaled_size_mixture/seed43/mix25/runs/seed43_n5000/Deadline_teacher_1000ms/config.json": {
+    "bytes": 601,
+    "sha256": "edeac7438c44c9c81053f7883950676b3751a6bafd018a10ad4fe8afd78b398f"
+  },
+  "scaled_size_mixture/seed43/mix25/runs/seed43_n5000/Deadline_teacher_1000ms/metrics.json": {
+    "bytes": 9705,
+    "sha256": "9dac1281c184a1c6d8b3b28f77faba14b2de0882440a274f512ce577356c59b5"
+  },
+  "scaled_size_mixture/seed43/mix25/runs/seed43_n5000/Deadline_teacher_1000ms/validation_predictions.npz": {
+    "bytes": 1711,
+    "sha256": "f7933e3968891cbf5d7b568199991274032fffd972b319aead63ceb8ef22f9f1"
+  },
+  "scaled_size_mixture/seed43/mix25/data_manifest.json": {
+    "bytes": 1080,
+    "sha256": "87e19f1b65bac5bd388b4e68af1d30df30c6e01e77f424c009b3003757506c2c"
+  },
+  "deadline_teacher_seed_confirmation/seed43/Deadline_teacher_1000ms/202503/predictions.npz": {
+    "bytes": 1541429,
+    "sha256": "a215b975cd9a870921fd6a9cbbc36ca28740fbbea32caff87cc6d05f54a80bf7"
+  },
+  "deadline_teacher_seed_confirmation/seed43/Deadline_teacher_1000ms/202504/predictions.npz": {
+    "bytes": 1557355,
+    "sha256": "ceb44521d20bba5a333b514f4eb5b448aca340f61283a143101a7cfcf4d98d61"
+  },
+  "deadline_teacher_seed_confirmation/seed43/Deadline_teacher_1000ms/202505/predictions.npz": {
+    "bytes": 1561881,
+    "sha256": "1288251ce468c421710df6830695cac73ed9ac87ba83a74c807a71910678413a"
+  },
+  "scaled_size_mixture/seed44/mix25/runs/seed44_n5000/Deadline_teacher_1000ms/best.pt": {
+    "bytes": 3661447,
+    "sha256": "71fb4f177c29395cd1d9fea78842867bb0c36dceb0b23b2db878b95be74f5023"
+  },
+  "scaled_size_mixture/seed44/mix25/runs/seed44_n5000/Deadline_teacher_1000ms/config.json": {
+    "bytes": 601,
+    "sha256": "0a0a99f60d482b96db0d2d0ecf487ea268a4d3177e2e59c0b73af472799e1ff8"
+  },
+  "scaled_size_mixture/seed44/mix25/runs/seed44_n5000/Deadline_teacher_1000ms/metrics.json": {
+    "bytes": 9729,
+    "sha256": "895f5483e2113cafa3eae1573a4896adaf90ded08da1998c670c0a6f38aa13a7"
+  },
+  "scaled_size_mixture/seed44/mix25/runs/seed44_n5000/Deadline_teacher_1000ms/validation_predictions.npz": {
+    "bytes": 1711,
+    "sha256": "23280c95d5fce13ed1753c7300795783281910c49d349248377bcdb54ad23848"
+  },
+  "scaled_size_mixture/seed44/mix25/data_manifest.json": {
+    "bytes": 1080,
+    "sha256": "e4aabe069884ef7158af4550b2409a38ea0dd9aaa3f4b3e3a501cf6bbc1643d0"
+  },
+  "deadline_teacher_seed_confirmation/seed44/Deadline_teacher_1000ms/202503/predictions.npz": {
+    "bytes": 1538448,
+    "sha256": "5dd59748f828f8582fe0c153552f5ce49f0b3da794328dfbb4332f6d0295db72"
+  },
+  "deadline_teacher_seed_confirmation/seed44/Deadline_teacher_1000ms/202504/predictions.npz": {
+    "bytes": 1554146,
+    "sha256": "d63f855a3d70361f1e967f49dc3d1d2b8a0e6cb914aff3561b8aa983d1ef4b94"
+  },
+  "deadline_teacher_seed_confirmation/seed44/Deadline_teacher_1000ms/202505/predictions.npz": {
+    "bytes": 1558908,
+    "sha256": "162f635d3856ccdf2f2b291ed19cd19fc2986389ed0c813e7ca39b7f62b848f6"
+  }
+}

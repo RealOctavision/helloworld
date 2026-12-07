@@ -1,0 +1,70 @@
+{
+  "deployed_first30_no_ipt": {
+    "classes": 23,
+    "rows": 18907,
+    "correct": 134,
+    "accuracy": 0.007087322155815307,
+    "f1": 0.007026772139943904,
+    "predicted_background": 16848,
+    "top_predictions": [
+      [
+        "default-background",
+        15977
+      ],
+      [
+        "google-background",
+        870
+      ],
+      [
+        "google-ads",
+        854
+      ],
+      [
+        "facebook-media",
+        233
+      ],
+      [
+        "youtube",
+        213
+      ],
+      [
+        "google-gstatic",
+        195
+      ]
+    ]
+  },
+  "deployed_whole_flow_with_ipt": {
+    "classes": 23,
+    "rows": 18907,
+    "correct": 282,
+    "accuracy": 0.014915110805521764,
+    "f1": 0.015244850578682231,
+    "predicted_background": 16885,
+    "top_predictions": [
+      [
+        "default-background",
+        15406
+      ],
+      [
+        "google-background",
+        1476
+      ],
+      [
+        "google-ads",
+        1055
+      ],
+      [
+        "snapchat",
+        307
+      ],
+      [
+        "youtube",
+        187
+      ],
+      [
+        "google-play",
+        136
+      ]
+    ]
+  }
+}

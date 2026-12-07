@@ -1,0 +1,63 @@
+{
+  "status": "registered_before_capture",
+  "registered_utc": "2026-10-03T15:52:00.069355+00:00",
+  "question": "Can four outside services provide admitted HTTP3 main-endpoint inputs under fullpage resource loading? Feasibility only.",
+  "image_id": "sha256:394c5c2679ea2a2092e90e6edb07263209d6988064fbb8f2623bf993a1fc57b3",
+  "max_capture_packets": 40000,
+  "controller_sha256": {
+    "experiments/2026-10-03_document_probe/controller.cjs": "75cf9a4b599762c1c750f4a1b343969e74fdd44c8ba97f0dab23341ecb22909d"
+  },
+  "capture_script_sha256": "dc3358b21371f7d18482bda2c6e509d27d0670f7860f2fd877047bff81c4f5f5",
+  "preparation_script_sha256": "c284a633245990f372e0e643ee54e0c4cce190a66d3ed1a14ef1a7e6482101b1",
+  "outside_label_basis": "Registered outside20 services, exact controlled mainhost, valid certificate, confirmed HTTP3 response, unique tuple and empty frozen domain mapping. No subresource inherits the mainhost label.",
+  "sessions": [
+    {
+      "id": "diversity_preflight_discord",
+      "split": "preflight",
+      "service": "discord",
+      "known": false,
+      "workload": "fullpage",
+      "url": "https://discord.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    },
+    {
+      "id": "diversity_preflight_cloudflare",
+      "split": "preflight",
+      "service": "cloudflare",
+      "known": false,
+      "workload": "fullpage",
+      "url": "https://www.cloudflare.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    },
+    {
+      "id": "diversity_preflight_python",
+      "split": "preflight",
+      "service": "python",
+      "known": false,
+      "workload": "fullpage",
+      "url": "https://www.python.org/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    },
+    {
+      "id": "diversity_preflight_bing",
+      "split": "preflight",
+      "service": "bing",
+      "known": false,
+      "workload": "fullpage",
+      "url": "https://www.bing.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    }
+  ],
+  "role": "preflight_only_excluded_from_train_development_test",
+  "inference_permitted": false,
+  "quality_policy": "Preserve all attempts. Only original capture loss/cap retry allowed; no model scores or score-based recapture.",
+  "limitation": "Same host/network, public pages in disposable profiles; fullpage main-connection inputs do not measure all loaded subresources."
+}

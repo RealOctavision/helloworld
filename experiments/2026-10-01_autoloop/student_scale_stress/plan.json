@@ -1,0 +1,33 @@
+{
+  "candidates": [
+    [
+      "CE",
+      "Followup_b128_ce_a0p5"
+    ],
+    [
+      "KD",
+      "Followup_b128_public5000_a0p5"
+    ]
+  ],
+  "variants": [
+    "baseline",
+    "size0.95",
+    "size1.05"
+  ],
+  "seed": 42,
+  "student_budget": 5000,
+  "teacher_budget": 5000,
+  "rows": 4000,
+  "device": "cpu",
+  "torch_version": "2.14.0",
+  "batch": 256,
+  "validation_sha256": "4b271a7d9f62b0439094f1a1fd889bf37d0aef93a735054fd7a24b31f1c2e844",
+  "source_sha256": {
+    "run_student_scale_stress.py": "b46e10e4da6e0521a90f81f82578d3d502662ac4379cc95a4dc80ba5bc91f673",
+    "generalization_lab.py": "46d088e6cba4d48dc9e00446dd51e3c924f6d6ea75ef138ab057f2f7390d707f",
+    "student_lab.py": "a3f3a86ab4d8938622cbcce9b57d79e13449565c2667ad6a6aec4ff70592d39f",
+    "runner.py": "1628dce4089efd67b3f6fa9bf6b749e90dc04183d8388b7ede8549a39448f9b6",
+    "pilot_train.py": "57c140c8f494a54f8d029aab7b133c4f6306ceeee3b8e139c6e9b3e97110c6f6"
+  },
+  "limit": "Predeclared synthetic SIZE stress, one seed, repeated February evaluation; no real deployment robustness claim"
+}

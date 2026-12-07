@@ -1,0 +1,20 @@
+{
+  "wall_load_seconds": 0.9175945839961059,
+  "peak_process_rss_MB": 883.032064,
+  "cpu_threads": 2,
+  "teacher_lightgbm_threads": 3,
+  "latency": {
+    "1": {
+      "median_ms": 2.613604,
+      "p95_ms": 2.7384955,
+      "rows_per_sec": 382.61343340460144,
+      "rounds": 100
+    },
+    "100": {
+      "median_ms": 33.84725,
+      "p95_ms": 35.500675099999995,
+      "rows_per_sec": 2954.4497706608363,
+      "rounds": 35
+    }
+  }
+}

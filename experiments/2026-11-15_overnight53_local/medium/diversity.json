@@ -1,0 +1,373 @@
+[
+  {
+    "service": "default-background",
+    "rows": 30000,
+    "unique_size_direction": 20011,
+    "unique_fraction": 0.6670333333333334,
+    "largest_group": 8554
+  },
+  {
+    "service": "google-www",
+    "rows": 30000,
+    "unique_size_direction": 28801,
+    "unique_fraction": 0.9600333333333333,
+    "largest_group": 187
+  },
+  {
+    "service": "google-play",
+    "rows": 30000,
+    "unique_size_direction": 29887,
+    "unique_fraction": 0.9962333333333333,
+    "largest_group": 30
+  },
+  {
+    "service": "google-services",
+    "rows": 30000,
+    "unique_size_direction": 29556,
+    "unique_fraction": 0.9852,
+    "largest_group": 96
+  },
+  {
+    "service": "google-gstatic",
+    "rows": 30000,
+    "unique_size_direction": 25962,
+    "unique_fraction": 0.8654,
+    "largest_group": 154
+  },
+  {
+    "service": "google-usercontent",
+    "rows": 30000,
+    "unique_size_direction": 28886,
+    "unique_fraction": 0.9628666666666666,
+    "largest_group": 257
+  },
+  {
+    "service": "google-authentication",
+    "rows": 30000,
+    "unique_size_direction": 29211,
+    "unique_fraction": 0.9737,
+    "largest_group": 440
+  },
+  {
+    "service": "google-conncheck",
+    "rows": 5353,
+    "unique_size_direction": 3070,
+    "unique_fraction": 0.5735101812068,
+    "largest_group": 86
+  },
+  {
+    "service": "google-fonts",
+    "rows": 30000,
+    "unique_size_direction": 26175,
+    "unique_fraction": 0.8725,
+    "largest_group": 374
+  },
+  {
+    "service": "google-drive",
+    "rows": 30000,
+    "unique_size_direction": 27495,
+    "unique_fraction": 0.9165,
+    "largest_group": 324
+  },
+  {
+    "service": "google-docs",
+    "rows": 30000,
+    "unique_size_direction": 29619,
+    "unique_fraction": 0.9873,
+    "largest_group": 132
+  },
+  {
+    "service": "google-photos",
+    "rows": 30000,
+    "unique_size_direction": 29050,
+    "unique_fraction": 0.9683333333333334,
+    "largest_group": 640
+  },
+  {
+    "service": "google-colab",
+    "rows": 2699,
+    "unique_size_direction": 2686,
+    "unique_fraction": 0.9951834012597258,
+    "largest_group": 9
+  },
+  {
+    "service": "google-translate",
+    "rows": 30000,
+    "unique_size_direction": 29358,
+    "unique_fraction": 0.9786,
+    "largest_group": 135
+  },
+  {
+    "service": "youtube",
+    "rows": 30000,
+    "unique_size_direction": 29016,
+    "unique_fraction": 0.9672,
+    "largest_group": 706
+  },
+  {
+    "service": "google-hangouts",
+    "rows": 27117,
+    "unique_size_direction": 26889,
+    "unique_fraction": 0.9915919902644098,
+    "largest_group": 72
+  },
+  {
+    "service": "google-ads",
+    "rows": 30000,
+    "unique_size_direction": 29056,
+    "unique_fraction": 0.9685333333333334,
+    "largest_group": 173
+  },
+  {
+    "service": "google-safebrowsing",
+    "rows": 30000,
+    "unique_size_direction": 29813,
+    "unique_fraction": 0.9937666666666667,
+    "largest_group": 13
+  },
+  {
+    "service": "google-recaptcha",
+    "rows": 30000,
+    "unique_size_direction": 29396,
+    "unique_fraction": 0.9798666666666667,
+    "largest_group": 315
+  },
+  {
+    "service": "google-pay",
+    "rows": 19452,
+    "unique_size_direction": 17645,
+    "unique_fraction": 0.907104667900473,
+    "largest_group": 62
+  },
+  {
+    "service": "google-imasdk",
+    "rows": 30000,
+    "unique_size_direction": 23484,
+    "unique_fraction": 0.7828,
+    "largest_group": 1050
+  },
+  {
+    "service": "google-calendar",
+    "rows": 30000,
+    "unique_size_direction": 29678,
+    "unique_fraction": 0.9892666666666666,
+    "largest_group": 187
+  },
+  {
+    "service": "google-autofill",
+    "rows": 30000,
+    "unique_size_direction": 29164,
+    "unique_fraction": 0.9721333333333333,
+    "largest_group": 15
+  },
+  {
+    "service": "firebase-crashlytics",
+    "rows": 30000,
+    "unique_size_direction": 29350,
+    "unique_fraction": 0.9783333333333334,
+    "largest_group": 466
+  },
+  {
+    "service": "chrome-remotedesktop",
+    "rows": 1980,
+    "unique_size_direction": 1975,
+    "unique_fraction": 0.9974747474747475,
+    "largest_group": 3
+  },
+  {
+    "service": "facebook-graph",
+    "rows": 30000,
+    "unique_size_direction": 28983,
+    "unique_fraction": 0.9661,
+    "largest_group": 58
+  },
+  {
+    "service": "facebook-media",
+    "rows": 30000,
+    "unique_size_direction": 28901,
+    "unique_fraction": 0.9633666666666667,
+    "largest_group": 73
+  },
+  {
+    "service": "facebook-web",
+    "rows": 30000,
+    "unique_size_direction": 28932,
+    "unique_fraction": 0.9644,
+    "largest_group": 61
+  },
+  {
+    "service": "facebook-connect",
+    "rows": 30000,
+    "unique_size_direction": 20469,
+    "unique_fraction": 0.6823,
+    "largest_group": 519
+  },
+  {
+    "service": "facebook-rupload",
+    "rows": 30000,
+    "unique_size_direction": 28691,
+    "unique_fraction": 0.9563666666666667,
+    "largest_group": 61
+  },
+  {
+    "service": "facebook-messenger",
+    "rows": 4543,
+    "unique_size_direction": 4516,
+    "unique_fraction": 0.9940567906669602,
+    "largest_group": 4
+  },
+  {
+    "service": "instagram",
+    "rows": 30000,
+    "unique_size_direction": 29031,
+    "unique_fraction": 0.9677,
+    "largest_group": 58
+  },
+  {
+    "service": "whatsapp",
+    "rows": 30000,
+    "unique_size_direction": 29145,
+    "unique_fraction": 0.9715,
+    "largest_group": 37
+  },
+  {
+    "service": "microsoft-outlook",
+    "rows": 30000,
+    "unique_size_direction": 1140,
+    "unique_fraction": 0.038,
+    "largest_group": 24335
+  },
+  {
+    "service": "microsoft-substrate",
+    "rows": 18563,
+    "unique_size_direction": 16477,
+    "unique_fraction": 0.8876259225340731,
+    "largest_group": 691
+  },
+  {
+    "service": "tiktok",
+    "rows": 30000,
+    "unique_size_direction": 28185,
+    "unique_fraction": 0.9395,
+    "largest_group": 628
+  },
+  {
+    "service": "snapchat",
+    "rows": 30000,
+    "unique_size_direction": 27995,
+    "unique_fraction": 0.9331666666666667,
+    "largest_group": 27
+  },
+  {
+    "service": "unitygames",
+    "rows": 30000,
+    "unique_size_direction": 29156,
+    "unique_fraction": 0.9718666666666667,
+    "largest_group": 421
+  },
+  {
+    "service": "jsdelivr",
+    "rows": 28933,
+    "unique_size_direction": 18936,
+    "unique_fraction": 0.6544775861473059,
+    "largest_group": 117
+  },
+  {
+    "service": "cloudflare-cdnjs",
+    "rows": 15845,
+    "unique_size_direction": 11532,
+    "unique_fraction": 0.7278005680025245,
+    "largest_group": 61
+  },
+  {
+    "service": "apple-privaterelay",
+    "rows": 30000,
+    "unique_size_direction": 10712,
+    "unique_fraction": 0.35706666666666664,
+    "largest_group": 16684
+  },
+  {
+    "service": "dns-doh",
+    "rows": 30000,
+    "unique_size_direction": 29192,
+    "unique_fraction": 0.9730666666666666,
+    "largest_group": 430
+  },
+  {
+    "service": "uber",
+    "rows": 2655,
+    "unique_size_direction": 2595,
+    "unique_fraction": 0.9774011299435028,
+    "largest_group": 38
+  },
+  {
+    "service": "openx",
+    "rows": 30000,
+    "unique_size_direction": 26892,
+    "unique_fraction": 0.8964,
+    "largest_group": 278
+  },
+  {
+    "service": "connectad",
+    "rows": 19971,
+    "unique_size_direction": 17416,
+    "unique_fraction": 0.8720644935155977,
+    "largest_group": 28
+  },
+  {
+    "service": "joinhoney",
+    "rows": 2584,
+    "unique_size_direction": 2502,
+    "unique_fraction": 0.968266253869969,
+    "largest_group": 6
+  },
+  {
+    "service": "dm-de",
+    "rows": 2640,
+    "unique_size_direction": 2585,
+    "unique_fraction": 0.9791666666666666,
+    "largest_group": 5
+  },
+  {
+    "service": "revolut",
+    "rows": 5792,
+    "unique_size_direction": 5270,
+    "unique_fraction": 0.9098756906077348,
+    "largest_group": 221
+  },
+  {
+    "service": "spotify",
+    "rows": 30000,
+    "unique_size_direction": 28511,
+    "unique_fraction": 0.9503666666666667,
+    "largest_group": 617
+  },
+  {
+    "service": "usercentrics",
+    "rows": 9380,
+    "unique_size_direction": 8441,
+    "unique_fraction": 0.8998933901918976,
+    "largest_group": 60
+  },
+  {
+    "service": "discord",
+    "rows": 30000,
+    "unique_size_direction": 29332,
+    "unique_fraction": 0.9777333333333333,
+    "largest_group": 30
+  },
+  {
+    "service": "google-background",
+    "rows": 30000,
+    "unique_size_direction": 29378,
+    "unique_fraction": 0.9792666666666666,
+    "largest_group": 338
+  },
+  {
+    "service": "facebook-background",
+    "rows": 30000,
+    "unique_size_direction": 29235,
+    "unique_fraction": 0.9745,
+    "largest_group": 32
+  }
+]

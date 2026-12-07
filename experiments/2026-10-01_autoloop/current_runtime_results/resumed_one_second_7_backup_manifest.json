@@ -1,0 +1,68 @@
+{
+  "part": "one_second_7",
+  "bytes": 5715384,
+  "sha256": "60406f6a66d26e55994b5d5bea41753ad37f36e34f39a8685ac4626b0d23eefe",
+  "files": {
+    "code/run_one_second_input.py": {
+      "bytes": 11699,
+      "sha256": "933d8d9731d1463c95a05279c0b21c08d255a47aab0e623496da17c31760fe79"
+    },
+    "one_second_input/202503/OE_teacher_control/metrics.json": {
+      "bytes": 37418,
+      "sha256": "5eefde41e7385e8f10dcd856df0de418988adf07f633483f4d0ddcf017acdc1b"
+    },
+    "one_second_input/202503/OE_teacher_control/predictions.npz": {
+      "bytes": 1354663,
+      "sha256": "b0102011e38afe45c58d47975adada3a0340892b220d7b70bad643618cb76ad5"
+    },
+    "one_second_input/202503/OE_teacher_uniform01/metrics.json": {
+      "bytes": 37472,
+      "sha256": "2822f944e6247e7d2a72b9353b2fe9c082e0fb1f81c688bbd8b791589c50e72b"
+    },
+    "one_second_input/202503/OE_teacher_uniform01/predictions.npz": {
+      "bytes": 1367267,
+      "sha256": "35ca3d437ff18d71fd86b92aa6abcfd2e9d1c4e51ae47adc4f93454946042e8b"
+    },
+    "one_second_input/202504/OE_teacher_control/metrics.json": {
+      "bytes": 37446,
+      "sha256": "bde2868238e5cad87306214ec179f37a0f47dfdd3ff420b6792797377d6792ac"
+    },
+    "one_second_input/202504/OE_teacher_control/predictions.npz": {
+      "bytes": 1376557,
+      "sha256": "8cc0f8c060f82d6c9e13e9132f8e8b4f88fac8e346bfb26864291fa39f1248d4"
+    },
+    "one_second_input/202505/OE_teacher_control/metrics.json": {
+      "bytes": 37411,
+      "sha256": "0cf001cac275b219448457996c897acd35ac79fde0aee87edae25270550dcc6f"
+    },
+    "one_second_input/202505/OE_teacher_control/predictions.npz": {
+      "bytes": 1385817,
+      "sha256": "e56fe2798d01383e467f53dc29f44d39390acf9123d345c255bc28bae7214d3d"
+    },
+    "one_second_input/calibrations.json": {
+      "bytes": 9546,
+      "sha256": "64cf5235b1f1d0cfd7c4c6990fde3bbe6fd1980b02bd7d751b605908375d2f27"
+    },
+    "one_second_input/cohorts.json": {
+      "bytes": 846,
+      "sha256": "505292e959254206dbf9e7cbec8702a51728ede23168d7fcc09a77e7606855ec"
+    },
+    "one_second_input/plan.json": {
+      "bytes": 22996,
+      "sha256": "ca6f36b43cbe1b917f45a4f60182dfc0817ddaa2527f537b9dd903b4eddfcad4"
+    },
+    "one_second_input/progress.json": {
+      "bytes": 52,
+      "sha256": "68ab0da88188bd2a042b5f1a6bce8a20642d1a974d4076086a645c08d85bb0b8"
+    },
+    "one_second_input/summary.json": {
+      "bytes": 1377746,
+      "sha256": "b20843a79d680b376a4816b678a0ff5e5ee05bd33166ab3b763a7e8ca2f2beff"
+    }
+  },
+  "local_verification": {
+    "all_member_hashes": true,
+    "files": 14,
+    "verified_utc": "2026-10-01T09:18:00.838249+00:00"
+  }
+}

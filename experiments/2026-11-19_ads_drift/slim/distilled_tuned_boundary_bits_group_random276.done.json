@@ -1,0 +1,14 @@
+{
+  "bytes": 801358,
+  "full_dev_accuracy": 0.9239541666666666,
+  "full_dev_macro_f1": 0.8382189690982802,
+  "parent": "distilled_tuned_boundary",
+  "pilot": {
+    "tag": "distilled_tuned_boundary_bits_group_random276",
+    "average": 2.76,
+    "bytes": 801358,
+    "acc": 0.925,
+    "f1": 0.7975297307823006
+  },
+  "mode": "random"
+}

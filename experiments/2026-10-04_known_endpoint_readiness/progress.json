@@ -1,0 +1,30 @@
+{
+  "status": "Q_complete_transport_and_input_feasibility_only",
+  "readout": "experiments/2026-10-04_known_endpoint_readiness/readout.json",
+  "readout_sha256": "c5e36cd75993eee21c74549c4df8dcac498d03c2d3bbc9808e2e7b88f50731b6",
+  "actual_public_http3_requests": 4,
+  "new_captures": 6,
+  "new_model_forwards": 0,
+  "new_fits": 0,
+  "ready_candidate_labels": [
+    "google-www",
+    "facebook-web"
+  ],
+  "excluded_candidate": {
+    "label": "microsoft-outlook",
+    "reason": "HTTP301 Location /mail/; nofollowredirectorendpointsubstitution"
+  },
+  "label_contract": "experiments/2026-10-04_known_endpoint_readiness/label_contract.py",
+  "past_admission_unchanged": true,
+  "next": "R fresh24session known retention diagnostic selected; not registered or collected",
+  "updated_utc": "2026-10-03T21:34:03.138714+00:00",
+  "browser_design_sha256": "fe7cd5e3c31d5294cc31cbfd1d7085f1fe4cbd7e46a624e406bb44f8bbef67a7",
+  "transfer_notes": [
+    "First malformed cell stopped at base64 decode; only empty Q directory created; no browser requests.",
+    "Cancelled two file-upload UI attempts with no uploads.",
+    "Final cell reconstructed exact original payload; SHA256 passed before exclusive source writes. Empty directory asserted before reuse."
+  ],
+  "model_forwards": 0,
+  "browser_strict_admitted": 6,
+  "browser_readout_sha256": "2a45e418fc63efbe2ebc0a906204df7a866eb5b68d1dac8bca04dab9a377d6ab"
+}

@@ -1,0 +1,16 @@
+{
+  "primary": {
+    "no_ipt": {
+      "run": "mlp30_graph_no_s815",
+      "macro_f1": 0.8522116157441861,
+      "accuracy": 0.9085663856517974
+    },
+    "with_ipt": {
+      "run": "mlp30_graph_mixed_with_s815",
+      "macro_f1": 0.8619757168276596,
+      "accuracy": 0.9133023449576285
+    }
+  },
+  "test_rows": 912170,
+  "freeze_sha256": "a9f56e319fdc7bb307a33e16762c4337656b308261afd206a0d68600fe2ad6bf"
+}

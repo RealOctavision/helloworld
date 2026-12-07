@@ -1,0 +1,19 @@
+{
+  "status": "collection_finished_admission_pending",
+  "sessions_recorded": 8,
+  "capture_quality_pass": 8,
+  "admitted_sessions": null,
+  "new_model_forwards": 0,
+  "all_N_Q_preflight_excluded_from": [
+    "train",
+    "development",
+    "finaltest"
+  ],
+  "excluded_from": [
+    "development",
+    "finaltest"
+  ],
+  "zip": "/content/quic_independent_probe_20261004/S_training_capture.zip",
+  "zip_sha256": "6f3cd514ff437c646eb35c809f3afeaa0df0d6365588e0ca221009db8e8251e8",
+  "zip_bytes": 9300283
+}

@@ -1,0 +1,18 @@
+{
+  "status": "verified_local_reference",
+  "files": {
+    "scaled_size_mixture/seed42/mix25/train_seed42.npz": "04a5bab5394eda1ec3e19476fb9f0d178ccab870d2c22666df359b2aa5241033",
+    "scaled_size_mixture/seed42/mix25/validation.npz": "4b271a7d9f62b0439094f1a1fd889bf37d0aef93a735054fd7a24b31f1c2e844",
+    "scaled_size_mixture/seed42/mix25/data_manifest.json": "d9762b6bd6d501fa8c1eee376f28eebc4d24655c5bd436cb49872cd2d79ab2be",
+    "expanded/30pktTCNET_256_CESNET_QUIC22_Week46_Domains.pth": "dc4b3333388239ac25b8c028c922965e2333cc151dd5fad951950099e86fabc4",
+    "deadline_frozen_public/best.pt": "636c2c02aa7c8089a713d182f7692ae55b8edccf38af3a35f8b9f0531750c2d6",
+    "deadline_frozen_public/summary.json": "7759f8114c432e68edff3dbb65eb5de1e792e37645c6c12a3f3e618f03515e67",
+    "deadline_frozen_public_pooled/summary.json": "01207f6b7323cc84e0595f22f49570634219a3ece086dab56423071ad701c389",
+    "deadline_frozen_teacher/summary.json": "693deaafb17e1606e6b71d6c48a5dcfb569f0f413bc1e4b668de895a2e248aa4",
+    "deadline_frozen_quic22/summary.json": "1c452f8a854f737b3686c61a893efe1db7c70846c3a0f3f04edb6faa4d144286",
+    "deadline_teacher_adaptation/summary.json": "6b129dfb3ca423eb9000d204d22a919093f30902ae5d77784c9e7d7c7affcb53",
+    "cross_period_quic22/cohort_manifest.json": "d3995641d0ec34930ca8d5ccfd32e1facb89e928135376c800c2e2124d2d50b2",
+    "cross_period_quic22/teacher_1000ms/metrics.json": "708702f7bbd21160369813953b7fa715e57294152a184b121b72270d1314515b",
+    "code/run_deadline_frozen_public.py": "e052515e14c85fc5d9b6232b9ce5694c988bb8c87a4a2a83f59ba58bfcf8e4e6"
+  }
+}

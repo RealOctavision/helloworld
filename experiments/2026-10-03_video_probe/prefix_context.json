@@ -1,0 +1,98 @@
+{
+  "status": "diagnostic_complete",
+  "created_utc": "2026-10-03T12:51:07.007493+00:00",
+  "rows": [
+    {
+      "experiment": "2026-10-03_video_probe",
+      "playback_verified": false,
+      "session_id": 264,
+      "session_request_path_counts": {
+        "/generate_204": 1,
+        "/videoplayback": 2
+      },
+      "first_media_request_ms_netlog": 360.0,
+      "first_media_response_headers_ms_netlog": 528.0,
+      "prefix_packets": 29,
+      "decision_wait_ms_pcap": 500.0,
+      "trigger": "500ms",
+      "q30": {
+        "42": {
+          "prediction": "youtube",
+          "entropy_score": 0.6620688782319617,
+          "accepted": true,
+          "handoff": true,
+          "accept_threshold": 0.450607270898978,
+          "endpoint_outcome": "accepted_expected_endpoint"
+        },
+        "43": {
+          "prediction": "youtube",
+          "entropy_score": 0.7646431727454399,
+          "accepted": true,
+          "handoff": true,
+          "accept_threshold": 0.46732825782566656,
+          "endpoint_outcome": "accepted_expected_endpoint"
+        },
+        "44": {
+          "prediction": "youtube",
+          "entropy_score": 0.820880880884421,
+          "accepted": true,
+          "handoff": true,
+          "accept_threshold": 0.48220280357484846,
+          "endpoint_outcome": "accepted_expected_endpoint"
+        }
+      }
+    },
+    {
+      "experiment": "2026-10-03_video_ready_probe",
+      "playback_verified": true,
+      "session_id": 340,
+      "session_request_path_counts": {
+        "/videoplayback": 4
+      },
+      "first_media_request_ms_netlog": 13.0,
+      "first_media_response_headers_ms_netlog": 82.0,
+      "prefix_packets": 30,
+      "decision_wait_ms_pcap": 91.352,
+      "trigger": "30_packets",
+      "q30": {
+        "42": {
+          "prediction": "REJECT",
+          "entropy_score": 0.29305400694762274,
+          "accepted": false,
+          "handoff": false,
+          "accept_threshold": 0.450607270898978,
+          "endpoint_outcome": "rejected"
+        },
+        "43": {
+          "prediction": "REJECT",
+          "entropy_score": 0.35732741497586695,
+          "accepted": false,
+          "handoff": false,
+          "accept_threshold": 0.46732825782566656,
+          "endpoint_outcome": "rejected"
+        },
+        "44": {
+          "prediction": "REJECT",
+          "entropy_score": 0.20371359538504308,
+          "accepted": false,
+          "handoff": false,
+          "accept_threshold": 0.48220280357484846,
+          "endpoint_outcome": "rejected"
+        }
+      }
+    }
+  ],
+  "question": "Why must the differing classifications not be attributed solely to the playback-control change?",
+  "interpretations": [
+    "Initial media connection includes generate_204 and reaches500ms with29 observed payload packets; ready-button media connection has videoplayback paths only and reaches30 packets in91.352ms.",
+    "NetLog records first media response headers528ms vs82ms after each first packet. This supports different early traffic composition; it is not exact decrypted payload mapping or calibrated cross-clock timing.",
+    "Main pinned IP, DNS/media probing, random handshake content, transport timing and fresh sessions can differ. These two attempts are not a matched causal play/pause experiment.",
+    "A media endpoint can be classified before user-visible playback. Target video playback and endpoint classification must be assessed separately."
+  ],
+  "source_sha256": {
+    "experiments/2026-10-03_video_probe/captures/youtube_fullpage/netlog.json": "4fec7d9046ec91a70590c81786610293fcdddee803b6ace5a517f3cdb46ac028",
+    "experiments/2026-10-03_video_probe/prefix_context.py": "37f6418665b176848ae7277675bc44aa5b8e04b1d63a01e385a78b5f7e15eb1a",
+    "experiments/2026-10-03_video_probe/readout.json": "56e5982a5553b4776eae64938c0a5dad9805f9012d438102ba50feb775dcfc58",
+    "experiments/2026-10-03_video_ready_probe/captures/youtube_fullpage/netlog.json": "83b093ef6308e7477990afd25d77dffca07ea9035b80ed7241bf986e3be58a23"
+  }
+}

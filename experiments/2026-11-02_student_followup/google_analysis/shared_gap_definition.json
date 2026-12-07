@@ -1,0 +1,7 @@
+{
+  "rule": "Five consecutive valid stored IPT values, first>=40ms, each next/previous ratio in[1.8,2.2]. Starts after first packet; first occurrence per flow.",
+  "origin": "Observed while reading selected April errors: sourceIDs165723004,169754559,166522369,168774007.",
+  "interpretation": "Numerically increasing gaps shared across service labels. Exponential retransmission/backoff is a plausible transport-level explanation but unverified without packet headers/payload or packet-type metadata.",
+  "warning": "Post-hoc exploratory condition and conditional error association; neither service-specific rule nor causal error proof. Canonical IPT clips at65000ms.",
+  "new_fits": 0
+}

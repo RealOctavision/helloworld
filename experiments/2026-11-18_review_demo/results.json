@@ -1,0 +1,86 @@
+{
+  "status": "complete",
+  "n": 9753,
+  "sample_seed": 20261118,
+  "per_class_cap": 200,
+  "scope": "Existing May S reused for exploratory comparison; one model seed; not a new independent test or maliciousness evaluation.",
+  "default_method": "knn",
+  "pilot_gate_passed": false,
+  "methods": {
+    "msp": {
+      "groups": {
+        "known20": {
+          "n": 4000,
+          "alerted": 335,
+          "weighted_review_rate": 0.07235844758217087,
+          "raw_review_rate": 0.08375,
+          "weighted_eligible": 634288.0
+        },
+        "unknown33": {
+          "n": 5753,
+          "alerted": 536,
+          "weighted_review_rate": 0.09212388635879684,
+          "raw_review_rate": 0.09316878150530158,
+          "weighted_eligible": 582324.0
+        },
+        "unknown_named30": {
+          "n": 5153,
+          "alerted": 488,
+          "weighted_review_rate": 0.06006038731778934,
+          "raw_review_rate": 0.0947021152726567,
+          "weighted_eligible": 171642.0
+        },
+        "unknown_background3": {
+          "n": 600,
+          "alerted": 48,
+          "weighted_review_rate": 0.10552462732722642,
+          "raw_review_rate": 0.08,
+          "weighted_eligible": 410681.99999999994
+        }
+      },
+      "known_alerts_per_1000": 72.35844758217087,
+      "unknown_miss_rate": 0.9078761136412031,
+      "unknown_named_miss_rate": 0.9399396126822106
+    },
+    "knn": {
+      "groups": {
+        "known20": {
+          "n": 4000,
+          "alerted": 277,
+          "weighted_review_rate": 0.05866159378704942,
+          "raw_review_rate": 0.06925,
+          "weighted_eligible": 634288.0
+        },
+        "unknown33": {
+          "n": 5753,
+          "alerted": 1009,
+          "weighted_review_rate": 0.13705549659639651,
+          "raw_review_rate": 0.17538675473665913,
+          "weighted_eligible": 582324.0
+        },
+        "unknown_named30": {
+          "n": 5153,
+          "alerted": 941,
+          "weighted_review_rate": 0.09655838897239602,
+          "raw_review_rate": 0.18261207063846302,
+          "weighted_eligible": 171642.0
+        },
+        "unknown_background3": {
+          "n": 600,
+          "alerted": 68,
+          "weighted_review_rate": 0.1539810120726012,
+          "raw_review_rate": 0.11333333333333333,
+          "weighted_eligible": 410681.99999999994
+        }
+      },
+      "known_alerts_per_1000": 58.66159378704942,
+      "unknown_miss_rate": 0.8629445034036035,
+      "unknown_named_miss_rate": 0.903441611027604
+    }
+  },
+  "registered_accuracy": 0.7260602675756125,
+  "source_sha256": "820e28a8aca5b72139630b47c81a7b67a78f1e88188fdc43d0091f54acdb339e",
+  "policy_sha256": "a758ae3bb5fb0ab23da362e3a695a884f1bc8d400149ec7d073bdb845e160443",
+  "no_reference_calibration_overlap": true,
+  "seconds": 1.4502079579979181
+}

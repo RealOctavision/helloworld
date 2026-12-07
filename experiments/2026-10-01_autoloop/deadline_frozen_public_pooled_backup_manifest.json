@@ -1,0 +1,82 @@
+{
+  "bytes": 46706300,
+  "sha256": "26b78c634a1c4f33b7349d3036942ead870915a3f11e529a1539d50a3f164186",
+  "files": {
+    "code/run_deadline_frozen_public.py": {
+      "bytes": 14489,
+      "sha256": "e052515e14c85fc5d9b6232b9ce5694c988bb8c87a4a2a83f59ba58bfcf8e4e6"
+    },
+    "code/run_deadline_frozen_public_v2.py": {
+      "bytes": 14242,
+      "sha256": "9e7ffb0032a8d8bd6f8568f96a9c5889598236e90e2a5f76c4034a5e6dcee802"
+    },
+    "deadline_frozen_public_pooled/202503/metrics.json": {
+      "bytes": 80152,
+      "sha256": "b1cff51475e1c130035a634ed28d0dbdd4866c8bed5f125c3f3b44e4e295c574"
+    },
+    "deadline_frozen_public_pooled/202503/predictions.npz": {
+      "bytes": 14315277,
+      "sha256": "986e9f4eb3bcab94348b0d2a05e7e268a10534a7cc7e48f0c40fc4893578780c"
+    },
+    "deadline_frozen_public_pooled/202504/metrics.json": {
+      "bytes": 80257,
+      "sha256": "ae2ff39604053ae9059bb4ae7dadc4e5fe986b4ffd3a93711d0f6bf0bc828336"
+    },
+    "deadline_frozen_public_pooled/202504/predictions.npz": {
+      "bytes": 14610498,
+      "sha256": "f145fe7f482f22778b6630266b6382aecb13b0e7aa47c7b7f2fd2be9f6777cfd"
+    },
+    "deadline_frozen_public_pooled/202505/metrics.json": {
+      "bytes": 80121,
+      "sha256": "ea5d0dd69d01b707597e96d9097bd7f5a95919f41cb3dd4ce26647b5b475cda5"
+    },
+    "deadline_frozen_public_pooled/202505/predictions.npz": {
+      "bytes": 14724341,
+      "sha256": "0438bec4afc71a3570ee7cd26bbcbf7cea79298ac665f7297513ab427b69cf9c"
+    },
+    "deadline_frozen_public_pooled/best.pt": {
+      "bytes": 2847978,
+      "sha256": "2ec784ecb4bdf6ced7ea424cf0907cbc9d7431e005176dc85894135d7dfe617d"
+    },
+    "deadline_frozen_public_pooled/config.json": {
+      "bytes": 428,
+      "sha256": "524c794bcb2590749cb129c5ceaa5d63ac0ac63facde51a6c48206afd3dfcb7a"
+    },
+    "deadline_frozen_public_pooled/data_manifest.json": {
+      "bytes": 630,
+      "sha256": "0cc0dc02e8065a43a50301ac7f95a555b1146f306616ed0ff221886f217655dd"
+    },
+    "deadline_frozen_public_pooled/head.npz": {
+      "bytes": 76393,
+      "sha256": "e22808e0779bbb5c820d20baed4915ec95141302a6537b66dd7aecc2b681a1fe"
+    },
+    "deadline_frozen_public_pooled/metrics.json": {
+      "bytes": 7263,
+      "sha256": "d0a512e53f021c52bd8cda0de2d89033cd8d8648137e9a0df2a4e0ec4195b57d"
+    },
+    "deadline_frozen_public_pooled/plan.json": {
+      "bytes": 3868,
+      "sha256": "50d6f1ba7a8f862d22d2ed4a0741abacb02c198d81740c0864136a3b237246eb"
+    },
+    "deadline_frozen_public_pooled/progress.json": {
+      "bytes": 51,
+      "sha256": "cfe12fd7be5fbe901e93a3b7a12d1fe77ed38fd514416ad082ba334c2a51b929"
+    },
+    "deadline_frozen_public_pooled/summary.json": {
+      "bytes": 295189,
+      "sha256": "01207f6b7323cc84e0595f22f49570634219a3ece086dab56423071ad701c389"
+    },
+    "deadline_frozen_public_pooled/validation_predictions.npz": {
+      "bytes": 302241,
+      "sha256": "faeeb45283ffb48a0c99e7f879cdc63cafb23bd848b921b696e10a2653e7f8d0"
+    },
+    "deadline_frozen_public_pooled.log": {
+      "bytes": 1609,
+      "sha256": "0385611a5d817dda205e4e6e7e9854d1c399df3e162264b6aa8ca85d1b18b51c"
+    },
+    "deadline_frozen_public_pooled_queue.json": {
+      "bytes": 58,
+      "sha256": "c2370f3024bece16b709fd92d87125217126875a6ab321853378d81dbccf47b3"
+    }
+  }
+}

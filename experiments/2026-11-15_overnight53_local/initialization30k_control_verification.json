@@ -1,0 +1,54 @@
+{
+  "comparisons": [
+    {
+      "arm": "no_ipt",
+      "runs": [
+        "scratchcnn_medium30k_no_ipt_s815",
+        "public_trainbn_medium30k_no_ipt_s815"
+      ],
+      "matching": [
+        "train_indices_sha256",
+        "train_manifest_sha256",
+        "parameters",
+        "steps",
+        "batch",
+        "seed",
+        "device",
+        "threads",
+        "lr",
+        "readout",
+        "complete.batch_order_sha256"
+      ],
+      "effective_batchnorm": "training running statistics and affine in both, per archived Classifier.train condition",
+      "initializations": [
+        "scratch",
+        "public"
+      ]
+    },
+    {
+      "arm": "with_ipt",
+      "runs": [
+        "scratchcnn_medium30k_with_ipt_s815",
+        "public_trainbn_medium30k_with_ipt_s815"
+      ],
+      "matching": [
+        "train_indices_sha256",
+        "train_manifest_sha256",
+        "parameters",
+        "steps",
+        "batch",
+        "seed",
+        "device",
+        "threads",
+        "lr",
+        "readout",
+        "complete.batch_order_sha256"
+      ],
+      "effective_batchnorm": "training running statistics and affine in both, per archived Classifier.train condition",
+      "initializations": [
+        "scratch",
+        "public"
+      ]
+    }
+  ]
+}

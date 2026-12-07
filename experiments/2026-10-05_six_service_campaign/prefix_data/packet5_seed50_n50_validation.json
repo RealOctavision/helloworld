@@ -1,0 +1,24 @@
+{
+  "binding": {
+    "prefix_manifest_sha256": "636075fb17569ef0e57162a46130d042f53bc4b0e22fa36971f65a65cf6ff4e4",
+    "source_sha256": "c265985f3b77f547b3d2a6798af35706e818fd06b5393f588828fd9c04ef325b",
+    "seeds": [
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
+    ],
+    "packets": 5,
+    "budget": 50,
+    "role": "validation",
+    "seed": 50,
+    "pool_sha256": "5470b41c6f9174addec76efc7a8496f81b33e4bf1eb7193f931ca369b62ea821"
+  },
+  "sha256": "b572066e7708f26e4f7afdf4fdf62d615c1bd93c600a22eea0c96b91a676c419"
+}

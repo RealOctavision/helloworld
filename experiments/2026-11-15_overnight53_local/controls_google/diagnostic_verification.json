@@ -1,0 +1,155 @@
+{
+  "source_freeze_sha256": "a9f56e319fdc7bb307a33e16762c4337656b308261afd206a0d68600fe2ad6bf",
+  "classes": [
+    "google-www",
+    "google-play",
+    "google-services",
+    "google-gstatic",
+    "google-usercontent",
+    "google-authentication",
+    "google-conncheck",
+    "google-fonts",
+    "google-drive",
+    "google-docs",
+    "google-photos",
+    "google-colab",
+    "google-translate",
+    "youtube",
+    "google-hangouts",
+    "google-ads",
+    "google-safebrowsing",
+    "google-recaptcha",
+    "google-pay",
+    "google-imasdk",
+    "google-calendar",
+    "google-autofill",
+    "firebase-crashlytics",
+    "chrome-remotedesktop",
+    "google-background"
+  ],
+  "test_rows": 912170,
+  "google_test_rows": 530540,
+  "records": [
+    {
+      "run": "base_no_ipt_s815",
+      "all_rows_reconstructed_prediction_match": true,
+      "rows": 912170,
+      "google_membership": {
+        "precision_pct": 96.76191898729451,
+        "recall_pct": 97.68386926527688,
+        "f1_pct": 97.22070844686648,
+        "false_positive_rows": 17343,
+        "false_negative_rows": 12288
+      }
+    },
+    {
+      "run": "base_with_ipt_s815",
+      "all_rows_reconstructed_prediction_match": true,
+      "rows": 912170,
+      "google_membership": {
+        "precision_pct": 97.26353092541109,
+        "recall_pct": 97.46409318807252,
+        "f1_pct": 97.36370877087934,
+        "false_positive_rows": 14548,
+        "false_negative_rows": 13454
+      }
+    },
+    {
+      "run": "scratchcnn_medium30k_no_ipt_s815",
+      "all_rows_reconstructed_prediction_match": true,
+      "rows": 912170,
+      "google_membership": {
+        "precision_pct": 98.70382677914644,
+        "recall_pct": 98.53564292984507,
+        "f1_pct": 98.61966315026939,
+        "false_positive_rows": 6865,
+        "false_negative_rows": 7769
+      }
+    },
+    {
+      "run": "scratchcnn_medium30k_with_ipt_s815",
+      "all_rows_reconstructed_prediction_match": true,
+      "rows": 912170,
+      "google_membership": {
+        "precision_pct": 99.05407718791014,
+        "recall_pct": 98.156029705583,
+        "f1_pct": 98.60300870042697,
+        "false_positive_rows": 4973,
+        "false_negative_rows": 9783
+      }
+    },
+    {
+      "run": "public_trainbn_medium30k_no_ipt_s815",
+      "all_rows_reconstructed_prediction_match": true,
+      "rows": 912170,
+      "google_membership": {
+        "precision_pct": 98.94433799414723,
+        "recall_pct": 98.20748671165228,
+        "f1_pct": 98.57453536890957,
+        "false_positive_rows": 5559,
+        "false_negative_rows": 9510
+      }
+    },
+    {
+      "run": "public_trainbn_medium30k_with_ipt_s815",
+      "all_rows_reconstructed_prediction_match": true,
+      "rows": 912170,
+      "google_membership": {
+        "precision_pct": 98.94273544723143,
+        "recall_pct": 98.51566328646285,
+        "f1_pct": 98.72873752113262,
+        "false_positive_rows": 5585,
+        "false_negative_rows": 7875
+      }
+    },
+    {
+      "run": "public_trainbn_mlp_medium30k_no_ipt_s815",
+      "all_rows_reconstructed_prediction_match": true,
+      "rows": 912170,
+      "google_membership": {
+        "precision_pct": 99.08122055833081,
+        "recall_pct": 98.35978437064124,
+        "f1_pct": 98.71918442476805,
+        "false_positive_rows": 4839,
+        "false_negative_rows": 8702
+      }
+    },
+    {
+      "run": "public_trainbn_mlp_medium30k_with_ipt_s815",
+      "all_rows_reconstructed_prediction_match": true,
+      "rows": 912170,
+      "google_membership": {
+        "precision_pct": 99.02332146384472,
+        "recall_pct": 98.64741584046443,
+        "f1_pct": 98.83501122687349,
+        "false_positive_rows": 5162,
+        "false_negative_rows": 7176
+      }
+    },
+    {
+      "run": "mlp30_graph_no_s815",
+      "all_rows_reconstructed_prediction_match": true,
+      "rows": 912170,
+      "google_membership": {
+        "precision_pct": 99.0514088643814,
+        "recall_pct": 98.52678403136427,
+        "f1_pct": 98.78839993574418,
+        "false_positive_rows": 5006,
+        "false_negative_rows": 7816
+      }
+    },
+    {
+      "run": "mlp30_graph_mixed_with_s815",
+      "all_rows_reconstructed_prediction_match": true,
+      "rows": 912170,
+      "google_membership": {
+        "precision_pct": 99.07410386616523,
+        "recall_pct": 98.66569909903117,
+        "f1_pct": 98.86947973024658,
+        "false_positive_rows": 4892,
+        "false_negative_rows": 7079
+      }
+    }
+  ],
+  "interpretation": "Requested post-hoc subgroup diagnostic; oracle Google membership is not a router."
+}

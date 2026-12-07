@@ -1,0 +1,83 @@
+{
+  "utc": "2026-11-04T16:59:58.857669+00:00",
+  "process_return": null,
+  "jobs": [
+    {
+      "job": "e3_ce_g1_s301",
+      "state": "completed",
+      "updates": 60500,
+      "seconds": 632.9537350830001,
+      "selected": 21780,
+      "validation_uniform": 0.7349486905005592,
+      "validation_natural": 0.7360120877859793
+    },
+    {
+      "job": "e3_ce_g1_s302",
+      "state": "completed",
+      "updates": 60500,
+      "seconds": 631.5678391339998,
+      "selected": 19360,
+      "validation_uniform": 0.7357066590788046,
+      "validation_natural": 0.7366904218160671
+    },
+    {
+      "job": "e3_kd_g1_s301",
+      "state": "completed",
+      "updates": 60500,
+      "seconds": 1693.7673115879998,
+      "selected": 29645,
+      "validation_uniform": 0.747250177824002,
+      "validation_natural": 0.7482967741780449
+    },
+    {
+      "job": "e3_kd_g1_s302",
+      "state": "running",
+      "updates": 3025,
+      "seconds": 84.28097806800088,
+      "validation_uniform": 0.6277962383273721
+    }
+  ],
+  "recovery_index": {
+    "e2_round1_recovery.zip": {
+      "name": "e2_round1_recovery.zip",
+      "bytes": 40537883,
+      "sha256": "f4b41e766edef0146e3724c19d36cf5885a0577c50260c1165a60b6d36f7c1a1"
+    },
+    "e2_long_recovery.zip": {
+      "name": "e2_long_recovery.zip",
+      "bytes": 35741190,
+      "sha256": "9c11e57355561e2d532e15264aeeeeadf9e2665c5a3a2528b654691e9cbb7406"
+    },
+    "e3_ce_g1_s301_preflight100.zip": {
+      "name": "e3_ce_g1_s301_preflight100.zip",
+      "bytes": 6157332,
+      "sha256": "06db44c4deca61ceddfa87d131ccaa37d567ecded3b241a8a62a46bd0251f28d"
+    },
+    "e3_kd_g1_s301_preflight100.zip": {
+      "name": "e3_kd_g1_s301_preflight100.zip",
+      "bytes": 6165728,
+      "sha256": "59e9ce0e843e742b63c616dfc6135b226c0937311e88d0366c964e57af01220c"
+    },
+    "e3_ce_g1_s301.zip": {
+      "name": "e3_ce_g1_s301.zip",
+      "bytes": 6775689,
+      "sha256": "353dd05f4b4cf5ebbaaa2389979544052910609b7e505a9cd0a17a623f4be708"
+    },
+    "e3_start_ops.zip": {
+      "name": "e3_start_ops.zip",
+      "bytes": 19550,
+      "sha256": "c8e3a9d15aa294d46445ff5ae814eb4560b0b4a1171ddfa77363725746625b53"
+    },
+    "e3_ce_g1_s302.zip": {
+      "name": "e3_ce_g1_s302.zip",
+      "bytes": 6777694,
+      "sha256": "945334205872772f418a83135010442e5695af8d5758bc42cb5006b2a576960a"
+    },
+    "e3_kd_g1_s301.zip": {
+      "name": "e3_kd_g1_s301.zip",
+      "bytes": 6794168,
+      "sha256": "075e27b2c07c5ea8fbddd5a0ae758ec991146a13bf4fdab649a624d6f5de917d"
+    }
+  },
+  "recent_log": "ates\": 56870, \"total_updates\": 60500, \"validation_macro_f1\": 0.7442634186824151, \"utc\": \"2026-11-04T16:56:45.214455+00:00\"}\n{\"job\": \"e3_kd_g1_s301\", \"updates\": 57475, \"total_updates\": 60500, \"validation_macro_f1\": 0.7419324107306012, \"utc\": \"2026-11-04T16:57:02.137460+00:00\"}\n{\"job\": \"e3_kd_g1_s301\", \"updates\": 58080, \"total_updates\": 60500, \"validation_macro_f1\": 0.7428138185960034, \"utc\": \"2026-11-04T16:57:19.062070+00:00\"}\n{\"job\": \"e3_kd_g1_s301\", \"updates\": 58685, \"total_updates\": 60500, \"validation_macro_f1\": 0.7432291077367211, \"utc\": \"2026-11-04T16:57:36.003896+00:00\"}\n{\"job\": \"e3_kd_g1_s301\", \"updates\": 59290, \"total_updates\": 60500, \"validation_macro_f1\": 0.7434873815895888, \"utc\": \"2026-11-04T16:57:52.897713+00:00\"}\n{\"job\": \"e3_kd_g1_s301\", \"updates\": 59895, \"total_updates\": 60500, \"validation_macro_f1\": 0.7432388042246124, \"utc\": \"2026-11-04T16:58:09.810574+00:00\"}\n{\"job\": \"e3_kd_g1_s301\", \"updates\": 60500, \"total_updates\": 60500, \"validation_macro_f1\": 0.7432388042246124, \"utc\": \"2026-11-04T16:58:26.711246+00:00\"}\n{\"job\": \"e3_kd_g1_s302\", \"updates\": 605, \"total_updates\": 60500, \"validation_macro_f1\": 0.2593063880538248, \"utc\": \"2026-11-04T16:58:45.531371+00:00\"}\n{\"job\": \"e3_kd_g1_s302\", \"updates\": 1210, \"total_updates\": 60500, \"validation_macro_f1\": 0.4461698644974881, \"utc\": \"2026-11-04T16:59:02.396535+00:00\"}\n{\"job\": \"e3_kd_g1_s302\", \"updates\": 1815, \"total_updates\": 60500, \"validation_macro_f1\": 0.5734258447102134, \"utc\": \"2026-11-04T16:59:19.305775+00:00\"}\n{\"job\": \"e3_kd_g1_s302\", \"updates\": 2420, \"total_updates\": 60500, \"validation_macro_f1\": 0.6101150463827362, \"utc\": \"2026-11-04T16:59:36.119879+00:00\"}\n{\"job\": \"e3_kd_g1_s302\", \"updates\": 3025, \"total_updates\": 60500, \"validation_macro_f1\": 0.628765605807922, \"utc\": \"2026-11-04T16:59:52.967554+00:00\"}\n"
+}

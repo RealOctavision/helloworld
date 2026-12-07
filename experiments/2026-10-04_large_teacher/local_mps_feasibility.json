@@ -1,0 +1,110 @@
+{
+  "kind": "isolated_MPS_benchmark_not_training_resume",
+  "torch_version": "2.14.0",
+  "batch": 512,
+  "checkpoint_epoch": 13,
+  "train_rows": 731136,
+  "validation_rows": 164528,
+  "app_train_rows": 95420,
+  "app_validation_rows": 4000,
+  "results": [
+    {
+      "stage": "pretrain_wide",
+      "gem": "cpu_fp64",
+      "train_batch_seconds": [
+        0.28298795799491927,
+        0.2659551660035504,
+        0.26533862498763483
+      ],
+      "eval_batch_seconds": [
+        0.1358195000066189,
+        0.09618049999698997,
+        0.09327941699302755
+      ],
+      "finite_loss_and_gradients": true,
+      "estimated_epoch_seconds": 410.75409805210074,
+      "remaining_17_epochs_hours": 1.9396721296904758
+    },
+    {
+      "stage": "teacher_wide",
+      "gem": "cpu_fp64",
+      "train_batch_seconds": [
+        0.26223629199375864,
+        0.26169924999703653,
+        0.2637979590072064
+      ],
+      "eval_batch_seconds": [
+        0.10754787499899976,
+        0.09059616700687911,
+        0.08868895799969323
+      ],
+      "finite_loss_and_gradients": true,
+      "estimated_epoch_seconds": 49.7629559388879
+    },
+    {
+      "stage": "teacher_public_shape",
+      "gem": "cpu_fp64",
+      "train_batch_seconds": [
+        0.11740795799414627,
+        0.10750158400333021,
+        0.11259658299968578
+      ],
+      "eval_batch_seconds": [
+        0.05838862500968389,
+        0.04304654098814353,
+        0.04049054101051297
+      ],
+      "finite_loss_and_gradients": true,
+      "estimated_epoch_seconds": 21.39993334884639
+    },
+    {
+      "stage": "student_CE",
+      "gem": "none",
+      "train_batch_seconds": [
+        0.022680374997435138,
+        0.024043416997301392,
+        0.021500500006368384
+      ],
+      "eval_batch_seconds": [
+        0.0073613750137155876,
+        0.007219625011202879,
+        0.007142082991776988
+      ],
+      "finite_loss_and_gradients": true,
+      "estimated_epoch_seconds": 4.298987124609994
+    },
+    {
+      "stage": "student_KD",
+      "gem": "none",
+      "train_batch_seconds": [
+        0.025369499999214895,
+        0.021306374997948296,
+        0.021715249997214414
+      ],
+      "eval_batch_seconds": [
+        0.007452958001522347,
+        0.007284958992386237,
+        0.007181791996117681
+      ],
+      "finite_loss_and_gradients": true,
+      "estimated_epoch_seconds": 4.119031421418185
+    }
+  ],
+  "status": "complete",
+  "limitations": [
+    "Short batch benchmark; not full epoch or migration validation.",
+    "CPU FP64 GeM preserved; GPU kernels and RNG differ from CUDA.",
+    "Teacher finetune and student benchmarks use initialized weights and real application inputs; KD targets are zeros only for timing.",
+    "Runtime estimates exclude checkpoint/metrics overhead and long-run thermal effects."
+  ],
+  "projection": {
+    "pretrain_remaining_hours": 1.9396721296904758,
+    "minimum_epochs_compute_hours": 2.21131215669298,
+    "maximum_epochs_compute_hours": 3.152886637422566,
+    "planning_estimate_hours": [
+      3,
+      4
+    ],
+    "note": "Planning range includes approximate overhead/thermal allowance; not a guarantee. Actual early stopping unknown. MPS migration runner not yet implemented and full training not started."
+  }
+}

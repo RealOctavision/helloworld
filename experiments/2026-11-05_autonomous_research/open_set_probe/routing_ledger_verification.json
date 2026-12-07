@@ -1,0 +1,303 @@
+{
+  "passed": true,
+  "row_checks": [
+    {
+      "job": "google_q1matched5000_student_ce_e500_s301",
+      "month": "202504",
+      "nominal_validation_coverage": "90",
+      "population": "known",
+      "n": 234763,
+      "accepted_delta": 10876,
+      "new_accept_minus_new_reject": 10876
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s301",
+      "month": "202504",
+      "nominal_validation_coverage": "90",
+      "population": "unknown",
+      "n": 251967,
+      "accepted_delta": 20613,
+      "new_accept_minus_new_reject": 20613
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s301",
+      "month": "202504",
+      "nominal_validation_coverage": "95",
+      "population": "known",
+      "n": 234763,
+      "accepted_delta": 5867,
+      "new_accept_minus_new_reject": 5867
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s301",
+      "month": "202504",
+      "nominal_validation_coverage": "95",
+      "population": "unknown",
+      "n": 251967,
+      "accepted_delta": 10966,
+      "new_accept_minus_new_reject": 10966
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s301",
+      "month": "202504",
+      "nominal_validation_coverage": "90",
+      "population": "known",
+      "n": 234763,
+      "accepted_delta": 12214,
+      "new_accept_minus_new_reject": 12214
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s301",
+      "month": "202504",
+      "nominal_validation_coverage": "90",
+      "population": "unknown",
+      "n": 251967,
+      "accepted_delta": 27403,
+      "new_accept_minus_new_reject": 27403
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s301",
+      "month": "202504",
+      "nominal_validation_coverage": "95",
+      "population": "known",
+      "n": 234763,
+      "accepted_delta": 6368,
+      "new_accept_minus_new_reject": 6368
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s301",
+      "month": "202504",
+      "nominal_validation_coverage": "95",
+      "population": "unknown",
+      "n": 251967,
+      "accepted_delta": 14871,
+      "new_accept_minus_new_reject": 14871
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s302",
+      "month": "202504",
+      "nominal_validation_coverage": "90",
+      "population": "known",
+      "n": 234763,
+      "accepted_delta": 11149,
+      "new_accept_minus_new_reject": 11149
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s302",
+      "month": "202504",
+      "nominal_validation_coverage": "90",
+      "population": "unknown",
+      "n": 251967,
+      "accepted_delta": 18750,
+      "new_accept_minus_new_reject": 18750
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s302",
+      "month": "202504",
+      "nominal_validation_coverage": "95",
+      "population": "known",
+      "n": 234763,
+      "accepted_delta": 5958,
+      "new_accept_minus_new_reject": 5958
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s302",
+      "month": "202504",
+      "nominal_validation_coverage": "95",
+      "population": "unknown",
+      "n": 251967,
+      "accepted_delta": 10384,
+      "new_accept_minus_new_reject": 10384
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s302",
+      "month": "202504",
+      "nominal_validation_coverage": "90",
+      "population": "known",
+      "n": 234763,
+      "accepted_delta": 11380,
+      "new_accept_minus_new_reject": 11380
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s302",
+      "month": "202504",
+      "nominal_validation_coverage": "90",
+      "population": "unknown",
+      "n": 251967,
+      "accepted_delta": 21739,
+      "new_accept_minus_new_reject": 21739
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s302",
+      "month": "202504",
+      "nominal_validation_coverage": "95",
+      "population": "known",
+      "n": 234763,
+      "accepted_delta": 6793,
+      "new_accept_minus_new_reject": 6793
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s302",
+      "month": "202504",
+      "nominal_validation_coverage": "95",
+      "population": "unknown",
+      "n": 251967,
+      "accepted_delta": 13334,
+      "new_accept_minus_new_reject": 13334
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s301",
+      "month": "202505",
+      "nominal_validation_coverage": "90",
+      "population": "known",
+      "n": 231584,
+      "accepted_delta": 11222,
+      "new_accept_minus_new_reject": 11222
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s301",
+      "month": "202505",
+      "nominal_validation_coverage": "90",
+      "population": "unknown",
+      "n": 224305,
+      "accepted_delta": 18415,
+      "new_accept_minus_new_reject": 18415
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s301",
+      "month": "202505",
+      "nominal_validation_coverage": "95",
+      "population": "known",
+      "n": 231584,
+      "accepted_delta": 5963,
+      "new_accept_minus_new_reject": 5963
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s301",
+      "month": "202505",
+      "nominal_validation_coverage": "95",
+      "population": "unknown",
+      "n": 224305,
+      "accepted_delta": 9826,
+      "new_accept_minus_new_reject": 9826
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s301",
+      "month": "202505",
+      "nominal_validation_coverage": "90",
+      "population": "known",
+      "n": 231584,
+      "accepted_delta": 12254,
+      "new_accept_minus_new_reject": 12254
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s301",
+      "month": "202505",
+      "nominal_validation_coverage": "90",
+      "population": "unknown",
+      "n": 224305,
+      "accepted_delta": 24222,
+      "new_accept_minus_new_reject": 24222
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s301",
+      "month": "202505",
+      "nominal_validation_coverage": "95",
+      "population": "known",
+      "n": 231584,
+      "accepted_delta": 6761,
+      "new_accept_minus_new_reject": 6761
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s301",
+      "month": "202505",
+      "nominal_validation_coverage": "95",
+      "population": "unknown",
+      "n": 224305,
+      "accepted_delta": 13298,
+      "new_accept_minus_new_reject": 13298
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s302",
+      "month": "202505",
+      "nominal_validation_coverage": "90",
+      "population": "known",
+      "n": 231584,
+      "accepted_delta": 11185,
+      "new_accept_minus_new_reject": 11185
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s302",
+      "month": "202505",
+      "nominal_validation_coverage": "90",
+      "population": "unknown",
+      "n": 224305,
+      "accepted_delta": 17402,
+      "new_accept_minus_new_reject": 17402
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s302",
+      "month": "202505",
+      "nominal_validation_coverage": "95",
+      "population": "known",
+      "n": 231584,
+      "accepted_delta": 6166,
+      "new_accept_minus_new_reject": 6166
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s302",
+      "month": "202505",
+      "nominal_validation_coverage": "95",
+      "population": "unknown",
+      "n": 224305,
+      "accepted_delta": 9573,
+      "new_accept_minus_new_reject": 9573
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s302",
+      "month": "202505",
+      "nominal_validation_coverage": "90",
+      "population": "known",
+      "n": 231584,
+      "accepted_delta": 11487,
+      "new_accept_minus_new_reject": 11487
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s302",
+      "month": "202505",
+      "nominal_validation_coverage": "90",
+      "population": "unknown",
+      "n": 224305,
+      "accepted_delta": 19080,
+      "new_accept_minus_new_reject": 19080
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s302",
+      "month": "202505",
+      "nominal_validation_coverage": "95",
+      "population": "known",
+      "n": 231584,
+      "accepted_delta": 7067,
+      "new_accept_minus_new_reject": 7067
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s302",
+      "month": "202505",
+      "nominal_validation_coverage": "95",
+      "population": "unknown",
+      "n": 224305,
+      "accepted_delta": 11769,
+      "new_accept_minus_new_reject": 11769
+    }
+  ],
+  "canonical_integer_cast_lossless": true,
+  "checked_input_paths": [
+    "experiments/2026-11-02_q1_teacher_kd/inputs/google_only20_validation.npz",
+    "experiments/2026-11-05_autonomous_research/e3_inputs/train_q1_s301.npz",
+    "experiments/2026-11-05_autonomous_research/e3_inputs/train_q1_s302.npz",
+    "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202504.npz",
+    "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202505.npz",
+    "experiments/2026-11-01_student_improvements/evaluation_inputs/non_google13_202504.npz",
+    "experiments/2026-11-01_student_improvements/evaluation_inputs/non_google13_202505.npz"
+  ]
+}

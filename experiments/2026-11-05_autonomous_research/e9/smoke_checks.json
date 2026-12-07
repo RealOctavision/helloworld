@@ -1,0 +1,18 @@
+{
+  "fresh_public_Q1_lineage_initial_state_exact": true,
+  "teacher_grad_finite_BN_running_buffers_fixed_affine_trainable": true,
+  "student_initial_rng_permutation_jitter_paired": true,
+  "incomplete_teacher_dependency_rejected_before_optimizer": true,
+  "teacher_stop_resume_weights_logits_selection_exact": true,
+  "kd_dependency_selected_hash_and_frozen_grad_state_guard": true,
+  "all_explicit_candidate_checkpoints_saved": true,
+  "passed": true,
+  "total_optimizer_updates": 8,
+  "formal_updates": 0,
+  "frozen_parent_sources_untouched": true,
+  "source_sha256": {
+    "models.py": "7d39357c562dc7054136e37f2dd06ab386ac99d5b9a6ad4f2345fb3c09b1e700",
+    "train_campaign.py": "c67e1e4faf3a4268e694e26e72790c7bdf0035b18baa059275c15f8c9921172e",
+    "smoke.py": "60f2460407336c556e33382197baa8de0e9ab8d032edc3da1d4db5ddbc41b8e2"
+  }
+}

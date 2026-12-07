@@ -1,0 +1,13 @@
+{
+  "sha256": "ca0721200257c12d1be25a96657e097a7f624e0caa2ac10679f351fdb27e5b81",
+  "bytes": 18602331,
+  "models": 4,
+  "validation_rows": 4000,
+  "conditions": 14,
+  "model_evaluations": 56,
+  "training_data_uploaded": false,
+  "test_data_uploaded": false,
+  "status": "upload_rejected_not_transferred",
+  "runtime_stopped": true,
+  "package": "Unused original Colab preparation; current MPS runner and protocol differ only in device support and execution note"
+}

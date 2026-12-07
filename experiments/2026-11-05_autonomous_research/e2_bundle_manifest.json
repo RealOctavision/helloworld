@@ -1,0 +1,20 @@
+{
+  "created_utc": "2026-11-04T15:30:38.482766+00:00",
+  "bundle": "e2_bundle.zip",
+  "bytes": 5224777,
+  "sha256": "a81ea4e37d918202238326e037f690679cbf529fdfda136d27c858a372a5beec",
+  "files": {
+    "models.py": "0815313606e8d06d93b053a3358b6001e81046a73e050e9713af15cf33262680",
+    "train_campaign.py": "520c4d69e030d53f0fffdf02af6f73fbe98bca0bd6268d6149d2010efb3f6610",
+    "inputs/manifest.json": "00be4feafe87eeaf2a43bc15761381029355f6b419cd2defc3451efb3213fd9e",
+    "inputs/e2_january_s401.npz": "e948159dd97ee7678fb893fcefe3e3a17ef912ca31cf64f0a4b4534e00e36479",
+    "inputs/e2_january_s402.npz": "a70c29479313979ff3aa3ace7db358599a51975b244f093e313a9035b25e8294",
+    "inputs/e2_march_s401.npz": "81957662b21176b5f31712bab1103ea54201bcbf42a354005693ffaf708bf42b",
+    "inputs/e2_march_s402.npz": "2491909ac54dbe7e6cbda84bef1413e06b529f4ab2c4bf1daee7d2f9083776f8",
+    "inputs/e2_q1mix_s401.npz": "bd63721dd7a1b88242313ebc79ecbf8b51b9500febee70c407da5ca6f44bd9ae",
+    "inputs/e2_q1mix_s402.npz": "b59b86b2735292e1807e0289d68129b8763d6f03f52d30a48298cc64a96a8a47",
+    "inputs/e2_validation_march_late.npz": "c4f175c32ba386b553033aa12ee13f880b1882cce940a96f75af8b9faff7c31c",
+    "protocol_e2.json": "d0a1ed3e558584afdd92e25907b50861c65e6c8724949f9d3ae9c2ac464a2ebb",
+    "protocol_e2_preflight.json": "a2748e15dca506631aa43901b33077a02e8f5ef43ab7cb465f6d36dab2740308"
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "date": "2026-10-04",
+  "status": "complete",
+  "notebook_url": "<private-colab-link>",
+  "runtime_root": "~/Dev/캡스톤디자인/experiments/2026-10-04_large_teacher/local_MPS",
+  "runtime_log": "~/Dev/캡스톤디자인/experiments/2026-10-04_large_teacher/local_MPS/training_mps.log",
+  "completed_epochs_verified": true,
+  "training_process_current_state": "complete",
+  "pause_confirmed": false,
+  "last_observed_prepaid_compute_units": 5.35,
+  "last_observed_compute_units_per_hour": 5.38,
+  "purchases_made": false,
+  "new_runtime_allocation_after_rejection": false,
+  "approval_pending": null,
+  "blockers": [],
+  "resume_notes": [
+    "Original recovered_A100 and full backup remain unchanged. Local migrated state is in local_MPS.",
+    "Use research/2026-09-22_plan_support/.venv/bin/python experiments/2026-10-04_large_teacher/launch_local_mps.py outside the restricted sandbox to resume only if the existing process has stopped; process lock rejects duplicates.",
+    "Check runtime_status.json and training_mps.log first. Last.pt is saved atomically after every completed epoch, including MPS RNG.",
+    "caffeinate prevents idle sleep only while training runs. Keep the lid open and power connected; manual sleep/shutdown interrupts training.",
+    "Migration changes software versions and hardware. Original A100 base metrics preserved; do not claim the remaining width comparison isolates capacity."
+  ],
+  "runtime_adjustment_authorization": "User: 코랩 말한거임. 너가 알아서 조정 ㄱㄱ",
+  "spending_constraint": "Remaining prepaid compute units only; no purchases.",
+  "colab_notebook": "<private-colab-link>",
+  "backup_verified": true,
+  "backup_sha256": "31ff7e0432af4a0eee92c11b3d488fb684ace9ea5cf29756379709812549fe16",
+  "confirmed_progress": {
+    "pretrain_base": "complete",
+    "pretrain_wide": "complete",
+    "teacher_base": "complete",
+    "teacher_wide": "complete",
+    "teacher_public": "complete",
+    "student_CE": "complete",
+    "student_KD_public": "complete",
+    "student_KD_wide": "complete"
+  },
+  "active_training_confirmed": false,
+  "remaining_work": "none for this experiment run",
+  "resume_bundle_sha256": "dedcfa490c9d2435cefa0b176fff07748247375cb812e3bdab4a989ff4995f84",
+  "last_verified_utc": "2026-10-04T15:37:40.350456+00:00",
+  "confirmed_current_stage": {
+    "status": "complete",
+    "stage": "all",
+    "device": "mps"
+  },
+  "runtime_evidence": "Colab active sessions lists only QUIC_독립환경_사전점검_20261004.ipynb; experiment T4 runtime absent and UI shows 런타임 연결이 끊어짐",
+  "last_durable_pretrain_wide_epoch": 30,
+  "termination_reason": "unknown",
+  "gpu_reconnect_attempt": {
+    "result": "denied",
+    "title": "GPU 백엔드에 연결할 수 없음",
+    "message": "현재 Colab의 사용량 제한으로 인해 GPU에 연결할 수 없습니다."
+  },
+  "historical_runtime_observations": {
+    "restore_status_observed": {
+      "status": "training_started",
+      "pid": 16291,
+      "gpu": "Tesla T4",
+      "process_exit": null
+    },
+    "restore_watcher_confirmed_alive": true,
+    "restore_watcher_timeout_seconds": 7200,
+    "restore_watcher_behavior": "Wait for full 302584817 byte upload, verify SHA256, restore archive, verify code/data/dependency identity and record A100-to-T4 migration, launch original trainer with original arguments",
+    "last_verified_upload_bytes": 302584817,
+    "last_confirmed_ui_output": "LARGE_TEACHER_STARTED 6882",
+    "launch_output_time_local_approx": "2026-10-04T16:59:00+09:00"
+  },
+  "compact_resume": {
+    "passed": true,
+    "completed_stages": [
+      "pretrain_base",
+      "teacher_base"
+    ],
+    "next_wide_epoch": 14,
+    "protocol_changes_rejected": true,
+    "software_changes_rejected": true,
+    "original_archive_sha256": "31ff7e0432af4a0eee92c11b3d488fb684ace9ea5cf29756379709812549fe16",
+    "bundle_bytes": 131109154,
+    "bundle_sha256": "d96e8dfb87df4a957a3fbc78abd80b7acb9f31cec7fa9b8c8821f3783a738969",
+    "checks": "Full archive and retained files verified by packer; actual archived-stage receipt admission and epoch13 checkpoint binding checked locally; CUDA resume not executed.",
+    "bundle_path": "~/Dev/캡스톤디자인/experiments/2026-10-04_large_teacher/large_teacher_compact_resume_20261004.zip",
+    "uploaded": false,
+    "cuda_resume_verified": false
+  },
+  "local_runtime": {
+    "status": "complete",
+    "pid": 72793,
+    "started_utc": "2026-10-04T12:15:42.873203+00:00",
+    "device": "Apple M5 (Metal/MPS)",
+    "checkpoint_policy": "atomic save after every completed epoch",
+    "root": "~/Dev/캡스톤디자인/experiments/2026-10-04_large_teacher/local_MPS",
+    "log": "~/Dev/캡스톤디자인/experiments/2026-10-04_large_teacher/local_MPS/training_mps.log",
+    "initial_epoch": 14,
+    "limitations": "CPU FP64 GeM; CUDA-to-MPS runtime/package migration recorded. MPS repeated runs are not bit-identical.",
+    "caffeinate_pid": 72795,
+    "finished_utc": "2026-10-04T14:49:37.852530+00:00"
+  },
+  "estimated_remaining_hours": [
+    0,
+    0
+  ],
+  "estimate_note": "Finished; all stage artifacts verified.",
+  "completed_results": {
+    "pretrain_base": {
+      "macro_f1": 0.7556458026338194,
+      "accuracy": 0.8630324321696003,
+      "parameters": 1003605,
+      "best_epoch": 9,
+      "epochs_completed": 30
+    },
+    "pretrain_wide": {
+      "macro_f1": 0.7504708683251203,
+      "accuracy": 0.8615797918895264,
+      "parameters": 3657365,
+      "best_epoch": 5,
+      "epochs_completed": 30
+    },
+    "teacher_base": {
+      "macro_f1": 0.8827962892635215,
+      "accuracy": 0.8815,
+      "parameters": 897641,
+      "best_epoch": 1,
+      "epochs_completed": 11
+    },
+    "teacher_wide": {
+      "macro_f1": 0.8933708482904554,
+      "accuracy": 0.892,
+      "parameters": 3445673,
+      "best_epoch": 3,
+      "epochs_completed": 13
+    },
+    "teacher_public": {
+      "macro_f1": 0.886780524644389,
+      "accuracy": 0.88525,
+      "parameters": 897641,
+      "best_epoch": 23,
+      "epochs_completed": 33
+    },
+    "student_CE": {
+      "macro_f1": 0.7581304198549399,
+      "accuracy": 0.757,
+      "parameters": 302612,
+      "best_epoch": 54,
+      "epochs_completed": 60
+    },
+    "student_KD_public": {
+      "macro_f1": 0.7497913296138429,
+      "accuracy": 0.74925,
+      "parameters": 302612,
+      "best_epoch": 56,
+      "epochs_completed": 60
+    },
+    "student_KD_wide": {
+      "macro_f1": 0.7508716456556287,
+      "accuracy": 0.74825,
+      "parameters": 302612,
+      "best_epoch": 47,
+      "epochs_completed": 57
+    }
+  },
+  "artifact_verification": {
+    "stages": 8,
+    "summary_metrics_equal": true,
+    "artifact_sha256_match": true,
+    "student_initialization_matched": true
+  }
+}

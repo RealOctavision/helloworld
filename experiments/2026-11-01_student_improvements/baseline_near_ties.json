@@ -1,0 +1,60 @@
+[
+  {
+    "cohort": "google_only20",
+    "month": "202504",
+    "seed": 201,
+    "n": 234763,
+    "different": 1,
+    "ids": [
+      177604663
+    ],
+    "old": [
+      0
+    ],
+    "new": [
+      1
+    ],
+    "checkpoint_weights_identical": true,
+    "cpu_predictions": [
+      1
+    ],
+    "cpu_top2": [
+      [
+        1.9907474517822266,
+        1.990747094154358
+      ]
+    ],
+    "cpu_margin": [
+      3.5762786865234375e-07
+    ]
+  },
+  {
+    "cohort": "non_google13",
+    "month": "202505",
+    "seed": 202,
+    "n": 224305,
+    "different": 1,
+    "ids": [
+      188226820
+    ],
+    "old": [
+      0
+    ],
+    "new": [
+      11
+    ],
+    "checkpoint_weights_identical": true,
+    "cpu_predictions": [
+      11
+    ],
+    "cpu_top2": [
+      [
+        2.7159903049468994,
+        2.715989828109741
+      ]
+    ],
+    "cpu_margin": [
+      4.76837158203125e-07
+    ]
+  }
+]

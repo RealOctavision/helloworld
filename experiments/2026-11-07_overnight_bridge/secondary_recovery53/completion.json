@@ -1,0 +1,18 @@
+{
+  "final_files": {
+    "PLAN.md": "42c6ce81e33abfabbd7e6ba433d6efb92ba30f55ff0290194cafb6f15fbac3f7",
+    "RESULTS.md": "a12eec03ffffba926e1c42d903fb362cb9b67e9f3b5e72a7b34da7cf380bac9e",
+    "EVALUATION.md": "e16b13f438bc59541f61f93e7362d9564fdcb449d05d38a67e47b4ffbb0ff72e",
+    "model.py": "fa5e80e439badf735bf253d2c701e00892a9d627db332d9b1a9b999b345af474",
+    "fit.py": "a448fed4b8f0c188051ed9967a8b929835444d85a4296c3bd65d16d72e671560",
+    "seed_501.json": "ca7c339dd58080e3e77fac6c036428b776eb82154626eb33fad05f3aed477d4e",
+    "seed_502.json": "2aebf2f1a966dcf2977e584f46af5e11328fd2f97291fffa53c4cd2cec29de52",
+    "evaluation.json": "18541aa7818e3cd09ad31b87ae07992ced52d1dcafbafea4c53eecc7481a25d0",
+    "intervals_receipt.json": "898d94115c5281bf4ea2ed481de49ba7b0639ed249faadf30cdcdc35b3f6ea94",
+    "audit_receipt.json": "baaf6eb5aab40d7abc02b43afd95aa58f7a86c4bd74e2fdf4009f1217bd58654",
+    "loss_diagnostic.py": "cd6d845f5762dbd7531d1dcab9f027682993abfa2e5766b8c0af51c10d4f12f7",
+    "loss_diagnostic.csv": "e5a453d4a39b20839933724af360471d0d8540b7db3a1d23251746ef39e38808"
+  },
+  "scores": 60,
+  "service_rows": 3180
+}

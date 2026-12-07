@@ -1,0 +1,14 @@
+{
+  "config": "macro/0.03",
+  "fit_rows": 52061,
+  "files": {
+    "cal_301_base.joblib": "186067cad9cb759c5ff73eb1697b612e77810fa16a905b0bce20ce5ed5458405",
+    "cal_301_expanded_KD.joblib": "89464669988b736e4f2b98322fabcd0fb4d57632a86339e75574297408b83b20",
+    "cal_302_base.joblib": "a3115c1db4eb1b5ba58a4f8784994d9ee889cb94b1c43dbe646f212e7931b680",
+    "cal_302_expanded_KD.joblib": "fdac0d823e80f31fbca4c387af2f10ca614ff5366b687f2d0fddb1eb6523762b"
+  },
+  "lock": "c901886efcc08cf589afbfcdf0d1c2942e48d96a8c532dca93baad2fc21e49f5",
+  "inherited": "113822cd54ad978cedad386cc28e871ba259ef8bbff8d526a4ca516d220b0d23",
+  "split": "2d553815d9609332f828f6876bb9fb2125685058cfe12d0816707dabce379286",
+  "script": "dfd8cb263f15e35762882d6918cc4c880d02c14ffafa6b8f4ea1ca367a4a9054"
+}

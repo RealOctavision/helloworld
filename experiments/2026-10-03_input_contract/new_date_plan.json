@@ -1,0 +1,23 @@
+{
+  "stage": "N03_development_date_repeat",
+  "status": "preregistered",
+  "created_at": "2026-10-03T11:21:21.219143+00:00",
+  "purpose": "Repeat the all-reject diagnostic on a new date using the same isolated curl implementation, not an independent app-usage evaluation.",
+  "services": [
+    "youtube",
+    "instagram",
+    "spotify",
+    "snapchat",
+    "discord"
+  ],
+  "attempts_per_service": 1,
+  "protocol": "existing capture_smoke.py HTTP3-only isolated Docker; no host interface/browser profile; timeout12sec/response2MiB",
+  "candidate": "seed42 frozen q30; no temperature or threshold adjustment",
+  "new_fits": 0,
+  "accuracy_evaluated": false,
+  "session_split": "All five are development sessions; none are held-out final test.",
+  "label_policy": "TLS-verified HTTP3 endpoint evidence only; official domain candidates reported; ambiguous category excluded from service accuracy.",
+  "selection": "Prespecified services from prior5smokes, no cherry-pick within date. Failed attempts retained.",
+  "frozen_protocol_sha256": "127d42aff765c0811c0e49ff65a637cfa31b227ef3194ed60273cdc1144521d2",
+  "next": "If low-confidence rejection repeats, compare a browser HTTP3 client or real service operation before retraining."
+}

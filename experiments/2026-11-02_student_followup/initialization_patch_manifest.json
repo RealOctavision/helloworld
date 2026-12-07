@@ -1,0 +1,13 @@
+{
+  "sha256": "f82b5818475f98b4c6db5b0f8dcfe21572a985ac5caa841b2f2b733ca9c38444",
+  "bytes": 27928,
+  "files": [
+    "campaign.py",
+    "input_hashes.json",
+    "create_amendment.py",
+    "amendment_original/campaign.py",
+    "amendment_original/input_hashes.json"
+  ],
+  "input_manifest_sha256": "7d8e8748ec18a48969aa5786cfaf1ac91e94f068a740ff99d871a82db612ff07",
+  "campaign_sha256": "85f46db86330c201d761536b856355d4f25aeaabf96975438eb711880ecc1bc4"
+}

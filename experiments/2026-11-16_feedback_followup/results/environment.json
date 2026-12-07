@@ -1,0 +1,26 @@
+{
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "numpy": "2.4.6",
+    "xgboost": "3.4.1",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.16.3",
+    "cesnet-models": "0.4.1",
+    "tables": "3.10.2"
+  },
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "cuda": "13.0",
+  "code_sha256": {
+    "experiment.py": "29728d58e5a080d503d1aeb6e34d329a775186967e712c6eae2a4090d34d1e2d",
+    "features.py": "2555fd515ac99719aa35824acba37d444728403054ad48383b873323c0842159",
+    "core.py": "a7f4f728851c6558d198d60bd864a889bbd48d49ba6d4ac5b4c2c2762ae8c1b9",
+    "temporal.py": "7a753d19f6df3b4975f3fc6eff821c6efff7bc7122934b3f3b1d9c14d6966e1f",
+    "fit_bias.py": "e3f7d5bc462865f4db687c0488fea8527a26daa10e52bc376a53af5f08c7fdbb",
+    "sampling.py": "d1f6e0481d1097ffea2e757e8eafa540a2145e4693c3dca247537715925c5ecb",
+    "campaign.py": "2879e8e179d631a70b563b9af3bf24aea50bfef2334d2459d48975f4b43f64a0",
+    "prepare.py": "9a3d9741e59e78c08ff240d72805d61f4cfeacf0e56f372b52f88d51efb2970d",
+    "context_model.py": "e13ab2cf07dfa7beaa35651e3dcce126eb3019e83c38c2d36a05893ab0a3f832"
+  }
+}

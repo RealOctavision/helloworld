@@ -1,0 +1,14 @@
+{
+  "experiments/2026-10-05_service20_label_ablation/protocol.json": "06fb11cc0b4464c50acf5f80d31d04aa56d8b593938aa979921067306794b709",
+  "experiments/2026-10-05_service20_label_ablation/study_model.py": "1116467882768290d4449fd6faa7d61653e096d30bebbbd67ec21e6c7e01285a",
+  "experiments/2026-10-05_service20_label_ablation/trainer.py": "73c81ace0c9b548f938c4af1a0a618501e7327922d2a3019a1bb460dd665b91f",
+  "experiments/2026-10-05_service20_label_ablation/prepare_data.py": "e9bc552aed1a1bcb7efc8734470c96bb2f44da65935f7a5befefe3e245ad0219",
+  "experiments/2026-10-05_service20_label_ablation/run_campaign.py": "060a78668af8ac14b315535ac87755d044f064fadf106d805d8c7cbd7c5fe0c6",
+  "experiments/2026-10-05_six_service_campaign/models.py": "da95c39b5c30bb818a74cfa7f399e5f68c6c8b2c0ce8650edb0070a26f36211e",
+  "experiments/2026-10-04_large_teacher/local_MPS/model.py": "b06b62b45856d2419f64b37df21e5fefe0e753ffb117665eaa8949a23e93fc3f",
+  "pilot/prepare_data.py": "8a1fd629672e041600f823c0fd138f5eb46c66d249f99e16a0621e36b98bc34c",
+  "research/2026-09-22_plan_support/reference/tc_transfer_finetune.py": "aaf92f49e984f3c237c8efb7ead4820a0e50a373fccbeb4e1520cbf0bfdbd5e0",
+  "research/2026-09-22_plan_support/models/30pktTCNET_256_CESNET_QUIC22_Week46_Domains.pth": "dc4b3333388239ac25b8c028c922965e2333cc151dd5fad951950099e86fabc4",
+  "experiments/2026-10-05_service20_label_ablation/data/manifest.json": "d7c8ce14edfc9091b7b6a75b517cef003ea3354e7382ba42c9cb94336131501c",
+  "experiments/2026-10-05_service20_label_ablation/data/census.json": "6d29dcbdb581f0538984f20391cf03dc8825245d665a4c9136c582f334f5c337"
+}

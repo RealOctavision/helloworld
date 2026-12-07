@@ -1,0 +1,396 @@
+{
+ "15169": {
+  "n": 23034552,
+  "server_cid": 8,
+  "top_labels": [
+   "google-background",
+   "youtube",
+   "google-ads"
+  ],
+  "label_share": [
+   0.253,
+   0.132,
+   0.124
+  ],
+  "channels": {
+   "rmin": [
+    {
+     "day": 20250205,
+     "tvd": 0.236,
+     "mode_before": 24,
+     "mode_after": 26,
+     "share_mode_before": 0.279,
+     "share_mode_after": 0.354
+    }
+   ],
+   "first": [
+    {
+     "day": 20250207,
+     "tvd": 0.284,
+     "mode_before": 1250,
+     "mode_after": 1200,
+     "share_mode_before": 0.568,
+     "share_mode_after": 0.668
+    }
+   ],
+   "srv10": [
+    {
+     "day": 20250211,
+     "tvd": 0.456,
+     "mode_before": 9,
+     "mode_after": 26,
+     "share_mode_before": 0.263,
+     "share_mode_after": 0.159
+    }
+   ]
+  }
+ },
+ "32934": {
+  "n": 5631842,
+  "server_cid": 8,
+  "top_labels": [
+   "instagram",
+   "facebook-graph",
+   "facebook-background"
+  ],
+  "label_share": [
+   0.341,
+   0.327,
+   0.1
+  ],
+  "channels": {
+   "rmin": [
+    {
+     "day": 20241119,
+     "tvd": 0.195,
+     "mode_before": 39,
+     "mode_after": 39,
+     "share_mode_before": 0.552,
+     "share_mode_after": 0.45
+    },
+    {
+     "day": 20250104,
+     "tvd": 0.166,
+     "mode_before": 39,
+     "mode_after": 42,
+     "share_mode_before": 0.449,
+     "share_mode_after": 0.442
+    }
+   ],
+   "first": [],
+   "srv10": [
+    {
+     "day": 20240913,
+     "tvd": 0.173,
+     "mode_before": 7,
+     "mode_after": 15,
+     "share_mode_before": 0.228,
+     "share_mode_after": 0.316
+    },
+    {
+     "day": 20241022,
+     "tvd": 0.183,
+     "mode_before": 15,
+     "mode_after": 15,
+     "share_mode_before": 0.327,
+     "share_mode_after": 0.402
+    },
+    {
+     "day": 20241120,
+     "tvd": 0.205,
+     "mode_before": 15,
+     "mode_after": 15,
+     "share_mode_before": 0.402,
+     "share_mode_after": 0.317
+    }
+   ]
+  }
+ },
+ "396982": {
+  "n": 2766747,
+  "server_cid": 8,
+  "top_labels": [
+   "snapchat",
+   "default-background",
+   "tiktok"
+  ],
+  "label_share": [
+   0.355,
+   0.318,
+   0.215
+  ],
+  "channels": {
+   "rmin": [],
+   "first": [
+    {
+     "day": 20241210,
+     "tvd": 0.261,
+     "mode_before": 1250,
+     "mode_after": 1320,
+     "share_mode_before": 0.425,
+     "share_mode_after": 0.463
+    },
+    {
+     "day": 20250111,
+     "tvd": 0.274,
+     "mode_before": 1320,
+     "mode_after": 1250,
+     "share_mode_before": 0.463,
+     "share_mode_after": 0.426
+    },
+    {
+     "day": 20250505,
+     "tvd": 0.158,
+     "mode_before": 1200,
+     "mode_after": 1250,
+     "share_mode_before": 0.413,
+     "share_mode_after": 0.511
+    }
+   ],
+   "srv10": [
+    {
+     "day": 20240716,
+     "tvd": 0.21,
+     "mode_before": 7,
+     "mode_after": 7,
+     "share_mode_before": 0.317,
+     "share_mode_after": 0.214
+    },
+    {
+     "day": 20240827,
+     "tvd": 0.29,
+     "mode_before": 7,
+     "mode_after": 19,
+     "share_mode_before": 0.275,
+     "share_mode_after": 0.194
+    },
+    {
+     "day": 20241210,
+     "tvd": 0.251,
+     "mode_before": 19,
+     "mode_after": 19,
+     "share_mode_before": 0.21,
+     "share_mode_after": 0.405
+    },
+    {
+     "day": 20250111,
+     "tvd": 0.328,
+     "mode_before": 19,
+     "mode_after": 19,
+     "share_mode_before": 0.405,
+     "share_mode_after": 0.145
+    },
+    {
+     "day": 20250505,
+     "tvd": 0.166,
+     "mode_before": 19,
+     "mode_after": 15,
+     "share_mode_before": 0.185,
+     "share_mode_after": 0.175
+    }
+   ]
+  }
+ },
+ "13335": {
+  "n": 697007,
+  "server_cid": 20,
+  "top_labels": [
+   "default-background",
+   "discord",
+   "dns-doh"
+  ],
+  "label_share": [
+   0.601,
+   0.343,
+   0.027
+  ],
+  "channels": {
+   "rmin": [],
+   "first": [],
+   "srv10": [
+    {
+     "day": 20240723,
+     "tvd": 0.152,
+     "mode_before": 5,
+     "mode_after": 5,
+     "share_mode_before": 0.349,
+     "share_mode_after": 0.331
+    }
+   ]
+  }
+ },
+ "54113": {
+  "n": 744562,
+  "server_cid": 17,
+  "top_labels": [
+   "default-background",
+   "jsdelivr",
+   "spotify"
+  ],
+  "label_share": [
+   0.993,
+   0.006,
+   0.0
+  ],
+  "channels": {
+   "rmin": [],
+   "first": [],
+   "srv10": [
+    {
+     "day": 20241018,
+     "tvd": 0.185,
+     "mode_before": 17,
+     "mode_after": 17,
+     "share_mode_before": 0.666,
+     "share_mode_after": 0.53
+    },
+    {
+     "day": 20250326,
+     "tvd": 0.225,
+     "mode_before": 17,
+     "mode_after": 17,
+     "share_mode_before": 0.564,
+     "share_mode_after": 0.415
+    },
+    {
+     "day": 20250423,
+     "tvd": 0.182,
+     "mode_before": 17,
+     "mode_after": 17,
+     "share_mode_before": 0.415,
+     "share_mode_after": 0.519
+    }
+   ]
+  }
+ },
+ "8075": {
+  "n": 684931,
+  "server_cid": 14,
+  "top_labels": [
+   "microsoft-outlook",
+   "default-background",
+   "microsoft-substrate"
+  ],
+  "label_share": [
+   0.928,
+   0.047,
+   0.025
+  ],
+  "channels": {
+   "rmin": [],
+   "first": [],
+   "srv10": [
+    {
+     "day": 20250510,
+     "tvd": 0.178,
+     "mode_before": 4,
+     "mode_after": 4,
+     "share_mode_before": 0.88,
+     "share_mode_after": 0.705
+    }
+   ]
+  }
+ },
+ "20940": {
+  "n": 187054,
+  "server_cid": 8,
+  "top_labels": [
+   "default-background",
+   "tiktok",
+   "facebook-connect"
+  ],
+  "label_share": [
+   0.93,
+   0.07,
+   0.0
+  ],
+  "channels": {
+   "rmin": [
+    {
+     "day": 20241029,
+     "tvd": 0.224,
+     "mode_before": 21,
+     "mode_after": 21,
+     "share_mode_before": 0.794,
+     "share_mode_after": 0.599
+    },
+    {
+     "day": 20241127,
+     "tvd": 0.192,
+     "mode_before": 21,
+     "mode_after": 21,
+     "share_mode_before": 0.599,
+     "share_mode_after": 0.786
+    },
+    {
+     "day": 20250511,
+     "tvd": 0.155,
+     "mode_before": 21,
+     "mode_after": 21,
+     "share_mode_before": 0.807,
+     "share_mode_after": 0.657
+    }
+   ],
+   "first": [
+    {
+     "day": 20240826,
+     "tvd": 0.38,
+     "mode_before": 1200,
+     "mode_after": 1200,
+     "share_mode_before": 0.328,
+     "share_mode_after": 0.671
+    },
+    {
+     "day": 20241019,
+     "tvd": 0.467,
+     "mode_before": 1200,
+     "mode_after": 1320,
+     "share_mode_before": 0.574,
+     "share_mode_after": 0.42
+    },
+    {
+     "day": 20250511,
+     "tvd": 0.153,
+     "mode_before": 1320,
+     "mode_after": 1320,
+     "share_mode_before": 0.575,
+     "share_mode_after": 0.507
+    }
+   ],
+   "srv10": [
+    {
+     "day": 20240716,
+     "tvd": 0.194,
+     "mode_before": 7,
+     "mode_after": 7,
+     "share_mode_before": 0.243,
+     "share_mode_after": 0.22
+    },
+    {
+     "day": 20240905,
+     "tvd": 0.582,
+     "mode_before": 26,
+     "mode_after": 28,
+     "share_mode_before": 0.322,
+     "share_mode_after": 0.486
+    },
+    {
+     "day": 20241019,
+     "tvd": 0.53,
+     "mode_before": 28,
+     "mode_after": 0,
+     "share_mode_before": 0.438,
+     "share_mode_after": 0.315
+    },
+    {
+     "day": 20250511,
+     "tvd": 0.172,
+     "mode_before": 17,
+     "mode_after": 0,
+     "share_mode_before": 0.176,
+     "share_mode_after": 0.297
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,113 @@
+{
+  "status": "designed_before_feature_extraction_or_fitting",
+  "registered_utc": "2026-10-03T17:05:26.962322+00:00",
+  "arm": "I_train_fit",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "question": "Can the original frozen representation fit the exact G empirical training objective better than H, when head optimization is driven only by that training objective?",
+  "reason": {
+    "H_failed_all_native_guards": true,
+    "H_fresh_known_correct_accepts": [
+      3,
+      7,
+      10
+    ],
+    "G_fresh_known_correct_accepts": [
+      15,
+      21,
+      20
+    ],
+    "previously_scored_known_training_connections": 18,
+    "old_known_training_raw_correct": {
+      "42": {
+        "G": 15,
+        "H": 5
+      },
+      "43": {
+        "G": 17,
+        "H": 7
+      },
+      "44": {
+        "G": 18,
+        "H": 9
+      }
+    }
+  },
+  "scope": "Training feasibility and optimization diagnostic only; not a new deployment candidate or generalization comparison.",
+  "data": {
+    "native_pool": "Exact G58trainingconnections/56sessions only.",
+    "source": "Exact perseed G saved source-known and source-outside draw indices; no new samples.",
+    "weighting": "Aggregate the exact100G schedules: source48+native16 known and source48+native16 OE perstep; each known/OE population has6400 total draws. Preserve multiplicities as explicit weights when computing unique inputs.",
+    "excluded": "No native development32/48, source reference half-pools, calibration inputs, or final-test inputs may enter feature extraction, objective, checkpoint choice or stopping."
+  },
+  "features": {
+    "encoder": "Original perseed A, identical to the frozen nonclassifier tensors in H.",
+    "runtime": "CPU1 FP32 extraction, NNPackoff, model.eval; all parameters frozen. Cache the448D input to backbone.classifier.",
+    "mode_change": "Eval features disable training dropout. This is explicitly a different empirical-fit diagnostic, not a continuation of the one-mask H contrast.",
+    "checks": [
+      "Perbatch cached classifier-input F.linear output reproduces original model logits within1e-6 absolute tolerance; verify448D shape.",
+      "Verify every originalA/H nonclassifier tensor is identical before feature use.",
+      "Hash unique ordered training inputs, multiplicities, class labels, feature arrays and A/H checkpoints.",
+      "Keep feature extractor state and buffers unchanged."
+    ]
+  },
+  "objective": {
+    "formula": "Weighted mean CE over the6400 known draws +0.1 times weighted uniform-target CE over the6400 OE draws.",
+    "classes": 20,
+    "initialization": "Original A classifier weights and bias; no reinitialization.",
+    "regularization": "None: this diagnostic tests empirical fit of the stated loss. This differs from H AdamW weight decay and cannot be claimed as a one-variable recipe comparison.",
+    "precision": "Float64 cached-feature head objective and optimization.",
+    "comparators": "Evaluate originalA and completedH classifier weights on exactly the same cached feature objective, with no model re-forward of H. Do not compare these losses directly to stochastic G/H history losses."
+  },
+  "optimizer": {
+    "name": "torch.optim.LBFGS",
+    "lr": 1.0,
+    "max_iter": 500,
+    "max_eval": 1000,
+    "tolerance_grad": 1e-06,
+    "tolerance_change": 1e-10,
+    "history_size": 20,
+    "line_search_fn": "strong_wolfe",
+    "policy": "One fixed solve perseed. No grid, restarts, dev-selected stopping or retrospective longer budget. Last optimizer iterate is the sole output. Report numerical failure or iteration/evaluation cap explicitly; do not equate a cap with convergence."
+  },
+  "readout": {
+    "training_only": true,
+    "metrics": [
+      "InitialA/H/terminalI objective and its four components: sourceknownCE/nativeknownCE/sourceoutsideuniformCE/nativeoutsideuniformCE.",
+      "Known raw accuracy both unique-input and draw-weighted, with native class/session grouping.",
+      "Gradient infinity norm, objective changes, iterations, closure evaluations, final optimizer status and finite state.",
+      "Perseed A/H/I head parameter changes; backbone unchanged."
+    ],
+    "interpretation": "A lower I training objective with improved native training fit shows head optimization can improve on H on these observed training inputs. It does not establish generalization. Failure to fit may reflect the mixed source/native/OE objective, feature quality, conditioning, or an unfinished solve; it does not isolate representation insufficiency.",
+    "prohibited": [
+      "No gate/temperature tuning or accepted-accuracy claims.",
+      "No reading development results to choose learning rate, stopping or checkpoint.",
+      "No final-test readout, candidate freeze or policy adoption.",
+      "No retroactive change to H/G/E/F/D decisions."
+    ]
+  },
+  "next_action": "Implement and register a compact cache-and-fit script; run the three predeclared training-only solves. Use training results to decide whether a separately registered optimized linear-probe/LP-FT study is justified.",
+  "literature_context": {
+    "url": "https://arxiv.org/abs/2202.10054",
+    "title": "Fine-Tuning can Distort Pretrained Features and Underperform Out-of-Distribution",
+    "use": "Motivation only: study compares linear probing, full fine-tuning and LP-FT on vision distribution shifts. Our inherited classifier, traffic features and mixed known/OE loss differ; the paper does not validate this QUIC setup."
+  },
+  "training_executed": false,
+  "head_fits": 0,
+  "new_calibrations": 0,
+  "new_capture_sessions": 0,
+  "source_sha256": {
+    "experiments/2026-10-04_head_only_adaptation/design.json": "c195908544c3f2822fde4258e90c54038a82be83f025eacbe05eeba9a2b05832",
+    "experiments/2026-10-04_head_only_adaptation/training_plan.json": "f1fd8529570ef39c9fe166cd45325d6681b4a3c9185a54120fef299a66a989c6",
+    "experiments/2026-10-04_head_only_adaptation/runs/summary.json": "01881de156d9bda9789620a73ea1abfddee3bf56b6cbeda1ada52f742ba6d15a",
+    "experiments/2026-10-04_head_only_adaptation/readout.json": "878cf3ea37ee5e51adfbcb339960813148d80859a490f4acc2290b3be20f28f9",
+    "experiments/2026-10-04_head_only_adaptation/decision.json": "c885d193670f118cccd1bf183642a8862e6c8fa2af8c4225d5ad1c4c84ee541e",
+    "experiments/2026-10-04_native_diversity/training_plan.json": "fdc06aace1298baff742e0ece748d90e8b0ec4f64abea0e2ad6484153910c198",
+    "experiments/2026-10-04_native_diversity/runs/summary.json": "65a7012470bcd8f7a0cfcccefdcad919508082824691b29143a291c0acce47c7",
+    "experiments/2026-10-04_native_diversity/runs/native_pool.npz": "972f77139d5223f11a3e5451289ba4cd73e1f88edec56c91538b3043075fb4e6",
+    "experiments/2026-10-04_native_diversity/runs/native_pool_manifest.json": "7709d50144eeb859f6a647a1e535006da4c591c3959c2bc4604baea005fe2562"
+  }
+}

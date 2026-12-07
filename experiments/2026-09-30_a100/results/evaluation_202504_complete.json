@@ -1,0 +1,447 @@
+{
+  "rows": 484224,
+  "support": [
+    41712,
+    60171,
+    12556,
+    57813,
+    17001,
+    16310,
+    51424,
+    53247,
+    22292,
+    16790,
+    19125,
+    24584,
+    7884,
+    17181,
+    14441,
+    14312,
+    16175,
+    7616,
+    11933,
+    1657
+  ],
+  "quality": {
+    "20250401": {
+      "candidates": 25247,
+      "accepted": 25247,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250402": {
+      "candidates": 24450,
+      "accepted": 24450,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250403": {
+      "candidates": 21523,
+      "accepted": 21523,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250404": {
+      "candidates": 14779,
+      "accepted": 14779,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250405": {
+      "candidates": 6927,
+      "accepted": 6927,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250406": {
+      "candidates": 8002,
+      "accepted": 8002,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250407": {
+      "candidates": 23150,
+      "accepted": 23150,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250408": {
+      "candidates": 24192,
+      "accepted": 24192,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250409": {
+      "candidates": 22075,
+      "accepted": 22075,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250410": {
+      "candidates": 21804,
+      "accepted": 21804,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250411": {
+      "candidates": 14442,
+      "accepted": 14442,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250412": {
+      "candidates": 7000,
+      "accepted": 7000,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250413": {
+      "candidates": 8045,
+      "accepted": 8045,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250414": {
+      "candidates": 22157,
+      "accepted": 22157,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250415": {
+      "candidates": 24106,
+      "accepted": 24106,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250416": {
+      "candidates": 21575,
+      "accepted": 21575,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250417": {
+      "candidates": 13433,
+      "accepted": 13433,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250418": {
+      "candidates": 5653,
+      "accepted": 5653,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250419": {
+      "candidates": 4770,
+      "accepted": 4770,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250420": {
+      "candidates": 4687,
+      "accepted": 4687,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250421": {
+      "candidates": 6130,
+      "accepted": 6130,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250422": {
+      "candidates": 18602,
+      "accepted": 18602,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250423": {
+      "candidates": 22134,
+      "accepted": 22134,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250424": {
+      "candidates": 21715,
+      "accepted": 21715,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250425": {
+      "candidates": 15603,
+      "accepted": 15603,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250426": {
+      "candidates": 7420,
+      "accepted": 7420,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250427": {
+      "candidates": 8309,
+      "accepted": 8309,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250428": {
+      "candidates": 22834,
+      "accepted": 22834,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250429": {
+      "candidates": 23377,
+      "accepted": 23377,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250430": {
+      "candidates": 20083,
+      "accepted": 20083,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    }
+  }
+}

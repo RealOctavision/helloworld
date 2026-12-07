@@ -1,0 +1,662 @@
+{
+  "month": "202504",
+  "rows": 200000,
+  "classes": [
+    "google-ads",
+    "youtube",
+    "google-play",
+    "snapchat",
+    "apple-privaterelay",
+    "google-gstatic",
+    "facebook-graph",
+    "instagram",
+    "google-www",
+    "google-services",
+    "google-usercontent",
+    "google-calendar",
+    "google-fonts",
+    "spotify",
+    "microsoft-outlook",
+    "facebook-media",
+    "facebook-web",
+    "google-authentication",
+    "tiktok",
+    "google-safebrowsing"
+  ],
+  "codes": [
+    16,
+    14,
+    2,
+    36,
+    40,
+    4,
+    25,
+    31,
+    1,
+    3,
+    5,
+    21,
+    8,
+    48,
+    33,
+    26,
+    27,
+    6,
+    35,
+    17
+  ],
+  "app_names": {
+    "0": "default-background",
+    "1": "google-www",
+    "2": "google-play",
+    "3": "google-services",
+    "4": "google-gstatic",
+    "5": "google-usercontent",
+    "6": "google-authentication",
+    "7": "google-conncheck",
+    "8": "google-fonts",
+    "9": "google-drive",
+    "10": "google-docs",
+    "11": "google-photos",
+    "12": "google-colab",
+    "13": "google-translate",
+    "14": "youtube",
+    "15": "google-hangouts",
+    "16": "google-ads",
+    "17": "google-safebrowsing",
+    "18": "google-recaptcha",
+    "19": "google-pay",
+    "20": "google-imasdk",
+    "21": "google-calendar",
+    "22": "google-autofill",
+    "23": "firebase-crashlytics",
+    "24": "chrome-remotedesktop",
+    "25": "facebook-graph",
+    "26": "facebook-media",
+    "27": "facebook-web",
+    "28": "facebook-connect",
+    "29": "facebook-rupload",
+    "30": "facebook-messenger",
+    "31": "instagram",
+    "32": "whatsapp",
+    "33": "microsoft-outlook",
+    "34": "microsoft-substrate",
+    "35": "tiktok",
+    "36": "snapchat",
+    "37": "unitygames",
+    "38": "jsdelivr",
+    "39": "cloudflare-cdnjs",
+    "40": "apple-privaterelay",
+    "41": "dns-doh",
+    "42": "uber",
+    "43": "openx",
+    "44": "connectad",
+    "45": "joinhoney",
+    "46": "dm-de",
+    "47": "revolut",
+    "48": "spotify",
+    "49": "usercentrics",
+    "50": "discord",
+    "51": "google-background",
+    "52": "facebook-background"
+  },
+  "source_counts": {
+    "known": {
+      "1": 22292,
+      "2": 12556,
+      "3": 16790,
+      "4": 16310,
+      "5": 19125,
+      "6": 7616,
+      "8": 7884,
+      "14": 60171,
+      "16": 41712,
+      "17": 1657,
+      "21": 24584,
+      "25": 51424,
+      "26": 14312,
+      "27": 16175,
+      "31": 53247,
+      "33": 14441,
+      "35": 11933,
+      "36": 57813,
+      "40": 17001,
+      "48": 17181
+    },
+    "outside": {
+      "0": 237503,
+      "7": 245,
+      "9": 511,
+      "10": 973,
+      "11": 331,
+      "12": 38,
+      "13": 518,
+      "15": 62,
+      "18": 1016,
+      "19": 194,
+      "20": 551,
+      "22": 532,
+      "23": 2198,
+      "24": 51,
+      "28": 1350,
+      "29": 2113,
+      "30": 43,
+      "32": 1563,
+      "34": 444,
+      "37": 4104,
+      "38": 235,
+      "39": 180,
+      "41": 6086,
+      "42": 89,
+      "43": 598,
+      "44": 291,
+      "45": 33,
+      "46": 34,
+      "47": 187,
+      "49": 161,
+      "50": 5770,
+      "51": 77775,
+      "52": 18456
+    }
+  },
+  "quality": {
+    "20250401": {
+      "candidates": 19730,
+      "accepted": 19730,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250402": {
+      "candidates": 18423,
+      "accepted": 18423,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250403": {
+      "candidates": 16219,
+      "accepted": 16219,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250404": {
+      "candidates": 11419,
+      "accepted": 11419,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250405": {
+      "candidates": 4779,
+      "accepted": 4779,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250406": {
+      "candidates": 5230,
+      "accepted": 5230,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250407": {
+      "candidates": 17503,
+      "accepted": 17503,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250408": {
+      "candidates": 18119,
+      "accepted": 18119,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250409": {
+      "candidates": 16535,
+      "accepted": 16535,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250410": {
+      "candidates": 15955,
+      "accepted": 15955,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250411": {
+      "candidates": 11090,
+      "accepted": 11090,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250412": {
+      "candidates": 4757,
+      "accepted": 4757,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250413": {
+      "candidates": 5329,
+      "accepted": 5329,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250414": {
+      "candidates": 17106,
+      "accepted": 17106,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250415": {
+      "candidates": 18104,
+      "accepted": 18104,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250416": {
+      "candidates": 16362,
+      "accepted": 16362,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250417": {
+      "candidates": 10627,
+      "accepted": 10627,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250418": {
+      "candidates": 3831,
+      "accepted": 3831,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250419": {
+      "candidates": 3390,
+      "accepted": 3390,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250420": {
+      "candidates": 3278,
+      "accepted": 3278,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250421": {
+      "candidates": 4322,
+      "accepted": 4322,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250422": {
+      "candidates": 14940,
+      "accepted": 14940,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250423": {
+      "candidates": 16794,
+      "accepted": 16794,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250424": {
+      "candidates": 16576,
+      "accepted": 16576,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250425": {
+      "candidates": 12182,
+      "accepted": 12182,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250426": {
+      "candidates": 5140,
+      "accepted": 5140,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250427": {
+      "candidates": 5518,
+      "accepted": 5518,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250428": {
+      "candidates": 17342,
+      "accepted": 17342,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250429": {
+      "candidates": 18023,
+      "accepted": 18023,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250430": {
+      "candidates": 15612,
+      "accepted": 15612,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    }
+  },
+  "sampled_app_counts": {
+    "0": 65046,
+    "1": 4526,
+    "2": 2579,
+    "3": 3431,
+    "4": 3425,
+    "5": 3973,
+    "6": 1567,
+    "7": 68,
+    "8": 1692,
+    "9": 138,
+    "10": 293,
+    "11": 82,
+    "12": 8,
+    "13": 154,
+    "14": 12423,
+    "15": 17,
+    "16": 8500,
+    "17": 309,
+    "18": 269,
+    "19": 57,
+    "20": 161,
+    "21": 5033,
+    "22": 158,
+    "23": 597,
+    "24": 13,
+    "25": 10581,
+    "26": 2921,
+    "27": 3395,
+    "28": 365,
+    "29": 548,
+    "30": 11,
+    "31": 11085,
+    "32": 435,
+    "33": 2891,
+    "34": 116,
+    "35": 2478,
+    "36": 12147,
+    "37": 1148,
+    "38": 68,
+    "39": 53,
+    "40": 3498,
+    "41": 1663,
+    "42": 29,
+    "43": 185,
+    "44": 97,
+    "45": 14,
+    "46": 10,
+    "47": 50,
+    "48": 3546,
+    "49": 45,
+    "50": 1603,
+    "51": 21348,
+    "52": 5151
+  },
+  "known_rows": 100000,
+  "outside_rows": 100000,
+  "source_sha256": "6b323c4c53b7c9d0ec9011f895b3c5ba6b35247576e41ef19fe84ab8632810ab",
+  "known_source_sha256": "c57b1f0a79db9c8891d4e5c275f25b78cfe64457174b6298096ee84a86a1c216",
+  "prepare_sha256": "8ce2ca2fb442116d615007f70d19dc73a933743bc7254dfec43dca7737bc22ab",
+  "reused_source_sha256": {
+    "prepare_open_set.py": "859bd65bf83d6ec1d25a6f31a1764eea8548c436bc236d0a7b9d9df00af55ff1",
+    "runner.py": "1628dce4089efd67b3f6fa9bf6b749e90dc04183d8388b7ede8549a39448f9b6",
+    "pilot_prepare.py": "8a1fd629672e041600f823c0fd138f5eb46c66d249f99e16a0621e36b98bc34c"
+  },
+  "npz_sha256": "7bd5d913edf14d36706c0d97e8c72ea911ee6aa4913613a03dc6dd198b93f448",
+  "npz_bytes": 11842089,
+  "source_id_overlap_training_pretraining_extra_negative": 0,
+  "sampling": {
+    "known_seed": 20261015,
+    "outside_seed": 20261016,
+    "method": "Uniform without replacement within group"
+  },
+  "limitations": [
+    "Known cohorts previously evaluated; outside cohorts new for these models.",
+    "Artificial50/50 prevalence, sameCESNETnetwork, outside-head is not globally unseenclasses.",
+    "OriginalFebruary2025 temperature/thresholds unchanged; no model selection on these scores."
+  ]
+}

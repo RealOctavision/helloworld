@@ -1,0 +1,106 @@
+{
+  "bytes": 16293257,
+  "sha256": "8ddfbed6140ea49258355585c193cbe769520dc91601c29229819ba87734eccf",
+  "files": {
+    "code/read_deadline_latency_seeds.py": {
+      "bytes": 4244,
+      "sha256": "49cc457b7c3a1640ecfba1df1f132066b160c4e24fd75c52b0a4c85b56e80de0"
+    },
+    "code/run_deadline_latency_budget.py": {
+      "bytes": 10035,
+      "sha256": "b87e3d3dd95a745b5ca5dd0ba02f4da954a0732b2b15a455320a5459bba50886"
+    },
+    "code/run_deadline_staged_exit.py": {
+      "bytes": 8605,
+      "sha256": "5e3d79e4c405977b9ee0e60832562e4fe7360b4e2494fbad8e74d9b3cbc8101d"
+    },
+    "deadline_latency_seed_confirmation/class_deltas.csv": {
+      "bytes": 2402,
+      "sha256": "861d054f92537de186c90cbf96f249541c552a30b623538197ce84d4f71dce63"
+    },
+    "deadline_latency_seed_confirmation/comparison.csv": {
+      "bytes": 960,
+      "sha256": "f001a67edc3f32fcc4a8f17762eca14843dd213a920613cf9e48b3be0c67d298"
+    },
+    "deadline_latency_seed_confirmation/paired_deltas.csv": {
+      "bytes": 1021,
+      "sha256": "8f84438a2c8c543c216ae2c087249301cb06ea250fa398903b648fda3eed5faa"
+    },
+    "deadline_latency_seed_confirmation/readout.json": {
+      "bytes": 13131,
+      "sha256": "233fd1f20ede601dc9b3509ac72a99d129ea98ddde5dae055e90d7322f4de8be"
+    },
+    "deadline_staged_exit/calibrations.json": {
+      "bytes": 928,
+      "sha256": "a67a799c865bcf33963416aa44e49ecf5e54d0662eef3e50513c59f84c8fe60d"
+    },
+    "deadline_staged_exit/comparison.csv": {
+      "bytes": 2348,
+      "sha256": "9d6f6d20b598d9ccd85bf8969ef335788ecf784179405fbcb9b59c97d8282d0e"
+    },
+    "deadline_staged_exit/plan.json": {
+      "bytes": 1888,
+      "sha256": "744deec8390be03c74667accb877cb079c5a69d3f459c8c39993a9e4ace89229"
+    },
+    "deadline_staged_exit/progress.json": {
+      "bytes": 51,
+      "sha256": "d1d4ad92dc13423d68b66bc67383a61ef9cebaecbfabb74c12babd13265d5a82"
+    },
+    "deadline_staged_exit/readout.json": {
+      "bytes": 10437,
+      "sha256": "dfcc7cab72c2e74850f9ceffd15c166bc49f42677ad4cae53b6bc673b7ff7972"
+    },
+    "deadline_staged_exit/seed42_202503_predictions.npz": {
+      "bytes": 1788766,
+      "sha256": "b7c904de7d3aad0db5f717e6ffe02d2d4bac9e946cf5b9ad2ece22d2923a825a"
+    },
+    "deadline_staged_exit/seed42_202504_predictions.npz": {
+      "bytes": 1808733,
+      "sha256": "52457d7670e26b1725a1733ff023d3a7314c137a8ac6a4cc00f1bd8a75ccf1ab"
+    },
+    "deadline_staged_exit/seed42_202505_predictions.npz": {
+      "bytes": 1816064,
+      "sha256": "2a95e111f4ec1ea47693222f90d5efa4531ca8247b807cf80e2f521d3293dffb"
+    },
+    "deadline_staged_exit/seed43_202503_predictions.npz": {
+      "bytes": 1792456,
+      "sha256": "4ea3b993eef349290e50f1f8a040afcf5d8fea11da7e93a8cf991b2b72f60302"
+    },
+    "deadline_staged_exit/seed43_202504_predictions.npz": {
+      "bytes": 1813247,
+      "sha256": "7ac19f0b34d28c33969ddf14cd994968e40d1fffe6be0fa39d9d1b1afc81b94a"
+    },
+    "deadline_staged_exit/seed43_202505_predictions.npz": {
+      "bytes": 1819947,
+      "sha256": "2016cfdb1a659b4c2545dcd44128d79c2493fd2a21fea18c0561593957516fc6"
+    },
+    "deadline_staged_exit/seed44_202503_predictions.npz": {
+      "bytes": 1790074,
+      "sha256": "c38735b2299a73710fe43d5d4ce809c2de87f291ea9137dd28b37f7ff651e47b"
+    },
+    "deadline_staged_exit/seed44_202504_predictions.npz": {
+      "bytes": 1810045,
+      "sha256": "2b77e4e9d0c1db1c1918ba48863c739a5c7e6c2e21a2c19d74dfdc83ce8713c2"
+    },
+    "deadline_staged_exit/seed44_202505_predictions.npz": {
+      "bytes": 1817187,
+      "sha256": "ffbb71d02ec66ac3b3379d991c44b6e141727b76a2fb073482856e6caaabde7a"
+    },
+    "deadline_staged_exit/summary.json": {
+      "bytes": 849240,
+      "sha256": "d8fe3a8b3197c647ed717b45be8d32c705e4a719d2968ac91d12ac647b1ef488"
+    },
+    "deadline_staged_exit/validation_seed42.npz": {
+      "bytes": 28773,
+      "sha256": "2eb5ddd528b44916a350cb5c14ba0deb9daa93fb2a8c19d718551db2b7906683"
+    },
+    "deadline_staged_exit/validation_seed43.npz": {
+      "bytes": 28843,
+      "sha256": "7a76ce82058c77230234fecdb9f1555a94af7503f049581eedaafe0ed4cb62e6"
+    },
+    "deadline_staged_exit/validation_seed44.npz": {
+      "bytes": 28940,
+      "sha256": "515d4812adcc16fb77f2676beee6bf1e645b1fe4036453b6220cc4ff47b7067b"
+    }
+  }
+}

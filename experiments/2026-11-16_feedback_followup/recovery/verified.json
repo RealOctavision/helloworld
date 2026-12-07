@@ -1,0 +1,56 @@
+{
+  "archive_bytes": 766426876,
+  "archive_sha256": "3afa179bd12586832e8e27d9b3227501a5ac04ce3af4ce367d95df7555976840",
+  "archive_hash_verified": true,
+  "result_counts": {
+    "paired_*/result.json": 9,
+    "tree_*/result.json": 3,
+    "matched_cnn/result.json": 1,
+    "temporal/*/result.json": 4,
+    "temporal/*/em.json": 4,
+    "data_budget/*/result_*.json": 4
+  },
+  "snapshot_files": 53,
+  "unchanged_files": 52,
+  "changed_files": [
+    "parallel_temporal_status.json"
+  ],
+  "change_explanation": "Parallel temporal launcher status finalized both no-IPT jobs with returncode 0; report metric and protocol JSON hashes unchanged.",
+  "models": [
+    "paired_joint_9311/model.pt",
+    "paired_capacity_9311/model.pt",
+    "paired_baseline_9312/model.pt",
+    "tree_stats/model_400.ubj",
+    "tree_stats/model_200.ubj",
+    "paired_baseline_9313/model.pt",
+    "paired_joint_9313/model.pt",
+    "paired_joint_9312/model.pt",
+    "tree_packet/model_400.ubj",
+    "tree_packet/model_200.ubj",
+    "paired_capacity_9313/model.pt",
+    "paired_capacity_9312/model.pt",
+    "paired_baseline_9311/model.pt",
+    "tree_raw/model_400.ubj",
+    "tree_raw/model_200.ubj",
+    "data_budget/30000/model_16000.pt",
+    "data_budget/30000/model_32000.pt",
+    "data_budget/100000/model_16000.pt",
+    "data_budget/100000/model_32000.pt",
+    "temporal/whole_with_ipt/model.pt",
+    "temporal/whole_with_ipt/tree.ubj",
+    "temporal/whole_no_ipt/model.pt",
+    "temporal/whole_no_ipt/tree.ubj",
+    "temporal/first30_with_ipt/model.pt",
+    "temporal/first30_no_ipt/model.pt"
+  ],
+  "colab": {
+    "gpu": "A100-SXM4-80GB",
+    "session": "capstone-feedback-20261116",
+    "terminated": true,
+    "active_assignments": 0,
+    "usage_rate_cu_per_hr": 0,
+    "initial_balance_cu": 80.97,
+    "final_balance_cu": 61.58,
+    "balance_change_cu": 19.39
+  }
+}

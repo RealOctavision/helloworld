@@ -1,0 +1,26 @@
+{
+  "bytes": 6709,
+  "sha256": "3cc8ecfd1007bd30160595e70eda490b2e1712d0278440b37015186f90022cf6",
+  "files": {
+    "read_deadline_temporal_mixture.py": {
+      "bytes": 7155,
+      "sha256": "84eb2611fa038c30c7fcbe8c01b2f6fdfec3f7b8e84bc8e0c577a838e78589cd"
+    },
+    "deadline_temporal_mixture_readout.log": {
+      "bytes": 14549,
+      "sha256": "1542bd9e6fb5c46a3686a9b191b37f41d22d34bc03f992ef0739a1ccf7ace501"
+    },
+    "current_runtime_results/deadline_temporal_mixture_pilot/readout.json": {
+      "bytes": 14549,
+      "sha256": "1542bd9e6fb5c46a3686a9b191b37f41d22d34bc03f992ef0739a1ccf7ace501"
+    },
+    "current_runtime_results/deadline_temporal_mixture_pilot/means.csv": {
+      "bytes": 1927,
+      "sha256": "31b3420554b562110e2ecde68920ed8c44e950a77e41c35ed18aec90b5edc014"
+    },
+    "current_runtime_results/deadline_temporal_mixture_pilot/paired.csv": {
+      "bytes": 952,
+      "sha256": "70874fb6ab281e23f648e030638d0a6bc0d8f78d662e4e5130d7030f947594d6"
+    }
+  }
+}

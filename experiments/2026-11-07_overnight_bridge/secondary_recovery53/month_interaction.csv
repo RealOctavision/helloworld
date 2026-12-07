@@ -1,0 +1,163 @@
+population,contrast,metric,seed,unit,change,day_low,day_high,finite_draws
+XS5 effect minus XS4 effect,immediate factorization,natural,501,pp,0.22593386171051577,-0.6943700398299624,1.1405579334164084,1000
+XS5 effect minus XS4 effect,immediate factorization,natural,502,pp,-0.5026678557499764,-1.7381762592410288,0.9688850895592981,1000
+XS5 effect minus XS4 effect,immediate factorization,natural,mean2,pp,-0.13836699701973032,-0.8959012410931325,0.7686352258612497,1000
+XS5 effect minus XS4 effect,immediate factorization,uniform,501,pp,-0.5509773203925761,-1.1239895608066646,-0.011430842304797673,1000
+XS5 effect minus XS4 effect,immediate factorization,uniform,502,pp,-0.24336745970856555,-1.0560085905084313,0.6003158398529985,1000
+XS5 effect minus XS4 effect,immediate factorization,uniform,mean2,pp,-0.3971723900505708,-0.9683933025180546,0.16795011789020878,1000
+XS5 effect minus XS4 effect,immediate factorization,accuracy,501,pp,-0.08523321847106047,-0.44785737666363945,0.2938263842068344,1000
+XS5 effect minus XS4 effect,immediate factorization,accuracy,502,pp,-0.16291627824712407,-0.5597698076246758,0.22083461325298995,1000
+XS5 effect minus XS4 effect,immediate factorization,accuracy,mean2,pp,-0.12407474835909227,-0.4024303053667781,0.13602750850457915,1000
+XS5 effect minus XS4 effect,immediate factorization,hang_precision,501,pp,0.6924497912929692,-0.8183720501301617,2.3133034829543084,1000
+XS5 effect minus XS4 effect,immediate factorization,hang_precision,502,pp,0.11584620312939897,-1.294036172987525,1.6292599075666154,1000
+XS5 effect minus XS4 effect,immediate factorization,hang_precision,mean2,pp,0.4041479972111841,-0.6312654458330018,1.5992841476209463,1000
+XS5 effect minus XS4 effect,immediate factorization,hang_recall,501,pp,4.892473118279575,-4.821860599078339,17.162783495330665,1000
+XS5 effect minus XS4 effect,immediate factorization,hang_recall,502,pp,4.677419354838712,-10.15824808184143,18.473151408450697,1000
+XS5 effect minus XS4 effect,immediate factorization,hang_recall,mean2,pp,4.7849462365591435,-2.6681818181818087,11.264915479877843,1000
+XS5 effect minus XS4 effect,immediate factorization,hang_fp_per_100k,501,per_100k,-17.379089659046898,-60.77581479055777,28.313059104273865,1000
+XS5 effect minus XS4 effect,immediate factorization,hang_fp_per_100k,502,per_100k,6.793981358969646,-40.774358876809465,53.08333284137151,1000
+XS5 effect minus XS4 effect,immediate factorization,hang_fp_per_100k,mean2,per_100k,-5.292554150038626,-38.23341472515396,26.66578739747536,1000
+XS5 effect minus XS4 effect,factorized recovery,natural,501,pp,-0.6707476098987328,-1.642240884766274,0.5904967317541577,1000
+XS5 effect minus XS4 effect,factorized recovery,natural,502,pp,0.7539409001146495,-0.4550828977382096,2.051525318193457,1000
+XS5 effect minus XS4 effect,factorized recovery,natural,mean2,pp,0.04159664510795835,-0.6896919183885946,0.9642640043639518,1000
+XS5 effect minus XS4 effect,factorized recovery,uniform,501,pp,1.1590699853046118,0.44134892187772334,1.8757227598800852,1000
+XS5 effect minus XS4 effect,factorized recovery,uniform,502,pp,0.6799754469329429,0.03207951271646793,1.323184564193415,1000
+XS5 effect minus XS4 effect,factorized recovery,uniform,mean2,pp,0.9195227161187773,0.38871047999423247,1.5032204432055674,1000
+XS5 effect minus XS4 effect,factorized recovery,accuracy,501,pp,0.3006699007784164,-0.3240759239409506,0.9287841784380528,1000
+XS5 effect minus XS4 effect,factorized recovery,accuracy,502,pp,0.28012150108821743,-0.25367713981933804,0.7833403908776317,1000
+XS5 effect minus XS4 effect,factorized recovery,accuracy,mean2,pp,0.2903957009333169,-0.20709932627056152,0.7637017241111318,1000
+XS5 effect minus XS4 effect,factorized recovery,hang_precision,501,pp,0.1543908552939528,-1.1331664086193063,1.6790547673413552,1000
+XS5 effect minus XS4 effect,factorized recovery,hang_precision,502,pp,-0.2215936434554555,-1.5488931381454423,1.0297911778662643,1000
+XS5 effect minus XS4 effect,factorized recovery,hang_precision,mean2,pp,-0.03360139408075136,-0.8030856258792775,0.8248800946769139,1000
+XS5 effect minus XS4 effect,factorized recovery,hang_recall,501,pp,0.10752688172041758,-11.819699322416726,10.28433988537944,1000
+XS5 effect minus XS4 effect,factorized recovery,hang_recall,502,pp,-4.677419354838712,-16.03621148642752,5.918092891278372,1000
+XS5 effect minus XS4 effect,factorized recovery,hang_recall,mean2,pp,-2.284946236559147,-9.580248701946115,4.692518404382812,1000
+XS5 effect minus XS4 effect,factorized recovery,hang_fp_per_100k,501,per_100k,-28.631201136933754,-86.52733904744744,23.272999001244965,1000
+XS5 effect minus XS4 effect,factorized recovery,hang_fp_per_100k,502,per_100k,-3.8802479425583556,-62.475185901711214,61.54146551647545,1000
+XS5 effect minus XS4 effect,factorized recovery,hang_fp_per_100k,mean2,per_100k,-16.255724539746055,-53.90738663515029,25.152830364760526,1000
+XS5 effect minus XS4 effect,original architecture extra training,natural,501,pp,-0.06059967244904385,-1.3169449454539364,1.2139929573269583,1000
+XS5 effect minus XS4 effect,original architecture extra training,natural,502,pp,-0.4010785140559676,-1.5368268633268316,1.0147098916213055,1000
+XS5 effect minus XS4 effect,original architecture extra training,natural,mean2,pp,-0.23083909325250573,-1.0639940767777154,0.742526474522973,1000
+XS5 effect minus XS4 effect,original architecture extra training,uniform,501,pp,0.32958187154113716,-0.2657247344147223,0.9019005704018582,1000
+XS5 effect minus XS4 effect,original architecture extra training,uniform,502,pp,0.4388873416529151,-0.06973630387347071,0.9490004357916423,1000
+XS5 effect minus XS4 effect,original architecture extra training,uniform,mean2,pp,0.38423460659702613,-0.02842923882733394,0.8039729447469478,1000
+XS5 effect minus XS4 effect,original architecture extra training,accuracy,501,pp,0.2496934155879842,-0.3289895588503583,0.7995879596585308,1000
+XS5 effect minus XS4 effect,original architecture extra training,accuracy,502,pp,-0.05957122210885757,-0.44378502582898527,0.29870544221495227,1000
+XS5 effect minus XS4 effect,original architecture extra training,accuracy,mean2,pp,0.09506109673956331,-0.2959638816862743,0.4440314206831085,1000
+XS5 effect minus XS4 effect,original architecture extra training,hang_precision,501,pp,0.047286411644105186,-1.0717260749948334,1.4936342443264223,1000
+XS5 effect minus XS4 effect,original architecture extra training,hang_precision,502,pp,0.3110563713765737,-1.0077062117219546,1.6820431153969486,1000
+XS5 effect minus XS4 effect,original architecture extra training,hang_precision,mean2,pp,0.17917139151033945,-0.682875101764541,1.3202646208981028,1000
+XS5 effect minus XS4 effect,original architecture extra training,hang_recall,501,pp,5.053763440860216,-1.2939372150659407,12.312499999999988,1000
+XS5 effect minus XS4 effect,original architecture extra training,hang_recall,502,pp,8.387096774193544,-1.633984549932826,17.55932715551974,1000
+XS5 effect minus XS4 effect,original architecture extra training,hang_recall,mean2,pp,6.72043010752688,1.4255636604774506,11.403508771929822,1000
+XS5 effect minus XS4 effect,original architecture extra training,hang_fp_per_100k,501,per_100k,8.414258538042318,-32.32014545094985,53.429519517259514,1000
+XS5 effect minus XS4 effect,original architecture extra training,hang_fp_per_100k,502,per_100k,0.14682084780595517,-45.747432982639374,48.07831736419045,1000
+XS5 effect minus XS4 effect,original architecture extra training,hang_fp_per_100k,mean2,per_100k,4.280539692924137,-27.997756162422306,37.83770605578131,1000
+XS5 effect minus XS4 effect,recovered factorized minus retrained full,natural,501,pp,-0.3842140757391732,-1.3899321959693702,0.8700039404620474,1000
+XS5 effect minus XS4 effect,recovered factorized minus retrained full,natural,502,pp,0.6523515584206407,-0.4181650155602597,1.854813343544147,1000
+XS5 effect minus XS4 effect,recovered factorized minus retrained full,natural,mean2,pp,0.13406874134073377,-0.5279707208494351,0.9796305353671956,1000
+XS5 effect minus XS4 effect,recovered factorized minus retrained full,uniform,501,pp,0.27851079337089857,-0.20929706669679363,0.7892970907226459,1000
+XS5 effect minus XS4 effect,recovered factorized minus retrained full,uniform,502,pp,-0.002279354428537772,-0.4877823898595281,0.5473967448425824,1000
+XS5 effect minus XS4 effect,recovered factorized minus retrained full,uniform,mean2,pp,0.1381157194711804,-0.18807407995108782,0.5032255952751558,1000
+XS5 effect minus XS4 effect,recovered factorized minus retrained full,accuracy,501,pp,-0.03425673328062828,-0.41544645807202335,0.3474512251908921,1000
+XS5 effect minus XS4 effect,recovered factorized minus retrained full,accuracy,502,pp,0.17677644494995093,-0.19215385537820176,0.5331183147552405,1000
+XS5 effect minus XS4 effect,recovered factorized minus retrained full,accuracy,mean2,pp,0.07125985583466132,-0.16404779050861612,0.32048217772232673,1000
+XS5 effect minus XS4 effect,recovered factorized minus retrained full,hang_precision,501,pp,0.7995542349428169,-0.035123456593080304,1.550258988753743,1000
+XS5 effect minus XS4 effect,recovered factorized minus retrained full,hang_precision,502,pp,-0.41680381170263026,-1.4228518102872414,0.47175960483627055,1000
+XS5 effect minus XS4 effect,recovered factorized minus retrained full,hang_precision,mean2,pp,0.1913752116200933,-0.47666895742778215,0.8047271756132695,1000
+XS5 effect minus XS4 effect,recovered factorized minus retrained full,hang_recall,501,pp,-0.053763440860223,-6.7806240369799795,6.508281573498962,1000
+XS5 effect minus XS4 effect,recovered factorized minus retrained full,hang_recall,502,pp,-8.387096774193544,-19.435957227975603,0.6449082594585436,1000
+XS5 effect minus XS4 effect,recovered factorized minus retrained full,hang_recall,mean2,pp,-4.220430107526884,-11.293034754224273,1.8529040404040422,1000
+XS5 effect minus XS4 effect,recovered factorized minus retrained full,hang_fp_per_100k,501,per_100k,-54.42454933402297,-101.88872378055542,-14.210972226053194,1000
+XS5 effect minus XS4 effect,recovered factorized minus retrained full,hang_fp_per_100k,502,per_100k,2.766912568605335,-49.239866819633505,57.726258565465095,1000
+XS5 effect minus XS4 effect,recovered factorized minus retrained full,hang_fp_per_100k,mean2,per_100k,-25.828818382708818,-65.27227449779238,11.385799131036325,1000
+XS5 effect minus XS4 effect,extra recovery under compression,natural,501,pp,-0.610147937449689,-1.8265701683485793,0.95332655673489,1000
+XS5 effect minus XS4 effect,extra recovery under compression,natural,502,pp,1.1550194141706172,-0.26612360254858625,2.6323375128197797,1000
+XS5 effect minus XS4 effect,extra recovery under compression,natural,mean2,pp,0.2724357383604641,-0.6016477481102804,1.1717437576882639,1000
+XS5 effect minus XS4 effect,extra recovery under compression,uniform,501,pp,0.8294881137634746,0.12350182513479988,1.5359469981010891,1000
+XS5 effect minus XS4 effect,extra recovery under compression,uniform,502,pp,0.24108810528002778,-0.5967802988244341,1.1066202263923717,1000
+XS5 effect minus XS4 effect,extra recovery under compression,uniform,mean2,pp,0.5352881095217512,-0.03204418600905931,1.1261626297472915,1000
+XS5 effect minus XS4 effect,extra recovery under compression,accuracy,501,pp,0.050976485190432186,-0.5111063150582861,0.6401691920577038,1000
+XS5 effect minus XS4 effect,extra recovery under compression,accuracy,502,pp,0.339692723197075,-0.22742205296983684,0.847784127441798,1000
+XS5 effect minus XS4 effect,extra recovery under compression,accuracy,mean2,pp,0.1953346041937536,-0.19268780045414466,0.5924201355518928,1000
+XS5 effect minus XS4 effect,extra recovery under compression,hang_precision,501,pp,0.10710444364984761,-1.6974906694788858,1.6855590038562518,1000
+XS5 effect minus XS4 effect,extra recovery under compression,hang_precision,502,pp,-0.5326500148320292,-2.2455088093437467,1.2217471864077523,1000
+XS5 effect minus XS4 effect,extra recovery under compression,hang_precision,mean2,pp,-0.2127727855910908,-1.314796930434846,0.7478358650685493,1000
+XS5 effect minus XS4 effect,extra recovery under compression,hang_recall,501,pp,-4.946236559139798,-20.833577283372374,6.929718534242938,1000
+XS5 effect minus XS4 effect,extra recovery under compression,hang_recall,502,pp,-13.064516129032256,-26.105495634309193,1.3918650793650806,1000
+XS5 effect minus XS4 effect,extra recovery under compression,hang_recall,mean2,pp,-9.005376344086027,-15.694662690070782,-2.8975155279503135,1000
+XS5 effect minus XS4 effect,extra recovery under compression,hang_fp_per_100k,501,per_100k,-37.04545967497607,-93.0055500404041,12.431136443495388,1000
+XS5 effect minus XS4 effect,extra recovery under compression,hang_fp_per_100k,502,per_100k,-4.027068790364311,-71.29962073790549,66.4067400940097,1000
+XS5 effect minus XS4 effect,extra recovery under compression,hang_fp_per_100k,mean2,per_100k,-20.53626423267019,-59.28682208880749,20.180673853916687,1000
+XS5 effect minus XS4 effect,KD versus CE in factorized recovery,natural,501,pp,-0.3681837542897739,-0.9172648628614034,0.19958744267092166,1000
+XS5 effect minus XS4 effect,KD versus CE in factorized recovery,natural,502,pp,-0.21262130990779582,-0.8362409521128285,0.37496818660559095,1000
+XS5 effect minus XS4 effect,KD versus CE in factorized recovery,natural,mean2,pp,-0.29040253209878486,-0.7037391691381296,0.14486801647250924,1000
+XS5 effect minus XS4 effect,KD versus CE in factorized recovery,uniform,501,pp,-0.04325578376334249,-0.46963510334904796,0.36561727118941256,1000
+XS5 effect minus XS4 effect,KD versus CE in factorized recovery,uniform,502,pp,0.1753009177636926,-0.16259240100758418,0.5241083455175154,1000
+XS5 effect minus XS4 effect,KD versus CE in factorized recovery,uniform,mean2,pp,0.06602256700017506,-0.20851696140891907,0.35535216853348384,1000
+XS5 effect minus XS4 effect,KD versus CE in factorized recovery,accuracy,501,pp,-0.03571252282290516,-0.24064787068749957,0.17689898188666714,1000
+XS5 effect minus XS4 effect,KD versus CE in factorized recovery,accuracy,502,pp,0.1296920714800791,-0.05782554587276287,0.3276454450363456,1000
+XS5 effect minus XS4 effect,KD versus CE in factorized recovery,accuracy,mean2,pp,0.046989774328586975,-0.10169263337686622,0.19669979884285177,1000
+XS5 effect minus XS4 effect,KD versus CE in factorized recovery,hang_precision,501,pp,0.07402369040145973,-0.3348384507335667,0.5065850545527432,1000
+XS5 effect minus XS4 effect,KD versus CE in factorized recovery,hang_precision,502,pp,-0.08109434766181822,-0.688588959108877,0.5503557189986562,1000
+XS5 effect minus XS4 effect,KD versus CE in factorized recovery,hang_precision,mean2,pp,-0.0035353286301792464,-0.3365756013066638,0.31839564665439857,1000
+XS5 effect minus XS4 effect,KD versus CE in factorized recovery,hang_recall,501,pp,-0.053763440860223,-4.756827826811413,4.002739726027402,1000
+XS5 effect minus XS4 effect,KD versus CE in factorized recovery,hang_recall,502,pp,1.6129032258064484,0.0,5.0,1000
+XS5 effect minus XS4 effect,KD versus CE in factorized recovery,hang_recall,mean2,pp,0.7795698924731127,-1.8527253668763062,3.2051282051282044,1000
+XS5 effect minus XS4 effect,KD versus CE in factorized recovery,hang_fp_per_100k,501,per_100k,10.983091275365183,-10.00198090014842,30.649206150237916,1000
+XS5 effect minus XS4 effect,KD versus CE in factorized recovery,hang_fp_per_100k,502,per_100k,10.990612290484478,-26.28598184573369,50.3015565861427,1000
+XS5 effect minus XS4 effect,KD versus CE in factorized recovery,hang_fp_per_100k,mean2,per_100k,10.98685178292483,-8.99583795376359,31.492359925299926,1000
+XS5 effect minus XS4 effect,recovered factorized minus original,natural,501,pp,-0.44481374818821706,-1.421944063527939,0.829025817084016,1000
+XS5 effect minus XS4 effect,recovered factorized minus original,natural,502,pp,0.2512730443646731,-1.047174937353329,1.8567883970522223,1000
+XS5 effect minus XS4 effect,recovered factorized minus original,natural,mean2,pp,-0.09677035191177197,-1.0150351136029758,1.019804620479439,1000
+XS5 effect minus XS4 effect,recovered factorized minus original,uniform,501,pp,0.6080926649120357,0.07920422898156261,1.12176903287476,1000
+XS5 effect minus XS4 effect,recovered factorized minus original,uniform,502,pp,0.4366079872243773,-0.10342390351759362,0.9595359332534256,1000
+XS5 effect minus XS4 effect,recovered factorized minus original,uniform,mean2,pp,0.5223503260682065,0.06341118780265394,0.9437104339527709,1000
+XS5 effect minus XS4 effect,recovered factorized minus original,accuracy,501,pp,0.2154366823073559,-0.3873178402640562,0.8088753586992637,1000
+XS5 effect minus XS4 effect,recovered factorized minus original,accuracy,502,pp,0.11720522284109336,-0.3168536300522156,0.5250793989879209,1000
+XS5 effect minus XS4 effect,recovered factorized minus original,accuracy,mean2,pp,0.16632095257422463,-0.2626802366755552,0.6125301286554983,1000
+XS5 effect minus XS4 effect,recovered factorized minus original,hang_precision,501,pp,0.846840646586922,-0.41386228719104773,2.501008374574095,1000
+XS5 effect minus XS4 effect,recovered factorized minus original,hang_precision,502,pp,-0.10574744032605654,-1.612590664618034,1.4556248288617664,1000
+XS5 effect minus XS4 effect,recovered factorized minus original,hang_precision,mean2,pp,0.37054660313043275,-0.7367657693844682,1.6712486280734,1000
+XS5 effect minus XS4 effect,recovered factorized minus original,hang_recall,501,pp,4.999999999999993,0.0,10.606866537717604,1000
+XS5 effect minus XS4 effect,recovered factorized minus original,hang_recall,502,pp,0.0,-11.467538906096555,10.94653498996223,1000
+XS5 effect minus XS4 effect,recovered factorized minus original,hang_recall,mean2,pp,2.4999999999999964,-3.90841549688057,8.934010688904888,1000
+XS5 effect minus XS4 effect,recovered factorized minus original,hang_fp_per_100k,501,per_100k,-46.01029079598065,-107.19797706288253,10.395321894200235,1000
+XS5 effect minus XS4 effect,recovered factorized minus original,hang_fp_per_100k,502,per_100k,2.91373341641129,-58.023169445679834,63.512412230889566,1000
+XS5 effect minus XS4 effect,recovered factorized minus original,hang_fp_per_100k,mean2,per_100k,-21.54827868978468,-67.20396802692235,24.217234258974166,1000
+XS5 effect minus XS4 effect,teacher minus original,natural,501,pp,-1.0063318115625464,-2.8330400962015228,0.9289076715076003,1000
+XS5 effect minus XS4 effect,teacher minus original,natural,502,pp,-0.3231113368089069,-2.041575224424215,1.642912529101987,1000
+XS5 effect minus XS4 effect,teacher minus original,natural,mean2,pp,-0.6647215741857266,-2.071319848615154,0.8836387187803036,1000
+XS5 effect minus XS4 effect,teacher minus original,uniform,501,pp,-0.19950516693882037,-0.9996352630120754,0.5921097488602612,1000
+XS5 effect minus XS4 effect,teacher minus original,uniform,502,pp,-0.005538939169426271,-0.7354725356798237,0.6916239264426707,1000
+XS5 effect minus XS4 effect,teacher minus original,uniform,mean2,pp,-0.10252205305412332,-0.7256344894859967,0.49539201544779693,1000
+XS5 effect minus XS4 effect,teacher minus original,accuracy,501,pp,-0.014732355132281327,-0.5112491546765998,0.4527118622108374,1000
+XS5 effect minus XS4 effect,teacher minus original,accuracy,502,pp,0.03743057862389776,-0.4640501391521529,0.512991537429333,1000
+XS5 effect minus XS4 effect,teacher minus original,accuracy,mean2,pp,0.011349111745808216,-0.39337418634236376,0.3873161498370846,1000
+XS5 effect minus XS4 effect,teacher minus original,hang_precision,501,pp,-0.8692369620550164,-2.622420871140855,1.1389158130015489,1000
+XS5 effect minus XS4 effect,teacher minus original,hang_precision,502,pp,-0.3055288412449033,-2.0318841276980293,1.527636015694746,1000
+XS5 effect minus XS4 effect,teacher minus original,hang_precision,mean2,pp,-0.5873829016499599,-1.9989671072046433,1.029767569404715,1000
+XS5 effect minus XS4 effect,teacher minus original,hang_recall,501,pp,-3.118279569892465,-21.07978806295777,14.099955502244233,1000
+XS5 effect minus XS4 effect,teacher minus original,hang_recall,502,pp,0.37634408602150415,-11.054824561403517,10.24814649049408,1000
+XS5 effect minus XS4 effect,teacher minus original,hang_recall,mean2,pp,-1.3709677419354804,-12.631124213118348,10.0403607542692,1000
+XS5 effect minus XS4 effect,teacher minus original,hang_fp_per_100k,501,per_100k,26.20154985828512,-27.66765409842519,73.60049320745965,1000
+XS5 effect minus XS4 effect,teacher minus original,hang_fp_per_100k,502,per_100k,10.012485101826627,-43.520245153166314,62.13248014382822,1000
+XS5 effect minus XS4 effect,teacher minus original,hang_fp_per_100k,mean2,per_100k,18.107017480055873,-26.691852502600987,61.62178122471789,1000
+XS5 effect minus XS4 effect,teacher minus recovered factorized,natural,501,pp,-0.5615180633743293,-2.732887607568383,1.483974691115837,1000
+XS5 effect minus XS4 effect,teacher minus recovered factorized,natural,502,pp,-0.57438438117358,-2.5983621458183483,0.9368718958619445,1000
+XS5 effect minus XS4 effect,teacher minus recovered factorized,natural,mean2,pp,-0.5679512222739547,-2.471315622641871,1.0974987965812832,1000
+XS5 effect minus XS4 effect,teacher minus recovered factorized,uniform,501,pp,-0.8075978318508561,-1.7230281262491853,0.0689530988220111,1000
+XS5 effect minus XS4 effect,teacher minus recovered factorized,uniform,502,pp,-0.4421469263938036,-1.2449431584235156,0.4028508835833481,1000
+XS5 effect minus XS4 effect,teacher minus recovered factorized,uniform,mean2,pp,-0.6248723791223298,-1.3390359701155081,0.07663557615304123,1000
+XS5 effect minus XS4 effect,teacher minus recovered factorized,accuracy,501,pp,-0.23016903743963724,-0.8852455769029841,0.4923792810031752,1000
+XS5 effect minus XS4 effect,teacher minus recovered factorized,accuracy,502,pp,-0.0797746442171956,-0.5960310170542662,0.4386608671811363,1000
+XS5 effect minus XS4 effect,teacher minus recovered factorized,accuracy,mean2,pp,-0.15497184082841642,-0.6582693833371316,0.38218622158782445,1000
+XS5 effect minus XS4 effect,teacher minus recovered factorized,hang_precision,501,pp,-1.7160776086419385,-3.253956124995413,-0.26566660743272025,1000
+XS5 effect minus XS4 effect,teacher minus recovered factorized,hang_precision,502,pp,-0.19978140091884677,-2.0672586586149118,1.6040699270355978,1000
+XS5 effect minus XS4 effect,teacher minus recovered factorized,hang_precision,mean2,pp,-0.9579295047803926,-2.474189304591465,0.36224975061556536,1000
+XS5 effect minus XS4 effect,teacher minus recovered factorized,hang_recall,501,pp,-8.118279569892458,-25.99756558715256,9.275374105400122,1000
+XS5 effect minus XS4 effect,teacher minus recovered factorized,hang_recall,502,pp,0.37634408602150415,-12.314676164352885,13.598428808142977,1000
+XS5 effect minus XS4 effect,teacher minus recovered factorized,hang_recall,mean2,pp,-3.870967741935477,-17.26890502117362,8.914141576628806,1000
+XS5 effect minus XS4 effect,teacher minus recovered factorized,hang_fp_per_100k,501,per_100k,72.21184065426577,19.36578445508661,128.49180458812054,1000
+XS5 effect minus XS4 effect,teacher minus recovered factorized,hang_fp_per_100k,502,per_100k,7.098751685415337,-53.553293036422076,64.27981907266751,1000
+XS5 effect minus XS4 effect,teacher minus recovered factorized,hang_fp_per_100k,mean2,per_100k,39.655296169840554,-9.11087425745533,88.1040532292089,1000

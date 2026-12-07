@@ -1,0 +1,112 @@
+{
+  "cohort": "historical M novel-pattern confirmation",
+  "rows": 3988457,
+  "candidates": [
+    {
+      "family": "raw",
+      "tree_weight": 0,
+      "macro_f1": 0.8826647004836109,
+      "accuracy": 0.9308233735502226,
+      "rows": 3988457
+    },
+    {
+      "family": "raw",
+      "tree_weight": 0.25,
+      "macro_f1": 0.8932179756696559,
+      "accuracy": 0.9334030679032017,
+      "rows": 3988457
+    },
+    {
+      "family": "raw",
+      "tree_weight": 0.5,
+      "macro_f1": 0.8894188298879201,
+      "accuracy": 0.9265966763588024,
+      "rows": 3988457
+    },
+    {
+      "family": "raw",
+      "tree_weight": 0.75,
+      "macro_f1": 0.8624239908338104,
+      "accuracy": 0.9072009551563425,
+      "rows": 3988457
+    },
+    {
+      "family": "raw",
+      "tree_weight": 1,
+      "macro_f1": 0.716348323350496,
+      "accuracy": 0.7813583047278685,
+      "rows": 3988457
+    },
+    {
+      "family": "temperature",
+      "tree_weight": 0,
+      "macro_f1": 0.8836479580978697,
+      "accuracy": 0.9311691212917678,
+      "rows": 3988457
+    },
+    {
+      "family": "temperature",
+      "tree_weight": 0.25,
+      "macro_f1": 0.8926184539030895,
+      "accuracy": 0.9323033945207382,
+      "rows": 3988457
+    },
+    {
+      "family": "temperature",
+      "tree_weight": 0.5,
+      "macro_f1": 0.8869322606220057,
+      "accuracy": 0.9259041779816104,
+      "rows": 3988457
+    },
+    {
+      "family": "temperature",
+      "tree_weight": 0.75,
+      "macro_f1": 0.8530564672985546,
+      "accuracy": 0.8971509533636692,
+      "rows": 3988457
+    },
+    {
+      "family": "temperature",
+      "tree_weight": 1,
+      "macro_f1": 0.7117586206666894,
+      "accuracy": 0.7813984204919346,
+      "rows": 3988457
+    },
+    {
+      "family": "probability",
+      "tree_weight": 0,
+      "macro_f1": 0.8836479580978697,
+      "accuracy": 0.9311691212917678,
+      "rows": 3988457
+    },
+    {
+      "family": "probability",
+      "tree_weight": 0.25,
+      "macro_f1": 0.8893674741751777,
+      "accuracy": 0.9329447452987458,
+      "rows": 3988457
+    },
+    {
+      "family": "probability",
+      "tree_weight": 0.5,
+      "macro_f1": 0.8861999945286664,
+      "accuracy": 0.9286305455969565,
+      "rows": 3988457
+    },
+    {
+      "family": "probability",
+      "tree_weight": 0.75,
+      "macro_f1": 0.8178409214548387,
+      "accuracy": 0.8573428270631976,
+      "rows": 3988457
+    },
+    {
+      "family": "probability",
+      "tree_weight": 1,
+      "macro_f1": 0.7117586206666894,
+      "accuracy": 0.7813984204919346,
+      "rows": 3988457
+    }
+  ],
+  "frozen_sha256": "90ee6cfd51c72697d5f096472471439ac23518af8c099b4dc51d139888a77bb5"
+}

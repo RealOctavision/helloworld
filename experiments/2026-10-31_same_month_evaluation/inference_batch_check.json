@@ -1,0 +1,9 @@
+{
+  "batch_seconds_for_256": {
+    "1": 0.08925029198871925,
+    "256": 2.6650780829950236
+  },
+  "max_logit_diff": 1.33514404296875e-05,
+  "prediction_agreement": 1.0,
+  "note": "CPU inference implementation timing only, same fixed checkpoint and sample. Slow evaluation interrupted before M1 predictions saved; M0 retained."
+}

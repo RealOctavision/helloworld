@@ -1,0 +1,657 @@
+[
+  {
+    "key": "teacher_selection",
+    "utc": "2026-10-04T18:37:28.163942+00:00",
+    "reason": "Use official transfer procedure with dataset-specific settings chosen on development data",
+    "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/probe_teacher_3",
+    "settings": {
+      "lr": 0.004,
+      "mode": "layerwise",
+      "freeze_bn": false,
+      "neck": true,
+      "weight_decay": 0.0,
+      "epochs": 60,
+      "batch": 64,
+      "warmup_epochs": 2
+    }
+  },
+  {
+    "key": "kd_probe_small",
+    "utc": "2026-10-04T18:57:17.107269+00:00",
+    "reason": "Standard KD development gain is below 0.5pp; test a bounded alpha/temperature set",
+    "gain_pp": -0.8269325311020315
+  },
+  {
+    "key": "student_selection_small",
+    "utc": "2026-10-04T18:59:02.860813+00:00",
+    "reason": "Select follow-up only from February development; repeat the same setting at every budget/seed",
+    "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/probe_student_small_KD_1",
+    "params": {
+      "alpha": 0.5,
+      "tau": 1.0,
+      "feature_weight": 0.0,
+      "lr": 0.001,
+      "epochs": 100,
+      "batch": 64,
+      "patience": 20,
+      "weight_decay": 0.0001,
+      "warmup_epochs": 2
+    },
+    "pilot_gain_pp": -0.10939048619796887
+  },
+  {
+    "key": "kd_probe_width4",
+    "utc": "2026-10-04T19:00:02.895277+00:00",
+    "reason": "Standard KD already gains at least 0.5pp; prioritize replication instead of a larger grid",
+    "gain_pp": 0.882363130989694
+  },
+  {
+    "key": "student_selection_width4",
+    "utc": "2026-10-04T19:00:02.895625+00:00",
+    "reason": "Select follow-up only from February development; repeat the same setting at every budget/seed",
+    "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/seed42_n1000_student_width4_KD",
+    "params": {
+      "alpha": 0.5,
+      "tau": 2.0,
+      "feature_weight": 0.0,
+      "lr": 0.001,
+      "epochs": 100,
+      "batch": 64,
+      "patience": 20,
+      "weight_decay": 0.0001,
+      "warmup_epochs": 2
+    },
+    "pilot_gain_pp": 0.882363130989694
+  },
+  {
+    "key": "residual_replication",
+    "utc": "2026-10-04T19:01:25.478801+00:00",
+    "reason": "Residual student improves the seed42 development result by at least 0.5pp; repeat both CE and KD controls",
+    "gain_pp": 6.071011699703588
+  },
+  {
+    "key": "packet_budget_protocol",
+    "utc": "2026-10-04T19:06:08.047559+00:00",
+    "reason": "Small student output KD remains below CE in initial repetitions; test 5/10/30 packets on the same IDs, retaining conflicting short-input labels",
+    "selected_comparison_student": "residual",
+    "candidates": [
+      {
+        "kind": "width4",
+        "mean_macro_f1": 0.9503792659899112,
+        "parameters": 299014,
+        "seeds": [
+          42,
+          43,
+          44
+        ]
+      },
+      {
+        "kind": "residual",
+        "mean_macro_f1": 0.9702871731599507,
+        "parameters": 76038,
+        "seeds": [
+          42,
+          43,
+          44
+        ]
+      }
+    ],
+    "teacher_settings": {
+      "lr": 0.004,
+      "mode": "layerwise",
+      "freeze_bn": false,
+      "neck": true,
+      "weight_decay": 0.0,
+      "epochs": 60,
+      "batch": 64,
+      "warmup_epochs": 2
+    },
+    "selection_scope": "Original full30 February development only; no March read and no packet-specific hyperparameter tuning",
+    "student_KD": "Prespecified standard alpha=.5, T=2 for controlled input-budget contrast"
+  },
+  {
+    "key": "representation_protocol",
+    "utc": "2026-10-04T19:52:02.618028+00:00",
+    "reason": "Residual connections substantially improve over the plain continuous-input CNN; isolate discrete packet representation and public embedding reuse with equal-architecture random controls",
+    "arms": [
+      "embedded_random_CE",
+      "embedded_random_KD",
+      "embedded_public_CE",
+      "embedded_public_KD"
+    ],
+    "dataset": "Original full30 January/February, existing matched IDs and teacher per seed/budget",
+    "inference_parameters": 56122,
+    "teacher_information": "Public CESNET pretrained packet lookup only; all lookups remain trainable",
+    "pilot": "Seed42 budgets50 and1000; replicate if either lookup CNN beats continuous small CE by 0.5pp or public/random difference reaches 0.5pp",
+    "scope": "Architecture/representation ablation, not equal-parameter comparison against the continuous model or strict low-label selection"
+  },
+  {
+    "key": "representation_replication",
+    "utc": "2026-10-04T19:53:22.943943+00:00",
+    "reason": "Pilot-based decision made before March; retain both initialization and CE/KD controls if replication is justified",
+    "replicate": true,
+    "evidence": [
+      {
+        "budget": 50,
+        "scores": {
+          "embedded_random_CE": 0.8141717931191614,
+          "embedded_random_KD": 0.8231421356421357,
+          "embedded_public_CE": 0.820905799853168,
+          "embedded_public_KD": 0.881559960507329
+        },
+        "continuous_small_CE": 0.5122328548644338,
+        "best_lookup_gain_pp": 36.932710564289515,
+        "public_random_CE_difference_pp": 0.6734006734006592
+      },
+      {
+        "budget": 1000,
+        "scores": {
+          "embedded_random_CE": 0.9700016918544327,
+          "embedded_random_KD": 0.9825061249597634,
+          "embedded_public_CE": 0.9651048094086311,
+          "embedded_public_KD": 0.9675368171590352
+        },
+        "continuous_small_CE": 0.9108947550866132,
+        "best_lookup_gain_pp": 7.16113698731502,
+        "public_random_CE_difference_pp": -0.48968824458016647
+      }
+    ]
+  },
+  {
+    "key": "optimization_budget_protocol",
+    "utc": "2026-10-04T19:56:50.808556+00:00",
+    "reason": "Small continuous CNN has high training CE at low label counts; test longer prescribed schedules to separate optimization shortage from generalization",
+    "observed": [
+      {
+        "seed": 42,
+        "budget": 50,
+        "last_train_CE": 1.0764894882837932,
+        "completed_epochs": 81,
+        "steps": 243
+      },
+      {
+        "seed": 43,
+        "budget": 50,
+        "last_train_CE": 1.16255788008372,
+        "completed_epochs": 100,
+        "steps": 300
+      },
+      {
+        "seed": 44,
+        "budget": 50,
+        "last_train_CE": 1.0737109978993733,
+        "completed_epochs": 99,
+        "steps": 297
+      },
+      {
+        "seed": 42,
+        "budget": 200,
+        "last_train_CE": 0.5837778627872467,
+        "completed_epochs": 100,
+        "steps": 1500
+      },
+      {
+        "seed": 43,
+        "budget": 200,
+        "last_train_CE": 0.5147307594617208,
+        "completed_epochs": 94,
+        "steps": 1410
+      },
+      {
+        "seed": 44,
+        "budget": 200,
+        "last_train_CE": 0.5884216785430908,
+        "completed_epochs": 100,
+        "steps": 1500
+      }
+    ],
+    "epoch_schedules": {
+      "50": [
+        100,
+        500,
+        2500
+      ],
+      "200": [
+        100,
+        500
+      ]
+    },
+    "student": "small continuous CNN",
+    "arms": [
+      "CE",
+      "standard KD alpha=.5 T=2"
+    ],
+    "controls": "Same IDs, teacher, initialization, batch64, lr.001, weight decay.0001, warmup2; patience0 for every arm including fresh100epoch controls",
+    "optimizer_steps": "n50:300/1500/7500; n200:1500/7500. 7500 matches original n1000 planned student steps.",
+    "selection": "Inherited train_stage second-half checkpoint eligibility; cosine length changes with the prescribed schedule. Not a pure fixed-LR iteration ablation.",
+    "replication_rule": "Repeat all schedules over three seeds if a seed42 long schedule gains 0.5pp macro F1 or lowers CE training loss by at least 0.5."
+  },
+  {
+    "key": "optimization_budget_replication",
+    "utc": "2026-10-04T19:59:53.513534+00:00",
+    "reason": "Long-schedule pilot decision from development and training loss only; March remains closed",
+    "replicate": true,
+    "evidence": [
+      {
+        "budget": 50,
+        "epochs": 500,
+        "development_gain_pp": 20.616337726177537,
+        "training_CE_reduction": 0.7817569027344384
+      },
+      {
+        "budget": 50,
+        "epochs": 2500,
+        "development_gain_pp": 10.581006139829663,
+        "training_CE_reduction": 1.0881338471081108
+      },
+      {
+        "budget": 200,
+        "epochs": 500,
+        "development_gain_pp": 10.566137145813926,
+        "training_CE_reduction": 0.43506671388943996
+      }
+    ]
+  },
+  {
+    "key": "privileged_input_protocol",
+    "utc": "2026-10-04T20:05:58.707476+00:00",
+    "reason": "Same-ID full30 teacher outperforms short-input teacher; test extra teacher observations without changing student inference inputs or label counts",
+    "evidence": [
+      {
+        "packets": 5,
+        "teacher_gain_pp": 3.600100376501991
+      },
+      {
+        "packets": 10,
+        "teacher_gain_pp": 0.5286780037478067
+      }
+    ],
+    "students": [
+      "small",
+      "residual"
+    ],
+    "KD": "alpha=.5,T=2 held fixed",
+    "source": "Use existing full30 prefix-cohort teachers and same training row IDs; teacher target inputs are 30 packets, student inputs remain 5/10",
+    "replication_rule": "For each packet count, repeat all budgets/seeds if full30 teacher mean gains 1pp or either seed42 n1000 privileged KD differs from matched-input KD by at least 0.5pp",
+    "limitation": "Learning with privileged training observations; cannot create information absent from early student inputs"
+  },
+  {
+    "key": "privileged_input_replication",
+    "utc": "2026-10-04T20:07:54.210919+00:00",
+    "reason": "Prespecified replication decision on development only, retaining negative as well as positive effects",
+    "evidence": [
+      {
+        "packets": 5,
+        "teacher_gain_pp": 3.600100376501991,
+        "student_KD_difference_pp": [
+          -0.20701178544459964,
+          0.4152357683393726
+        ],
+        "replicate": true
+      },
+      {
+        "packets": 10,
+        "teacher_gain_pp": 0.5286780037478067,
+        "student_KD_difference_pp": [
+          0.4941696259141648,
+          0.1899067820884337
+        ],
+        "replicate": false
+      }
+    ]
+  },
+  {
+    "key": "semi_data_protocol",
+    "utc": "2026-10-04T20:23:51.487573+00:00",
+    "reason": "Lookup students improve substantially, but stronger privileged-input teachers did not close the early-input gap; isolate more teacher-labelled examples from more optimizer updates",
+    "initialization": {
+      "50": "public",
+      "200": "public",
+      "1000": "random"
+    },
+    "arms": [
+      "embedded_supervised_CE",
+      "embedded_supervised_KD",
+      "embedded_pseudo_CE",
+      "embedded_pseudo_KD"
+    ],
+    "controls": "9600 rows, batch64, 50epochs, warmup1, patience0, 7500updates, equal initialization and unchanged February development split",
+    "pseudo_selection": "Uniform within teacher-predicted class; exclude current labelled training IDs; retain their manual labels once; never read pool y",
+    "supervised_control": "Repeat only original labelled inputs to the same row and optimizer-step count",
+    "pilot": "Seed42 budgets50/1000; repeat three seeds/all budgets if either same-method input-regime difference reaches 0.5pp in absolute development macro F1",
+    "limitation": "Benchmark labels already defined the source six classes; current-model unlabelled extras are not globally unseen labels or strict total-label-cost savings"
+  },
+  {
+    "key": "semi_data_replication",
+    "utc": "2026-10-04T20:27:20.212643+00:00",
+    "reason": "Prespecified extra-input comparison decision from February only; retain negative results",
+    "replicate": true,
+    "evidence": [
+      {
+        "budget": 50,
+        "method": "CE",
+        "scores": {
+          "supervised": 0.8341681498432071,
+          "pseudo": 0.9519450800915332
+        },
+        "input_regime_difference_pp": 11.777693024832613
+      },
+      {
+        "budget": 50,
+        "method": "KD",
+        "scores": {
+          "supervised": 0.8362030642216401,
+          "pseudo": 0.950751879699248
+        },
+        "input_regime_difference_pp": 11.454881547760786
+      },
+      {
+        "budget": 1000,
+        "method": "CE",
+        "scores": {
+          "supervised": 0.9716783730140354,
+          "pseudo": 0.9775541087140777
+        },
+        "input_regime_difference_pp": 0.5875735700042295
+      },
+      {
+        "budget": 1000,
+        "method": "KD",
+        "scores": {
+          "supervised": 0.9824955574939849,
+          "pseudo": 0.9858162243911153
+        },
+        "input_regime_difference_pp": 0.33206668971303976
+      }
+    ]
+  },
+  {
+    "key": "prefix_representation_protocol",
+    "utc": "2026-10-04T20:39:29.176119+00:00",
+    "reason": "Full30 lookup representation improves compact students; test it on the same-ID short-input cohort, where privileged full30 teachers did not materially help",
+    "packet_counts": [
+      5,
+      10,
+      30
+    ],
+    "inference_parameters": 56122,
+    "arms": [
+      "embedded_random_CE",
+      "embedded_random_KD",
+      "embedded_public_CE",
+      "embedded_public_KD"
+    ],
+    "controls": "Reuse matched prefix IDs/labels/teachers; same CNN and head initialization; standard alpha.5 T2 and existing schedules",
+    "replication_rule": "For each packet count, seed42 at50/1000 labels: replicate all seeds/budgets if best lookup beats residual CE by0.5pp or abs public/random CE difference>=0.5pp",
+    "limitation": "Development-informed representation; common-prefix30 reference required because original full30 is a different cohort"
+  },
+  {
+    "key": "prefix_representation_replication",
+    "utc": "2026-10-04T20:43:26.656003+00:00",
+    "reason": "Prespecified development-only decision per packet count; do not tune on March",
+    "evidence": [
+      {
+        "packets": 5,
+        "replicate": true,
+        "evidence": [
+          {
+            "budget": 50,
+            "scores": {
+              "embedded_random_CE": 0.741829816086109,
+              "embedded_random_KD": 0.8180033416875521,
+              "embedded_public_CE": 0.8557699805068225,
+              "embedded_public_KD": 0.9019303308776992
+            },
+            "residual_CE": 0.8169997185477061,
+            "best_lookup_gain_pp": 8.49306123299931,
+            "public_random_CE_difference_pp": 11.394016442071353
+          },
+          {
+            "budget": 1000,
+            "scores": {
+              "embedded_random_CE": 0.8928185807337017,
+              "embedded_random_KD": 0.9146366464261134,
+              "embedded_public_CE": 0.9256848781644936,
+              "embedded_public_KD": 0.9408271535548187
+            },
+            "residual_CE": 0.918113462589711,
+            "best_lookup_gain_pp": 2.271369096510767,
+            "public_random_CE_difference_pp": 3.2866297430791946
+          }
+        ]
+      },
+      {
+        "packets": 10,
+        "replicate": true,
+        "evidence": [
+          {
+            "budget": 50,
+            "scores": {
+              "embedded_random_CE": 0.7676590466064149,
+              "embedded_random_KD": 0.8490202779676465,
+              "embedded_public_CE": 0.8871832358674464,
+              "embedded_public_KD": 0.9010531378952432
+            },
+            "residual_CE": 0.7784271284271284,
+            "best_lookup_gain_pp": 12.262600946811485,
+            "public_random_CE_difference_pp": 11.952418926103148
+          },
+          {
+            "budget": 1000,
+            "scores": {
+              "embedded_random_CE": 0.9357139294674076,
+              "embedded_random_KD": 0.9526538308067143,
+              "embedded_public_CE": 0.9419552239879524,
+              "embedded_public_KD": 0.9542722436428049
+            },
+            "residual_CE": 0.9385138331277508,
+            "best_lookup_gain_pp": 1.575841051505411,
+            "public_random_CE_difference_pp": 0.6241294520544782
+          }
+        ]
+      },
+      {
+        "packets": 30,
+        "replicate": true,
+        "evidence": [
+          {
+            "budget": 50,
+            "scores": {
+              "embedded_random_CE": 0.784378306878307,
+              "embedded_random_KD": 0.8366231234652287,
+              "embedded_public_CE": 0.8449995309128436,
+              "embedded_public_KD": 0.863103695584514
+            },
+            "residual_CE": 0.7638979420443951,
+            "best_lookup_gain_pp": 9.920575354011895,
+            "public_random_CE_difference_pp": 6.062122403453662
+          },
+          {
+            "budget": 1000,
+            "scores": {
+              "embedded_random_CE": 0.9659395592047292,
+              "embedded_random_KD": 0.9800725030606645,
+              "embedded_public_CE": 0.9602454763276848,
+              "embedded_public_KD": 0.9642459056496592
+            },
+            "residual_CE": 0.9516060957931236,
+            "best_lookup_gain_pp": 2.8466407267540905,
+            "public_random_CE_difference_pp": -0.5694082877044426
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "budget_teacher_protocol",
+    "utc": "2026-10-04T20:54:05.722079+00:00",
+    "reason": "Earlier teachers inherit the n1000 choice; isolate whether selecting the already-prespecified transfer procedure with each lower budget improves teacher and matched-student KD",
+    "budgets": [
+      50,
+      200
+    ],
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "teacher_candidates": [
+      {
+        "lr": 0.001,
+        "mode": "standard",
+        "freeze_bn": true,
+        "neck": true,
+        "weight_decay": 0.0,
+        "epochs": 60,
+        "batch": 64,
+        "warmup_epochs": 2
+      },
+      {
+        "lr": 0.004,
+        "mode": "layerwise",
+        "freeze_bn": true,
+        "neck": true,
+        "weight_decay": 0.0,
+        "epochs": 60,
+        "batch": 64,
+        "warmup_epochs": 2
+      },
+      {
+        "lr": 0.01,
+        "mode": "layerwise",
+        "freeze_bn": true,
+        "neck": true,
+        "weight_decay": 0.0,
+        "epochs": 60,
+        "batch": 64,
+        "warmup_epochs": 2
+      },
+      {
+        "lr": 0.004,
+        "mode": "layerwise",
+        "freeze_bn": false,
+        "neck": true,
+        "weight_decay": 0.0,
+        "epochs": 60,
+        "batch": 64,
+        "warmup_epochs": 2
+      }
+    ],
+    "selection": "Current seed/budget February accuracy, then macro F1, then lower CE; no higher-budget score used to choose winner",
+    "students": [
+      "public lookup CNN",
+      "residual CNN"
+    ],
+    "KD": "Same original labelled inputs, initialization, schedule and alpha.5/T2; only teacher choice changes",
+    "scope": "Budget-specific teacher setting selection within this development-informed campaign; architectures/source-class filtering and candidate design are inherited, so not strict global total-label-cost selection"
+  },
+  {
+    "key": "unique_input_volume_protocol",
+    "utc": "2026-10-04T20:59:05.112440+00:00",
+    "reason": "Three-seed pseudo KD gains persist over equal-step supervised controls; measure how many distinct extra examples are needed without changing manual-label weight",
+    "budgets": [
+      50,
+      200
+    ],
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "unique_inputs_per_class": [
+      320,
+      800,
+      1600
+    ],
+    "new_fits": 24,
+    "controls": "All9600 occurrences/50epochs/7500updates; manual inputs once at identical positions; class/label-origin vectors fixed; lower-volume extras repeated",
+    "sampling": "Nested subsets of the existing teacher-labelled January mixture; no new source-pool labels or teacher inference",
+    "reuse": "Existing exact same supervised CE/KD controls at every volume; existing1600 pseudo reference",
+    "limitation": "Only diversity among teacher-labelled extras varies; duplicate occurrence IDs and original source IDs are distinguished; original source/development caveats remain"
+  },
+  {
+    "key": "prefix_semi_protocol",
+    "utc": "2026-10-04T21:19:26.714765+00:00",
+    "reason": "The n50 short-input teacher/student gap remains10.26pp at5 packets and1.58pp at10; efficient full30 extra-input distillation motivates matched short-input data",
+    "packet_counts": [
+      5,
+      10
+    ],
+    "budgets": [
+      50,
+      200
+    ],
+    "initialization": "public lookup",
+    "unique_inputs_per_predicted_class": 800,
+    "controls": "9600 occurrences/50epochs/7500updates, batch64/warmup1/patience0; true manual inputs once in pseudo arm, teacher extras repeated; supervised-only equal-step CE/KD controls",
+    "visibility": "Mask later packets for both teacher and student before processing; no pool y read; extras visibly deduplicated and exclude current manual input hashes",
+    "replication": "Seed42/n50 per packet count; repeat n50/n200 over3seeds if either pseudo CE/KD differs from its supervised control by0.5pp in absolute development F1",
+    "limitation": "800 unique per class and public initialization were informed by earlier development; source-class filtering is not free target supervision"
+  },
+  {
+    "key": "prefix_semi_replication",
+    "utc": "2026-10-04T21:22:30.382985+00:00",
+    "reason": "Prespecified short-input extra-data replication decision from February only",
+    "evidence": [
+      {
+        "packets": 5,
+        "scores": {
+          "embedded_supervised_CE": 0.8199084668192219,
+          "embedded_supervised_KD": 0.8685805422647528,
+          "embedded_pseudo_CE": 0.9339712918660287,
+          "embedded_pseudo_KD": 0.9340434419381788
+        },
+        "pseudo_gain_pp": {
+          "CE": 11.406282504680675,
+          "KD": 6.5462899673426005
+        },
+        "replicate": true
+      },
+      {
+        "packets": 10,
+        "scores": {
+          "embedded_supervised_CE": 0.8558517505885926,
+          "embedded_supervised_KD": 0.888276246170983,
+          "embedded_pseudo_CE": 0.8658514974304449,
+          "embedded_pseudo_KD": 0.8993987493987494
+        },
+        "pseudo_gain_pp": {
+          "CE": 0.9999746841852231,
+          "KD": 1.1122503227766423
+        },
+        "replicate": true
+      }
+    ]
+  },
+  {
+    "key": "robustness_protocol",
+    "utc": "2026-10-04T21:39:29.062136+00:00",
+    "reason": "Five-packet extra-data gain replicated, but three seeds and ten development examples per class leave substantial sampling uncertainty",
+    "seeds": [
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
+    ],
+    "packets": 5,
+    "budget": 50,
+    "teacher": "Fixed original lr.004/layerwise/unfrozen BN/60epochs; no new hyperparameter search",
+    "student": "Public lookup;800 unique inputs/class,1600 occurrences/class,50epochs/7500updates; same four supervised/pseudo CE/KD arms",
+    "scope": "New seeds45..54 separately aggregated; original42..44 remain discovery results; all choices fixed before new results and March",
+    "limitation": "New manual train/development subsets add campaign supervision and overlap other development subsets; not ten new independent traffic periods or strict global-label-cost evidence"
+  },
+  {
+    "key": "early_frozen_evaluation",
+    "utc": "2026-10-04T21:59:19.486186+00:00",
+    "reason": "All justified scheduled studies completed:601 actual fits and40 inference-cost conditions; new10-seed variability makes temporal evaluation more useful than unsupported grids. Freeze now within the8-hour ceiling; no new tuning after March.",
+    "completed_fits": 601,
+    "benchmark_conditions": 40,
+    "new_robustness_seeds": 10
+  }
+]

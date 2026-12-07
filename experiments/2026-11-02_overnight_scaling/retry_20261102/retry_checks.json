@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "scope": "No GPU or CPU training. Syntax compile, scientific protocol equality, unchanged frozen artifacts, overlay manifest and CRC.",
+  "scientific_protocol_equal": true,
+  "original_bundle_sha256": "48267855db07e9ecfb8b594c27b4ba907eee3bce49973575e645a900c7361fbf",
+  "original_protocol_sha256": "500a82674cd3f045c963e3692246bce3094ddc6dd0fff7dccbc32708a0912a5c",
+  "retry_protocol_sha256": "28a3ab04a7616a593e3957e892b85d29cb08c222958bb5ae18e3d79a71159d94",
+  "retry_campaign_sha256": "ed097bc447c030db73eb236753259d32ceae99cef0189a5897f1bcd5783e247b",
+  "input_files_verified": 33,
+  "remote_base": "/content/overnight_scaling_retry_20261102",
+  "supervisor_fixture_checks": {
+    "passed": true,
+    "contains_training": false,
+    "checks": [
+      "smoke precedes formal child",
+      "terminal status and operations archive",
+      "duplicate launch refused",
+      "expired deadline refuses launch"
+    ]
+  }
+}

@@ -1,0 +1,357 @@
+{
+  "status": "native_OE_development_decision_complete",
+  "completed_utc": "2026-10-03T15:07:25.003672+00:00",
+  "decisions": {
+    "primary": {
+      "project_guard": {
+        "before": "B",
+        "after": "D",
+        "original_criteria": {
+          "purpose": "Decide whether to repeatseeds before opening anytest; not deployment adoption.",
+          "native_development": "C gains at least2 fixed-gate correctknown accepts over B and ungatedcorrect count is not lower; netfixed-gate gains occur in at least2knownendpointclasses.",
+          "unknown": "C has no more unknownaccepts thanB separately on local6,May256 andQUIC22_256.",
+          "source_forgetting": "C correctknownaccepts not morethan2belowB separatelyonMay256andQUIC22_256.",
+          "if_pass": "Repeatcommon recipe seeds43/44, then freeze candidate andcollectnewheldouttest.",
+          "if_fail": "Preservefailedtradeoffs and inspect class/role errors before defining one changedtrainingvariable. Nohyperparametergrid onthese development sessions."
+        },
+        "checks": {
+          "native_correct_accept_gain_at_least_two": true,
+          "native_argmax_not_lower": true,
+          "native_net_correct_accept_gains_in_at_least_two_classes": true,
+          "unknown_no_increase_in_each_cohort": true,
+          "source_correct_accept_loss_at_most_two_in_each_cohort": true
+        },
+        "passed": true,
+        "native_correct_accept_delta": 4,
+        "native_argmax_delta": 6,
+        "native_per_class_correct_accept_deltas": {
+          "instagram": 1,
+          "snapchat": 1,
+          "spotify": 0,
+          "youtube": 2
+        },
+        "unknown_accept_deltas": {
+          "native_development": -1,
+          "202505": -3,
+          "QUIC22_Week47": -2
+        },
+        "source_correct_accept_deltas": {
+          "202505": -2,
+          "QUIC22_Week47": 1
+        },
+        "interpretation": "Progression to seed confirmation only; never deployment adoption or final test validation."
+      },
+      "added_OE_value_guard": {
+        "before": "C",
+        "after": "D",
+        "source_control": "B",
+        "criteria": {
+          "unknown": "VersusC, no unknown-countincrease separately oldnative6,newnativeOEservices6,newBing2,May256,QUIC256. Atleastone ofoldnative6/newnative6/newBing2 mustshow strictdecrease. Baselineallreject cohort is uninformative forimprovement; no fabricatedgain.",
+          "known": "C->D argmaxcorrect andcorrectaccept eachloseatmost1 separately onoldnativeknown9 andnewnativeknown cohort. PreserveoriginalB sourcecorrectlossatmost2 guard. NewnativeknownB->D mustalsogainatleast2correctaccepts acrossatleast2classes.",
+          "decision": "Both primaryprojectguard andaddedOEvalueguard mustpass tojustifyseedconfirmation. Iflocalbaselineoutsideallreject/no measurablegain reportinconclusiveevenifothercountslookgood. No deploymentadoption fromdevelopment."
+        },
+        "status": "passed",
+        "passed": true,
+        "checks": {
+          "no_unknown_increase_in_any_of_five_cohorts": true,
+          "strict_unknown_decrease_in_at_least_one_native_cohort": true,
+          "old_and_new_native_correct_accept_loss_at_most_one": true,
+          "old_and_new_native_argmax_loss_at_most_one": true,
+          "new_native_gain_over_source_control_at_least_two": true,
+          "new_native_net_gains_over_source_control_in_at_least_two_classes": true
+        },
+        "unknown_groups": {
+          "old_native": {
+            "n": 6,
+            "before": 1,
+            "after": 0,
+            "delta": -1,
+            "baseline_all_rejected": false,
+            "informative_for_improvement": true
+          },
+          "new_OE_services": {
+            "n": 6,
+            "before": 1,
+            "after": 0,
+            "delta": -1,
+            "baseline_all_rejected": false,
+            "informative_for_improvement": true
+          },
+          "new_Bing": {
+            "n": 2,
+            "before": 0,
+            "after": 0,
+            "delta": 0,
+            "baseline_all_rejected": true,
+            "informative_for_improvement": false
+          },
+          "202505": {
+            "n": 256,
+            "before": 29,
+            "after": 27,
+            "delta": -2,
+            "baseline_all_rejected": false,
+            "informative_for_improvement": true
+          },
+          "QUIC22_Week47": {
+            "n": 256,
+            "before": 72,
+            "after": 67,
+            "delta": -5,
+            "baseline_all_rejected": false,
+            "informative_for_improvement": true
+          }
+        },
+        "known_groups": {
+          "old_native": {
+            "n": 9,
+            "before": {
+              "n": 15,
+              "known": 9,
+              "unknown": 6,
+              "argmax_correct": 7,
+              "correct_accepts": 5,
+              "wrong_accepts": 0,
+              "known_rejections": 4,
+              "unknown_accepts": 1,
+              "unknown_rejections": 5
+            },
+            "after": {
+              "n": 15,
+              "known": 9,
+              "unknown": 6,
+              "argmax_correct": 7,
+              "correct_accepts": 5,
+              "wrong_accepts": 0,
+              "known_rejections": 4,
+              "unknown_accepts": 0,
+              "unknown_rejections": 6
+            },
+            "correct_accept_delta": 0,
+            "argmax_delta": 0
+          },
+          "new_native": {
+            "n": 9,
+            "before": {
+              "n": 17,
+              "known": 9,
+              "unknown": 8,
+              "argmax_correct": 7,
+              "correct_accepts": 6,
+              "wrong_accepts": 1,
+              "known_rejections": 2,
+              "unknown_accepts": 1,
+              "unknown_rejections": 7
+            },
+            "after": {
+              "n": 17,
+              "known": 9,
+              "unknown": 8,
+              "argmax_correct": 7,
+              "correct_accepts": 6,
+              "wrong_accepts": 1,
+              "known_rejections": 2,
+              "unknown_accepts": 0,
+              "unknown_rejections": 8
+            },
+            "correct_accept_delta": 0,
+            "argmax_delta": 0
+          }
+        },
+        "strict_native_improvement_groups": [
+          "old_native",
+          "new_OE_services"
+        ],
+        "all_native_baselines_reject_everything": false,
+        "new_native_correct_accept_gain_over_source_control": 3,
+        "new_native_class_gains_over_source_control": {
+          "instagram": 0,
+          "snapchat": 2,
+          "spotify": 0,
+          "youtube": 1
+        }
+      },
+      "passed": true,
+      "can_justify_seed_confirmation": true
+    },
+    "secondary": {
+      "project_guard": {
+        "before": "B_cal",
+        "after": "D_cal",
+        "original_criteria": {
+          "purpose": "Decide whether to repeatseeds before opening anytest; not deployment adoption.",
+          "native_development": "C gains at least2 fixed-gate correctknown accepts over B and ungatedcorrect count is not lower; netfixed-gate gains occur in at least2knownendpointclasses.",
+          "unknown": "C has no more unknownaccepts thanB separately on local6,May256 andQUIC22_256.",
+          "source_forgetting": "C correctknownaccepts not morethan2belowB separatelyonMay256andQUIC22_256.",
+          "if_pass": "Repeatcommon recipe seeds43/44, then freeze candidate andcollectnewheldouttest.",
+          "if_fail": "Preservefailedtradeoffs and inspect class/role errors before defining one changedtrainingvariable. Nohyperparametergrid onthese development sessions."
+        },
+        "checks": {
+          "native_correct_accept_gain_at_least_two": true,
+          "native_argmax_not_lower": true,
+          "native_net_correct_accept_gains_in_at_least_two_classes": true,
+          "unknown_no_increase_in_each_cohort": false,
+          "source_correct_accept_loss_at_most_two_in_each_cohort": true
+        },
+        "passed": false,
+        "native_correct_accept_delta": 5,
+        "native_argmax_delta": 6,
+        "native_per_class_correct_accept_deltas": {
+          "instagram": 1,
+          "snapchat": 2,
+          "spotify": 0,
+          "youtube": 2
+        },
+        "unknown_accept_deltas": {
+          "native_development": -1,
+          "202505": 0,
+          "QUIC22_Week47": 7
+        },
+        "source_correct_accept_deltas": {
+          "202505": 3,
+          "QUIC22_Week47": 4
+        },
+        "interpretation": "Progression to seed confirmation only; never deployment adoption or final test validation."
+      },
+      "added_OE_value_guard": {
+        "before": "C_cal",
+        "after": "D_cal",
+        "source_control": "B_cal",
+        "criteria": {
+          "unknown": "VersusC, no unknown-countincrease separately oldnative6,newnativeOEservices6,newBing2,May256,QUIC256. Atleastone ofoldnative6/newnative6/newBing2 mustshow strictdecrease. Baselineallreject cohort is uninformative forimprovement; no fabricatedgain.",
+          "known": "C->D argmaxcorrect andcorrectaccept eachloseatmost1 separately onoldnativeknown9 andnewnativeknown cohort. PreserveoriginalB sourcecorrectlossatmost2 guard. NewnativeknownB->D mustalsogainatleast2correctaccepts acrossatleast2classes.",
+          "decision": "Both primaryprojectguard andaddedOEvalueguard mustpass tojustifyseedconfirmation. Iflocalbaselineoutsideallreject/no measurablegain reportinconclusiveevenifothercountslookgood. No deploymentadoption fromdevelopment."
+        },
+        "status": "failed",
+        "passed": false,
+        "checks": {
+          "no_unknown_increase_in_any_of_five_cohorts": false,
+          "strict_unknown_decrease_in_at_least_one_native_cohort": true,
+          "old_and_new_native_correct_accept_loss_at_most_one": true,
+          "old_and_new_native_argmax_loss_at_most_one": true,
+          "new_native_gain_over_source_control_at_least_two": true,
+          "new_native_net_gains_over_source_control_in_at_least_two_classes": true
+        },
+        "unknown_groups": {
+          "old_native": {
+            "n": 6,
+            "before": 1,
+            "after": 0,
+            "delta": -1,
+            "baseline_all_rejected": false,
+            "informative_for_improvement": true
+          },
+          "new_OE_services": {
+            "n": 6,
+            "before": 1,
+            "after": 0,
+            "delta": -1,
+            "baseline_all_rejected": false,
+            "informative_for_improvement": true
+          },
+          "new_Bing": {
+            "n": 2,
+            "before": 0,
+            "after": 0,
+            "delta": 0,
+            "baseline_all_rejected": true,
+            "informative_for_improvement": false
+          },
+          "202505": {
+            "n": 256,
+            "before": 33,
+            "after": 30,
+            "delta": -3,
+            "baseline_all_rejected": false,
+            "informative_for_improvement": true
+          },
+          "QUIC22_Week47": {
+            "n": 256,
+            "before": 74,
+            "after": 76,
+            "delta": 2,
+            "baseline_all_rejected": false,
+            "informative_for_improvement": true
+          }
+        },
+        "known_groups": {
+          "old_native": {
+            "n": 9,
+            "before": {
+              "n": 15,
+              "known": 9,
+              "unknown": 6,
+              "argmax_correct": 7,
+              "correct_accepts": 6,
+              "wrong_accepts": 0,
+              "known_rejections": 3,
+              "unknown_accepts": 1,
+              "unknown_rejections": 5
+            },
+            "after": {
+              "n": 15,
+              "known": 9,
+              "unknown": 6,
+              "argmax_correct": 7,
+              "correct_accepts": 6,
+              "wrong_accepts": 0,
+              "known_rejections": 3,
+              "unknown_accepts": 0,
+              "unknown_rejections": 6
+            },
+            "correct_accept_delta": 0,
+            "argmax_delta": 0
+          },
+          "new_native": {
+            "n": 9,
+            "before": {
+              "n": 17,
+              "known": 9,
+              "unknown": 8,
+              "argmax_correct": 7,
+              "correct_accepts": 6,
+              "wrong_accepts": 1,
+              "known_rejections": 2,
+              "unknown_accepts": 1,
+              "unknown_rejections": 7
+            },
+            "after": {
+              "n": 17,
+              "known": 9,
+              "unknown": 8,
+              "argmax_correct": 7,
+              "correct_accepts": 6,
+              "wrong_accepts": 1,
+              "known_rejections": 2,
+              "unknown_accepts": 0,
+              "unknown_rejections": 8
+            },
+            "correct_accept_delta": 0,
+            "argmax_delta": 0
+          }
+        },
+        "strict_native_improvement_groups": [
+          "old_native",
+          "new_OE_services"
+        ],
+        "all_native_baselines_reject_everything": false,
+        "new_native_correct_accept_gain_over_source_control": 3,
+        "new_native_class_gains_over_source_control": {
+          "instagram": 0,
+          "snapchat": 2,
+          "spotify": 0,
+          "youtube": 1
+        }
+      },
+      "passed": false,
+      "can_justify_seed_confirmation": false
+    }
+  },
+  "primary_passed": true,
+  "secondary_cannot_rescue_primary_failure": true,
+  "original_failures_preserved": true,
+  "policy_adopted": false,
+  "test_readout_performed": false,
+  "seed_confirmation_started": false,
+  "readout_sha256": "69bef22e9288037b9616df8bdb9ed98be3df200eee92aa3d3cc2326a0c4255f8"
+}

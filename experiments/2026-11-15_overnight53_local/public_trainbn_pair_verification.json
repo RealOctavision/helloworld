@@ -1,0 +1,17 @@
+{
+  "pair": "public_trainbn_medium10k",
+  "matching": [
+    "train_indices_sha256",
+    "train_manifest_sha256",
+    "initial_state_sha256",
+    "parameters",
+    "steps",
+    "batch",
+    "lr",
+    "seed",
+    "device",
+    "threads",
+    "bn_mode",
+    "complete_batch_order_sha256"
+  ]
+}

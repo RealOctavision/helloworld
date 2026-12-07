@@ -1,0 +1,1098 @@
+{
+  "first30_no_ipt": {
+    "rows": 3388608,
+    "unique": 2968110,
+    "ambiguous_rows": 273269,
+    "ambiguous_pct": 8.064343824957032,
+    "services": {
+      "default-background": {
+        "train_rows": 100000,
+        "ambiguous_rows": 2859,
+        "ambiguous_pct": 2.859
+      },
+      "google-www": {
+        "train_rows": 100000,
+        "ambiguous_rows": 3885,
+        "ambiguous_pct": 3.8850000000000002
+      },
+      "google-play": {
+        "train_rows": 100000,
+        "ambiguous_rows": 934,
+        "ambiguous_pct": 0.9339999999999999
+      },
+      "google-services": {
+        "train_rows": 100000,
+        "ambiguous_rows": 1771,
+        "ambiguous_pct": 1.771
+      },
+      "google-gstatic": {
+        "train_rows": 100000,
+        "ambiguous_rows": 5276,
+        "ambiguous_pct": 5.276
+      },
+      "google-usercontent": {
+        "train_rows": 100000,
+        "ambiguous_rows": 2331,
+        "ambiguous_pct": 2.331
+      },
+      "google-authentication": {
+        "train_rows": 100000,
+        "ambiguous_rows": 4423,
+        "ambiguous_pct": 4.423
+      },
+      "google-conncheck": {
+        "train_rows": 5353,
+        "ambiguous_rows": 18,
+        "ambiguous_pct": 0.3362600410984495
+      },
+      "google-fonts": {
+        "train_rows": 100000,
+        "ambiguous_rows": 12919,
+        "ambiguous_pct": 12.919
+      },
+      "google-drive": {
+        "train_rows": 30068,
+        "ambiguous_rows": 3340,
+        "ambiguous_pct": 11.108154849008914
+      },
+      "google-docs": {
+        "train_rows": 38777,
+        "ambiguous_rows": 1072,
+        "ambiguous_pct": 2.764525362972896
+      },
+      "google-photos": {
+        "train_rows": 47180,
+        "ambiguous_rows": 2233,
+        "ambiguous_pct": 4.73293768545994
+      },
+      "google-colab": {
+        "train_rows": 2699,
+        "ambiguous_rows": 14,
+        "ambiguous_pct": 0.5187106335679882
+      },
+      "google-translate": {
+        "train_rows": 50499,
+        "ambiguous_rows": 1413,
+        "ambiguous_pct": 2.7980752094100874
+      },
+      "youtube": {
+        "train_rows": 100000,
+        "ambiguous_rows": 4718,
+        "ambiguous_pct": 4.718
+      },
+      "google-hangouts": {
+        "train_rows": 27117,
+        "ambiguous_rows": 463,
+        "ambiguous_pct": 1.7074160120957331
+      },
+      "google-ads": {
+        "train_rows": 100000,
+        "ambiguous_rows": 4268,
+        "ambiguous_pct": 4.268000000000001
+      },
+      "google-safebrowsing": {
+        "train_rows": 100000,
+        "ambiguous_rows": 724,
+        "ambiguous_pct": 0.724
+      },
+      "google-recaptcha": {
+        "train_rows": 33220,
+        "ambiguous_rows": 545,
+        "ambiguous_pct": 1.6405779650812764
+      },
+      "google-pay": {
+        "train_rows": 19452,
+        "ambiguous_rows": 512,
+        "ambiguous_pct": 2.6321200904791278
+      },
+      "google-imasdk": {
+        "train_rows": 42835,
+        "ambiguous_rows": 10079,
+        "ambiguous_pct": 23.529823742266835
+      },
+      "google-calendar": {
+        "train_rows": 100000,
+        "ambiguous_rows": 1969,
+        "ambiguous_pct": 1.9689999999999999
+      },
+      "google-autofill": {
+        "train_rows": 60028,
+        "ambiguous_rows": 261,
+        "ambiguous_pct": 0.434797094689145
+      },
+      "firebase-crashlytics": {
+        "train_rows": 54040,
+        "ambiguous_rows": 1097,
+        "ambiguous_pct": 2.029977794226499
+      },
+      "chrome-remotedesktop": {
+        "train_rows": 1980,
+        "ambiguous_rows": 10,
+        "ambiguous_pct": 0.5050505050505051
+      },
+      "facebook-graph": {
+        "train_rows": 100000,
+        "ambiguous_rows": 4998,
+        "ambiguous_pct": 4.997999999999999
+      },
+      "facebook-media": {
+        "train_rows": 100000,
+        "ambiguous_rows": 5455,
+        "ambiguous_pct": 5.455
+      },
+      "facebook-web": {
+        "train_rows": 100000,
+        "ambiguous_rows": 6062,
+        "ambiguous_pct": 6.062
+      },
+      "facebook-connect": {
+        "train_rows": 66129,
+        "ambiguous_rows": 6542,
+        "ambiguous_pct": 9.892785313553812
+      },
+      "facebook-rupload": {
+        "train_rows": 39635,
+        "ambiguous_rows": 2189,
+        "ambiguous_pct": 5.522896429923048
+      },
+      "facebook-messenger": {
+        "train_rows": 4543,
+        "ambiguous_rows": 113,
+        "ambiguous_pct": 2.4873431653092672
+      },
+      "instagram": {
+        "train_rows": 100000,
+        "ambiguous_rows": 2570,
+        "ambiguous_pct": 2.5700000000000003
+      },
+      "whatsapp": {
+        "train_rows": 94270,
+        "ambiguous_rows": 1374,
+        "ambiguous_pct": 1.4575156465471517
+      },
+      "microsoft-outlook": {
+        "train_rows": 100000,
+        "ambiguous_rows": 95809,
+        "ambiguous_pct": 95.809
+      },
+      "microsoft-substrate": {
+        "train_rows": 18563,
+        "ambiguous_rows": 1644,
+        "ambiguous_pct": 8.856327102300275
+      },
+      "tiktok": {
+        "train_rows": 100000,
+        "ambiguous_rows": 177,
+        "ambiguous_pct": 0.17700000000000002
+      },
+      "snapchat": {
+        "train_rows": 100000,
+        "ambiguous_rows": 495,
+        "ambiguous_pct": 0.49500000000000005
+      },
+      "unitygames": {
+        "train_rows": 100000,
+        "ambiguous_rows": 1731,
+        "ambiguous_pct": 1.7309999999999999
+      },
+      "jsdelivr": {
+        "train_rows": 28933,
+        "ambiguous_rows": 577,
+        "ambiguous_pct": 1.9942626067120588
+      },
+      "cloudflare-cdnjs": {
+        "train_rows": 15845,
+        "ambiguous_rows": 1070,
+        "ambiguous_pct": 6.752918901861786
+      },
+      "apple-privaterelay": {
+        "train_rows": 100000,
+        "ambiguous_rows": 56723,
+        "ambiguous_pct": 56.723
+      },
+      "dns-doh": {
+        "train_rows": 100000,
+        "ambiguous_rows": 1814,
+        "ambiguous_pct": 1.814
+      },
+      "uber": {
+        "train_rows": 2655,
+        "ambiguous_rows": 85,
+        "ambiguous_pct": 3.2015065913371
+      },
+      "openx": {
+        "train_rows": 64420,
+        "ambiguous_rows": 3832,
+        "ambiguous_pct": 5.9484632101831725
+      },
+      "connectad": {
+        "train_rows": 19971,
+        "ambiguous_rows": 130,
+        "ambiguous_pct": 0.6509438686094837
+      },
+      "joinhoney": {
+        "train_rows": 2584,
+        "ambiguous_rows": 54,
+        "ambiguous_pct": 2.089783281733746
+      },
+      "dm-de": {
+        "train_rows": 2640,
+        "ambiguous_rows": 59,
+        "ambiguous_pct": 2.234848484848485
+      },
+      "revolut": {
+        "train_rows": 5792,
+        "ambiguous_rows": 562,
+        "ambiguous_pct": 9.703038674033149
+      },
+      "spotify": {
+        "train_rows": 100000,
+        "ambiguous_rows": 4430,
+        "ambiguous_pct": 4.43
+      },
+      "usercentrics": {
+        "train_rows": 9380,
+        "ambiguous_rows": 978,
+        "ambiguous_pct": 10.426439232409383
+      },
+      "discord": {
+        "train_rows": 100000,
+        "ambiguous_rows": 1187,
+        "ambiguous_pct": 1.187
+      },
+      "google-background": {
+        "train_rows": 100000,
+        "ambiguous_rows": 2732,
+        "ambiguous_pct": 2.732
+      },
+      "facebook-background": {
+        "train_rows": 100000,
+        "ambiguous_rows": 2743,
+        "ambiguous_pct": 2.743
+      }
+    },
+    "seconds": 3.8021439160220325
+  },
+  "first30_with_ipt": {
+    "rows": 3388608,
+    "unique": 3187210,
+    "ambiguous_rows": 134250,
+    "ambiguous_pct": 3.9618037849169925,
+    "services": {
+      "default-background": {
+        "train_rows": 100000,
+        "ambiguous_rows": 1816,
+        "ambiguous_pct": 1.8159999999999998
+      },
+      "google-www": {
+        "train_rows": 100000,
+        "ambiguous_rows": 1645,
+        "ambiguous_pct": 1.645
+      },
+      "google-play": {
+        "train_rows": 100000,
+        "ambiguous_rows": 252,
+        "ambiguous_pct": 0.252
+      },
+      "google-services": {
+        "train_rows": 100000,
+        "ambiguous_rows": 800,
+        "ambiguous_pct": 0.8
+      },
+      "google-gstatic": {
+        "train_rows": 100000,
+        "ambiguous_rows": 2044,
+        "ambiguous_pct": 2.044
+      },
+      "google-usercontent": {
+        "train_rows": 100000,
+        "ambiguous_rows": 1156,
+        "ambiguous_pct": 1.1560000000000001
+      },
+      "google-authentication": {
+        "train_rows": 100000,
+        "ambiguous_rows": 1933,
+        "ambiguous_pct": 1.933
+      },
+      "google-conncheck": {
+        "train_rows": 5353,
+        "ambiguous_rows": 7,
+        "ambiguous_pct": 0.13076779376050812
+      },
+      "google-fonts": {
+        "train_rows": 100000,
+        "ambiguous_rows": 4502,
+        "ambiguous_pct": 4.502
+      },
+      "google-drive": {
+        "train_rows": 30068,
+        "ambiguous_rows": 1534,
+        "ambiguous_pct": 5.101769322868165
+      },
+      "google-docs": {
+        "train_rows": 38777,
+        "ambiguous_rows": 348,
+        "ambiguous_pct": 0.8974392036516492
+      },
+      "google-photos": {
+        "train_rows": 47180,
+        "ambiguous_rows": 1150,
+        "ambiguous_pct": 2.437473505722764
+      },
+      "google-colab": {
+        "train_rows": 2699,
+        "ambiguous_rows": 11,
+        "ambiguous_pct": 0.4075583549462764
+      },
+      "google-translate": {
+        "train_rows": 50499,
+        "ambiguous_rows": 519,
+        "ambiguous_pct": 1.0277431236262105
+      },
+      "youtube": {
+        "train_rows": 100000,
+        "ambiguous_rows": 2726,
+        "ambiguous_pct": 2.726
+      },
+      "google-hangouts": {
+        "train_rows": 27117,
+        "ambiguous_rows": 170,
+        "ambiguous_pct": 0.6269130066010251
+      },
+      "google-ads": {
+        "train_rows": 100000,
+        "ambiguous_rows": 1964,
+        "ambiguous_pct": 1.9640000000000002
+      },
+      "google-safebrowsing": {
+        "train_rows": 100000,
+        "ambiguous_rows": 166,
+        "ambiguous_pct": 0.166
+      },
+      "google-recaptcha": {
+        "train_rows": 33220,
+        "ambiguous_rows": 399,
+        "ambiguous_pct": 1.2010836845273931
+      },
+      "google-pay": {
+        "train_rows": 19452,
+        "ambiguous_rows": 59,
+        "ambiguous_pct": 0.3033107135513058
+      },
+      "google-imasdk": {
+        "train_rows": 42835,
+        "ambiguous_rows": 4076,
+        "ambiguous_pct": 9.515583051243143
+      },
+      "google-calendar": {
+        "train_rows": 100000,
+        "ambiguous_rows": 760,
+        "ambiguous_pct": 0.76
+      },
+      "google-autofill": {
+        "train_rows": 60028,
+        "ambiguous_rows": 8,
+        "ambiguous_pct": 0.013327114013460387
+      },
+      "firebase-crashlytics": {
+        "train_rows": 54040,
+        "ambiguous_rows": 886,
+        "ambiguous_pct": 1.6395262768319763
+      },
+      "chrome-remotedesktop": {
+        "train_rows": 1980,
+        "ambiguous_rows": 2,
+        "ambiguous_pct": 0.10101010101010101
+      },
+      "facebook-graph": {
+        "train_rows": 100000,
+        "ambiguous_rows": 1038,
+        "ambiguous_pct": 1.038
+      },
+      "facebook-media": {
+        "train_rows": 100000,
+        "ambiguous_rows": 449,
+        "ambiguous_pct": 0.449
+      },
+      "facebook-web": {
+        "train_rows": 100000,
+        "ambiguous_rows": 1319,
+        "ambiguous_pct": 1.319
+      },
+      "facebook-connect": {
+        "train_rows": 66129,
+        "ambiguous_rows": 463,
+        "ambiguous_pct": 0.7001466829983819
+      },
+      "facebook-rupload": {
+        "train_rows": 39635,
+        "ambiguous_rows": 474,
+        "ambiguous_pct": 1.1959127034186956
+      },
+      "facebook-messenger": {
+        "train_rows": 4543,
+        "ambiguous_rows": 16,
+        "ambiguous_pct": 0.35219018269865726
+      },
+      "instagram": {
+        "train_rows": 100000,
+        "ambiguous_rows": 91,
+        "ambiguous_pct": 0.091
+      },
+      "whatsapp": {
+        "train_rows": 94270,
+        "ambiguous_rows": 130,
+        "ambiguous_pct": 0.13790177150737243
+      },
+      "microsoft-outlook": {
+        "train_rows": 100000,
+        "ambiguous_rows": 92247,
+        "ambiguous_pct": 92.247
+      },
+      "microsoft-substrate": {
+        "train_rows": 18563,
+        "ambiguous_rows": 44,
+        "ambiguous_pct": 0.23703065237300008
+      },
+      "tiktok": {
+        "train_rows": 100000,
+        "ambiguous_rows": 0,
+        "ambiguous_pct": 0.0
+      },
+      "snapchat": {
+        "train_rows": 100000,
+        "ambiguous_rows": 98,
+        "ambiguous_pct": 0.098
+      },
+      "unitygames": {
+        "train_rows": 100000,
+        "ambiguous_rows": 1426,
+        "ambiguous_pct": 1.426
+      },
+      "jsdelivr": {
+        "train_rows": 28933,
+        "ambiguous_rows": 6,
+        "ambiguous_pct": 0.020737566100991946
+      },
+      "cloudflare-cdnjs": {
+        "train_rows": 15845,
+        "ambiguous_rows": 7,
+        "ambiguous_pct": 0.04417797412432944
+      },
+      "apple-privaterelay": {
+        "train_rows": 100000,
+        "ambiguous_rows": 71,
+        "ambiguous_pct": 0.07100000000000001
+      },
+      "dns-doh": {
+        "train_rows": 100000,
+        "ambiguous_rows": 1508,
+        "ambiguous_pct": 1.508
+      },
+      "uber": {
+        "train_rows": 2655,
+        "ambiguous_rows": 41,
+        "ambiguous_pct": 1.544256120527307
+      },
+      "openx": {
+        "train_rows": 64420,
+        "ambiguous_rows": 840,
+        "ambiguous_pct": 1.3039428748835764
+      },
+      "connectad": {
+        "train_rows": 19971,
+        "ambiguous_rows": 8,
+        "ambiguous_pct": 0.04005808422212208
+      },
+      "joinhoney": {
+        "train_rows": 2584,
+        "ambiguous_rows": 13,
+        "ambiguous_pct": 0.5030959752321982
+      },
+      "dm-de": {
+        "train_rows": 2640,
+        "ambiguous_rows": 11,
+        "ambiguous_pct": 0.4166666666666667
+      },
+      "revolut": {
+        "train_rows": 5792,
+        "ambiguous_rows": 490,
+        "ambiguous_pct": 8.459944751381215
+      },
+      "spotify": {
+        "train_rows": 100000,
+        "ambiguous_rows": 2507,
+        "ambiguous_pct": 2.5069999999999997
+      },
+      "usercentrics": {
+        "train_rows": 9380,
+        "ambiguous_rows": 116,
+        "ambiguous_pct": 1.236673773987207
+      },
+      "discord": {
+        "train_rows": 100000,
+        "ambiguous_rows": 14,
+        "ambiguous_pct": 0.013999999999999999
+      },
+      "google-background": {
+        "train_rows": 100000,
+        "ambiguous_rows": 1350,
+        "ambiguous_pct": 1.35
+      },
+      "facebook-background": {
+        "train_rows": 100000,
+        "ambiguous_rows": 540,
+        "ambiguous_pct": 0.54
+      }
+    },
+    "seconds": 2.3163891249569133
+  },
+  "whole_flow_no_ipt": {
+    "rows": 3388608,
+    "unique": 3000559,
+    "ambiguous_rows": 264968,
+    "ambiguous_pct": 7.819375979753339,
+    "services": {
+      "default-background": {
+        "train_rows": 100000,
+        "ambiguous_rows": 2734,
+        "ambiguous_pct": 2.734
+      },
+      "google-www": {
+        "train_rows": 100000,
+        "ambiguous_rows": 3811,
+        "ambiguous_pct": 3.811
+      },
+      "google-play": {
+        "train_rows": 100000,
+        "ambiguous_rows": 904,
+        "ambiguous_pct": 0.9039999999999999
+      },
+      "google-services": {
+        "train_rows": 100000,
+        "ambiguous_rows": 1733,
+        "ambiguous_pct": 1.733
+      },
+      "google-gstatic": {
+        "train_rows": 100000,
+        "ambiguous_rows": 5213,
+        "ambiguous_pct": 5.213
+      },
+      "google-usercontent": {
+        "train_rows": 100000,
+        "ambiguous_rows": 1971,
+        "ambiguous_pct": 1.9709999999999999
+      },
+      "google-authentication": {
+        "train_rows": 100000,
+        "ambiguous_rows": 4260,
+        "ambiguous_pct": 4.26
+      },
+      "google-conncheck": {
+        "train_rows": 5353,
+        "ambiguous_rows": 16,
+        "ambiguous_pct": 0.29889781430973283
+      },
+      "google-fonts": {
+        "train_rows": 100000,
+        "ambiguous_rows": 12816,
+        "ambiguous_pct": 12.815999999999999
+      },
+      "google-drive": {
+        "train_rows": 30068,
+        "ambiguous_rows": 3302,
+        "ambiguous_pct": 10.98177464413995
+      },
+      "google-docs": {
+        "train_rows": 38777,
+        "ambiguous_rows": 1024,
+        "ambiguous_pct": 2.6407406452278415
+      },
+      "google-photos": {
+        "train_rows": 47180,
+        "ambiguous_rows": 2183,
+        "ambiguous_pct": 4.626960576515473
+      },
+      "google-colab": {
+        "train_rows": 2699,
+        "ambiguous_rows": 13,
+        "ambiguous_pct": 0.48165987402741756
+      },
+      "google-translate": {
+        "train_rows": 50499,
+        "ambiguous_rows": 1378,
+        "ambiguous_pct": 2.728766906275372
+      },
+      "youtube": {
+        "train_rows": 100000,
+        "ambiguous_rows": 4448,
+        "ambiguous_pct": 4.4479999999999995
+      },
+      "google-hangouts": {
+        "train_rows": 27117,
+        "ambiguous_rows": 461,
+        "ambiguous_pct": 1.7000405649592507
+      },
+      "google-ads": {
+        "train_rows": 100000,
+        "ambiguous_rows": 4234,
+        "ambiguous_pct": 4.234
+      },
+      "google-safebrowsing": {
+        "train_rows": 100000,
+        "ambiguous_rows": 699,
+        "ambiguous_pct": 0.699
+      },
+      "google-recaptcha": {
+        "train_rows": 33220,
+        "ambiguous_rows": 538,
+        "ambiguous_pct": 1.6195063214930763
+      },
+      "google-pay": {
+        "train_rows": 19452,
+        "ambiguous_rows": 510,
+        "ambiguous_pct": 2.621838371375694
+      },
+      "google-imasdk": {
+        "train_rows": 42835,
+        "ambiguous_rows": 10005,
+        "ambiguous_pct": 23.357067818372826
+      },
+      "google-calendar": {
+        "train_rows": 100000,
+        "ambiguous_rows": 1743,
+        "ambiguous_pct": 1.743
+      },
+      "google-autofill": {
+        "train_rows": 60028,
+        "ambiguous_rows": 261,
+        "ambiguous_pct": 0.434797094689145
+      },
+      "firebase-crashlytics": {
+        "train_rows": 54040,
+        "ambiguous_rows": 1082,
+        "ambiguous_pct": 2.002220577350111
+      },
+      "chrome-remotedesktop": {
+        "train_rows": 1980,
+        "ambiguous_rows": 10,
+        "ambiguous_pct": 0.5050505050505051
+      },
+      "facebook-graph": {
+        "train_rows": 100000,
+        "ambiguous_rows": 4482,
+        "ambiguous_pct": 4.482
+      },
+      "facebook-media": {
+        "train_rows": 100000,
+        "ambiguous_rows": 3334,
+        "ambiguous_pct": 3.334
+      },
+      "facebook-web": {
+        "train_rows": 100000,
+        "ambiguous_rows": 5558,
+        "ambiguous_pct": 5.558
+      },
+      "facebook-connect": {
+        "train_rows": 66129,
+        "ambiguous_rows": 6321,
+        "ambiguous_pct": 9.558590028580502
+      },
+      "facebook-rupload": {
+        "train_rows": 39635,
+        "ambiguous_rows": 1818,
+        "ambiguous_pct": 4.5868550523527185
+      },
+      "facebook-messenger": {
+        "train_rows": 4543,
+        "ambiguous_rows": 109,
+        "ambiguous_pct": 2.3992956196346027
+      },
+      "instagram": {
+        "train_rows": 100000,
+        "ambiguous_rows": 1586,
+        "ambiguous_pct": 1.5859999999999999
+      },
+      "whatsapp": {
+        "train_rows": 94270,
+        "ambiguous_rows": 1202,
+        "ambiguous_pct": 1.2750609950143206
+      },
+      "microsoft-outlook": {
+        "train_rows": 100000,
+        "ambiguous_rows": 95601,
+        "ambiguous_pct": 95.601
+      },
+      "microsoft-substrate": {
+        "train_rows": 18563,
+        "ambiguous_rows": 1622,
+        "ambiguous_pct": 8.737811776113775
+      },
+      "tiktok": {
+        "train_rows": 100000,
+        "ambiguous_rows": 175,
+        "ambiguous_pct": 0.17500000000000002
+      },
+      "snapchat": {
+        "train_rows": 100000,
+        "ambiguous_rows": 493,
+        "ambiguous_pct": 0.49300000000000005
+      },
+      "unitygames": {
+        "train_rows": 100000,
+        "ambiguous_rows": 1724,
+        "ambiguous_pct": 1.7239999999999998
+      },
+      "jsdelivr": {
+        "train_rows": 28933,
+        "ambiguous_rows": 573,
+        "ambiguous_pct": 1.980437562644731
+      },
+      "cloudflare-cdnjs": {
+        "train_rows": 15845,
+        "ambiguous_rows": 1025,
+        "ambiguous_pct": 6.468917639633955
+      },
+      "apple-privaterelay": {
+        "train_rows": 100000,
+        "ambiguous_rows": 56260,
+        "ambiguous_pct": 56.26
+      },
+      "dns-doh": {
+        "train_rows": 100000,
+        "ambiguous_rows": 1809,
+        "ambiguous_pct": 1.809
+      },
+      "uber": {
+        "train_rows": 2655,
+        "ambiguous_rows": 85,
+        "ambiguous_pct": 3.2015065913371
+      },
+      "openx": {
+        "train_rows": 64420,
+        "ambiguous_rows": 3832,
+        "ambiguous_pct": 5.9484632101831725
+      },
+      "connectad": {
+        "train_rows": 19971,
+        "ambiguous_rows": 110,
+        "ambiguous_pct": 0.5507986580541786
+      },
+      "joinhoney": {
+        "train_rows": 2584,
+        "ambiguous_rows": 54,
+        "ambiguous_pct": 2.089783281733746
+      },
+      "dm-de": {
+        "train_rows": 2640,
+        "ambiguous_rows": 59,
+        "ambiguous_pct": 2.234848484848485
+      },
+      "revolut": {
+        "train_rows": 5792,
+        "ambiguous_rows": 559,
+        "ambiguous_pct": 9.651243093922652
+      },
+      "spotify": {
+        "train_rows": 100000,
+        "ambiguous_rows": 4412,
+        "ambiguous_pct": 4.412
+      },
+      "usercentrics": {
+        "train_rows": 9380,
+        "ambiguous_rows": 978,
+        "ambiguous_pct": 10.426439232409383
+      },
+      "discord": {
+        "train_rows": 100000,
+        "ambiguous_rows": 850,
+        "ambiguous_pct": 0.8500000000000001
+      },
+      "google-background": {
+        "train_rows": 100000,
+        "ambiguous_rows": 2632,
+        "ambiguous_pct": 2.632
+      },
+      "facebook-background": {
+        "train_rows": 100000,
+        "ambiguous_rows": 2356,
+        "ambiguous_pct": 2.3560000000000003
+      }
+    },
+    "seconds": 1.94385666702874
+  },
+  "whole_flow_with_ipt": {
+    "rows": 3388608,
+    "unique": 3275421,
+    "ambiguous_rows": 16582,
+    "ambiguous_pct": 0.4893454775530247,
+    "services": {
+      "default-background": {
+        "train_rows": 100000,
+        "ambiguous_rows": 525,
+        "ambiguous_pct": 0.525
+      },
+      "google-www": {
+        "train_rows": 100000,
+        "ambiguous_rows": 432,
+        "ambiguous_pct": 0.432
+      },
+      "google-play": {
+        "train_rows": 100000,
+        "ambiguous_rows": 65,
+        "ambiguous_pct": 0.065
+      },
+      "google-services": {
+        "train_rows": 100000,
+        "ambiguous_rows": 215,
+        "ambiguous_pct": 0.215
+      },
+      "google-gstatic": {
+        "train_rows": 100000,
+        "ambiguous_rows": 143,
+        "ambiguous_pct": 0.14300000000000002
+      },
+      "google-usercontent": {
+        "train_rows": 100000,
+        "ambiguous_rows": 564,
+        "ambiguous_pct": 0.5640000000000001
+      },
+      "google-authentication": {
+        "train_rows": 100000,
+        "ambiguous_rows": 945,
+        "ambiguous_pct": 0.9450000000000001
+      },
+      "google-conncheck": {
+        "train_rows": 5353,
+        "ambiguous_rows": 2,
+        "ambiguous_pct": 0.037362226788716604
+      },
+      "google-fonts": {
+        "train_rows": 100000,
+        "ambiguous_rows": 186,
+        "ambiguous_pct": 0.186
+      },
+      "google-drive": {
+        "train_rows": 30068,
+        "ambiguous_rows": 75,
+        "ambiguous_pct": 0.24943461487295462
+      },
+      "google-docs": {
+        "train_rows": 38777,
+        "ambiguous_rows": 111,
+        "ambiguous_pct": 0.28625215978543983
+      },
+      "google-photos": {
+        "train_rows": 47180,
+        "ambiguous_rows": 728,
+        "ambiguous_pct": 1.543026706231454
+      },
+      "google-colab": {
+        "train_rows": 2699,
+        "ambiguous_rows": 7,
+        "ambiguous_pct": 0.2593553167839941
+      },
+      "google-translate": {
+        "train_rows": 50499,
+        "ambiguous_rows": 157,
+        "ambiguous_pct": 0.3108972454900097
+      },
+      "youtube": {
+        "train_rows": 100000,
+        "ambiguous_rows": 1192,
+        "ambiguous_pct": 1.192
+      },
+      "google-hangouts": {
+        "train_rows": 27117,
+        "ambiguous_rows": 23,
+        "ambiguous_pct": 0.08481764206955046
+      },
+      "google-ads": {
+        "train_rows": 100000,
+        "ambiguous_rows": 384,
+        "ambiguous_pct": 0.384
+      },
+      "google-safebrowsing": {
+        "train_rows": 100000,
+        "ambiguous_rows": 31,
+        "ambiguous_pct": 0.031
+      },
+      "google-recaptcha": {
+        "train_rows": 33220,
+        "ambiguous_rows": 235,
+        "ambiguous_pct": 0.7074051776038531
+      },
+      "google-pay": {
+        "train_rows": 19452,
+        "ambiguous_rows": 4,
+        "ambiguous_pct": 0.020563438206868186
+      },
+      "google-imasdk": {
+        "train_rows": 42835,
+        "ambiguous_rows": 91,
+        "ambiguous_pct": 0.21244309559939303
+      },
+      "google-calendar": {
+        "train_rows": 100000,
+        "ambiguous_rows": 432,
+        "ambiguous_pct": 0.432
+      },
+      "google-autofill": {
+        "train_rows": 60028,
+        "ambiguous_rows": 0,
+        "ambiguous_pct": 0.0
+      },
+      "firebase-crashlytics": {
+        "train_rows": 54040,
+        "ambiguous_rows": 573,
+        "ambiguous_pct": 1.0603256846780162
+      },
+      "chrome-remotedesktop": {
+        "train_rows": 1980,
+        "ambiguous_rows": 0,
+        "ambiguous_pct": 0.0
+      },
+      "facebook-graph": {
+        "train_rows": 100000,
+        "ambiguous_rows": 2,
+        "ambiguous_pct": 0.002
+      },
+      "facebook-media": {
+        "train_rows": 100000,
+        "ambiguous_rows": 1,
+        "ambiguous_pct": 0.001
+      },
+      "facebook-web": {
+        "train_rows": 100000,
+        "ambiguous_rows": 0,
+        "ambiguous_pct": 0.0
+      },
+      "facebook-connect": {
+        "train_rows": 66129,
+        "ambiguous_rows": 2,
+        "ambiguous_pct": 0.0030243917192154727
+      },
+      "facebook-rupload": {
+        "train_rows": 39635,
+        "ambiguous_rows": 1,
+        "ambiguous_pct": 0.0025230225810521007
+      },
+      "facebook-messenger": {
+        "train_rows": 4543,
+        "ambiguous_rows": 0,
+        "ambiguous_pct": 0.0
+      },
+      "instagram": {
+        "train_rows": 100000,
+        "ambiguous_rows": 0,
+        "ambiguous_pct": 0.0
+      },
+      "whatsapp": {
+        "train_rows": 94270,
+        "ambiguous_rows": 0,
+        "ambiguous_pct": 0.0
+      },
+      "microsoft-outlook": {
+        "train_rows": 100000,
+        "ambiguous_rows": 5912,
+        "ambiguous_pct": 5.912
+      },
+      "microsoft-substrate": {
+        "train_rows": 18563,
+        "ambiguous_rows": 3,
+        "ambiguous_pct": 0.01616118084361364
+      },
+      "tiktok": {
+        "train_rows": 100000,
+        "ambiguous_rows": 0,
+        "ambiguous_pct": 0.0
+      },
+      "snapchat": {
+        "train_rows": 100000,
+        "ambiguous_rows": 13,
+        "ambiguous_pct": 0.013
+      },
+      "unitygames": {
+        "train_rows": 100000,
+        "ambiguous_rows": 783,
+        "ambiguous_pct": 0.783
+      },
+      "jsdelivr": {
+        "train_rows": 28933,
+        "ambiguous_rows": 0,
+        "ambiguous_pct": 0.0
+      },
+      "cloudflare-cdnjs": {
+        "train_rows": 15845,
+        "ambiguous_rows": 0,
+        "ambiguous_pct": 0.0
+      },
+      "apple-privaterelay": {
+        "train_rows": 100000,
+        "ambiguous_rows": 0,
+        "ambiguous_pct": 0.0
+      },
+      "dns-doh": {
+        "train_rows": 100000,
+        "ambiguous_rows": 1013,
+        "ambiguous_pct": 1.013
+      },
+      "uber": {
+        "train_rows": 2655,
+        "ambiguous_rows": 7,
+        "ambiguous_pct": 0.263653483992467
+      },
+      "openx": {
+        "train_rows": 64420,
+        "ambiguous_rows": 3,
+        "ambiguous_pct": 0.004656938838869916
+      },
+      "connectad": {
+        "train_rows": 19971,
+        "ambiguous_rows": 0,
+        "ambiguous_pct": 0.0
+      },
+      "joinhoney": {
+        "train_rows": 2584,
+        "ambiguous_rows": 4,
+        "ambiguous_pct": 0.15479876160990713
+      },
+      "dm-de": {
+        "train_rows": 2640,
+        "ambiguous_rows": 2,
+        "ambiguous_pct": 0.07575757575757576
+      },
+      "revolut": {
+        "train_rows": 5792,
+        "ambiguous_rows": 118,
+        "ambiguous_pct": 2.037292817679558
+      },
+      "spotify": {
+        "train_rows": 100000,
+        "ambiguous_rows": 939,
+        "ambiguous_pct": 0.9390000000000001
+      },
+      "usercentrics": {
+        "train_rows": 9380,
+        "ambiguous_rows": 27,
+        "ambiguous_pct": 0.2878464818763326
+      },
+      "discord": {
+        "train_rows": 100000,
+        "ambiguous_rows": 0,
+        "ambiguous_pct": 0.0
+      },
+      "google-background": {
+        "train_rows": 100000,
+        "ambiguous_rows": 632,
+        "ambiguous_pct": 0.632
+      },
+      "facebook-background": {
+        "train_rows": 100000,
+        "ambiguous_rows": 0,
+        "ambiguous_pct": 0.0
+      }
+    },
+    "seconds": 2.624879708979279
+  }
+}

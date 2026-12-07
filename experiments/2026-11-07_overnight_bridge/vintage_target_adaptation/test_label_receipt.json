@@ -1,0 +1,198 @@
+{
+  "split": "test",
+  "n": 100000,
+  "selection": "2a9a07ee4ae689bb8b5a3180d91ed6c6215b6d92c22621e65f3ed63e4bf31741",
+  "panel": "4647597e9f69009ec1d462482b6718911dba2c7683c4fff28ed4f72a9b16d4e8",
+  "fit_receipt_before_disclosure": "a6fa0521ee5eed988429019d60ec489441f76a97acbd2433d70f9521bd139a80",
+  "utc": "2026-11-07T00:41:40.569162+00:00",
+  "raw_queried": 100000,
+  "counts": {
+    "chrome-remotedesktop": 368,
+    "facebook-messenger": 585,
+    "google-www": 6669,
+    "youtube": 6441,
+    "discord": 4211,
+    "instagram": 4690,
+    "google-services": 6783,
+    "spotify": 5251,
+    "facebook-media": 3029,
+    "google-translate": 1285,
+    "google-ads": 5334,
+    "dns-doh": 2459,
+    "facebook-graph": 3353,
+    "google-gstatic": 5010,
+    "google-pay": 391,
+    "apple-privaterelay": 923,
+    "google-safebrowsing": 3396,
+    "connectad": 506,
+    "default-background": 4248,
+    "tiktok": 366,
+    "google-authentication": 1682,
+    "snapchat": 1645,
+    "google-usercontent": 2234,
+    "google-play": 5990,
+    "facebook-connect": 756,
+    "google-background": 4083,
+    "jsdelivr": 584,
+    "hubspot": 119,
+    "google-recaptcha": 343,
+    "google-calendar": 854,
+    "google-imasdk": 375,
+    "microsoft-substrate": 220,
+    "cloudflare-cdnjs": 772,
+    "google-autofill": 913,
+    "google-fonts": 3277,
+    "fontawesome": 357,
+    "google-docs": 846,
+    "chess-com": 231,
+    "whatsapp": 387,
+    "google-drive": 379,
+    "google-photos": 262,
+    "easybrain": 135,
+    "facebook-web": 2339,
+    "spanbang": 69,
+    "kaggle": 27,
+    "ncbi-gov": 36,
+    "sme-sk": 227,
+    "xhamster": 238,
+    "microsoft-outlook": 268,
+    "hcaptcha": 91,
+    "csgo-market": 345,
+    "google-scholar": 131,
+    "blogger": 37,
+    "tinypass": 58,
+    "onesignal": 190,
+    "playradio": 298,
+    "kiwi-com": 114,
+    "firebase-crashlytics": 238,
+    "mentimeter": 25,
+    "garmin": 145,
+    "dm-de": 205,
+    "facebook-gamesgraph": 265,
+    "blitz-gg": 87,
+    "usercentrics": 140,
+    "tawkto": 100,
+    "doi-org": 49,
+    "cedexis": 54,
+    "google-conncheck": 112,
+    "etoro": 116,
+    "alza-webapi": 177,
+    "openx": 414,
+    "google-hangouts": 39,
+    "joinhoney": 398,
+    "google-colab": 94,
+    "mdpi": 40,
+    "facebook-rupload": 86,
+    "unitygames": 131,
+    "goout": 10,
+    "drmax": 45,
+    "revolut": 16,
+    "overleaf-compile": 44,
+    "4chan": 36,
+    "flightradar24": 37,
+    "facebook-background": 57,
+    "alza-www": 202,
+    "shazam": 26,
+    "rohlik": 20,
+    "dcard": 35,
+    "forum24": 44,
+    "medium": 95,
+    "gamedock": 27,
+    "bitly": 30,
+    "uber": 6,
+    "alza-identity": 4,
+    "livescore": 6,
+    "adavoid": 19,
+    "pocasidata-cz": 9,
+    "ebay-kleinanzeigen": 9,
+    "signal-cdn": 49,
+    "bitdefender-nimbus": 8,
+    "toggl": 5,
+    "fitbit": 18,
+    "overleaf-cdn": 8,
+    "endnote-click": 10
+  },
+  "mapped": 66718,
+  "supports": [
+    {
+      "service": "youtube",
+      "n": 6441
+    },
+    {
+      "service": "instagram",
+      "n": 4690
+    },
+    {
+      "service": "tiktok",
+      "n": 366
+    },
+    {
+      "service": "snapchat",
+      "n": 1645
+    },
+    {
+      "service": "spotify",
+      "n": 5251
+    },
+    {
+      "service": "discord",
+      "n": 4211
+    },
+    {
+      "service": "google-www",
+      "n": 6669
+    },
+    {
+      "service": "google-play",
+      "n": 5990
+    },
+    {
+      "service": "google-services",
+      "n": 6783
+    },
+    {
+      "service": "google-gstatic",
+      "n": 5010
+    },
+    {
+      "service": "google-usercontent",
+      "n": 2234
+    },
+    {
+      "service": "google-authentication",
+      "n": 1682
+    },
+    {
+      "service": "google-fonts",
+      "n": 3277
+    },
+    {
+      "service": "google-drive",
+      "n": 379
+    },
+    {
+      "service": "google-docs",
+      "n": 846
+    },
+    {
+      "service": "google-translate",
+      "n": 1285
+    },
+    {
+      "service": "google-ads",
+      "n": 5334
+    },
+    {
+      "service": "google-safebrowsing",
+      "n": 3396
+    },
+    {
+      "service": "google-imasdk",
+      "n": 375
+    },
+    {
+      "service": "google-calendar",
+      "n": 854
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "released": true,
+  "runtime_terminated": true,
+  "release_mode": "colab_auto_terminated",
+  "manually_released": false,
+  "observed_disconnected_utc": "2026-11-02T01:09:34.543770+00:00",
+  "actual_termination_utc": null,
+  "termination_notice_observed": "활동이 없거나 최대 길이에 도달했기 때문에 런타임 연결이 종료되었습니다.",
+  "current_ui": "다시 연결 A100 연결하려면 클릭",
+  "reconnected_after_deadline": false,
+  "notebook_url": "<private-colab-link>",
+  "evidence": {
+    "evidence/runtime_auto_terminated.png": "62fab4555fe4806d988cbdff47f8123fa894840b928a74ee1097ecf8424d90c1",
+    "evidence/runtime_disconnected.txt": "22275e9df7e4d4764197637372aa8134f667f2b652518eebaa8b365596380216"
+  },
+  "billed_gpu_seconds": null
+}

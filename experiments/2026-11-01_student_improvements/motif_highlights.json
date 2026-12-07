@@ -1,0 +1,102 @@
+[
+  {
+    "service": "spotify",
+    "month": "202501",
+    "rule": "spotify_unity_prefix",
+    "n": 110,
+    "M2_recall": 0.9927272727272728,
+    "M3_recall": 0.39636363636363636,
+    "M5_recall": 0.37636363636363634,
+    "teacher_correct_M3_wrong": 0.5981818181818181
+  },
+  {
+    "service": "spotify",
+    "month": "202504",
+    "rule": "spotify_unity_prefix",
+    "n": 2122,
+    "M2_recall": 0.988407163053723,
+    "M3_recall": 0.4410933081998115,
+    "M5_recall": 0.4221489161168709,
+    "teacher_correct_M3_wrong": 0.5507068803016022
+  },
+  {
+    "service": "facebook-graph",
+    "month": "202501",
+    "rule": "meta_prefix",
+    "n": 79,
+    "M2_recall": 0.9417721518987342,
+    "M3_recall": 0.29873417721518986,
+    "M5_recall": 0.29873417721518986,
+    "teacher_correct_M3_wrong": 0.650632911392405
+  },
+  {
+    "service": "facebook-graph",
+    "month": "202504",
+    "rule": "meta_prefix",
+    "n": 3785,
+    "M2_recall": 0.8825363276089829,
+    "M3_recall": 0.35788639365918096,
+    "M5_recall": 0.3655482166446499,
+    "teacher_correct_M3_wrong": 0.5464200792602377
+  },
+  {
+    "service": "google-www",
+    "month": "202501",
+    "rule": "google_common4",
+    "n": 94,
+    "M2_recall": 0.725531914893617,
+    "M3_recall": 0.0425531914893617,
+    "M5_recall": 0.05106382978723404,
+    "teacher_correct_M3_wrong": 0.7106382978723405
+  },
+  {
+    "service": "google-www",
+    "month": "202504",
+    "rule": "google_common4",
+    "n": 4243,
+    "M2_recall": 0.4660853169926938,
+    "M3_recall": 0.013103935894414328,
+    "M5_recall": 0.01965590384162149,
+    "teacher_correct_M3_wrong": 0.45962762196559037
+  },
+  {
+    "service": "tiktok",
+    "month": "202501",
+    "rule": "forward_sum1320_late3",
+    "n": 314,
+    "M2_recall": 0.9987261146496815,
+    "M3_recall": 0.9503184713375795,
+    "M5_recall": 0.9509554140127389,
+    "teacher_correct_M3_wrong": 0.048407643312101914
+  },
+  {
+    "service": "tiktok",
+    "month": "202504",
+    "rule": "forward_sum1320_late3",
+    "n": 3339,
+    "M2_recall": 0.9997005091344715,
+    "M3_recall": 0.9504642108415693,
+    "M5_recall": 0.958909853249476,
+    "teacher_correct_M3_wrong": 0.04929619646600779
+  },
+  {
+    "service": "apple-privaterelay",
+    "month": "202501",
+    "rule": "periodic5sec_short",
+    "n": 517,
+    "M2_recall": 1.0,
+    "M3_recall": 1.0,
+    "M5_recall": 1.0,
+    "teacher_correct_M3_wrong": 0.0
+  },
+  {
+    "service": "apple-privaterelay",
+    "month": "202504",
+    "rule": "periodic5sec_short",
+    "n": 4492,
+    "M2_recall": 1.0,
+    "M3_recall": 1.0,
+    "M5_recall": 1.0,
+    "teacher_correct_M3_wrong": 0.0
+  }
+]

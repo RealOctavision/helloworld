@@ -1,0 +1,26 @@
+{
+  "bytes": 7899,
+  "sha256": "c5109dda4ce8394a946fd60659d137b29c7e22637feb19c93be3efbf30c445aa",
+  "files": {
+    "code/read_deadline_frozen_comparison.py": {
+      "bytes": 4848,
+      "sha256": "06a0bcc704c41f0c52e4a9e8d7873049fe017107a32317f28057849543fc5287"
+    },
+    "code/read_deadline_frozen_comparison_v1.py": {
+      "bytes": 2758,
+      "sha256": "dd65fe665f67d72b3bf4382c66d4d31ba97f41363feb147e4374bd9834e61259"
+    },
+    "deadline_frozen_native256/readout.json": {
+      "bytes": 21787,
+      "sha256": "879d6ebe47a2f782203531dc6b4ad597e1341eb0f6553d63aa87b920f29cffe4"
+    },
+    "deadline_frozen_native256/comparison.csv": {
+      "bytes": 6100,
+      "sha256": "fe7a2cb4631585dd766c19b46c85622d085a9da8bcf9e7e938899af3bbf80bbe"
+    },
+    "deadline_frozen_native256_readout.log": {
+      "bytes": 5724,
+      "sha256": "af5f86aa17183f0153586d331935f498901f6c9a9c02c7eaca1f5bb25100e005"
+    }
+  }
+}

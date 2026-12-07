@@ -1,0 +1,1015 @@
+{
+  "status": "verified_local_reference",
+  "models": [
+    {
+      "label": "clean_trainable",
+      "run_dir": "/content/quic_autoloop_20261001/deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean",
+      "checkpoint_sha256": "ebac6df4afbe0922a90c59fe095637757b301d97fc6c03282c112cdaf699fe2f",
+      "calibration": {
+        "before_nll": 0.6124380666702229,
+        "after_nll": 0.597674850082903,
+        "bounds": [
+          0.05,
+          20.0
+        ],
+        "fit_split": "validation only",
+        "temperature": 1.2069718809472147,
+        "ece_before": 0.03913869688287375,
+        "ece_after": 0.022805631078779712,
+        "rejection_threshold": 0.39899393916130066,
+        "target_known_coverage": 0.9,
+        "note": "Calibration fit and diagnostics share validation; ECE is in-sample"
+      },
+      "validation_prediction_digest": {
+        "shape": [
+          4000
+        ],
+        "dtype": "<i8",
+        "sha256": "cc7c95409e1ff649b9c45d1f293ad8fdbd193af52248e37b91e8dbf5579d5557"
+      },
+      "conditions": {
+        "202503/baseline": {
+          "original_predictions_sha256": "f126e62d968612d4952ea9bc11931bb93e9ec063074710487d15279e42674280",
+          "arrays": {
+            "id": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<u8",
+              "sha256": "602adbb89ac51e4cf0753b86567a0463f19d4ba68da8eb7d9acb64a350c6383a"
+            },
+            "y": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "206932f4c5e7df5c7386b3e017540c1d1ce42ab2692c88f2da13af5cc9a5d546"
+            },
+            "pred": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "9a783d97b1632b1c0ffe79f4cf1f2a1fd9530d8f4fa522d45e85d0a575635778"
+            },
+            "confidence": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<f8",
+              "sha256": "2c9b704560bc834d4c05ba44c1b0afcf4e0b17516f0243b870777a67abe76f4c"
+            }
+          },
+          "groups": {
+            "all": {
+              "rows": 200000,
+              "f1": 0.705305511586163,
+              "known_retention": 0.87688,
+              "named_far": 0.31055141215307497
+            },
+            "without_original_exact_negative_training_inputs": {
+              "rows": 170675,
+              "f1": 0.7065949599303479,
+              "known_retention": 0.8758938722599429,
+              "named_far": 0.31104794859120116
+            }
+          }
+        },
+        "202503/size0.95": {
+          "original_predictions_sha256": "90b1149e56f1f74945d2129b6cfcce006a64d05b0085f8b3f5e58b80ebcebac1",
+          "arrays": {
+            "id": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<u8",
+              "sha256": "602adbb89ac51e4cf0753b86567a0463f19d4ba68da8eb7d9acb64a350c6383a"
+            },
+            "y": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "206932f4c5e7df5c7386b3e017540c1d1ce42ab2692c88f2da13af5cc9a5d546"
+            },
+            "pred": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "69eed4fae9f7c1796a4840dfec7b7ee6978b8eb4913c7295aad481650248980b"
+            },
+            "confidence": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<f8",
+              "sha256": "921b9273d11aa3ea96e2124ad71d34af2b25b1e5b49fda8e03a59d25e84bbb51"
+            }
+          },
+          "groups": {
+            "all": {
+              "rows": 200000,
+              "f1": 0.6194050941173637,
+              "known_retention": 0.72288,
+              "named_far": 0.2900110037901944
+            },
+            "without_original_exact_negative_training_inputs": {
+              "rows": 170675,
+              "f1": 0.6197297314357353,
+              "known_retention": 0.7131852135199176,
+              "named_far": 0.2902867029164607
+            }
+          }
+        },
+        "202503/size1.05": {
+          "original_predictions_sha256": "92f076c67bee09006d029d3d5fec20b296e6b31cc0f6ad0954336fa5af9a5232",
+          "arrays": {
+            "id": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<u8",
+              "sha256": "602adbb89ac51e4cf0753b86567a0463f19d4ba68da8eb7d9acb64a350c6383a"
+            },
+            "y": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "206932f4c5e7df5c7386b3e017540c1d1ce42ab2692c88f2da13af5cc9a5d546"
+            },
+            "pred": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "30845282220366aa4c7293f3e67b8490adab453529e1a9207fe4ae520242d88a"
+            },
+            "confidence": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<f8",
+              "sha256": "f0ae0af9e59540bdb7f9b067d211687077bbf631797458a975b33f6b63784674"
+            }
+          },
+          "groups": {
+            "all": {
+              "rows": 200000,
+              "f1": 0.6270779772630235,
+              "known_retention": 0.83058,
+              "named_far": 0.4943147083995598
+            },
+            "without_original_exact_negative_training_inputs": {
+              "rows": 170675,
+              "f1": 0.6283511065217395,
+              "known_retention": 0.8243707033034756,
+              "named_far": 0.49480968858131485
+            }
+          }
+        },
+        "202504/baseline": {
+          "original_predictions_sha256": "58bccebc9b5247da5c8973ade1f4315cba0a18699940fc64ab9aed7616becf6f",
+          "arrays": {
+            "id": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<u8",
+              "sha256": "8e678d4bbb70866881acce972df8622e0629ef28fccafca5b72e0c7ffefac938"
+            },
+            "y": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "c7173e185d6ff20d46e622d00f204443e3f22d33f850613256ad27a4bfba4d0d"
+            },
+            "pred": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "facdba55942a23aec21d3ada8a54ba33c6f3a6df6f3df8696c174dee92eafebc"
+            },
+            "confidence": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<f8",
+              "sha256": "0d07e86d09edccc134cb012aa75d192f00a5de88b8cec6e6b78a5297732766bb"
+            }
+          },
+          "groups": {
+            "all": {
+              "rows": 200000,
+              "f1": 0.7067809969108738,
+              "known_retention": 0.87164,
+              "named_far": 0.3217031342400946
+            },
+            "without_original_exact_negative_training_inputs": {
+              "rows": 174913,
+              "f1": 0.7080806208136448,
+              "known_retention": 0.8753926487985967,
+              "named_far": 0.32193664076509265
+            }
+          }
+        },
+        "202504/size0.95": {
+          "original_predictions_sha256": "8ca4238064bdd783dfa77c926b692d1c814a62bda11b9c3379a39845e5d30076",
+          "arrays": {
+            "id": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<u8",
+              "sha256": "8e678d4bbb70866881acce972df8622e0629ef28fccafca5b72e0c7ffefac938"
+            },
+            "y": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "c7173e185d6ff20d46e622d00f204443e3f22d33f850613256ad27a4bfba4d0d"
+            },
+            "pred": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "f018c8505653843afcb3bffaf661ddab88f371474affc89f1a92e9c45ae2de89"
+            },
+            "confidence": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<f8",
+              "sha256": "4dc9784c34d770441ae09123cb4cc129857210efe97bf3b325a8cb47891f386f"
+            }
+          },
+          "groups": {
+            "all": {
+              "rows": 200000,
+              "f1": 0.6215001852636487,
+              "known_retention": 0.71251,
+              "named_far": 0.2872856298048492
+            },
+            "without_original_exact_negative_training_inputs": {
+              "rows": 174913,
+              "f1": 0.6219834324793061,
+              "known_retention": 0.714263859992657,
+              "named_far": 0.28714883442916916
+            }
+          }
+        },
+        "202504/size1.05": {
+          "original_predictions_sha256": "e9337b6c994c28b63034e80309776db1acccfa13318c3c92e7bfa5127b608e8f",
+          "arrays": {
+            "id": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<u8",
+              "sha256": "8e678d4bbb70866881acce972df8622e0629ef28fccafca5b72e0c7ffefac938"
+            },
+            "y": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "c7173e185d6ff20d46e622d00f204443e3f22d33f850613256ad27a4bfba4d0d"
+            },
+            "pred": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "3f860a0e9b66d651e5bf3252b209ee50be874d259bee2c412d2e2017c403d6b5"
+            },
+            "confidence": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<f8",
+              "sha256": "f21471d5aa42d8573e5a2ad6857373e087a47e95e2b4ee7db3da50db142ee0c1"
+            }
+          },
+          "groups": {
+            "all": {
+              "rows": 200000,
+              "f1": 0.6278722284115889,
+              "known_retention": 0.8219,
+              "named_far": 0.47522176227084567
+            },
+            "without_original_exact_negative_training_inputs": {
+              "rows": 174913,
+              "f1": 0.6295806472488675,
+              "known_retention": 0.8222677762819728,
+              "named_far": 0.47615062761506277
+            }
+          }
+        },
+        "202505/baseline": {
+          "original_predictions_sha256": "ed2be6f2d6e0f74f645961d9b4e6997b6821aea76c1b6f04d0f0658c9e691977",
+          "arrays": {
+            "id": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<u8",
+              "sha256": "31ccc171c098d81d70bea633f35b76e8e78ced318d6f13ca987ac78b48f72539"
+            },
+            "y": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "1a442578efd6730474f009b64606e2075818db4893911c075d2333eeff44368a"
+            },
+            "pred": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "9dcaf6c4a0b721f388c1502f8a8b0881f591fb9112a4390057e5d5030aa064b6"
+            },
+            "confidence": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<f8",
+              "sha256": "c1fdd3fcbfb2f98ce10c52e94cb045ff4397964af64bd7b2170d93b85f4b8227"
+            }
+          },
+          "groups": {
+            "all": {
+              "rows": 200000,
+              "f1": 0.6952375933468737,
+              "known_retention": 0.86447,
+              "named_far": 0.31902893575282
+            },
+            "without_original_exact_negative_training_inputs": {
+              "rows": 174902,
+              "f1": 0.6963151140164119,
+              "known_retention": 0.8674974124591374,
+              "named_far": 0.32004950495049506
+            }
+          }
+        },
+        "202505/size0.95": {
+          "original_predictions_sha256": "5bda5e1f822f4be43b722ed348f4861625acc5a59321d5fa5684b8f832348cfc",
+          "arrays": {
+            "id": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<u8",
+              "sha256": "31ccc171c098d81d70bea633f35b76e8e78ced318d6f13ca987ac78b48f72539"
+            },
+            "y": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "1a442578efd6730474f009b64606e2075818db4893911c075d2333eeff44368a"
+            },
+            "pred": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "aca95fbb590f699e41a8ecc7abaf7d2f841fd2835df20a6a3e45b5539f367794"
+            },
+            "confidence": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<f8",
+              "sha256": "9d757904fcc1e5185bf211c526cb79fd26ba9a8834c7154a7049e97b4e035087"
+            }
+          },
+          "groups": {
+            "all": {
+              "rows": 200000,
+              "f1": 0.6112205484215217,
+              "known_retention": 0.69719,
+              "named_far": 0.28567925453653753
+            },
+            "without_original_exact_negative_training_inputs": {
+              "rows": 174902,
+              "f1": 0.6109468873748215,
+              "known_retention": 0.6965147617925254,
+              "named_far": 0.28638613861386136
+            }
+          }
+        },
+        "202505/size1.05": {
+          "original_predictions_sha256": "3f6c47203ba6affa636038762975f212345b810ec8850ff97555a5cc4a9c6fa4",
+          "arrays": {
+            "id": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<u8",
+              "sha256": "31ccc171c098d81d70bea633f35b76e8e78ced318d6f13ca987ac78b48f72539"
+            },
+            "y": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "1a442578efd6730474f009b64606e2075818db4893911c075d2333eeff44368a"
+            },
+            "pred": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "a989312e99c4803bd21f5b4582205d2df2114008b88126e4c1cd8e16d4f5559d"
+            },
+            "confidence": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<f8",
+              "sha256": "441af0d088180c1426fda445ef0e541dfc1edff735e44994024b7dee199a4114"
+            }
+          },
+          "groups": {
+            "all": {
+              "rows": 200000,
+              "f1": 0.620712764581574,
+              "known_retention": 0.814,
+              "named_far": 0.4564737616478666
+            },
+            "without_original_exact_negative_training_inputs": {
+              "rows": 174902,
+              "f1": 0.6214353460283326,
+              "known_retention": 0.8127132799770452,
+              "named_far": 0.4573019801980198
+            }
+          }
+        },
+        "202410/baseline": {
+          "original_predictions_sha256": "58983c321a40dced4bb1a2ebd98c12489c573ea4a10da2a1239b48943895d80c",
+          "arrays": {
+            "id": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<u8",
+              "sha256": "7a70a03c564c15c4b1065ec59995e46b61c35d604b33f2e37a577ac398622fc8"
+            },
+            "y": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "f573fa9f3890c98cb33a842ec0254aed77cd8abc3d640f61572f63dcbb448f28"
+            },
+            "pred": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "efa95117776c9102129f043243c3f6b633ae5fbfc87b11d274aa62e253449368"
+            },
+            "confidence": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<f8",
+              "sha256": "a9057809e8994ffec971d2511675a83d29e320256d507013c53e5044e1d83fbb"
+            }
+          },
+          "groups": {
+            "all": {
+              "rows": 200000,
+              "f1": 0.7232374347586373,
+              "known_retention": 0.83979,
+              "named_far": 0.3159729341808489
+            },
+            "without_prior_exact_development_inputs": {
+              "rows": 186449,
+              "f1": 0.7171701900245926,
+              "known_retention": 0.8393367818992346,
+              "named_far": 0.31672708441222164
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "joint_trainable",
+      "run_dir": "/content/quic_autoloop_20261001/deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint",
+      "checkpoint_sha256": "24ca75b97c661d266ec4906a7b46c9d4b0ac5eca28c0c9e01f294d8410f5c514",
+      "calibration": {
+        "before_nll": 0.6467991221535684,
+        "after_nll": 0.625251931695546,
+        "bounds": [
+          0.05,
+          20.0
+        ],
+        "fit_split": "validation only",
+        "temperature": 1.2497981819455626,
+        "ece_before": 0.046560596760362394,
+        "ece_after": 0.02297043493017557,
+        "rejection_threshold": 0.39495334029197693,
+        "target_known_coverage": 0.9,
+        "note": "Calibration fit and diagnostics share validation; ECE is in-sample"
+      },
+      "validation_prediction_digest": {
+        "shape": [
+          4000
+        ],
+        "dtype": "<i8",
+        "sha256": "f985e27ead12719549d29bfaea913b61d1872be6452d00753d92a6351b76347f"
+      },
+      "conditions": {
+        "202503/baseline": {
+          "original_predictions_sha256": "8008645e52746c9e28a2b4e9f1f565b1b33d7a7f905bfffafe34c3b8f560a612",
+          "arrays": {
+            "id": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<u8",
+              "sha256": "602adbb89ac51e4cf0753b86567a0463f19d4ba68da8eb7d9acb64a350c6383a"
+            },
+            "y": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "206932f4c5e7df5c7386b3e017540c1d1ce42ab2692c88f2da13af5cc9a5d546"
+            },
+            "pred": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "b1ee10ab5c9eacd642cbe14571ec4e54a22b8cc272f264aecfa3b14ef91cc9e0"
+            },
+            "confidence": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<f8",
+              "sha256": "b81ea51a719414cb7b6503b876fe68cdd377445fbc97b3595a72736b102d96f2"
+            }
+          },
+          "groups": {
+            "all": {
+              "rows": 200000,
+              "f1": 0.6946502730145331,
+              "known_retention": 0.87128,
+              "named_far": 0.35040958552390267
+            },
+            "without_original_exact_negative_training_inputs": {
+              "rows": 170675,
+              "f1": 0.6958860517109516,
+              "known_retention": 0.8697416934961164,
+              "named_far": 0.3513346515076619
+            }
+          }
+        },
+        "202503/size0.95": {
+          "original_predictions_sha256": "4e15911e7e85727fd7bbef448f930767fa87e3a722b7b95487513224b3ff88d6",
+          "arrays": {
+            "id": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<u8",
+              "sha256": "602adbb89ac51e4cf0753b86567a0463f19d4ba68da8eb7d9acb64a350c6383a"
+            },
+            "y": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "206932f4c5e7df5c7386b3e017540c1d1ce42ab2692c88f2da13af5cc9a5d546"
+            },
+            "pred": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "9d148a2b8801800f1aa91c30338525ddb1617ca1ed64f98fdcd0080bff4500e1"
+            },
+            "confidence": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<f8",
+              "sha256": "865d9f53855ea50e24bfb822abfa49bfdf925215771e51b579916748c6c7d42d"
+            }
+          },
+          "groups": {
+            "all": {
+              "rows": 200000,
+              "f1": 0.6750644875400458,
+              "known_retention": 0.87704,
+              "named_far": 0.5360068468027877
+            },
+            "without_original_exact_negative_training_inputs": {
+              "rows": 170675,
+              "f1": 0.6761054949721352,
+              "known_retention": 0.8758513701614017,
+              "named_far": 0.5389273356401384
+            }
+          }
+        },
+        "202503/size1.05": {
+          "original_predictions_sha256": "8f2bb36c323125df48fa0db8e608980c67f9155de9163b1a8e955adaa9b4699d",
+          "arrays": {
+            "id": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<u8",
+              "sha256": "602adbb89ac51e4cf0753b86567a0463f19d4ba68da8eb7d9acb64a350c6383a"
+            },
+            "y": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "206932f4c5e7df5c7386b3e017540c1d1ce42ab2692c88f2da13af5cc9a5d546"
+            },
+            "pred": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "ec0a54f3296e3652d600bb764efba2ac3648b21f67e14757198532c1ef0cb45b"
+            },
+            "confidence": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<f8",
+              "sha256": "4aaaf4b41b681f895dac5bbed83e143cfd4a1ee489f3a706ff234bb28dab8e84"
+            }
+          },
+          "groups": {
+            "all": {
+              "rows": 200000,
+              "f1": 0.665917067039157,
+              "known_retention": 0.90986,
+              "named_far": 0.6561926885927375
+            },
+            "without_original_exact_negative_training_inputs": {
+              "rows": 170675,
+              "f1": 0.6662175355788995,
+              "known_retention": 0.9106924654404811,
+              "named_far": 0.6602817597627286
+            }
+          }
+        },
+        "202504/baseline": {
+          "original_predictions_sha256": "2bfec0aefbf40be874bd402d5305cf8766fee62c3e999c8007c39543dcee2f7e",
+          "arrays": {
+            "id": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<u8",
+              "sha256": "8e678d4bbb70866881acce972df8622e0629ef28fccafca5b72e0c7ffefac938"
+            },
+            "y": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "c7173e185d6ff20d46e622d00f204443e3f22d33f850613256ad27a4bfba4d0d"
+            },
+            "pred": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "c2272302bf823e91bd68c3a919084f73080d5c5046401aee2f3dbaf1e45e2146"
+            },
+            "confidence": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<f8",
+              "sha256": "3216959597048437a122b7ed9b5722689a1800ff1e6d42346fecf4718cc42390"
+            }
+          },
+          "groups": {
+            "all": {
+              "rows": 200000,
+              "f1": 0.6970685652845634,
+              "known_retention": 0.86675,
+              "named_far": 0.35848610289769367
+            },
+            "without_original_exact_negative_training_inputs": {
+              "rows": 174913,
+              "f1": 0.6982891968873028,
+              "known_retention": 0.8701097376902052,
+              "named_far": 0.35911536162582186
+            }
+          }
+        },
+        "202504/size0.95": {
+          "original_predictions_sha256": "1e7b7856290b14e05563163506a3d4118268a8ef276fb9e3857e947d4ff4bd40",
+          "arrays": {
+            "id": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<u8",
+              "sha256": "8e678d4bbb70866881acce972df8622e0629ef28fccafca5b72e0c7ffefac938"
+            },
+            "y": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "c7173e185d6ff20d46e622d00f204443e3f22d33f850613256ad27a4bfba4d0d"
+            },
+            "pred": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "1995934256dba6201846bf6a619411e9a869cfe0e7150b9307ba0b184a3f88ce"
+            },
+            "confidence": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<f8",
+              "sha256": "7d5144c9cbf445c191549a30331469f2d8fbc18d42617613641ca38c39342a6c"
+            }
+          },
+          "groups": {
+            "all": {
+              "rows": 200000,
+              "f1": 0.6778858268811693,
+              "known_retention": 0.87411,
+              "named_far": 0.5308101714961562
+            },
+            "without_original_exact_negative_training_inputs": {
+              "rows": 174913,
+              "f1": 0.6789460579605022,
+              "known_retention": 0.8775751641985885,
+              "named_far": 0.5332934847579199
+            }
+          }
+        },
+        "202504/size1.05": {
+          "original_predictions_sha256": "7f93735db33e58150db35cd511306c538848c3f1e216c96a353e76ab9757a8e1",
+          "arrays": {
+            "id": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<u8",
+              "sha256": "8e678d4bbb70866881acce972df8622e0629ef28fccafca5b72e0c7ffefac938"
+            },
+            "y": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "c7173e185d6ff20d46e622d00f204443e3f22d33f850613256ad27a4bfba4d0d"
+            },
+            "pred": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "bde4751f6a55b5c54bd226f1bc5fe1d11788f86c3ff5d5076a4615e9d8ec7120"
+            },
+            "confidence": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<f8",
+              "sha256": "f843350a049410eb75227f945cc615d6584f6b1d1848efba497c71803d9f60d8"
+            }
+          },
+          "groups": {
+            "all": {
+              "rows": 200000,
+              "f1": 0.6694377024717145,
+              "known_retention": 0.90945,
+              "named_far": 0.6322885866351271
+            },
+            "without_original_exact_negative_training_inputs": {
+              "rows": 174913,
+              "f1": 0.6702355718467679,
+              "known_retention": 0.9136172643087341,
+              "named_far": 0.6358637178720861
+            }
+          }
+        },
+        "202505/baseline": {
+          "original_predictions_sha256": "6cdebc2a19ea908b69dcc0dcb7ff83504ffaa4c14dd88bb0cd52b6c43d0d547d",
+          "arrays": {
+            "id": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<u8",
+              "sha256": "31ccc171c098d81d70bea633f35b76e8e78ced318d6f13ca987ac78b48f72539"
+            },
+            "y": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "1a442578efd6730474f009b64606e2075818db4893911c075d2333eeff44368a"
+            },
+            "pred": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "043686d1603202e62442d22553c893900b187328915ff3405779821454ce7996"
+            },
+            "confidence": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<f8",
+              "sha256": "119ef1df7213cfde421a9ca6b1858f899f366f75a894b7cee23d1f080539550c"
+            }
+          },
+          "groups": {
+            "all": {
+              "rows": 200000,
+              "f1": 0.6885801253070473,
+              "known_retention": 0.85947,
+              "named_far": 0.35703776360961254
+            },
+            "without_original_exact_negative_training_inputs": {
+              "rows": 174902,
+              "f1": 0.6896080896121226,
+              "known_retention": 0.8620456431960485,
+              "named_far": 0.3584158415841584
+            }
+          }
+        },
+        "202505/size0.95": {
+          "original_predictions_sha256": "6f7e1a288d253a19522e081a1addc2dbbf614ea73b99085917467189b714eb33",
+          "arrays": {
+            "id": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<u8",
+              "sha256": "31ccc171c098d81d70bea633f35b76e8e78ced318d6f13ca987ac78b48f72539"
+            },
+            "y": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "1a442578efd6730474f009b64606e2075818db4893911c075d2333eeff44368a"
+            },
+            "pred": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "a0110143f2fc3ef777602fbe25f3adfb507fb516c3f83c23b550330a08e8b880"
+            },
+            "confidence": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<f8",
+              "sha256": "693479b3b7f87a5cd248b1fb3d9286a930c6d04652190ccd3269dcb42cd68673"
+            }
+          },
+          "groups": {
+            "all": {
+              "rows": 200000,
+              "f1": 0.6690941319940997,
+              "known_retention": 0.86785,
+              "named_far": 0.5207209416380578
+            },
+            "without_original_exact_negative_training_inputs": {
+              "rows": 174902,
+              "f1": 0.6698864220346527,
+              "known_retention": 0.8706332045540719,
+              "named_far": 0.5236386138613861
+            }
+          }
+        },
+        "202505/size1.05": {
+          "original_predictions_sha256": "c35d5f1f8fcea3065b298e01e7cf138146e738b7636514c0b2349c4a8a3d8176",
+          "arrays": {
+            "id": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<u8",
+              "sha256": "31ccc171c098d81d70bea633f35b76e8e78ced318d6f13ca987ac78b48f72539"
+            },
+            "y": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "1a442578efd6730474f009b64606e2075818db4893911c075d2333eeff44368a"
+            },
+            "pred": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "9a775c6a892a0ac8a8113d34996bb1c8734a2c3dba2a1638bfcfd569d83df449"
+            },
+            "confidence": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<f8",
+              "sha256": "f9b1bf2b18fb61dd4448860206ee2edab17729cbc4e2c131f0cf48553da5025b"
+            }
+          },
+          "groups": {
+            "all": {
+              "rows": 200000,
+              "f1": 0.6597750574429864,
+              "known_retention": 0.90198,
+              "named_far": 0.620524767042668
+            },
+            "without_original_exact_negative_training_inputs": {
+              "rows": 174902,
+              "f1": 0.6598940306604592,
+              "known_retention": 0.905588063494666,
+              "named_far": 0.6243811881188119
+            }
+          }
+        },
+        "202410/baseline": {
+          "original_predictions_sha256": "bb5ed50f09fed01bfd947080893fbd8d89da1914ff0f18be287c366f4c1ae3e3",
+          "arrays": {
+            "id": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<u8",
+              "sha256": "7a70a03c564c15c4b1065ec59995e46b61c35d604b33f2e37a577ac398622fc8"
+            },
+            "y": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "f573fa9f3890c98cb33a842ec0254aed77cd8abc3d640f61572f63dcbb448f28"
+            },
+            "pred": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<i8",
+              "sha256": "790d70442ea5fef3177265248a10ddaaf99a67e2325090612afac67b63225e67"
+            },
+            "confidence": {
+              "shape": [
+                200000
+              ],
+              "dtype": "<f8",
+              "sha256": "f403264c86e7ad7b50a087d58fbd261ccc7e20f5dae78c093a0bcea5ad877590"
+            }
+          },
+          "groups": {
+            "all": {
+              "rows": 200000,
+              "f1": 0.713598103756893,
+              "known_retention": 0.83776,
+              "named_far": 0.357699405372155
+            },
+            "without_prior_exact_development_inputs": {
+              "rows": 186449,
+              "f1": 0.7054445395957986,
+              "known_retention": 0.8372760534948271,
+              "named_far": 0.35877783531848784
+            }
+          }
+        }
+      }
+    }
+  ],
+  "source_sha256": {
+    "deadline_trainable_encoding/summary.json": "034ede196124f50e21e4af338c8061ac53da101253faccf6fff8ad890ad47776",
+    "code/run_deadline_score_probe.py": "faea6135a039e3cbbc74cf83b7ce1162d2bc665f905acff8179801b58c480dc4"
+  },
+  "validation_sha256": "0eaae4fb8fb7402ad61e58082b4879a9a2c2aa15a3f0c3b5981c11fc3947a528",
+  "negative_sha256": "e0596209f43ebee8d85494570452e1915c28f76d20d705f13b814f441619f607",
+  "evaluation_sha256": {
+    "202503": "c525c177a1f7144e6ce9b45aa1628056623a93dcc0711f5f292acaaebee01489",
+    "202504": "dfc73c4c093114ee2e29e64fe4c2bb0260b7e8ae111ebbc394d1bf7774a4e36e",
+    "202505": "61641aeb8b2315bb6827469df9b86284e11ffd38ccae2c4b855ba668d9c51e2a",
+    "202410": "5a88cb06dd4160005c6f228ff1f5e7807fbc4f087a68c67b2b81c953cf182b6e"
+  }
+}

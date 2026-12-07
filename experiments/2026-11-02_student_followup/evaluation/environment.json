@@ -1,0 +1,15 @@
+{
+  "torch": "2.14.0",
+  "numpy": "2.5.3",
+  "python": "3.12.14",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "device": "Apple GPU MPS; 32-flow CPU inference parity per model-month only",
+  "cpu_threads": 1,
+  "started_utc": "2026-11-01T17:01:13.447015+00:00",
+  "protocol_sha256": "178d1f01da0ab1f417a17307719f6dd8cbe2dbef4476eb978b8fa4f35cae6a41",
+  "code_hashes": {
+    "evaluate.py": "c282c84d8a579c6a8b48a4a678ba94bcd540a3d10e4615bbd50487ee3b7bda12",
+    "followup_models.py": "5b26d7fb7fb2c64b46cdfc2c9f72aaade7f62269c8e25fb8b0e3c2f687a1d9e8",
+    "prefix_stats.py": "c859ec206782d872a08dab1e6bd59ee105e93c4ba723b6ad6059fa364fa0f8c6"
+  }
+}

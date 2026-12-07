@@ -1,0 +1,70 @@
+{
+  "purpose": "Frozen ITC model YouTube-session prediction diagnostic; NOT multiclass accuracy",
+  "selection": "First 2 listed nonempty QUIC-named captures per chosen group; same video when available; selected before inference",
+  "prefix_bytes": 33554432,
+  "files": [
+    {
+      "id": "1ap-SfAi5kqQ8Woj60adxLoU_rxAGi42z",
+      "name": "3UAH3sqKLGo_Delhi-iiitd_quic_slot-1.pcap",
+      "mime": "application/vnd.tcpdump.pcap",
+      "bytes": 755376938,
+      "group": "Delhi_cellular"
+    },
+    {
+      "id": "1b-U1wW3-wAHucMnbx5zEZN7zGD-oHiWo",
+      "name": "3UAH3sqKLGo_Delhi-iiitd_quic_slot-2.pcap",
+      "mime": "application/vnd.tcpdump.pcap",
+      "bytes": 376852654,
+      "group": "Delhi_cellular"
+    },
+    {
+      "id": "1iwbIYxmQvXpJA5i_pwRvVZJ8cEoMoFc-",
+      "name": "3UAH3sqKLGo_new-Bangalore3_quic_slot-1.pcap",
+      "mime": "application/vnd.tcpdump.pcap",
+      "bytes": 384488957,
+      "group": "Bangalore_cellular"
+    },
+    {
+      "id": "1DAvrnr6snJ0wTrzMHrFbtzxLzLQQ3ZJx",
+      "name": "3UAH3sqKLGo_new-Bangalore3_quic_slot-2.pcap",
+      "mime": "application/vnd.tcpdump.pcap",
+      "bytes": 809151689,
+      "group": "Bangalore_cellular"
+    },
+    {
+      "id": "1sIeRMKWygFOO1qrDndnsPHlwS-Cma--z",
+      "name": "3UAH3sqKLGo_new-Pakistan_8_quic_slot-1.pcap",
+      "mime": "application/vnd.tcpdump.pcap",
+      "bytes": 408158135,
+      "group": "Pakistan8_cellular"
+    },
+    {
+      "id": "1cB6B-r442VPu6LOxWAqKRgjoTGKYCElz",
+      "name": "3UAH3sqKLGo_new-Pakistan_8_quic_slot-2.pcap",
+      "mime": "application/vnd.tcpdump.pcap",
+      "bytes": 417247476,
+      "group": "Pakistan8_cellular"
+    },
+    {
+      "id": "1unDHJr6ZjsCxgbFwmWNOTjN_i9mOMiRp",
+      "name": "3UAH3sqKLGo_new-updated-movement31_quic_slot-1.pcap",
+      "mime": "application/vnd.tcpdump.pcap",
+      "bytes": 676845609,
+      "group": "WiFi_movement"
+    },
+    {
+      "id": "1x-EEfQC3RcKIZzWdjf1O2dS776eav5TP",
+      "name": "3UAH3sqKLGo_new-updated-movement34_quic_slot-1.pcap",
+      "mime": "application/vnd.tcpdump.pcap",
+      "bytes": 408361232,
+      "group": "WiFi_movement"
+    },
+    {
+      "id": "1A7QbY4bPtYc2bImd3d7h-sDjfXyMMNqP",
+      "name": "3UAH3sqKLGo_dynamic-low_quic_slot-2.pcap",
+      "mime": "application/vnd.tcpdump.pcap",
+      "bytes": 125960324,
+      "group": "Germany_dynamic_low"
+    }
+  ]
+}

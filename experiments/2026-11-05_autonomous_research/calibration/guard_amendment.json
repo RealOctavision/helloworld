@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-11-04T15:30:55.418717+00:00",
+  "reason": "Root instruction clarified that the 2pp uniform-F1 preservation guard must use the original nearly-balanced validation3933 rather than sparse natural tuning support. Natural tuning has only one Hangouts row; correction selection still maximizes natural tune F1.",
+  "timing": "After v1 natural-guard selection was computed, before any calibration-holdout or April/May score computation; v1 artifacts preserved. No heldout results motivated amendment.",
+  "guard_dataset": "existing_validation",
+  "guard_input": "experiments/2026-11-02_q1_teacher_kd/inputs/google_only20_validation.npz",
+  "guard_rule": "uniformF1 adjusted >= uncorrected uniformF1 - 0.02",
+  "selection_objective": "Natural macroF1 on March25-28 tune, then accuracy, then smaller alpha.",
+  "unchanged": [
+    "models",
+    "grid",
+    "prior",
+    "tuning data",
+    "holdout",
+    "evaluationmonths",
+    "temperature policy"
+  ],
+  "previous_selection_sha256": "2df3c23cc4dab6a8fd65cbe3d421663a114ac925ad7ac0bd4149044b2cda475c"
+}

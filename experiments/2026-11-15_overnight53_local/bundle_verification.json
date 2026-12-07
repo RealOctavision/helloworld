@@ -1,0 +1,39 @@
+{
+  "records": [
+    {
+      "track": "no_ipt",
+      "run": "mlp30_graph_no_s815",
+      "rows": 2048,
+      "matching_predictions": true,
+      "checkpoint_sha256": "745ba7b663f50f580b3606336d18469a6cbf54f3c8d440570941d90f58fdae50",
+      "bias_sha256": "5465ad4d1ca11103be3ee51f04cfe13245632d744377d2699a367438848b9cc2"
+    },
+    {
+      "track": "with_ipt",
+      "run": "mlp30_graph_mixed_with_s815",
+      "rows": 2048,
+      "matching_predictions": true,
+      "checkpoint_sha256": "5cfe238d95057d1a39c8541197bd714aa678f9313c8fda752b22197c8e8a7c35",
+      "bias_sha256": "c6e1fdc588fa0a70aaec254285b2f45f9ab8f6250faaa5abce0cc45d471f42e4"
+    },
+    {
+      "track": "single_no_ipt",
+      "run": "public_trainbn_mlp_medium30k_no_ipt_s815",
+      "rows": 2048,
+      "matching_predictions": true,
+      "checkpoint_sha256": "7b986758596eece1d271c3594a033b4fd9e58f363945f04322fcbe7fdbe1dd15",
+      "bias_sha256": "c6e326f78968a6a67e4165b9a05ec5709b28bc445cc4b7b989d71d237e3bfc0e"
+    },
+    {
+      "track": "single_with_ipt",
+      "run": "public_trainbn_mlp_medium30k_with_ipt_s815",
+      "rows": 2048,
+      "matching_predictions": true,
+      "checkpoint_sha256": "d5d99f571123208d2831bc7ba86cf8a946d7edcc119d964e8bbb3f081e9ea9c1",
+      "bias_sha256": "34270b3907ee9399f9d9ced56e711dfe13242cd72f95376f309f70b741184d03"
+    }
+  ],
+  "source": "2048 random full-selection rows, seed20261115",
+  "fresh_process": true,
+  "method": "Standalone exported predict.py in bundle working directory; expected labels from frozen matching selection decision. No test-driven edits or network access."
+}

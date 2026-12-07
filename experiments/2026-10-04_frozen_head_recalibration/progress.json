@@ -1,0 +1,20 @@
+{
+  "status": "P_frozen_L_recalibration_complete",
+  "observed_utc": "2026-10-03T20:51:59.495744+00:00",
+  "readout_path": "experiments/2026-10-04_frozen_head_recalibration/readout.json",
+  "readout_sha256": "a1c035b1eb483063e5a6f83606c354ab7bf7aa4ac56d37fbb551d847401e4d19",
+  "decision_sha256": "2724b3f75eb88f5958546da0e876d9bb0d145440bc432cedb256080db21fe316",
+  "design_sha256": "7e7fa980d66a9d8d2588c29bc44969b5411b9f4899058e818f714e0b96454117",
+  "new_neural_fits": 0,
+  "new_head_fits": 0,
+  "new_scalar_temperature_fits": 3,
+  "new_capture_sessions": 0,
+  "calibration_forward_rows": 12000,
+  "calibration_forward_batches": 189,
+  "evaluation_model_forwards": 0,
+  "all_declared_count_checks_pass": false,
+  "passed_seeds": [],
+  "policy_adopted": false,
+  "final_test_opened": false,
+  "next_action": "Test known services absent from native adaptation, with fixed models and previously adapted service controls. First establish public endpoint, unique label, HTTP3/200 and no-login feasibility; no follow-up capture or model plan registered yet."
+}

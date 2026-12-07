@@ -1,0 +1,99 @@
+{
+  "status": "registered_before_capture",
+  "registered_utc": "2026-10-03T13:02:06.859953+00:00",
+  "question": "Do repeated q30 media rejections persist when the public video changes, under the same verified ready-button workflow?",
+  "basis": "All three successful API-demo playback sessions had their media connection rejected by all three q30 seeds. The two latest repetitions were collected before inference.",
+  "basis_readout": "experiments/2026-10-03_video_repeats/readout.json",
+  "basis_readout_sha256": "471e0f0f216a91a9e431bc9680c6bca334bfebe5e7bab072167f64e03bbd3f02",
+  "services": [
+    "nasa_landing_1",
+    "nasa_flight_1",
+    "nasa_flight_2",
+    "nasa_landing_2"
+  ],
+  "conditions": [
+    "fullpage"
+  ],
+  "order": [
+    [
+      "nasa_landing_1",
+      "fullpage"
+    ],
+    [
+      "nasa_flight_1",
+      "fullpage"
+    ],
+    [
+      "nasa_flight_2",
+      "fullpage"
+    ],
+    [
+      "nasa_landing_2",
+      "fullpage"
+    ]
+  ],
+  "video_ids": {
+    "nasa_landing_1": "GUqsH5y1j1M",
+    "nasa_flight_1": "wMnOo2zcjXA",
+    "nasa_flight_2": "wMnOo2zcjXA",
+    "nasa_landing_2": "GUqsH5y1j1M"
+  },
+  "urls": {
+    "nasa_landing_1": "https://www.youtube.com/watch?v=GUqsH5y1j1M",
+    "nasa_flight_1": "https://www.youtube.com/watch?v=wMnOo2zcjXA",
+    "nasa_flight_2": "https://www.youtube.com/watch?v=wMnOo2zcjXA",
+    "nasa_landing_2": "https://www.youtube.com/watch?v=GUqsH5y1j1M"
+  },
+  "sources": {
+    "GUqsH5y1j1M": {
+      "title": "Watch NASA’s Perseverance Rover Land",
+      "official_page": "https://science.nasa.gov/resource/watch-nasas-perseverance-rover-land/",
+      "published": "2021-02-22",
+      "verified_embed": "https://www.youtube.com/embed/GUqsH5y1j1M"
+    },
+    "wMnOo2zcjXA": {
+      "title": "First Video of NASA’s Ingenuity Mars Helicopter in Flight",
+      "official_page": "https://science.nasa.gov/resource/first-video-of-nasas-ingenuity-mars-helicopter-in-flight/",
+      "verified_embed": "https://www.youtube.com/embed/wMnOo2zcjXA?feature=oembed"
+    }
+  },
+  "sampling": {
+    "sessions": 4,
+    "order": "A1 B1 B2 A2",
+    "observation_ms": 20000,
+    "fresh_profile_each_session": true,
+    "main_host": "Resolve one www.youtube.com IPv4 for all four sessions and pin it; allow media to resolve/negotiate normally.",
+    "protocol": "Main host forced QUIC as prior probes; do not force media protocol.",
+    "quality_retry": "At most one per condition for measured loss/cap before inference; preserve failures. No model-based retry.",
+    "budget": "Four 20-second observations, at most40000 UDP443 packets each; outer55s per container. No new training or paid compute."
+  },
+  "max_capture_packets": 40000,
+  "observation_ms": 20000,
+  "controller_sha256": "f2fab4e30f051c6d7e4512270f2f97e82f02f2ce6a5f7f95705661f386be7342",
+  "controller_path": "experiments/2026-10-03_video_ready_probe/controller.cjs",
+  "admission": [
+    "Use unchanged target-video playback check: correct video ID, no observed ad, playing, ready, positive frame size, monotonic progress at least3s and media data received.",
+    "Independently attribute exact main/media URLs to valid-certificate HTTP3 streams and unique stable tuples. Do not label background flows by top-level page.",
+    "Check zero capture loss and exact native/exporter prefix before frozen first30-or500ms inference.",
+    "All four captures must finish before inference. Record unavailable, blocked, non-h3 and ambiguous cases separately; never bypass login/consent/CAPTCHA."
+  ],
+  "model_protocol_sha256": "127d42aff765c0811c0e49ff65a637cfa31b227ef3194ed60273cdc1144521d2",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "policies": [
+    "original",
+    "temporal",
+    "cascade",
+    "q30"
+  ],
+  "new_fits": 0,
+  "threshold_changes": false,
+  "decision_rules": [
+    "If media rejection persists, prioritize the new-input distribution and input contract over wider architecture search.",
+    "If outcomes vary, report per-connection request composition, server and prefix pattern. Do not infer content caused the change from these few sessions.",
+    "Do not calculate deployment accuracy or select a best seed from this two-video development probe. Other dates/networks/services and a held-out final set remain necessary."
+  ]
+}

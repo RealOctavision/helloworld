@@ -1,0 +1,19 @@
+{
+  "candidates": [
+    {
+      "created_utc": "2026-11-15T07:12:25.379711+00:00",
+      "run": "converted_baseline",
+      "run_path": "~/Dev/캡스톤디자인/experiments/2026-11-15_cnn_without_time_branch/converted",
+      "checkpoint_sha256": "36df88ba8f29d414e822aea21ab7e905606f64bafd33bb9640e47777029b0da0",
+      "bias_file": "~/Dev/캡스톤디자인/experiments/2026-11-15_cnn_without_time_branch/converted/bias.json",
+      "bias_sha256": "c6e326f78968a6a67e4165b9a05ec5709b28bc445cc4b7b989d71d237e3bfc0e",
+      "data_manifest_sha256": "f96d150b460587ee2627f9ed68edb7c62baeaa34273f4280a4db87ff07595fd5",
+      "source_checkpoint_sha256": "7b986758596eece1d271c3594a033b4fd9e58f363945f04322fcbe7fdbe1dd15",
+      "new_training_updates": 0,
+      "inherited_training_updates": 48000,
+      "calibration_max_logit_error": 0.0,
+      "calibration_decisions_agree": true,
+      "rule": "Deterministic deletion, retain original bias; no test-dependent choice"
+    }
+  ]
+}

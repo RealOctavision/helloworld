@@ -1,0 +1,15 @@
+{
+  "confirmation": {
+    "rows": 3988457,
+    "rows_with_historical_XS_selection_pattern": 0,
+    "rows_with_training_pattern": 0,
+    "historical_selection_pattern_pct": 0.0
+  },
+  "natural_confirmation": {
+    "rows": 3141375,
+    "rows_with_historical_XS_selection_pattern": 265843,
+    "rows_with_training_pattern": 0,
+    "historical_selection_pattern_pct": 8.462631809319168
+  },
+  "note": "No labels or predictions inspected. Natural ORIG rows exclude all previous M/XS IDs but can share SIZE/DIR patterns with historical XS validation. Novel-pattern M confirmation excludes those groups. Neither shares training SIZE/DIR groups."
+}

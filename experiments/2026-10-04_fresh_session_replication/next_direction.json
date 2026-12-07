@@ -1,0 +1,55 @@
+{
+  "status": "next_bounded_experiment_selected_preparation_only",
+  "selected_utc": "2026-10-04T02:07:11.617281+00:00",
+  "stage": "AC_paired_client_profile_shift",
+  "trigger": "AB fixed U native recovery repeated with no new outside accepts versus A/B; all remaining U known failures were fullpage. Existing source outside failures persist.",
+  "question": "Does the fixed A-to-U improvement persist when a fullpage client profile changes from desktop to mobile emulation?",
+  "allocation": {
+    "known_services": [
+      "youtube",
+      "instagram"
+    ],
+    "outside_services": [
+      "python",
+      "bing"
+    ],
+    "profiles": [
+      "desktop",
+      "mobile_emulation"
+    ],
+    "repetitions": 3,
+    "total_capture_attempts": 24
+  },
+  "controls": [
+    "Same runtime browser binary, network, registered service URLs, fullpage resource policy, observation duration, and raw500ms/30packet input contract",
+    "Fresh desktop controls collected in same interleaved paired batch, not AB as a time-shifted control",
+    "Fixed A/U seeds42/43/44, existing temperature and gate; no retraining or tuning",
+    "All technical, redirect and blocking failures retained without replacement; main authoritative HTTP3 connection only"
+  ],
+  "planned_fits": 0,
+  "planned_calibrations": 0,
+  "actual_captures": 0,
+  "actual_model_forwards": 0,
+  "final_test_opened": false,
+  "policy_adopted": false,
+  "limits": [
+    "Mobile emulation bundles UA/client hints, viewport, deviceScaleFactor and touch; not a single-factor effect",
+    "Desktop browser engine/network/OS remain; not actual mobile-device or independent-network generalization",
+    "One small development diagnostic, not finaltest",
+    "Source outside failures of U remain; this tests scope of application, not their repair"
+  ],
+  "rejected_for_this_step": [
+    "More same-condition homepage repetitions",
+    "Repeating temperature/simple B acceptance-gate or broadOE grids",
+    "Training a source/native router before measuring the new client condition"
+  ],
+  "sources_sha256": {
+    "experiments/2026-10-04_fresh_session_replication/readout.json": "14af5ba36b7bc14ac96a5a4df601849f105dedde854485cd3b3a929ad56d22e4",
+    "experiments/2026-10-04_fresh_session_replication/residual_attribution.json": "7b11291e64a401221b61a4660fa68d32246136b86c26493b47b2a9a624f48261",
+    "experiments/2026-10-04_fresh_session_replication/decision.json": "27b50ec7dbd9ee48b9293f6697d187ada6716a27d1835e21237a5a36df269b38"
+  },
+  "implementation_references": [
+    "https://raw.githubusercontent.com/ChromeDevTools/devtools-protocol/master/pdl/domains/Emulation.pdl",
+    "https://developer.chrome.com/docs/devtools/device-mode"
+  ]
+}

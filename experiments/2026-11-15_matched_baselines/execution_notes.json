@@ -1,0 +1,11 @@
+{
+  "paused_pid": 61038,
+  "paused_stage": "no_ipt full calibration prediction after training completed",
+  "paused_utc": "2026-11-15T08:07:53.827057+00:00",
+  "reason": "Avoid CPU postprocessing competing with the second LightGBM training wall budget. The first few minutes of with-IPT preparation overlapped before this pause.",
+  "resume_after": "lightgbm_with_ipt_s815/complete.json",
+  "calibration_elapsed_includes_pause": true,
+  "resumed_utc": "2026-11-15T08:35:19.189930+00:00",
+  "resume_reason": "second LightGBM training completed",
+  "wait_seconds": 1381.4430577500025
+}

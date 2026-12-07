@@ -1,0 +1,338 @@
+{
+  "completed_utc": "2026-11-04T16:05:51.638943+00:00",
+  "protocol_sha256": "8c12bc3139d6438215ca9873503db55f62b4a4ac6a3b273ea8c37ad90e768fd7",
+  "bindings": {
+    "google_q1matched5000_student_ce_e500_s301/existing_validation": {
+      "student": {
+        "path": "experiments/2026-11-05_autonomous_research/calibration/logits/google_q1matched5000_student_ce_e500_s301/existing_validation.npz",
+        "sha256": "78cea9034d8bdba4cda6a36ca258d750ab90848f6fb1359427f89721345ae0cd",
+        "input_path": "experiments/2026-11-02_q1_teacher_kd/inputs/google_only20_validation.npz",
+        "input_sha256": "def310a364ada3a558910706a33279bd7a4f5aa4040f3943c850b59930d5df61",
+        "rows": 3933
+      },
+      "teacher": {
+        "path": "experiments/2026-11-05_autonomous_research/calibration/logits/google_q1matched5000_teacher_e500_s301/existing_validation.npz",
+        "sha256": "3544533d2443065b7e0c2cbc8d3cb8b97be2915923eb0a2e290ba3fd2b0476e8",
+        "input_path": "experiments/2026-11-02_q1_teacher_kd/inputs/google_only20_validation.npz",
+        "input_sha256": "def310a364ada3a558910706a33279bd7a4f5aa4040f3943c850b59930d5df61",
+        "rows": 3933
+      }
+    },
+    "google_q1matched5000_student_ce_e500_s301/calibration_holdout": {
+      "student": {
+        "path": "experiments/2026-11-05_autonomous_research/calibration/logits/google_q1matched5000_student_ce_e500_s301/calibration_holdout.npz",
+        "sha256": "2a155ecbbe722798e101123b0f8855f52b3cdd7d1205bbd9801e57a83e8d15a6",
+        "input_path": "experiments/2026-11-05_autonomous_research/inputs/e1_natural_holdout_0329_0331.npz",
+        "input_sha256": "75e2ff0d1d7ef6cda06637a556b599e2537ea15652d37ede48ec5ac160eeb29b",
+        "rows": 16223
+      },
+      "teacher": {
+        "path": "experiments/2026-11-05_autonomous_research/calibration/logits/google_q1matched5000_teacher_e500_s301/calibration_holdout.npz",
+        "sha256": "375b684fc52b25fd5fe50975294edeeea3112acb48edb4838b07e883e7915ed4",
+        "input_path": "experiments/2026-11-05_autonomous_research/inputs/e1_natural_holdout_0329_0331.npz",
+        "input_sha256": "75e2ff0d1d7ef6cda06637a556b599e2537ea15652d37ede48ec5ac160eeb29b",
+        "rows": 16223
+      }
+    },
+    "google_q1matched5000_student_ce_e500_s301/202501": {
+      "student": {
+        "path": "experiments/2026-11-05_autonomous_research/cascade/logits/google_q1matched5000_student_ce_e500_s301/202501.npz",
+        "sha256": "4d20cd56c311289d1f876580211a0f193423c3091b8d45db333d7fd9256ccc61",
+        "input_path": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202501.npz",
+        "input_sha256": "df0379135bb43d366ede5ac53e4097f669845b5e09ab31ca2eeb456eab4d7c7e",
+        "rows": 14344
+      },
+      "teacher": {
+        "path": "experiments/2026-11-05_autonomous_research/cascade/logits/google_q1matched5000_teacher_e500_s301/202501.npz",
+        "sha256": "90588b2ce056a3a7ebe83747f4dbb999da8c6890d912455d7e9f175cc30c8112",
+        "input_path": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202501.npz",
+        "input_sha256": "df0379135bb43d366ede5ac53e4097f669845b5e09ab31ca2eeb456eab4d7c7e",
+        "rows": 14344
+      }
+    },
+    "google_q1matched5000_student_ce_e500_s301/202504": {
+      "student": {
+        "path": "experiments/2026-11-05_autonomous_research/calibration/logits/google_q1matched5000_student_ce_e500_s301/202504.npz",
+        "sha256": "dd84afdf67815654df3cd11bf12132edc6fe45648cc8a708cf0a379d3c19d641",
+        "input_path": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202504.npz",
+        "input_sha256": "a3b79fb3b318f5be3a881c8a915463ef00988e37779ae204549e9fd6f3142e39",
+        "rows": 234763
+      },
+      "teacher": {
+        "path": "experiments/2026-11-05_autonomous_research/calibration/logits/google_q1matched5000_teacher_e500_s301/202504.npz",
+        "sha256": "58631bceab7312976ad47cf4ff469087fa3a79d2b3c371a930b272adb025e764",
+        "input_path": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202504.npz",
+        "input_sha256": "a3b79fb3b318f5be3a881c8a915463ef00988e37779ae204549e9fd6f3142e39",
+        "rows": 234763
+      }
+    },
+    "google_q1matched5000_student_ce_e500_s301/202505": {
+      "student": {
+        "path": "experiments/2026-11-05_autonomous_research/calibration/logits/google_q1matched5000_student_ce_e500_s301/202505.npz",
+        "sha256": "e353474fe04cb342057b2e0e10212f0e88326f10c5e3e7c1a28e85e25ffa18e8",
+        "input_path": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202505.npz",
+        "input_sha256": "05ab26c2fde1877e7598b147d3013cbd7e1a22d004e65ed089149e2fae16265d",
+        "rows": 231584
+      },
+      "teacher": {
+        "path": "experiments/2026-11-05_autonomous_research/calibration/logits/google_q1matched5000_teacher_e500_s301/202505.npz",
+        "sha256": "ede84cd2de48eb1d43a9bc218dbdb95ad72ba218dda12b1c729867b7eec93816",
+        "input_path": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202505.npz",
+        "input_sha256": "05ab26c2fde1877e7598b147d3013cbd7e1a22d004e65ed089149e2fae16265d",
+        "rows": 231584
+      }
+    },
+    "google_q1matched5000_student_kd_e500_s301/existing_validation": {
+      "student": {
+        "path": "experiments/2026-11-05_autonomous_research/calibration/logits/google_q1matched5000_student_kd_e500_s301/existing_validation.npz",
+        "sha256": "6abbb572e27ac60fa915d0935c04cfd88c00852813297d97e846b51f81b4b2ff",
+        "input_path": "experiments/2026-11-02_q1_teacher_kd/inputs/google_only20_validation.npz",
+        "input_sha256": "def310a364ada3a558910706a33279bd7a4f5aa4040f3943c850b59930d5df61",
+        "rows": 3933
+      },
+      "teacher": {
+        "path": "experiments/2026-11-05_autonomous_research/calibration/logits/google_q1matched5000_teacher_e500_s301/existing_validation.npz",
+        "sha256": "3544533d2443065b7e0c2cbc8d3cb8b97be2915923eb0a2e290ba3fd2b0476e8",
+        "input_path": "experiments/2026-11-02_q1_teacher_kd/inputs/google_only20_validation.npz",
+        "input_sha256": "def310a364ada3a558910706a33279bd7a4f5aa4040f3943c850b59930d5df61",
+        "rows": 3933
+      }
+    },
+    "google_q1matched5000_student_kd_e500_s301/calibration_holdout": {
+      "student": {
+        "path": "experiments/2026-11-05_autonomous_research/calibration/logits/google_q1matched5000_student_kd_e500_s301/calibration_holdout.npz",
+        "sha256": "ce9ec7e2e8654fd1070efce14fbeca4cbccafbc26ad489237f14e22fd90dd119",
+        "input_path": "experiments/2026-11-05_autonomous_research/inputs/e1_natural_holdout_0329_0331.npz",
+        "input_sha256": "75e2ff0d1d7ef6cda06637a556b599e2537ea15652d37ede48ec5ac160eeb29b",
+        "rows": 16223
+      },
+      "teacher": {
+        "path": "experiments/2026-11-05_autonomous_research/calibration/logits/google_q1matched5000_teacher_e500_s301/calibration_holdout.npz",
+        "sha256": "375b684fc52b25fd5fe50975294edeeea3112acb48edb4838b07e883e7915ed4",
+        "input_path": "experiments/2026-11-05_autonomous_research/inputs/e1_natural_holdout_0329_0331.npz",
+        "input_sha256": "75e2ff0d1d7ef6cda06637a556b599e2537ea15652d37ede48ec5ac160eeb29b",
+        "rows": 16223
+      }
+    },
+    "google_q1matched5000_student_kd_e500_s301/202501": {
+      "student": {
+        "path": "experiments/2026-11-05_autonomous_research/cascade/logits/google_q1matched5000_student_kd_e500_s301/202501.npz",
+        "sha256": "dfae86c2f9cebe63c915569f202c4d32dee2045ed61f9caaaf0b4a5ffdece00f",
+        "input_path": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202501.npz",
+        "input_sha256": "df0379135bb43d366ede5ac53e4097f669845b5e09ab31ca2eeb456eab4d7c7e",
+        "rows": 14344
+      },
+      "teacher": {
+        "path": "experiments/2026-11-05_autonomous_research/cascade/logits/google_q1matched5000_teacher_e500_s301/202501.npz",
+        "sha256": "90588b2ce056a3a7ebe83747f4dbb999da8c6890d912455d7e9f175cc30c8112",
+        "input_path": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202501.npz",
+        "input_sha256": "df0379135bb43d366ede5ac53e4097f669845b5e09ab31ca2eeb456eab4d7c7e",
+        "rows": 14344
+      }
+    },
+    "google_q1matched5000_student_kd_e500_s301/202504": {
+      "student": {
+        "path": "experiments/2026-11-05_autonomous_research/calibration/logits/google_q1matched5000_student_kd_e500_s301/202504.npz",
+        "sha256": "c250a7cda8124d7ca337fcc5669fa0ddb54fcaf635c838e86167e0f412de9f00",
+        "input_path": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202504.npz",
+        "input_sha256": "a3b79fb3b318f5be3a881c8a915463ef00988e37779ae204549e9fd6f3142e39",
+        "rows": 234763
+      },
+      "teacher": {
+        "path": "experiments/2026-11-05_autonomous_research/calibration/logits/google_q1matched5000_teacher_e500_s301/202504.npz",
+        "sha256": "58631bceab7312976ad47cf4ff469087fa3a79d2b3c371a930b272adb025e764",
+        "input_path": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202504.npz",
+        "input_sha256": "a3b79fb3b318f5be3a881c8a915463ef00988e37779ae204549e9fd6f3142e39",
+        "rows": 234763
+      }
+    },
+    "google_q1matched5000_student_kd_e500_s301/202505": {
+      "student": {
+        "path": "experiments/2026-11-05_autonomous_research/calibration/logits/google_q1matched5000_student_kd_e500_s301/202505.npz",
+        "sha256": "d80c71a29462bbe9ebcea6869ab113674d5257b324424130dccf39ff35cddce4",
+        "input_path": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202505.npz",
+        "input_sha256": "05ab26c2fde1877e7598b147d3013cbd7e1a22d004e65ed089149e2fae16265d",
+        "rows": 231584
+      },
+      "teacher": {
+        "path": "experiments/2026-11-05_autonomous_research/calibration/logits/google_q1matched5000_teacher_e500_s301/202505.npz",
+        "sha256": "ede84cd2de48eb1d43a9bc218dbdb95ad72ba218dda12b1c729867b7eec93816",
+        "input_path": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202505.npz",
+        "input_sha256": "05ab26c2fde1877e7598b147d3013cbd7e1a22d004e65ed089149e2fae16265d",
+        "rows": 231584
+      }
+    },
+    "google_q1matched5000_student_ce_e500_s302/existing_validation": {
+      "student": {
+        "path": "experiments/2026-11-05_autonomous_research/calibration/logits/google_q1matched5000_student_ce_e500_s302/existing_validation.npz",
+        "sha256": "128d489c351d93250947523d6bb41a2c7e9ecda2eb6bc3e175a8471b1eab5129",
+        "input_path": "experiments/2026-11-02_q1_teacher_kd/inputs/google_only20_validation.npz",
+        "input_sha256": "def310a364ada3a558910706a33279bd7a4f5aa4040f3943c850b59930d5df61",
+        "rows": 3933
+      },
+      "teacher": {
+        "path": "experiments/2026-11-05_autonomous_research/calibration/logits/google_q1matched5000_teacher_e500_s302/existing_validation.npz",
+        "sha256": "8645e60ef765d2012c4624f08127b9382b24e62600d1e0a33a18fd234a48f807",
+        "input_path": "experiments/2026-11-02_q1_teacher_kd/inputs/google_only20_validation.npz",
+        "input_sha256": "def310a364ada3a558910706a33279bd7a4f5aa4040f3943c850b59930d5df61",
+        "rows": 3933
+      }
+    },
+    "google_q1matched5000_student_ce_e500_s302/calibration_holdout": {
+      "student": {
+        "path": "experiments/2026-11-05_autonomous_research/calibration/logits/google_q1matched5000_student_ce_e500_s302/calibration_holdout.npz",
+        "sha256": "bdb83dde580b48ee15877beaf460cfe93ca733288b3d3f4b67bc7660fc98c5fe",
+        "input_path": "experiments/2026-11-05_autonomous_research/inputs/e1_natural_holdout_0329_0331.npz",
+        "input_sha256": "75e2ff0d1d7ef6cda06637a556b599e2537ea15652d37ede48ec5ac160eeb29b",
+        "rows": 16223
+      },
+      "teacher": {
+        "path": "experiments/2026-11-05_autonomous_research/calibration/logits/google_q1matched5000_teacher_e500_s302/calibration_holdout.npz",
+        "sha256": "c003ef92a427970e906ba635f9e60821aac5aa271afb3d98dfa484e366d85890",
+        "input_path": "experiments/2026-11-05_autonomous_research/inputs/e1_natural_holdout_0329_0331.npz",
+        "input_sha256": "75e2ff0d1d7ef6cda06637a556b599e2537ea15652d37ede48ec5ac160eeb29b",
+        "rows": 16223
+      }
+    },
+    "google_q1matched5000_student_ce_e500_s302/202501": {
+      "student": {
+        "path": "experiments/2026-11-05_autonomous_research/cascade/logits/google_q1matched5000_student_ce_e500_s302/202501.npz",
+        "sha256": "225d0c072242ddbd24a215f4e8a93aded053bf74a02b676a899d0d05ed19851a",
+        "input_path": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202501.npz",
+        "input_sha256": "df0379135bb43d366ede5ac53e4097f669845b5e09ab31ca2eeb456eab4d7c7e",
+        "rows": 14344
+      },
+      "teacher": {
+        "path": "experiments/2026-11-05_autonomous_research/cascade/logits/google_q1matched5000_teacher_e500_s302/202501.npz",
+        "sha256": "bb2f7b039e5bcee8001b7157a0aa2f0bad333d483e0b3bc997d408afa70019f3",
+        "input_path": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202501.npz",
+        "input_sha256": "df0379135bb43d366ede5ac53e4097f669845b5e09ab31ca2eeb456eab4d7c7e",
+        "rows": 14344
+      }
+    },
+    "google_q1matched5000_student_ce_e500_s302/202504": {
+      "student": {
+        "path": "experiments/2026-11-05_autonomous_research/calibration/logits/google_q1matched5000_student_ce_e500_s302/202504.npz",
+        "sha256": "8fdbeda14a0b7fe32d406ff308f15605ec39fd1124b20fe958fd6112ff5f14db",
+        "input_path": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202504.npz",
+        "input_sha256": "a3b79fb3b318f5be3a881c8a915463ef00988e37779ae204549e9fd6f3142e39",
+        "rows": 234763
+      },
+      "teacher": {
+        "path": "experiments/2026-11-05_autonomous_research/calibration/logits/google_q1matched5000_teacher_e500_s302/202504.npz",
+        "sha256": "57474e28db4fe6fe4538f23bb8ef5e7050d161532365dd9720bcc687ab9aef10",
+        "input_path": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202504.npz",
+        "input_sha256": "a3b79fb3b318f5be3a881c8a915463ef00988e37779ae204549e9fd6f3142e39",
+        "rows": 234763
+      }
+    },
+    "google_q1matched5000_student_ce_e500_s302/202505": {
+      "student": {
+        "path": "experiments/2026-11-05_autonomous_research/calibration/logits/google_q1matched5000_student_ce_e500_s302/202505.npz",
+        "sha256": "24d483a676a7a92edf72375d185bd298fa7eda746869bc431b1c24f1c3d17e2d",
+        "input_path": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202505.npz",
+        "input_sha256": "05ab26c2fde1877e7598b147d3013cbd7e1a22d004e65ed089149e2fae16265d",
+        "rows": 231584
+      },
+      "teacher": {
+        "path": "experiments/2026-11-05_autonomous_research/calibration/logits/google_q1matched5000_teacher_e500_s302/202505.npz",
+        "sha256": "6b45175e65773109fed85970451574cad81eacc28f52999afe5e514ae546e21b",
+        "input_path": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202505.npz",
+        "input_sha256": "05ab26c2fde1877e7598b147d3013cbd7e1a22d004e65ed089149e2fae16265d",
+        "rows": 231584
+      }
+    },
+    "google_q1matched5000_student_kd_e500_s302/existing_validation": {
+      "student": {
+        "path": "experiments/2026-11-05_autonomous_research/calibration/logits/google_q1matched5000_student_kd_e500_s302/existing_validation.npz",
+        "sha256": "31e51748ff0b719555e99c68f43f4b092dd68b232bed6a3f25e96fe7485359bd",
+        "input_path": "experiments/2026-11-02_q1_teacher_kd/inputs/google_only20_validation.npz",
+        "input_sha256": "def310a364ada3a558910706a33279bd7a4f5aa4040f3943c850b59930d5df61",
+        "rows": 3933
+      },
+      "teacher": {
+        "path": "experiments/2026-11-05_autonomous_research/calibration/logits/google_q1matched5000_teacher_e500_s302/existing_validation.npz",
+        "sha256": "8645e60ef765d2012c4624f08127b9382b24e62600d1e0a33a18fd234a48f807",
+        "input_path": "experiments/2026-11-02_q1_teacher_kd/inputs/google_only20_validation.npz",
+        "input_sha256": "def310a364ada3a558910706a33279bd7a4f5aa4040f3943c850b59930d5df61",
+        "rows": 3933
+      }
+    },
+    "google_q1matched5000_student_kd_e500_s302/calibration_holdout": {
+      "student": {
+        "path": "experiments/2026-11-05_autonomous_research/calibration/logits/google_q1matched5000_student_kd_e500_s302/calibration_holdout.npz",
+        "sha256": "5e5ba99cd01d1986a2cd222ee9df9fe220a0a0024d26209949d6145e10b8530e",
+        "input_path": "experiments/2026-11-05_autonomous_research/inputs/e1_natural_holdout_0329_0331.npz",
+        "input_sha256": "75e2ff0d1d7ef6cda06637a556b599e2537ea15652d37ede48ec5ac160eeb29b",
+        "rows": 16223
+      },
+      "teacher": {
+        "path": "experiments/2026-11-05_autonomous_research/calibration/logits/google_q1matched5000_teacher_e500_s302/calibration_holdout.npz",
+        "sha256": "c003ef92a427970e906ba635f9e60821aac5aa271afb3d98dfa484e366d85890",
+        "input_path": "experiments/2026-11-05_autonomous_research/inputs/e1_natural_holdout_0329_0331.npz",
+        "input_sha256": "75e2ff0d1d7ef6cda06637a556b599e2537ea15652d37ede48ec5ac160eeb29b",
+        "rows": 16223
+      }
+    },
+    "google_q1matched5000_student_kd_e500_s302/202501": {
+      "student": {
+        "path": "experiments/2026-11-05_autonomous_research/cascade/logits/google_q1matched5000_student_kd_e500_s302/202501.npz",
+        "sha256": "e80b5a2b10f9870c51c5b1cd0ab68f76cc6d9d9580fde8c6a1052a970b5eaca1",
+        "input_path": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202501.npz",
+        "input_sha256": "df0379135bb43d366ede5ac53e4097f669845b5e09ab31ca2eeb456eab4d7c7e",
+        "rows": 14344
+      },
+      "teacher": {
+        "path": "experiments/2026-11-05_autonomous_research/cascade/logits/google_q1matched5000_teacher_e500_s302/202501.npz",
+        "sha256": "bb2f7b039e5bcee8001b7157a0aa2f0bad333d483e0b3bc997d408afa70019f3",
+        "input_path": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202501.npz",
+        "input_sha256": "df0379135bb43d366ede5ac53e4097f669845b5e09ab31ca2eeb456eab4d7c7e",
+        "rows": 14344
+      }
+    },
+    "google_q1matched5000_student_kd_e500_s302/202504": {
+      "student": {
+        "path": "experiments/2026-11-05_autonomous_research/calibration/logits/google_q1matched5000_student_kd_e500_s302/202504.npz",
+        "sha256": "55839110867cd0cc063b8465ab92e8abcd90d8cebce28361243d36c1310cc8aa",
+        "input_path": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202504.npz",
+        "input_sha256": "a3b79fb3b318f5be3a881c8a915463ef00988e37779ae204549e9fd6f3142e39",
+        "rows": 234763
+      },
+      "teacher": {
+        "path": "experiments/2026-11-05_autonomous_research/calibration/logits/google_q1matched5000_teacher_e500_s302/202504.npz",
+        "sha256": "57474e28db4fe6fe4538f23bb8ef5e7050d161532365dd9720bcc687ab9aef10",
+        "input_path": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202504.npz",
+        "input_sha256": "a3b79fb3b318f5be3a881c8a915463ef00988e37779ae204549e9fd6f3142e39",
+        "rows": 234763
+      }
+    },
+    "google_q1matched5000_student_kd_e500_s302/202505": {
+      "student": {
+        "path": "experiments/2026-11-05_autonomous_research/calibration/logits/google_q1matched5000_student_kd_e500_s302/202505.npz",
+        "sha256": "8ca4cf353054d7d4464bdb9d1e577e04d63a61c80904a7c013b936cfdee193c9",
+        "input_path": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202505.npz",
+        "input_sha256": "05ab26c2fde1877e7598b147d3013cbd7e1a22d004e65ed089149e2fae16265d",
+        "rows": 231584
+      },
+      "teacher": {
+        "path": "experiments/2026-11-05_autonomous_research/calibration/logits/google_q1matched5000_teacher_e500_s302/202505.npz",
+        "sha256": "6b45175e65773109fed85970451574cad81eacc28f52999afe5e514ae546e21b",
+        "input_path": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202505.npz",
+        "input_sha256": "05ab26c2fde1877e7598b147d3013cbd7e1a22d004e65ed089149e2fae16265d",
+        "rows": 231584
+      }
+    }
+  },
+  "rows": 120,
+  "class_rows": 2400,
+  "unique_split_rows": {
+    "202504": 234763,
+    "existing_validation": 3933,
+    "202505": 231584,
+    "202501": 14344,
+    "calibration_holdout": 16223
+  },
+  "all_model_checkpoints_unchanged": true,
+  "paired_ids_labels_inputs_equal": true,
+  "gain_harm_accuracy_identity_passed": true
+}

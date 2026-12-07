@@ -1,0 +1,13 @@
+{
+  "width": 600,
+  "centered_logit_rank": 52,
+  "null_dim": 548,
+  "predictors": 48,
+  "rival_strata": 254,
+  "rows": 195000,
+  "max_absolute_change_in_pair_centered_weights": {
+    "null": 2.7236210662122565e-08,
+    "variance": 3.2958196289013583e-08
+  },
+  "construction": "Rival mean differences within identical top two order and margin bin, generalized against within-training covariance; no evaluation labels."
+}

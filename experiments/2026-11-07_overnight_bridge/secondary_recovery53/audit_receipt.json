@@ -1,0 +1,19 @@
+{
+  "weights": "ac1d3553d11442294dadccc88638b1bea718a13a16bddb40d8be4ea11ca54e4c",
+  "latency": "7115cd36c9f7f4f2cc6cc3e331c8abb96891713a4661516855bfdc52e521e097",
+  "seed_files": {
+    "501": "ca7c339dd58080e3e77fac6c036428b776eb82154626eb33fad05f3aed477d4e",
+    "502": "2aebf2f1a966dcf2977e584f46af5e11328fd2f97291fffa53c4cd2cec29de52"
+  },
+  "implementation": "89746b6b7ce88d2cf4ec467ccca73517c2fb97b3a6e8a7da8a5baf433949edea",
+  "warmup": 32,
+  "calls_per_case": 256,
+  "cpu_threads": 1,
+  "input_sha": "882a523fd66710f9d07435853bbf234040447523613312b68a043664d1e117d0",
+  "parity_mismatches": 0,
+  "load1_min_before_after": [
+    5.408203125,
+    5.45556640625
+  ],
+  "teacher_resource_source": "c92f1713d0e17a870382415ba0c530e138e8ab91828d6f9612e424664324b710"
+}

@@ -1,0 +1,131 @@
+{
+  "inference_dependencies": [
+    "torch",
+    "factor_model.py",
+    "one compact .pt file"
+  ],
+  "visual_class_mapping": [
+    "youtube",
+    "instagram",
+    "tiktok",
+    "snapchat",
+    "spotify",
+    "discord",
+    "google-www",
+    "google-play",
+    "google-services",
+    "google-gstatic",
+    "google-usercontent",
+    "google-authentication",
+    "google-fonts",
+    "google-drive",
+    "google-docs",
+    "google-translate",
+    "google-ads",
+    "google-safebrowsing",
+    "google-imasdk",
+    "google-calendar"
+  ],
+  "input_layout": "float32 [N,3,30], school canonical IPT milliseconds, direction, packet size",
+  "class_index_order": [
+    "youtube",
+    "instagram",
+    "tiktok",
+    "snapchat",
+    "spotify",
+    "discord",
+    "google-www",
+    "google-play",
+    "google-services",
+    "google-gstatic",
+    "google-usercontent",
+    "google-authentication",
+    "google-fonts",
+    "google-drive",
+    "google-docs",
+    "google-translate",
+    "google-ads",
+    "google-safebrowsing",
+    "google-imasdk",
+    "google-calendar"
+  ],
+  "condition": "new isolated-interpreter process in temporary directory, no school/model/cesnet imports",
+  "sample_ids_sha256": "ad0bbc9cd6a9dd064aaf395ea3cb215f6ace11baa195084229074662f00fbca7",
+  "rows": [
+    {
+      "name": "D0_s201",
+      "n": 80,
+      "n_mismatches": 0
+    },
+    {
+      "name": "D_CE_s201",
+      "n": 80,
+      "n_mismatches": 0
+    },
+    {
+      "name": "D_KD_s201",
+      "n": 80,
+      "n_mismatches": 0
+    },
+    {
+      "name": "D0_s202",
+      "n": 80,
+      "n_mismatches": 0
+    },
+    {
+      "name": "D_CE_s202",
+      "n": 80,
+      "n_mismatches": 0
+    },
+    {
+      "name": "D_KD_s202",
+      "n": 80,
+      "n_mismatches": 0
+    },
+    {
+      "name": "D0_s203",
+      "n": 80,
+      "n_mismatches": 0
+    },
+    {
+      "name": "D_CE_s203",
+      "n": 80,
+      "n_mismatches": 0
+    },
+    {
+      "name": "D_KD_s203",
+      "n": 80,
+      "n_mismatches": 0
+    },
+    {
+      "name": "D0_s204",
+      "n": 80,
+      "n_mismatches": 0
+    },
+    {
+      "name": "D_CE_s204",
+      "n": 80,
+      "n_mismatches": 0
+    },
+    {
+      "name": "D_KD_s204",
+      "n": 80,
+      "n_mismatches": 0
+    },
+    {
+      "name": "D0_s205",
+      "n": 80,
+      "n_mismatches": 0
+    },
+    {
+      "name": "D_CE_s205",
+      "n": 80,
+      "n_mismatches": 0
+    },
+    {
+      "name": "D_KD_s205",
+      "n": 80,
+      "n_mismatches": 0
+    }
+  ]
+}

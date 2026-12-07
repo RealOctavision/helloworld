@@ -1,0 +1,40 @@
+{
+  "google_only20": {
+    "301": {
+      "teacher": {
+        "file": "initial_states/b68fc1dfca26290eb9fbdc88bc4fbd7b2cab4ff2b7ff70ae861a3ff9ae2a5a68.pt",
+        "file_sha256": "659db9111fbe81c59597b44a1c358346d544edee5026ea2e5c783255b73a7e72",
+        "state_sha256": "b68fc1dfca26290eb9fbdc88bc4fbd7b2cab4ff2b7ff70ae861a3ff9ae2a5a68",
+        "public_checkpoint_sha256": "dc4b3333388239ac25b8c028c922965e2333cc151dd5fad951950099e86fabc4"
+      },
+      "student_ce": {
+        "file": "initial_states/5a94d91a7668084cea3c315a17cbe55c779951a8bc2e774eda727c962f06dd49.pt",
+        "file_sha256": "624fdb721d3dc3ddf5c58aa1e4addd1fe047c022f3001c03747eb4a494f5bc27",
+        "state_sha256": "5a94d91a7668084cea3c315a17cbe55c779951a8bc2e774eda727c962f06dd49"
+      },
+      "student_kd": {
+        "file": "initial_states/5a94d91a7668084cea3c315a17cbe55c779951a8bc2e774eda727c962f06dd49.pt",
+        "file_sha256": "624fdb721d3dc3ddf5c58aa1e4addd1fe047c022f3001c03747eb4a494f5bc27",
+        "state_sha256": "5a94d91a7668084cea3c315a17cbe55c779951a8bc2e774eda727c962f06dd49"
+      }
+    },
+    "302": {
+      "teacher": {
+        "file": "initial_states/fed2692f6124da56a9d51b74bb57d100c3dbc842a98f4fde2f4db2561a91a25f.pt",
+        "file_sha256": "389f21a47a2ced15efc2daf0499a7077e1645146fe1e4684ce26f4fbd0ea21b1",
+        "state_sha256": "fed2692f6124da56a9d51b74bb57d100c3dbc842a98f4fde2f4db2561a91a25f",
+        "public_checkpoint_sha256": "dc4b3333388239ac25b8c028c922965e2333cc151dd5fad951950099e86fabc4"
+      },
+      "student_ce": {
+        "file": "initial_states/2825ac22d5e4891feb173987bb4c8757e6cc66b7a0d4ebddab9c7c1e60523621.pt",
+        "file_sha256": "d99d1297054fd7bec85a98ec700e9f3bff31487ac8402e03c9ddc855aee1bed0",
+        "state_sha256": "2825ac22d5e4891feb173987bb4c8757e6cc66b7a0d4ebddab9c7c1e60523621"
+      },
+      "student_kd": {
+        "file": "initial_states/2825ac22d5e4891feb173987bb4c8757e6cc66b7a0d4ebddab9c7c1e60523621.pt",
+        "file_sha256": "d99d1297054fd7bec85a98ec700e9f3bff31487ac8402e03c9ddc855aee1bed0",
+        "state_sha256": "2825ac22d5e4891feb173987bb4c8757e6cc66b7a0d4ebddab9c7c1e60523621"
+      }
+    }
+  }
+}

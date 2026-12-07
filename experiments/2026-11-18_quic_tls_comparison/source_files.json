@@ -1,0 +1,27 @@
+{
+  "mmv1_CESNET_TLS22_Week40.pth": {
+    "bytes": 4927060,
+    "sha256": "86bf852bdc5f26def60dc490dd1c74c7d3a0577226c8c659eaeddd20f82cf2a8",
+    "multipart_etag": "f141d0a26c26164cab3044ed2a2a9f3e-1"
+  },
+  "mmv2_CESNET_QUIC22_Week44.pth": {
+    "bytes": 9104817,
+    "sha256": "8c42f8a1e04ab0351842baa2bf4b35125ec6b0d5b329fb61d63e603bf1f770ce",
+    "multipart_etag": "b2f9fe0986a008d451f3454a113da0c2-2"
+  },
+  "CESNET-TLS-Year22-XS.h5": {
+    "bytes": 2692800942,
+    "sha256": "340f84491dc9c5eb8173718bea15cd7fe80abf8e945adf26859a34aaa66e7816",
+    "multipart_etag": "5fa9b97b4c01936bcd9ac158bedfe3c7-322"
+  },
+  "tls-servicemap.csv": {
+    "bytes": 24637,
+    "sha256": "3aab346ed0283c66a15c9cad8cfe2722196e325a6643006a0f3b272fef0992de",
+    "multipart_etag": "a585c9787472da53d76b6115cd5d1614-1"
+  },
+  "public_checkpoint.pth": {
+    "bytes": 7179018,
+    "sha256": "dc4b3333388239ac25b8c028c922965e2333cc151dd5fad951950099e86fabc4",
+    "multipart_etag": "a3296130884677fb4847cc48b10838d7-1"
+  }
+}

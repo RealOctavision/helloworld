@@ -1,0 +1,113 @@
+{
+  "benchmark_id": "quic53-ppi-v1",
+  "created_local_date": "2026-11-15",
+  "status": "retrospective_existing_scorecard_and_proposed_future_protocol",
+  "community_standard": false,
+  "new_training_executed": false,
+  "source_campaign": "../2026-11-15_overnight53_local",
+  "excluded_in_progress_campaign": "../2026-11-15_target90_colab",
+  "primary_system": "Public CNN + MLP + frozen decision bias",
+  "dataset": {
+    "name": "CESNET-QUICEXT-25",
+    "classes": 53,
+    "named_services": 50,
+    "background_classes": 3,
+    "evaluation_size": "XS",
+    "gradient_training_size": "M capped per class",
+    "test_flows": 912170,
+    "period": ["2024-06", "2025-05"],
+    "split": "existing canonical first30 SIZE/DIR group hash 70/10/10/10",
+    "roles": ["train", "calibration", "selection", "test"],
+    "test_exposure": "already scored; not new external or blind data",
+    "preserve_duplicate_and_conflicting_test_rows": true
+  },
+  "inputs": {
+    "shape": ["N", 3, 30],
+    "channels": ["IPT_ms", "DIR", "transport_payload_bytes"],
+    "no_ipt": "IPT forced to zero",
+    "with_ipt": "same rows; IPT included",
+    "valid_direction": [-1, 1],
+    "padding": "all channels zero where DIR=0",
+    "size_clip_bytes": [1, 1500],
+    "ipt_clip_ms": [0, 65000],
+    "first_ipt_ms": 0,
+    "excluded": ["payload_content", "IP", "SNI", "domain", "port", "date", "full_flow_statistics"]
+  },
+  "metrics": {
+    "primary": "natural unweighted fixed53 macro-F1; absent class F1=0",
+    "secondary": ["accuracy", "macro_recall", "per_class_precision_recall_f1_support", "service50_macro_f1", "google25_macro_f1", "tail13_macro_f1", "fp_per_10000_all_flows", "worst_month_f1"],
+    "tail13": "lowest13 named services by XS natural train count; tie by class name",
+    "subgroup_f1": "select per-class F1 from full confusion, retain incoming false positives",
+    "posthoc_diagnostics": ["worst10_class_mean_f1", "classes_with_f1_ge_80"],
+    "composite_score": null,
+    "decision_rules": ["raw_argmax", "common_train_prior", "development_selected_frozen_bias"]
+  },
+  "baseline_registry": [
+    {"id": "B0", "name": "majority", "status": "defined_not_scored"},
+    {"id": "B1", "name": "LightGBM_PPI30", "status": "priority_pending_matched_budget", "source": "TMA2023 adapted input"},
+    {"id": "B2", "name": "raw_PPI_1NN", "status": "optional_pending", "source": "Universal Embedding baseline adaptation"},
+    {"id": "B3", "name": "public_frozen_embedding_linear", "status": "priority_pending_matched_budget", "source": "Universal Embedding transfer method"},
+    {"id": "B4", "name": "scratch_CNN_linear", "status": "complete_two_arms_seed815"},
+    {"id": "B5", "name": "public_CNN_linear", "status": "complete_two_arms_seed815"},
+    {"id": "P", "name": "public_CNN_MLP", "status": "complete_two_arms_seed815"},
+    {"id": "P+", "name": "CNN_Graph", "status": "complete_extra_compute_two_arms"}
+  ],
+  "matched_cnn_budget": {
+    "gradient_rows": 1307507,
+    "per_class_cap": 30000,
+    "updates": 48000,
+    "batch": 128,
+    "selected_step": 48000,
+    "current_seed": 815,
+    "proposed_replication_seeds": [815, 816, 817],
+    "reuse_completed_seed": true,
+    "label_budget_fields": ["gradient_unique_ids", "prior_population_ids", "calibration_ids", "selection_ids", "external_pretraining_provenance"],
+    "few_shot_claim_allowed": false
+  },
+  "future_baseline_tuning_proposal": {
+    "max_configurations_per_model": 6,
+    "same_train_ids_and_development_labels": true,
+    "method_appropriate_hyperparameters": true,
+    "same_calibration_opportunity": true,
+    "record_total_search_and_training_cost": true,
+    "do_not_claim_equal_historical_search_budget": true
+  },
+  "required_prediction_artifact_fields": [
+    "run_id", "input_contract", "class_order", "source_manifest_sha256",
+    "ordered_flow_ids_sha256", "split_indices_sha256", "checkpoint_sha256",
+    "decision_rule_sha256", "training_ids_sha256", "seed", "fit_budget",
+    "y_true", "y_pred", "day_or_capture_group", "evaluation_role"
+  ],
+  "cost": {
+    "batch_sizes": [1, 256],
+    "primary_device": "same CPU, 2 threads",
+    "report": ["batch1_p50_ms", "batch1_p95_ms", "batch256_flows_s", "parameters", "checkpoint_bytes", "peak_RSS", "feature_extraction_ms", "observation_wait_ms"],
+    "current_measurement": "cached 30 repeats, warmup5; inference pipeline only",
+    "unmeasured_current": ["peak_RSS", "capture", "parsing", "observation_wait", "queue_delay"],
+    "p99_claim_current": false
+  },
+  "uncertainty": {
+    "current": "reuse existing paired-day bootstrap1000, one trained seed",
+    "proposed": "same resampled days/captures for both models; report seed deltas separately",
+    "temporal_sensitivity": "contiguous7-day blocks if serial dependence is material",
+    "confirmatory": false,
+    "current_post_selection_CIs_are_descriptive": true
+  },
+  "additional_tracks": {
+    "IPT_stress": "reuse frozen perturbation suite; current full-test evidence is ensemble-only",
+    "prefix": {"k": [5, 10, 20, 30], "time_budget_ms": [10, 50, 100, 500], "status": "proposed", "require_prefix_overlap_audit": true},
+    "temporal_backtest": {"train": "2024-06..2025-01", "calibration": "2025-02", "selection": "2025-03", "test": ["2025-04", "2025-05"], "requires_retraining": true, "researcher_has_seen_corpus": true},
+    "TLS": {"candidate": ["CESNET-TLS22", "CESNET-TLS-Year22"], "status": "proposed", "requires_new_head_and_protocol_feature_check": true},
+    "external": {"status": "pending_for_final53_model", "group_by": "capture/session/site/date", "labels": "service-level ground truth"},
+    "unknown": {"status": "proposed", "named_known": 40, "development_unknown": 5, "test_unknown": 5, "background_known": 3, "new_head_outputs": 43, "scores": ["max_softmax", "energy"], "threshold": "validation known false rejection <=5%; freeze for test", "pretraining_exposure_must_be_recorded": true}
+  },
+  "claim_rules": {
+    "existing_project_target_macro_f1_pct": 80,
+    "all_services_80_claim": false,
+    "paper_cross_dataset_numeric_ranking": false,
+    "SOTA_claim_current": false,
+    "future_external_generalization_claim_current": false,
+    "pure_architecture_gain_from_2k_to_30k": false,
+    "example_future_engineering_target_only": "<=1pp F1 loss with >=2x throughput, or >=1pp gain at comparable cost; set before new confirmatory evaluation"
+  }
+}

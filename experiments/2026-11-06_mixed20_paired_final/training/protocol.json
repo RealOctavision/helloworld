@@ -1,0 +1,105 @@
+{
+  "frozen_utc": "2026-11-06T14:19:25.881822+00:00",
+  "arms": [
+    "A_CE",
+    "A_oldKD",
+    "B_CE",
+    "B_oldKD",
+    "B_newKD",
+    "B_strictKD",
+    "C_lenCE"
+  ],
+  "classes": [
+    "youtube",
+    "instagram",
+    "tiktok",
+    "snapchat",
+    "spotify",
+    "discord",
+    "google-www",
+    "google-play",
+    "google-services",
+    "google-gstatic",
+    "google-usercontent",
+    "google-authentication",
+    "google-fonts",
+    "google-drive",
+    "google-docs",
+    "google-translate",
+    "google-ads",
+    "google-safebrowsing",
+    "google-imasdk",
+    "google-calendar"
+  ],
+  "seeds": [
+    201,
+    202,
+    203,
+    204,
+    205
+  ],
+  "epochs": 50,
+  "batch_size": 128,
+  "warmup": 5,
+  "updates": 1600,
+  "optimizer": "AdamW lr=.003 wd=.0001; 5-epoch linear warmup then cosine to zero; FP32",
+  "kd": "0.5 ground-truth CE + 0.5 KL(teacher||student), T=1, no augmentation/no unlabeled flows",
+  "initialization": "torch manual_seed(10000 + seed); identical per seed across all arms",
+  "order": "randperm with generator seed*100000+zero-based epoch; last partial batch 32",
+  "selection": "February natural Macro-F1, lower GT CE, then earlier epoch. Exactly 50 completed epochs per fit.",
+  "parameters": 49308,
+  "model": "8D size embeddings + log IPT + direction, shared 3x masked 3-wide ReLU CNN 32/64/64; readout 256\u219264\u219220",
+  "pool": "A=4 copies of global mean; B=global + three masked absolute 10-position segment means (empty=zero); C=global + 3 global\u00d7segment occupied",
+  "roles": {
+    "A_CE": "baseline",
+    "A_oldKD": "old M2 KD of baseline",
+    "B_CE": "position only",
+    "B_oldKD": "primary original-budget student with position/old M2 KD",
+    "B_newKD": "position + expanded replay teacher fixed seed 301; extra teacher label access",
+    "B_strictKD": "position + independently defined strict-budget teacher per seed",
+    "C_lenCE": "supplemental occupancy-only control for B vs A, prespecified"
+  },
+  "checks": {
+    "s201": {
+      "rows": 4000,
+      "ids_sha256": "311307ea9886a0d68045a48940d5bbeaf01d62e3108ee92b176a950e9030d94c"
+    },
+    "s202": {
+      "rows": 4000,
+      "ids_sha256": "83ab94c56a9102a96e0f75f6e05788c14827205035d8f102a63366cf548f3e9c"
+    },
+    "s203": {
+      "rows": 4000,
+      "ids_sha256": "97a76701740d9e06dac33a20ba2acf0745a6d02a76257a1985d5b8eda20c5adc"
+    },
+    "s204": {
+      "rows": 4000,
+      "ids_sha256": "b6dfcdd6858fb418d41e9ce9139f7428f8050893e7ad468917f8e1d04b6e5988"
+    },
+    "s205": {
+      "rows": 4000,
+      "ids_sha256": "9ece7e05e2b321242d7cb51c3a6b3ef9b0052d8c755e48b6aaf95cf6202210e4"
+    },
+    "validation": {
+      "rows": 4000,
+      "ids_sha256": "3972da5440987b18a8786827ca8b0ed4d510ccbc818b897280b624598fb0d674"
+    }
+  },
+  "inputs": {
+    "google_included20_s201.npz": "a62b3ce8a4c4586d810d56b316cf2cae47df12c443e89ed820054b307b4a4fe0",
+    "google_included20_s202.npz": "7fb60da9500f8e1b862f375b4c42736faec8a120f5d45c889fed1b0ee38e6966",
+    "google_included20_s203.npz": "5cf44821755cc709fc547c4e6cdb9a9662b6b0bd4d9419ffc0bb8558e402efa8",
+    "google_included20_s204.npz": "8cc35914bcd86339caa7d76c8696e81ab6737195ef52c774427fa04552c84bc9",
+    "google_included20_s205.npz": "3e5613ced17cfa7d725b82705ba84221659e83b491888e1cf5801db5ac567d23",
+    "google_included20_validation.npz": "f84c3874040dfb8ed57a2039429901bdb7336f493e36593d684ea26a63dbf49b"
+  },
+  "code_sha256": {
+    "model.py": "4b59d6ccb9fa7837f4ec4d73a1ba75701ab72d365635d8bf49539d07ce7b96db",
+    "fit.py": "4f1d9ce015dfc75bb06436c2049d0cbd3cccf60db8104202afd0f4a70a5bf615"
+  },
+  "test": "Retrospective April/May known months. No test access in training code or model selection.",
+  "numeric_checks": {
+    "equivalent_conv_max_abs": 3.725290298461914e-08,
+    "equivalent_conv_grad_max_abs": 1.1920928955078125e-07
+  }
+}

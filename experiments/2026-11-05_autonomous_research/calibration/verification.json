@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "created_utc": "2026-11-04T15:35:53.837909+00:00",
+  "completed_models": 6,
+  "evaluation_records": 108,
+  "uniform_confusion_check": "Every score matched sklearn class-inverse-frequency weighted macro-F1 within 1e-12.",
+  "positive_temperature_argmax_preserved": true,
+  "selection_recomputed_from_frozen_frontier": true,
+  "original_checkpoints_unchanged": true,
+  "monthly_original_prediction_disagreements": 1,
+  "result_sha256": "52e740012a717f0ad1dde8e640e54d5420c1ca2acb8ffafc905584513983e973",
+  "selection_sha256": "46b5a0f89d5911e917b044120b93408de6f7f8c75cfeb37d9c57fd2f5f492fd4",
+  "day_bootstrap_sha256": "7724d039b5bbcc851cadcee8733987a4183c174cab3e5a201b15d267eaf04008"
+}

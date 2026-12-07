@@ -1,0 +1,123 @@
+{
+  "pretrained_checkpoint": "research/2026-09-22_plan_support/models/30pktTCNET_256_CESNET_QUIC22_Week46_Domains.pth",
+  "pretrained_sha256": "dc4b3333388239ac25b8c028c922965e2333cc151dd5fad951950099e86fabc4",
+  "seeds": [
+    801,
+    802,
+    803,
+    804,
+    805
+  ],
+  "train_per_class": 200,
+  "validation_per_class": 100,
+  "epochs": 50,
+  "batch_size": 128,
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "warmup_epochs": 5,
+  "optimizer": "AdamW; linear warmup then cosine to zero; no clipping of finite gradients",
+  "bn": "Pretrained running statistics frozen; affine trainable; GeM p trainable",
+  "checkpoint_selection": "Within-source-month validation Macro-F1, then lower CE, then earlier epoch; exactly 50 epochs per fit",
+  "device": "local Apple MPS FP32; deterministic algorithms requested; CPU/MPS forward agreement preflight",
+  "frozen_utc": "2026-11-14T14:35:48Z",
+  "model": "Existing M2 pooled448 pretrained CNN; unchanged PPI embedding plus zero-initialized 7-to-32 per-datagram linear type embedding (224 added parameters).",
+  "train_months": [
+    202407,
+    202501
+  ],
+  "evaluations": [
+    [
+      202501,
+      202504
+    ],
+    [
+      202407,
+      202411
+    ],
+    [
+      202407,
+      202412
+    ]
+  ],
+  "arms": [
+    "raw",
+    "typed",
+    "shuffled"
+  ],
+  "train_arms": [
+    "typed",
+    "shuffled"
+  ],
+  "type_channels": [
+    "initial",
+    "zero_rtt",
+    "handshake",
+    "retry",
+    "version_negotiation",
+    "fixed_bit",
+    "no_recorded_bits"
+  ],
+  "type_semantics": "Recorded datagram bitmask: bits 1 Initial, 2 0-RTT, 4 Handshake, 8 Retry, 16 Version Negotiation, 128 fixed bit. Seventh channel valid datagram with qp==0. Multi-label; fixed bit does not certify 1-RTT; no certificate or STREAM labels inferred. Padding zero.",
+  "transformations": "All arms retain identical raw first-30 PPI, ordering, timing, padding and flow IDs. typed uses actual types. shuffled applies a fixed label-independent permutation of complete type vectors over valid positions within each flow, separately for train/validation/test and seed; preserves every flow type multiset. No reshuffle per epoch.",
+  "shuffle_estimand": "True vs shuffled tests information in correct packet-to-type alignment beyond per-flow type counts. Shuffled retains service-correlated type counts and can outperform raw; it is not an information-free placebo.",
+  "validation": "Exactly reused source-month curation and 100/class holdout. 200/class train (=4000), plus 2000 validation labels. No target input or labels used for learning or checkpoint selection.",
+  "baseline_reuse": "Ten raw M2 checkpoints from prior experiment, with exactly the same train/validation IDs, initial base weights, batch order, optimizer and 1600 updates. No new raw fit. Zero-type forward and one update validated against original implementation; April raw predictions must reproduce exactly. Raw 695593 vs typed/shuffled 695817 parameters; shuffle is the matched-capacity control.",
+  "discovery": "January to April is previously inspected, reported as replication only.",
+  "confirmation": "July to November and December 2024, not used to select this method or its hyperparameters. Both months are evaluated and reported; neither is used to select the other.",
+  "exposure_limit": "All 12 months type prevalence already inspected. Other historical project experiments used November and December. These are held out from this method comparison/selection and source training, NOT completely untouched data, an external institution, or prospective validation.",
+  "test_policy": "All 20 new fits and ten baseline hashes frozen before any target inference. No model/recipe changes or second candidate search after target scores. Full natural 20-class populations. Secondary common unseen excludes raw PPI matching either source train or source validation.",
+  "metrics": "Primary natural-population 20-class Macro-F1. Paired five-seed mean differences and t95 intervals; separate calendar-day bootstrap conditional on trained models. Report every service, observed-0RTT strata and per-service source-minority type recall; do not label no-0RTT as full certificate handshake.",
+  "decision_rule": "Advance as a promising paper-method candidate only if typed improves raw mean Macro-F1 by >=2 percentage points in EACH November and December target, paired seed t95 lower >0 versus BOTH raw and shuffled in EACH month, and April typed-raw mean >=0. This is a screening rule, not proof of novelty or publication readiness. Otherwise report size/sign and reject or downgrade accordingly.",
+  "baseline_protocol_sha256": "ad5491156fd2289f23bf2835616a610008cd151c86fdca7ca409861f6bd6484d",
+  "manifest_sha256": "5141b7e7377a59ac89a490395ed477dd2da698ddba26d2db31b5dbfbbca83a14",
+  "preflight_sha256": "609921a2bfbc26f6609483e6abdfadc1248eb9ae69364675fadf8fba198e6d32",
+  "code_sha256": {
+    "base_model.py": "acbc031c0bf4ba85bf214f066542ee34b3b81063358730f7494925f50e938faf",
+    "model.py": "01ae44819970812521af40228004d8347966261a6f66de351d4ce62b624cdc8e",
+    "prepare.py": "eea08aaea707cb3b5d069624ed737372a82910a49d7c387be3f74ae55b6b7fcc",
+    "run.py": "ca71eb205cec08c23fb5208aa6d109c2005d622d7f4a4891ace015a7e0f0c4c8",
+    "preflight.py": "00f4b1638f2bb234fe1bfe61a434309b6009ec1927894705a7ee554e3cfa7d98"
+  },
+  "baseline_checkpoints": {
+    "202407_801": {
+      "best_sha256": "478ab2997093095449e2cff39aac119cb506cd0ee9f4c0c9d28e43d5bfc17e39",
+      "done_sha256": "66c4dec2c7c7d5a381219af77c7b81d2aceb2f2fc47f6bc505047ef2a1fafaa2"
+    },
+    "202407_802": {
+      "best_sha256": "e942d63fefbe2f2f583a41bbdfafeae3d28f9affc68f0b49b7a2f1a922d7aa54",
+      "done_sha256": "176ca1854ebdecc1fab59c1ef591f3ad145b1d2dd387f8b0ac3e46187a8d48a5"
+    },
+    "202407_803": {
+      "best_sha256": "d67c2950ef12c06ceabf8de3cccfd98314d775a5816702c0d415ca639c4878c9",
+      "done_sha256": "ef80e77cfa29a050f8dbc242ae165d8fb81e0eb877008b48f7dad7c0b6ff2eca"
+    },
+    "202407_804": {
+      "best_sha256": "016d20786d058e6f68217843c22c9bc9fb652574a1d169d0095c8848527b3cb5",
+      "done_sha256": "da2f02e83e95ac774fe301e6f8f7be0d54195933370f2c47c43c32bedafb65aa"
+    },
+    "202407_805": {
+      "best_sha256": "88f82d338a06b638002833e7754b32188faf252d184616147ce9d53c916dccd6",
+      "done_sha256": "657becbbb983e28d1f7184c64c7670c0deba36dfc3382af7058cb83768083d66"
+    },
+    "202501_801": {
+      "best_sha256": "5efe8d8bd75dee2b324a874b78cbfe2808d24bcf4fa2cacb66994e32169a6c48",
+      "done_sha256": "07fa1d2e01f6c0eebfd0bb8752c0feff1655b0e486823dab9fdb4321c0616c71"
+    },
+    "202501_802": {
+      "best_sha256": "0350ca20bf9c31311b467c24e6fc81a3abd4a541496c7e938f7ec6ff06ab1fa6",
+      "done_sha256": "5e2a984c7827e1b4b208b327633e9a0b4f16a197e0fa32c78f0442235efcb064"
+    },
+    "202501_803": {
+      "best_sha256": "10d68a9d3b32dda51cf3deb78a0593534c6ebf586cb70152a3fbe0a23f5a8342",
+      "done_sha256": "4edf8b3aa1061d812ec94f56d5094844a57bc03d496c13cf56073b1fb7896c84"
+    },
+    "202501_804": {
+      "best_sha256": "0eba1596c214c6775dce8548ec1e045629bfda3c69ce0939acfd0fe51ad2b301",
+      "done_sha256": "6effa0051eac843204107052aa134247b4ef6f537bfda31e36831ee35a70a6e9"
+    },
+    "202501_805": {
+      "best_sha256": "cff22daf3b0f441670cde43af01eca3d64152cfe66050ad4b4f74acf300b1558",
+      "done_sha256": "50cd899b958c080e6c24a7a95332507b86db99a3c250e2f09cd11e7ada0dfa71"
+    }
+  }
+}

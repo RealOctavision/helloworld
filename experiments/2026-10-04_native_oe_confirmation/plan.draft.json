@@ -1,0 +1,202 @@
+{
+  "status": "draft_pending_trainer_hash_no_training",
+  "created_utc": "2026-10-03T15:11:44.241093+00:00",
+  "seeds": [
+    43,
+    44
+  ],
+  "steps": 100,
+  "output_dir": "runs",
+  "paths": {
+    "protocol": "experiments/2026-10-03_input_contract/frozen_protocol.json",
+    "original_design": "experiments/2026-10-03_domain_adaptation/training_design.json",
+    "original_plan": "experiments/2026-10-03_domain_adaptation/training_plan.json",
+    "old_inputs": "experiments/2026-10-03_domain_adaptation/admitted_data/inputs.npz",
+    "old_manifest": "experiments/2026-10-03_domain_adaptation/admitted_data/input_manifest.json",
+    "new_inputs": "experiments/2026-10-03_native_outside/development/inputs.npz",
+    "new_manifest": "experiments/2026-10-03_native_outside/development/input_manifest.json",
+    "readiness": "experiments/2026-10-03_native_outside/data_readiness.json",
+    "pilot_readout": "experiments/2026-10-03_native_outside/readout.json",
+    "trainer": "experiments/2026-10-04_native_oe_confirmation/train.py",
+    "evaluator": "experiments/2026-10-04_native_oe_confirmation/evaluate_confirmation.py"
+  },
+  "per_seed": {
+    "43": {
+      "source_raw_path": "experiments/2026-10-01_autoloop/data/train_seed43.npz",
+      "source_augmented_path": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed43/mix25/train_seed43.npz",
+      "initial_model": {
+        "run_dir": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed43/mix25/runs/seed43_n5000/Deadline_teacher_1000ms",
+        "checkpoint_path": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed43/mix25/runs/seed43_n5000/Deadline_teacher_1000ms/best.pt",
+        "checkpoint_sha256": "75ccc8218b98adc9328ea2ca5a9610aed28f3c3a7b1c2d0bf49d7a5a500452ad",
+        "checkpoint_bytes": 3661447,
+        "parameters": 897641,
+        "config_source": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed43/mix25/runs/seed43_n5000/Deadline_teacher_1000ms/config.json",
+        "metrics_source": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed43/mix25/runs/seed43_n5000/Deadline_teacher_1000ms/metrics.json",
+        "class_order_source": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed43/mix25/data_manifest.json",
+        "selected_epoch": 16,
+        "train_input_ms": 1000,
+        "evaluation_input_ms": 500
+      },
+      "config": {
+        "model": "M2",
+        "seed": 43,
+        "budget": 5000,
+        "lr": 1e-05,
+        "alpha": 0.5,
+        "tau": 2.0,
+        "drop": null,
+        "tap": "refined",
+        "bn_freeze": true,
+        "bn_affine_freeze": false,
+        "schedule": "constant",
+        "max_epochs": 1,
+        "patience": 0,
+        "batch": 64,
+        "freeze": "none",
+        "lr_mult": 1.0,
+        "l2sp": 0.0,
+        "ldifs": 0.0,
+        "weight_decay": 0.0001,
+        "warmup_epochs": 0.0,
+        "name": "Native_domain_paired100",
+        "oe_weight": 0.1,
+        "continuation_checkpoint_sha256": "75ccc8218b98adc9328ea2ca5a9610aed28f3c3a7b1c2d0bf49d7a5a500452ad",
+        "train_input": "500ms",
+        "selection_input": "none_last_step100",
+        "optimizer_steps": 100
+      },
+      "rng_seeds": {
+        "schedule": 2026101301,
+        "common_source": 2026101302,
+        "native": 2026101303,
+        "substitute": 2026101304,
+        "outside": 2026101305,
+        "known_dropout": 2026101306,
+        "outside_dropout_base": 2026101307
+      },
+      "outside_service_seed": 2026101311,
+      "outside_session_seed": 2026101312,
+      "operating_point": {
+        "score": "one_minus_normalized_entropy",
+        "temperature": 1.0775446553270271,
+        "accept_threshold": 0.46732825782566656,
+        "handoff_threshold": 0.8762751175111243,
+        "accept_operator": ">=",
+        "handoff_operator": "<=",
+        "handoff_quantile": 0.3,
+        "handoff_quantile_population": "all 4000 February known validation rows, not accepted rows",
+        "validation_handoff_fraction_of_all_known": 0.20025,
+        "validation_known_retention": 0.90025,
+        "source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline500_entropy_control/seed43/summary.json",
+        "handoff_source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_selective_route_readout/summary.json"
+      }
+    },
+    "44": {
+      "source_raw_path": "experiments/2026-10-01_autoloop/data/train_seed44.npz",
+      "source_augmented_path": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed44/mix25/train_seed44.npz",
+      "initial_model": {
+        "run_dir": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed44/mix25/runs/seed44_n5000/Deadline_teacher_1000ms",
+        "checkpoint_path": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed44/mix25/runs/seed44_n5000/Deadline_teacher_1000ms/best.pt",
+        "checkpoint_sha256": "71fb4f177c29395cd1d9fea78842867bb0c36dceb0b23b2db878b95be74f5023",
+        "checkpoint_bytes": 3661447,
+        "parameters": 897641,
+        "config_source": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed44/mix25/runs/seed44_n5000/Deadline_teacher_1000ms/config.json",
+        "metrics_source": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed44/mix25/runs/seed44_n5000/Deadline_teacher_1000ms/metrics.json",
+        "class_order_source": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed44/mix25/data_manifest.json",
+        "selected_epoch": 5,
+        "train_input_ms": 1000,
+        "evaluation_input_ms": 500
+      },
+      "config": {
+        "model": "M2",
+        "seed": 44,
+        "budget": 5000,
+        "lr": 1e-05,
+        "alpha": 0.5,
+        "tau": 2.0,
+        "drop": null,
+        "tap": "refined",
+        "bn_freeze": true,
+        "bn_affine_freeze": false,
+        "schedule": "constant",
+        "max_epochs": 1,
+        "patience": 0,
+        "batch": 64,
+        "freeze": "none",
+        "lr_mult": 1.0,
+        "l2sp": 0.0,
+        "ldifs": 0.0,
+        "weight_decay": 0.0001,
+        "warmup_epochs": 0.0,
+        "name": "Native_domain_paired100",
+        "oe_weight": 0.1,
+        "continuation_checkpoint_sha256": "71fb4f177c29395cd1d9fea78842867bb0c36dceb0b23b2db878b95be74f5023",
+        "train_input": "500ms",
+        "selection_input": "none_last_step100",
+        "optimizer_steps": 100
+      },
+      "rng_seeds": {
+        "schedule": 2026102301,
+        "common_source": 2026102302,
+        "native": 2026102303,
+        "substitute": 2026102304,
+        "outside": 2026102305,
+        "known_dropout": 2026102306,
+        "outside_dropout_base": 2026102307
+      },
+      "outside_service_seed": 2026102311,
+      "outside_session_seed": 2026102312,
+      "operating_point": {
+        "score": "one_minus_normalized_entropy",
+        "temperature": 1.0316904564561242,
+        "accept_threshold": 0.48220280357484846,
+        "handoff_threshold": 0.8816454409419531,
+        "accept_operator": ">=",
+        "handoff_operator": "<=",
+        "handoff_quantile": 0.3,
+        "handoff_quantile_population": "all 4000 February known validation rows, not accepted rows",
+        "validation_handoff_fraction_of_all_known": 0.20025,
+        "validation_known_retention": 0.90025,
+        "source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline500_entropy_control/seed44/summary.json",
+        "handoff_source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_selective_route_readout/summary.json"
+      }
+    }
+  },
+  "project_criterion": {
+    "purpose": "Decide whether to repeatseeds before opening anytest; not deployment adoption.",
+    "native_development": "C gains at least2 fixed-gate correctknown accepts over B and ungatedcorrect count is not lower; netfixed-gate gains occur in at least2knownendpointclasses.",
+    "unknown": "C has no more unknownaccepts thanB separately on local6,May256 andQUIC22_256.",
+    "source_forgetting": "C correctknownaccepts not morethan2belowB separatelyonMay256andQUIC22_256.",
+    "if_pass": "Repeatcommon recipe seeds43/44, then freeze candidate andcollectnewheldouttest.",
+    "if_fail": "Preservefailedtradeoffs and inspect class/role errors before defining one changedtrainingvariable. Nohyperparametergrid onthese development sessions."
+  },
+  "added_OE_value_guard": {
+    "unknown": "VersusC, no unknown-countincrease separately oldnative6,newnativeOEservices6,newBing2,May256,QUIC256. Atleastone ofoldnative6/newnative6/newBing2 mustshow strictdecrease. Baselineallreject cohort is uninformative forimprovement; no fabricatedgain.",
+    "known": "C->D argmaxcorrect andcorrectaccept eachloseatmost1 separately onoldnativeknown9 andnewnativeknown cohort. PreserveoriginalB sourcecorrectlossatmost2 guard. NewnativeknownB->D mustalsogainatleast2correctaccepts acrossatleast2classes.",
+    "decision": "Both primaryprojectguard andaddedOEvalueguard mustpass tojustifyseedconfirmation. Iflocalbaselineoutsideallreject/no measurablegain reportinconclusiveevenifothercountslookgood. No deploymentadoption fromdevelopment."
+  },
+  "confirmation_criterion": {
+    "rule": "every_seed_passes_both_primary_guards",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "seed42_reused": true,
+    "if_pass": "Freeze the candidate and register fresh independent evaluation before collecting/opening it; no automatic deployment.",
+    "if_fail": "Do not average away a failing seed or select a favorite seed. Preserve allcounts and inspect specificfailure before onechangedvariable.",
+    "no_gate_tuning": true,
+    "no_new_calibrations": true
+  },
+  "new_neural_fits": 6,
+  "new_calibrations": 0,
+  "new_independent_development_rows": 0,
+  "training_scope": "PairedB/C/Dperseed originalA, exact100steps andperseeddata, varying pretrainedcheckpoint andsource sample/schedule together acrossseeds.",
+  "limitations": [
+    "Samealreadyobserveddevelopmentinputs andphysicalnetwork; seedreplication doesnotaddindependentdatasamples.",
+    "SourceoriginalAmodels alreadyselected historical1000msepochs42=2/43=16/44=5; thisisrepetition ofwholeprojectseedlineage, notpureinitialization-onlyvariance.",
+    "Primaryoriginalperseedcalibration frozen beforeallnativeadaptation; updatedlogitsnotclaimedcalibrated probabilities.",
+    "BingexcludedfromthisnativeOEonly, historicalpretraining/OEexposureunknown.",
+    "Finaltest notcollectedorread; no candidateadoption."
+  ]
+}

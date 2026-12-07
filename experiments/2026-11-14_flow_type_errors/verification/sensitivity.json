@@ -1,0 +1,267 @@
+{
+  "jan_all": {
+    "n": 17257,
+    "n_classes_supported": 18,
+    "models": {
+      "M2": {
+        "r": 0.7790333231514871,
+        "mean_absolute_type_gap_pp": 21.2082045511189
+      },
+      "M3": {
+        "r": 0.8963305332286046,
+        "mean_absolute_type_gap_pp": 31.072138576103043
+      },
+      "M5": {
+        "r": 0.8966016837076933,
+        "mean_absolute_type_gap_pp": 31.88806322013128
+      }
+    }
+  },
+  "jan_not_multiplexed": {
+    "n": 15718,
+    "n_classes_supported": 18,
+    "models": {
+      "M2": {
+        "r": 0.7805776748405517,
+        "mean_absolute_type_gap_pp": 22.9714501680073
+      },
+      "M3": {
+        "r": 0.8950153460457453,
+        "mean_absolute_type_gap_pp": 32.504644282804726
+      },
+      "M5": {
+        "r": 0.8962911203856291,
+        "mean_absolute_type_gap_pp": 33.285186653134375
+      }
+    }
+  },
+  "jan_version1_not_multiplexed": {
+    "n": 14613,
+    "n_classes_supported": 17,
+    "models": {
+      "M2": {
+        "r": 0.8407839166144688,
+        "mean_absolute_type_gap_pp": 24.04392700949658
+      },
+      "M3": {
+        "r": 0.8709785183883192,
+        "mean_absolute_type_gap_pp": 29.920286322748456
+      },
+      "M5": {
+        "r": 0.8727363659111083,
+        "mean_absolute_type_gap_pp": 30.696520626246432
+      }
+    }
+  },
+  "jan_length30": {
+    "n": 9344,
+    "n_classes_supported": 18,
+    "models": {
+      "M2": {
+        "r": 0.7315994175007707,
+        "mean_absolute_type_gap_pp": 18.23952675474539
+      },
+      "M3": {
+        "r": 0.8872315135847971,
+        "mean_absolute_type_gap_pp": 22.75647448724871
+      },
+      "M5": {
+        "r": 0.8870725164611133,
+        "mean_absolute_type_gap_pp": 23.577004256711994
+      }
+    }
+  },
+  "jan_length_matched": {
+    "bins": [
+      "1-5",
+      "6-10",
+      "11-15",
+      "16-20",
+      "21-29",
+      "30"
+    ],
+    "min_per_type_in_bin": 20,
+    "classes_supported": 18,
+    "service_coverage_fraction": [
+      0.872,
+      0.0,
+      0.72,
+      0.966,
+      0.0,
+      0.985,
+      0.819,
+      0.873,
+      0.692,
+      0.667,
+      0.833,
+      0.651,
+      0.663,
+      0.5095785440613027,
+      0.8829787234042553,
+      0.6260623229461756,
+      0.955,
+      0.953,
+      0.23545706371191136,
+      0.752
+    ],
+    "models": {
+      "M2": {
+        "r": 0.7927587138439656,
+        "mean_absolute_type_gap_pp": 20.630069138253685
+      },
+      "M3": {
+        "r": 0.8983400676945112,
+        "mean_absolute_type_gap_pp": 26.329728344515118
+      },
+      "M5": {
+        "r": 0.9011655025068598,
+        "mean_absolute_type_gap_pp": 27.057299301019892
+      }
+    }
+  },
+  "apr_all": {
+    "n": 379194,
+    "n_classes_supported": 19,
+    "models": {
+      "M2": {
+        "r": 0.7510090076210317,
+        "mean_absolute_type_gap_pp": 23.854189504192654
+      },
+      "M3": {
+        "r": 0.8101111425980783,
+        "mean_absolute_type_gap_pp": 30.62523529666567
+      },
+      "M5": {
+        "r": 0.8114797918252296,
+        "mean_absolute_type_gap_pp": 30.608770093691394
+      }
+    }
+  },
+  "apr_not_multiplexed": {
+    "n": 345216,
+    "n_classes_supported": 19,
+    "models": {
+      "M2": {
+        "r": 0.759357978287188,
+        "mean_absolute_type_gap_pp": 25.064231862882963
+      },
+      "M3": {
+        "r": 0.8090091549988732,
+        "mean_absolute_type_gap_pp": 31.72160969040876
+      },
+      "M5": {
+        "r": 0.8068786839467743,
+        "mean_absolute_type_gap_pp": 31.50101981708196
+      }
+    }
+  },
+  "apr_version1_not_multiplexed": {
+    "n": 330154,
+    "n_classes_supported": 18,
+    "models": {
+      "M2": {
+        "r": 0.7285957221158992,
+        "mean_absolute_type_gap_pp": 24.524617146416247
+      },
+      "M3": {
+        "r": 0.7753944444362897,
+        "mean_absolute_type_gap_pp": 29.863660501717266
+      },
+      "M5": {
+        "r": 0.772605829611233,
+        "mean_absolute_type_gap_pp": 29.528375256259114
+      }
+    }
+  },
+  "apr_length30": {
+    "n": 229216,
+    "n_classes_supported": 18,
+    "models": {
+      "M2": {
+        "r": 0.7442740635903705,
+        "mean_absolute_type_gap_pp": 19.628340287438263
+      },
+      "M3": {
+        "r": 0.8347401384869455,
+        "mean_absolute_type_gap_pp": 22.137614986211993
+      },
+      "M5": {
+        "r": 0.8477320748884271,
+        "mean_absolute_type_gap_pp": 22.890181889727806
+      }
+    }
+  },
+  "apr_length_matched": {
+    "bins": [
+      "1-5",
+      "6-10",
+      "11-15",
+      "16-20",
+      "21-29",
+      "30"
+    ],
+    "min_per_type_in_bin": 20,
+    "classes_supported": 18,
+    "service_coverage_fraction": [
+      0.972794203187582,
+      0.9826844704866002,
+      1.0,
+      1.0,
+      0.0,
+      0.9906412478336222,
+      0.9901309886954961,
+      0.9947435489009239,
+      1.0,
+      0.9957694665849173,
+      0.9914771241830065,
+      0.9801733193277311,
+      0.9927701674277016,
+      0.9099804305283757,
+      0.9537512846865365,
+      0.7722007722007722,
+      1.0,
+      0.9939649969824985,
+      0.0,
+      0.9908070289619264
+    ],
+    "models": {
+      "M2": {
+        "r": 0.7730285221105456,
+        "mean_absolute_type_gap_pp": 22.153759072020215
+      },
+      "M3": {
+        "r": 0.8588175612275982,
+        "mean_absolute_type_gap_pp": 27.105974732344308
+      },
+      "M5": {
+        "r": 0.8625003802599925,
+        "mean_absolute_type_gap_pp": 27.269467508580863
+      }
+    }
+  },
+  "student_minus_teacher_correlation": {
+    "difference": 0.05967985256010455,
+    "paired_service_bootstrap_95": [
+      -0.07568898592718355,
+      0.21754601616164415
+    ]
+  },
+  "day_cluster_bootstrap_NminusR_change": {
+    "M2": {
+      "days_jan": 31,
+      "days_apr": 30,
+      "ci95_pp": [
+        -15.817451237315455,
+        -12.210537365485177
+      ]
+    },
+    "M5": {
+      "days_jan": 31,
+      "days_apr": 30,
+      "ci95_pp": [
+        -8.061180603343681,
+        -4.85203635946211
+      ]
+    }
+  }
+}

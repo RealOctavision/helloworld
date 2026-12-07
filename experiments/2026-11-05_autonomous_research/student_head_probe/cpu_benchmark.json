@@ -1,0 +1,220 @@
+{
+  "protocol_sha256": "8af91d7e5c5b283a16541906192d805035217bcfe6be0d7335dbc1a4a235c979",
+  "records": [
+    {
+      "job": "e2_long_january_s401",
+      "component": "encoder_pool64_normalize",
+      "n": 200,
+      "median_ms": 0.063,
+      "p95_ms": 0.07216844999999997,
+      "mean_ms": 0.06399625,
+      "encoder_parameter_bytes": 126624,
+      "original_student_parameter_bytes": 131824,
+      "support_vector_bytes": 984832
+    },
+    {
+      "job": "e2_long_january_s401",
+      "component": "resident_cosine_search",
+      "n": 200,
+      "median_ms": 0.011666,
+      "p95_ms": 0.011961049999999999,
+      "mean_ms": 0.011540784999999998,
+      "encoder_parameter_bytes": 126624,
+      "original_student_parameter_bytes": 131824,
+      "support_vector_bytes": 984832
+    },
+    {
+      "job": "e2_long_january_s401",
+      "component": "encoder_plus_search",
+      "n": 200,
+      "median_ms": 0.0763745,
+      "p95_ms": 0.08946105,
+      "mean_ms": 0.077890405,
+      "encoder_parameter_bytes": 126624,
+      "original_student_parameter_bytes": 131824,
+      "support_vector_bytes": 984832
+    },
+    {
+      "job": "e2_long_march_s401",
+      "component": "encoder_pool64_normalize",
+      "n": 200,
+      "median_ms": 0.058083,
+      "p95_ms": 0.06983544999999998,
+      "mean_ms": 0.06084891,
+      "encoder_parameter_bytes": 126624,
+      "original_student_parameter_bytes": 131824,
+      "support_vector_bytes": 984832
+    },
+    {
+      "job": "e2_long_march_s401",
+      "component": "resident_cosine_search",
+      "n": 200,
+      "median_ms": 0.011708,
+      "p95_ms": 0.012,
+      "mean_ms": 0.011536864999999999,
+      "encoder_parameter_bytes": 126624,
+      "original_student_parameter_bytes": 131824,
+      "support_vector_bytes": 984832
+    },
+    {
+      "job": "e2_long_march_s401",
+      "component": "encoder_plus_search",
+      "n": 200,
+      "median_ms": 0.0765,
+      "p95_ms": 0.08731279999999998,
+      "mean_ms": 0.077866445,
+      "encoder_parameter_bytes": 126624,
+      "original_student_parameter_bytes": 131824,
+      "support_vector_bytes": 984832
+    },
+    {
+      "job": "e2_long_q1mix_s401",
+      "component": "encoder_pool64_normalize",
+      "n": 200,
+      "median_ms": 0.058354500000000004,
+      "p95_ms": 0.0737521,
+      "mean_ms": 0.06156560500000001,
+      "encoder_parameter_bytes": 126624,
+      "original_student_parameter_bytes": 131824,
+      "support_vector_bytes": 984832
+    },
+    {
+      "job": "e2_long_q1mix_s401",
+      "component": "resident_cosine_search",
+      "n": 200,
+      "median_ms": 0.011708,
+      "p95_ms": 0.01200205,
+      "mean_ms": 0.011534585,
+      "encoder_parameter_bytes": 126624,
+      "original_student_parameter_bytes": 131824,
+      "support_vector_bytes": 984832
+    },
+    {
+      "job": "e2_long_q1mix_s401",
+      "component": "encoder_plus_search",
+      "n": 200,
+      "median_ms": 0.078417,
+      "p95_ms": 0.08904169999999999,
+      "mean_ms": 0.07971392,
+      "encoder_parameter_bytes": 126624,
+      "original_student_parameter_bytes": 131824,
+      "support_vector_bytes": 984832
+    },
+    {
+      "job": "e2_long_january_s402",
+      "component": "encoder_pool64_normalize",
+      "n": 200,
+      "median_ms": 0.0592085,
+      "p95_ms": 0.07033814999999999,
+      "mean_ms": 0.061465610000000004,
+      "encoder_parameter_bytes": 126624,
+      "original_student_parameter_bytes": 131824,
+      "support_vector_bytes": 984832
+    },
+    {
+      "job": "e2_long_january_s402",
+      "component": "resident_cosine_search",
+      "n": 200,
+      "median_ms": 0.01175,
+      "p95_ms": 0.01208305,
+      "mean_ms": 0.01159168,
+      "encoder_parameter_bytes": 126624,
+      "original_student_parameter_bytes": 131824,
+      "support_vector_bytes": 984832
+    },
+    {
+      "job": "e2_long_january_s402",
+      "component": "encoder_plus_search",
+      "n": 200,
+      "median_ms": 0.0778335,
+      "p95_ms": 0.08776874999999999,
+      "mean_ms": 0.077640795,
+      "encoder_parameter_bytes": 126624,
+      "original_student_parameter_bytes": 131824,
+      "support_vector_bytes": 984832
+    },
+    {
+      "job": "e2_long_march_s402",
+      "component": "encoder_pool64_normalize",
+      "n": 200,
+      "median_ms": 0.058833,
+      "p95_ms": 0.07242855,
+      "mean_ms": 0.062062225000000006,
+      "encoder_parameter_bytes": 126624,
+      "original_student_parameter_bytes": 131824,
+      "support_vector_bytes": 984832
+    },
+    {
+      "job": "e2_long_march_s402",
+      "component": "resident_cosine_search",
+      "n": 200,
+      "median_ms": 0.011792,
+      "p95_ms": 0.01221105,
+      "mean_ms": 0.011678965,
+      "encoder_parameter_bytes": 126624,
+      "original_student_parameter_bytes": 131824,
+      "support_vector_bytes": 984832
+    },
+    {
+      "job": "e2_long_march_s402",
+      "component": "encoder_plus_search",
+      "n": 200,
+      "median_ms": 0.078333,
+      "p95_ms": 0.08967434999999999,
+      "mean_ms": 0.07824667999999999,
+      "encoder_parameter_bytes": 126624,
+      "original_student_parameter_bytes": 131824,
+      "support_vector_bytes": 984832
+    },
+    {
+      "job": "e2_long_q1mix_s402",
+      "component": "encoder_pool64_normalize",
+      "n": 200,
+      "median_ms": 0.0597705,
+      "p95_ms": 0.07358925,
+      "mean_ms": 0.061853715000000004,
+      "encoder_parameter_bytes": 126624,
+      "original_student_parameter_bytes": 131824,
+      "support_vector_bytes": 984832
+    },
+    {
+      "job": "e2_long_q1mix_s402",
+      "component": "resident_cosine_search",
+      "n": 200,
+      "median_ms": 0.011709,
+      "p95_ms": 0.012,
+      "mean_ms": 0.01152834,
+      "encoder_parameter_bytes": 126624,
+      "original_student_parameter_bytes": 131824,
+      "support_vector_bytes": 984832
+    },
+    {
+      "job": "e2_long_q1mix_s402",
+      "component": "encoder_plus_search",
+      "n": 200,
+      "median_ms": 0.075938,
+      "p95_ms": 0.0888003,
+      "mean_ms": 0.077345375,
+      "encoder_parameter_bytes": 126624,
+      "original_student_parameter_bytes": 131824,
+      "support_vector_bytes": 984832
+    }
+  ],
+  "scope": {
+    "queries": "First5 per class in common March validation:100fixed actual flows",
+    "warmup": 10,
+    "rounds": 2,
+    "components": [
+      "encoder_pool64_normalize",
+      "resident_cosine_search",
+      "encoder_plus_search"
+    ],
+    "excludes": [
+      "packet observation",
+      "disk IO",
+      "model load",
+      "support feature encoding",
+      "RSS"
+    ]
+  }
+}

@@ -1,0 +1,685 @@
+{
+  "status": "registered_before_training",
+  "created_utc": "2026-10-04T04:15:17.854783+00:00",
+  "paths": {
+    "design": "experiments/2026-10-04_domain_coverage/design.json",
+    "fitter": "experiments/2026-10-04_domain_coverage/fit_gate.py",
+    "preparer": "experiments/2026-10-04_domain_coverage/prepare_training.py",
+    "reused_AD_solver": "experiments/2026-10-04_domain_selector/fit_gate.py",
+    "AD_plan": "experiments/2026-10-04_domain_selector/training_plan.json",
+    "readiness": "experiments/2026-10-04_domain_selector/readiness.json",
+    "training_admission": "experiments/2026-10-04_domain_coverage/training/admission.json",
+    "training_manifest": "experiments/2026-10-04_domain_coverage/training/admitted_data/input_manifest.json",
+    "training_inputs": "experiments/2026-10-04_domain_coverage/training/admitted_data/inputs.npz"
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "output_dir": "runs",
+  "per_seed": {
+    "42": {
+      "original_A_checkpoint": {
+        "run_dir": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_1000ms",
+        "checkpoint_path": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_1000ms/best.pt",
+        "checkpoint_sha256": "150dfa7755058ae3fbaa80c6d429f61580c617ea290dbd3eaf77ffe2cb85075e",
+        "checkpoint_bytes": 3661447,
+        "parameters": 897641,
+        "config_source": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_1000ms/config.json",
+        "metrics_source": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_1000ms/metrics.json",
+        "class_order_source": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed42/mix25/data_manifest.json",
+        "selected_epoch": 2,
+        "train_input_ms": 1000,
+        "evaluation_input_ms": 500
+      },
+      "extractor_state_sha256": "78a92a20e903d637df53797dc41591910f0bc68fa0b9ba7e0a2448ce9953b4c8",
+      "roles": {
+        "0_source_known": {
+          "rows": 100000,
+          "unique_source_ids": 100000,
+          "multiplicity_sum": 100000,
+          "unique_FP32_feature_patterns": 92635
+        },
+        "1_native_known": {
+          "rows": 46,
+          "capture_sessions": 44,
+          "multiplicity_sum": 1600,
+          "unique_FP32_feature_patterns": 46
+        },
+        "2_source_outside": {
+          "rows": 3832,
+          "unique_source_ids": 3832,
+          "multiplicity_sum": 4800,
+          "unique_FP32_feature_patterns": 3656
+        },
+        "3_native_outside": {
+          "rows": 24,
+          "capture_sessions": 24,
+          "multiplicity_sum": 1600,
+          "unique_FP32_feature_patterns": 24
+        }
+      },
+      "all_unique_FP32_feature_patterns": 96332,
+      "source_native_identical_FP32_feature_patterns": 0,
+      "multirow_native_sessions": {
+        "train_youtube_2": {
+          "row_ids": [
+            "native_known:0",
+            "native_known:1"
+          ],
+          "original_row_multiplicities": [
+            8.0,
+            10.0
+          ],
+          "selector_total_weight": 0.0028125
+        },
+        "train_youtube_4": {
+          "row_ids": [
+            "native_known:9",
+            "native_known:10"
+          ],
+          "original_row_multiplicities": [
+            12.666666666666666,
+            10.666666666666666
+          ],
+          "selector_total_weight": 0.003645833333333333
+        }
+      },
+      "fixed_experts": {
+        "B": {
+          "kind": "source_only_100step_continuation",
+          "checkpoint_path": "experiments/2026-10-03_domain_adaptation/pilot_seed42/B/last.pt",
+          "checkpoint_sha256": "43c133c2281104543002862029a58e7db2e5497026edcf76265a57a1b06bbcd7"
+        },
+        "U": {
+          "kind": "original_A_encoder_with_frozen_U_terminal_head",
+          "base_checkpoint": {
+            "kind": "original_teacher",
+            "checkpoint_path": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_1000ms/best.pt",
+            "checkpoint_sha256": "150dfa7755058ae3fbaa80c6d429f61580c617ea290dbd3eaf77ffe2cb85075e"
+          },
+          "terminal_head_path": "experiments/2026-10-04_matched_instagram_support/runs/seed42/terminal_head.pt",
+          "terminal_head_sha256": "6a80aecc12a9fd75ca0fcec4c4de6fb18f66b4d61fd0385e827ddf1d6979bafa",
+          "result_path": "experiments/2026-10-04_matched_instagram_support/runs/seed42/result.json",
+          "feature_receipt_path": "experiments/2026-10-04_matched_instagram_support/runs/seed42/feature_receipt.json",
+          "config": {
+            "model": "M2",
+            "seed": 42,
+            "budget": 5000,
+            "lr": 1e-05,
+            "alpha": 0.5,
+            "tau": 2.0,
+            "drop": null,
+            "tap": "refined",
+            "bn_freeze": true,
+            "bn_affine_freeze": false,
+            "schedule": "constant",
+            "max_epochs": 1,
+            "patience": 0,
+            "batch": 64,
+            "freeze": "none",
+            "lr_mult": 1.0,
+            "l2sp": 0.0,
+            "ldifs": 0.0,
+            "weight_decay": 0.0001,
+            "warmup_epochs": 0.0,
+            "name": "Native_domain_paired100",
+            "oe_weight": 0.1,
+            "continuation_checkpoint_sha256": "150dfa7755058ae3fbaa80c6d429f61580c617ea290dbd3eaf77ffe2cb85075e",
+            "train_input": "500ms",
+            "selection_input": "none_last_step100",
+            "optimizer_steps": 100
+          }
+        }
+      },
+      "fixed_operating_point": {
+        "score": "one_minus_normalized_entropy",
+        "temperature": 1.058585204378138,
+        "accept_threshold": 0.450607270898978,
+        "handoff_threshold": 0.8731788589862569,
+        "accept_operator": ">=",
+        "handoff_operator": "<=",
+        "handoff_quantile": 0.3,
+        "handoff_quantile_population": "all 4000 February known validation rows, not accepted rows",
+        "validation_handoff_fraction_of_all_known": 0.20025,
+        "validation_known_retention": 0.90025,
+        "source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline500_entropy_control/seed42/summary.json",
+        "handoff_source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_selective_route_readout/summary.json"
+      },
+      "old_cache_paths": {
+        "features": "experiments/2026-10-04_matched_instagram_support/runs/seed42/features.npz",
+        "manifest": "experiments/2026-10-04_matched_instagram_support/runs/seed42/input_manifest.json",
+        "feature_receipt": "experiments/2026-10-04_matched_instagram_support/runs/seed42/feature_receipt.json",
+        "summary": "experiments/2026-10-04_matched_instagram_support/runs/seed42/summary.json"
+      },
+      "old_shape": [
+        103902,
+        448
+      ],
+      "model_config": {
+        "model": "M2",
+        "seed": 42,
+        "budget": 5000,
+        "lr": 1e-05,
+        "alpha": 0.5,
+        "tau": 2.0,
+        "drop": null,
+        "tap": "refined",
+        "bn_freeze": true,
+        "bn_affine_freeze": false,
+        "schedule": "constant",
+        "max_epochs": 1,
+        "patience": 0,
+        "batch": 64,
+        "freeze": "none",
+        "lr_mult": 1.0,
+        "l2sp": 0.0,
+        "ldifs": 0.0,
+        "weight_decay": 0.0001,
+        "warmup_epochs": 0.0,
+        "name": "Native_domain_paired100",
+        "oe_weight": 0.1,
+        "continuation_checkpoint_sha256": "150dfa7755058ae3fbaa80c6d429f61580c617ea290dbd3eaf77ffe2cb85075e",
+        "train_input": "500ms",
+        "selection_input": "none_last_step100",
+        "optimizer_steps": 100
+      },
+      "cache_paths": {
+        "features": "experiments/2026-10-04_domain_coverage/runs/training_features/seed42/features.npz",
+        "manifest": "experiments/2026-10-04_domain_coverage/runs/training_features/seed42/input_manifest.json",
+        "feature_receipt": "experiments/2026-10-04_domain_coverage/runs/training_features/seed42/feature_receipt.json",
+        "summary": "experiments/2026-10-04_domain_coverage/runs/training_features/seed42/feature_receipt.json"
+      }
+    },
+    "43": {
+      "original_A_checkpoint": {
+        "run_dir": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed43/mix25/runs/seed43_n5000/Deadline_teacher_1000ms",
+        "checkpoint_path": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed43/mix25/runs/seed43_n5000/Deadline_teacher_1000ms/best.pt",
+        "checkpoint_sha256": "75ccc8218b98adc9328ea2ca5a9610aed28f3c3a7b1c2d0bf49d7a5a500452ad",
+        "checkpoint_bytes": 3661447,
+        "parameters": 897641,
+        "config_source": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed43/mix25/runs/seed43_n5000/Deadline_teacher_1000ms/config.json",
+        "metrics_source": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed43/mix25/runs/seed43_n5000/Deadline_teacher_1000ms/metrics.json",
+        "class_order_source": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed43/mix25/data_manifest.json",
+        "selected_epoch": 16,
+        "train_input_ms": 1000,
+        "evaluation_input_ms": 500
+      },
+      "extractor_state_sha256": "977306ae9cb61a5e0b4c878ec12e6def6616719a5d5b812a5b1519b73979795e",
+      "roles": {
+        "0_source_known": {
+          "rows": 100000,
+          "unique_source_ids": 100000,
+          "multiplicity_sum": 100000,
+          "unique_FP32_feature_patterns": 92651
+        },
+        "1_native_known": {
+          "rows": 46,
+          "capture_sessions": 44,
+          "multiplicity_sum": 1600,
+          "unique_FP32_feature_patterns": 46
+        },
+        "2_source_outside": {
+          "rows": 3801,
+          "unique_source_ids": 3801,
+          "multiplicity_sum": 4800,
+          "unique_FP32_feature_patterns": 3628
+        },
+        "3_native_outside": {
+          "rows": 24,
+          "capture_sessions": 24,
+          "multiplicity_sum": 1600,
+          "unique_FP32_feature_patterns": 24
+        }
+      },
+      "all_unique_FP32_feature_patterns": 96322,
+      "source_native_identical_FP32_feature_patterns": 0,
+      "multirow_native_sessions": {
+        "train_youtube_2": {
+          "row_ids": [
+            "native_known:0",
+            "native_known:1"
+          ],
+          "original_row_multiplicities": [
+            15.333333333333332,
+            12.0
+          ],
+          "selector_total_weight": 0.004270833333333333
+        },
+        "train_youtube_4": {
+          "row_ids": [
+            "native_known:9",
+            "native_known:10"
+          ],
+          "original_row_multiplicities": [
+            10.0,
+            8.666666666666666
+          ],
+          "selector_total_weight": 0.0029166666666666664
+        }
+      },
+      "fixed_experts": {
+        "B": {
+          "kind": "source_only_100step_continuation",
+          "checkpoint_path": "experiments/2026-10-04_native_oe_confirmation/runs/seed43/B/last.pt",
+          "checkpoint_sha256": "efe15cb4f15724a354f20c5d46e36b0848dda68c7b90dbae526c49afa729b94a"
+        },
+        "U": {
+          "kind": "original_A_encoder_with_frozen_U_terminal_head",
+          "base_checkpoint": {
+            "kind": "original_teacher",
+            "checkpoint_path": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed43/mix25/runs/seed43_n5000/Deadline_teacher_1000ms/best.pt",
+            "checkpoint_sha256": "75ccc8218b98adc9328ea2ca5a9610aed28f3c3a7b1c2d0bf49d7a5a500452ad"
+          },
+          "terminal_head_path": "experiments/2026-10-04_matched_instagram_support/runs/seed43/terminal_head.pt",
+          "terminal_head_sha256": "9cde966e7a108cd2e105455edf0b6098f81b54fa3a1b7c26afe82d9b0b1b3007",
+          "result_path": "experiments/2026-10-04_matched_instagram_support/runs/seed43/result.json",
+          "feature_receipt_path": "experiments/2026-10-04_matched_instagram_support/runs/seed43/feature_receipt.json",
+          "config": {
+            "model": "M2",
+            "seed": 43,
+            "budget": 5000,
+            "lr": 1e-05,
+            "alpha": 0.5,
+            "tau": 2.0,
+            "drop": null,
+            "tap": "refined",
+            "bn_freeze": true,
+            "bn_affine_freeze": false,
+            "schedule": "constant",
+            "max_epochs": 1,
+            "patience": 0,
+            "batch": 64,
+            "freeze": "none",
+            "lr_mult": 1.0,
+            "l2sp": 0.0,
+            "ldifs": 0.0,
+            "weight_decay": 0.0001,
+            "warmup_epochs": 0.0,
+            "name": "Native_domain_paired100",
+            "oe_weight": 0.1,
+            "continuation_checkpoint_sha256": "75ccc8218b98adc9328ea2ca5a9610aed28f3c3a7b1c2d0bf49d7a5a500452ad",
+            "train_input": "500ms",
+            "selection_input": "none_last_step100",
+            "optimizer_steps": 100
+          }
+        }
+      },
+      "fixed_operating_point": {
+        "score": "one_minus_normalized_entropy",
+        "temperature": 1.0775446553270271,
+        "accept_threshold": 0.46732825782566656,
+        "handoff_threshold": 0.8762751175111243,
+        "accept_operator": ">=",
+        "handoff_operator": "<=",
+        "handoff_quantile": 0.3,
+        "handoff_quantile_population": "all 4000 February known validation rows, not accepted rows",
+        "validation_handoff_fraction_of_all_known": 0.20025,
+        "validation_known_retention": 0.90025,
+        "source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline500_entropy_control/seed43/summary.json",
+        "handoff_source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_selective_route_readout/summary.json"
+      },
+      "old_cache_paths": {
+        "features": "experiments/2026-10-04_matched_instagram_support/runs/seed43/features.npz",
+        "manifest": "experiments/2026-10-04_matched_instagram_support/runs/seed43/input_manifest.json",
+        "feature_receipt": "experiments/2026-10-04_matched_instagram_support/runs/seed43/feature_receipt.json",
+        "summary": "experiments/2026-10-04_matched_instagram_support/runs/seed43/summary.json"
+      },
+      "old_shape": [
+        103871,
+        448
+      ],
+      "model_config": {
+        "model": "M2",
+        "seed": 43,
+        "budget": 5000,
+        "lr": 1e-05,
+        "alpha": 0.5,
+        "tau": 2.0,
+        "drop": null,
+        "tap": "refined",
+        "bn_freeze": true,
+        "bn_affine_freeze": false,
+        "schedule": "constant",
+        "max_epochs": 1,
+        "patience": 0,
+        "batch": 64,
+        "freeze": "none",
+        "lr_mult": 1.0,
+        "l2sp": 0.0,
+        "ldifs": 0.0,
+        "weight_decay": 0.0001,
+        "warmup_epochs": 0.0,
+        "name": "Native_domain_paired100",
+        "oe_weight": 0.1,
+        "continuation_checkpoint_sha256": "75ccc8218b98adc9328ea2ca5a9610aed28f3c3a7b1c2d0bf49d7a5a500452ad",
+        "train_input": "500ms",
+        "selection_input": "none_last_step100",
+        "optimizer_steps": 100
+      },
+      "cache_paths": {
+        "features": "experiments/2026-10-04_domain_coverage/runs/training_features/seed43/features.npz",
+        "manifest": "experiments/2026-10-04_domain_coverage/runs/training_features/seed43/input_manifest.json",
+        "feature_receipt": "experiments/2026-10-04_domain_coverage/runs/training_features/seed43/feature_receipt.json",
+        "summary": "experiments/2026-10-04_domain_coverage/runs/training_features/seed43/feature_receipt.json"
+      }
+    },
+    "44": {
+      "original_A_checkpoint": {
+        "run_dir": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed44/mix25/runs/seed44_n5000/Deadline_teacher_1000ms",
+        "checkpoint_path": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed44/mix25/runs/seed44_n5000/Deadline_teacher_1000ms/best.pt",
+        "checkpoint_sha256": "71fb4f177c29395cd1d9fea78842867bb0c36dceb0b23b2db878b95be74f5023",
+        "checkpoint_bytes": 3661447,
+        "parameters": 897641,
+        "config_source": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed44/mix25/runs/seed44_n5000/Deadline_teacher_1000ms/config.json",
+        "metrics_source": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed44/mix25/runs/seed44_n5000/Deadline_teacher_1000ms/metrics.json",
+        "class_order_source": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed44/mix25/data_manifest.json",
+        "selected_epoch": 5,
+        "train_input_ms": 1000,
+        "evaluation_input_ms": 500
+      },
+      "extractor_state_sha256": "7ddff3fb605e3206e3de6cb271339bcb6b81ce38b5a643aecac0b10dbcc456f6",
+      "roles": {
+        "0_source_known": {
+          "rows": 100000,
+          "unique_source_ids": 100000,
+          "multiplicity_sum": 100000,
+          "unique_FP32_feature_patterns": 92608
+        },
+        "1_native_known": {
+          "rows": 46,
+          "capture_sessions": 44,
+          "multiplicity_sum": 1600,
+          "unique_FP32_feature_patterns": 46
+        },
+        "2_source_outside": {
+          "rows": 3818,
+          "unique_source_ids": 3818,
+          "multiplicity_sum": 4800,
+          "unique_FP32_feature_patterns": 3642
+        },
+        "3_native_outside": {
+          "rows": 24,
+          "capture_sessions": 24,
+          "multiplicity_sum": 1600,
+          "unique_FP32_feature_patterns": 24
+        }
+      },
+      "all_unique_FP32_feature_patterns": 96292,
+      "source_native_identical_FP32_feature_patterns": 0,
+      "multirow_native_sessions": {
+        "train_youtube_2": {
+          "row_ids": [
+            "native_known:0",
+            "native_known:1"
+          ],
+          "original_row_multiplicities": [
+            12.666666666666666,
+            10.666666666666666
+          ],
+          "selector_total_weight": 0.003645833333333333
+        },
+        "train_youtube_4": {
+          "row_ids": [
+            "native_known:9",
+            "native_known:10"
+          ],
+          "original_row_multiplicities": [
+            11.333333333333332,
+            12.666666666666666
+          ],
+          "selector_total_weight": 0.00375
+        }
+      },
+      "fixed_experts": {
+        "B": {
+          "kind": "source_only_100step_continuation",
+          "checkpoint_path": "experiments/2026-10-04_native_oe_confirmation/runs/seed44/B/last.pt",
+          "checkpoint_sha256": "b5c11dd54c11902f78eeceec38db09a6e6e5f01db7c61450a1235da1ba7c66d3"
+        },
+        "U": {
+          "kind": "original_A_encoder_with_frozen_U_terminal_head",
+          "base_checkpoint": {
+            "kind": "original_teacher",
+            "checkpoint_path": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed44/mix25/runs/seed44_n5000/Deadline_teacher_1000ms/best.pt",
+            "checkpoint_sha256": "71fb4f177c29395cd1d9fea78842867bb0c36dceb0b23b2db878b95be74f5023"
+          },
+          "terminal_head_path": "experiments/2026-10-04_matched_instagram_support/runs/seed44/terminal_head.pt",
+          "terminal_head_sha256": "088abca8b7b53ab61574f91613a9a409b485414142a9eb8a65363ab67bd8b84d",
+          "result_path": "experiments/2026-10-04_matched_instagram_support/runs/seed44/result.json",
+          "feature_receipt_path": "experiments/2026-10-04_matched_instagram_support/runs/seed44/feature_receipt.json",
+          "config": {
+            "model": "M2",
+            "seed": 44,
+            "budget": 5000,
+            "lr": 1e-05,
+            "alpha": 0.5,
+            "tau": 2.0,
+            "drop": null,
+            "tap": "refined",
+            "bn_freeze": true,
+            "bn_affine_freeze": false,
+            "schedule": "constant",
+            "max_epochs": 1,
+            "patience": 0,
+            "batch": 64,
+            "freeze": "none",
+            "lr_mult": 1.0,
+            "l2sp": 0.0,
+            "ldifs": 0.0,
+            "weight_decay": 0.0001,
+            "warmup_epochs": 0.0,
+            "name": "Native_domain_paired100",
+            "oe_weight": 0.1,
+            "continuation_checkpoint_sha256": "71fb4f177c29395cd1d9fea78842867bb0c36dceb0b23b2db878b95be74f5023",
+            "train_input": "500ms",
+            "selection_input": "none_last_step100",
+            "optimizer_steps": 100
+          }
+        }
+      },
+      "fixed_operating_point": {
+        "score": "one_minus_normalized_entropy",
+        "temperature": 1.0316904564561242,
+        "accept_threshold": 0.48220280357484846,
+        "handoff_threshold": 0.8816454409419531,
+        "accept_operator": ">=",
+        "handoff_operator": "<=",
+        "handoff_quantile": 0.3,
+        "handoff_quantile_population": "all 4000 February known validation rows, not accepted rows",
+        "validation_handoff_fraction_of_all_known": 0.20025,
+        "validation_known_retention": 0.90025,
+        "source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline500_entropy_control/seed44/summary.json",
+        "handoff_source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_selective_route_readout/summary.json"
+      },
+      "old_cache_paths": {
+        "features": "experiments/2026-10-04_matched_instagram_support/runs/seed44/features.npz",
+        "manifest": "experiments/2026-10-04_matched_instagram_support/runs/seed44/input_manifest.json",
+        "feature_receipt": "experiments/2026-10-04_matched_instagram_support/runs/seed44/feature_receipt.json",
+        "summary": "experiments/2026-10-04_matched_instagram_support/runs/seed44/summary.json"
+      },
+      "old_shape": [
+        103888,
+        448
+      ],
+      "model_config": {
+        "model": "M2",
+        "seed": 44,
+        "budget": 5000,
+        "lr": 1e-05,
+        "alpha": 0.5,
+        "tau": 2.0,
+        "drop": null,
+        "tap": "refined",
+        "bn_freeze": true,
+        "bn_affine_freeze": false,
+        "schedule": "constant",
+        "max_epochs": 1,
+        "patience": 0,
+        "batch": 64,
+        "freeze": "none",
+        "lr_mult": 1.0,
+        "l2sp": 0.0,
+        "ldifs": 0.0,
+        "weight_decay": 0.0001,
+        "warmup_epochs": 0.0,
+        "name": "Native_domain_paired100",
+        "oe_weight": 0.1,
+        "continuation_checkpoint_sha256": "71fb4f177c29395cd1d9fea78842867bb0c36dceb0b23b2db878b95be74f5023",
+        "train_input": "500ms",
+        "selection_input": "none_last_step100",
+        "optimizer_steps": 100
+      },
+      "cache_paths": {
+        "features": "experiments/2026-10-04_domain_coverage/runs/training_features/seed44/features.npz",
+        "manifest": "experiments/2026-10-04_domain_coverage/runs/training_features/seed44/input_manifest.json",
+        "feature_receipt": "experiments/2026-10-04_domain_coverage/runs/training_features/seed44/feature_receipt.json",
+        "summary": "experiments/2026-10-04_domain_coverage/runs/training_features/seed44/feature_receipt.json"
+      }
+    }
+  },
+  "optimizer": {
+    "lr": 1.0,
+    "max_iter": 500,
+    "max_eval": 1000,
+    "tolerance_grad": 1e-06,
+    "tolerance_change": 1e-10,
+    "history_size": 20,
+    "line_search_fn": "strong_wolfe"
+  },
+  "L2_coefficient": 0.001,
+  "gate_cut": 0.5,
+  "role_total_weights": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+  ],
+  "old_native_weight_scale": 0.5,
+  "new_native_role_multiplicity_sum": 800.0,
+  "new_A_feature_batch_size": 1,
+  "feature_dtype": "float32",
+  "fit_dtype": "float64",
+  "new_expert_fits": 0,
+  "calibration_fits": 0,
+  "source_arrays_are_TRAIN_only": true,
+  "pending": [],
+  "dependency_versions": {
+    "torch": "2.14.0",
+    "numpy": "2.5.3",
+    "cesnet-models": "0.4.1"
+  },
+  "admitted_new_TRAIN_rows": 23,
+  "admitted_new_known_rows": 12,
+  "admitted_new_outside_rows": 11,
+  "new_A_feature_forward_rows": 69,
+  "new_A_feature_forward_batches": 69,
+  "training_cells": {
+    "youtube/fullpage": {
+      "registered": 2,
+      "admitted": 2,
+      "missing": 0
+    },
+    "python/document_only": {
+      "registered": 2,
+      "admitted": 2,
+      "missing": 0
+    },
+    "snapchat/fullpage": {
+      "registered": 2,
+      "admitted": 2,
+      "missing": 0
+    },
+    "cloudflare/document_only": {
+      "registered": 2,
+      "admitted": 2,
+      "missing": 0
+    },
+    "spotify/fullpage": {
+      "registered": 2,
+      "admitted": 2,
+      "missing": 0
+    },
+    "discord/document_only": {
+      "registered": 2,
+      "admitted": 2,
+      "missing": 0
+    },
+    "youtube/document_only": {
+      "registered": 2,
+      "admitted": 2,
+      "missing": 0
+    },
+    "python/fullpage": {
+      "registered": 2,
+      "admitted": 2,
+      "missing": 0
+    },
+    "snapchat/document_only": {
+      "registered": 2,
+      "admitted": 2,
+      "missing": 0
+    },
+    "cloudflare/fullpage": {
+      "registered": 2,
+      "admitted": 2,
+      "missing": 0
+    },
+    "spotify/document_only": {
+      "registered": 2,
+      "admitted": 2,
+      "missing": 0
+    },
+    "discord/fullpage": {
+      "registered": 2,
+      "admitted": 1,
+      "missing": 1
+    }
+  },
+  "sources_sha256": {
+    "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed42/mix25/data_manifest.json": "d9762b6bd6d501fa8c1eee376f28eebc4d24655c5bd436cb49872cd2d79ab2be",
+    "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_1000ms/best.pt": "150dfa7755058ae3fbaa80c6d429f61580c617ea290dbd3eaf77ffe2cb85075e",
+    "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed43/mix25/data_manifest.json": "87e19f1b65bac5bd388b4e68af1d30df30c6e01e77f424c009b3003757506c2c",
+    "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed43/mix25/runs/seed43_n5000/Deadline_teacher_1000ms/best.pt": "75ccc8218b98adc9328ea2ca5a9610aed28f3c3a7b1c2d0bf49d7a5a500452ad",
+    "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed44/mix25/data_manifest.json": "e4aabe069884ef7158af4550b2409a38ea0dd9aaa3f4b3e3a501cf6bbc1643d0",
+    "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed44/mix25/runs/seed44_n5000/Deadline_teacher_1000ms/best.pt": "71fb4f177c29395cd1d9fea78842867bb0c36dceb0b23b2db878b95be74f5023",
+    "experiments/2026-10-01_autoloop/pilot_train.py": "57c140c8f494a54f8d029aab7b133c4f6306ceeee3b8e139c6e9b3e97110c6f6",
+    "experiments/2026-10-01_autoloop/runner.py": "1628dce4089efd67b3f6fa9bf6b749e90dc04183d8388b7ede8549a39448f9b6",
+    "experiments/2026-10-01_autoloop/teacher_lab.py": "7d4e140fb36c69dedc82f1fcacd0325a59844bc1a9559a93674952fec3c6be90",
+    "experiments/2026-10-04_domain_coverage/design.json": "ffad32e6e32cd9cd7e75323a09a05eee8e0dadc835a15127075b59550ea46c65",
+    "experiments/2026-10-04_domain_coverage/fit_gate.py": "79be5fcdd4b32f6c12457b6ead9a4f4d6b1b6991d49da3d753d2d9599d8ec880",
+    "experiments/2026-10-04_domain_coverage/prepare_training.py": "58ccabb63144f44b8134f4fd4cd041f037633e3f785edecf544fafa6daff028f",
+    "experiments/2026-10-04_domain_coverage/training/admission.json": "a3e539f6c8397591885227da82d214e8c9fd9cb0c9375ec8937b9c866d2fbbcd",
+    "experiments/2026-10-04_domain_coverage/training/admitted_data/input_manifest.json": "a3e539f6c8397591885227da82d214e8c9fd9cb0c9375ec8937b9c866d2fbbcd",
+    "experiments/2026-10-04_domain_coverage/training/admitted_data/inputs.npz": "572d0539cd3a445408e9c29c80bba9676005a3fd02b7d740119dcf532598b36b",
+    "experiments/2026-10-04_domain_selector/fit_gate.py": "1298e8677d1d941b7bd01c07160809100e0fe4444b974fe2ecfe76ae4518fcd3",
+    "experiments/2026-10-04_domain_selector/readiness.json": "ce6c44371b71cffb04bfffee677a7f52e09c67bff0b03fd3e15d1e84690d25ea",
+    "experiments/2026-10-04_domain_selector/training_plan.json": "ab1420eddf9546b075b184db5124cdb7543b9fc3c6a33f6962ff346ce59d58d6",
+    "experiments/2026-10-04_matched_instagram_support/runs/seed42/feature_receipt.json": "a83e684051fa570912c0ae58f6b8d63971a72925350d296e44519ea6466694eb",
+    "experiments/2026-10-04_matched_instagram_support/runs/seed42/features.npz": "a90a39e3b5f266e155003dacf232b83f179c18116dc248b82c7854314ce7598d",
+    "experiments/2026-10-04_matched_instagram_support/runs/seed42/input_manifest.json": "80627986dc83b76c13b71c0d1547a7c3d8a9c0bbc9f193ba990c3255bdbd9d95",
+    "experiments/2026-10-04_matched_instagram_support/runs/seed42/summary.json": "5b25ef6435c323fdf1fc384fb9e54573054b7ec2cd02119409736d89603e884c",
+    "experiments/2026-10-04_matched_instagram_support/runs/seed43/feature_receipt.json": "938b3e53a10a7d948548c034ecb957b57e010afdc0f35545a64bc62720c891dc",
+    "experiments/2026-10-04_matched_instagram_support/runs/seed43/features.npz": "8efdfbd4e07275c5e63ead9bee4fca3b0c674cd1b4ad2a706b6553e42694c3e6",
+    "experiments/2026-10-04_matched_instagram_support/runs/seed43/input_manifest.json": "e80e5e1d3cf884edbb44e3fb6cd050891d4cf8892c0ea69fc7988b060512551a",
+    "experiments/2026-10-04_matched_instagram_support/runs/seed43/summary.json": "2aa8effb83639485d91fef73293cc9f34098e97068d875111b49a6abd678b321",
+    "experiments/2026-10-04_matched_instagram_support/runs/seed44/feature_receipt.json": "f53a74dbd1b73f586513dc371dd5c503a9e396c2f0fe1ddc19df2c707c9efdf8",
+    "experiments/2026-10-04_matched_instagram_support/runs/seed44/features.npz": "c27ca317d3d3706306c782105e3c72bf6007c6d724e4d1ddcc492c7ec6e2e399",
+    "experiments/2026-10-04_matched_instagram_support/runs/seed44/input_manifest.json": "5d6f030f37f633d8603949338252c25a17b93697caf600f38297da7fe917c940",
+    "experiments/2026-10-04_matched_instagram_support/runs/seed44/summary.json": "40e1fa9224c3760d0a49b9f98966f173d925f789dce5f1843d52e51ef0cfc358",
+    "research/2026-09-22_plan_support/.venv/lib/python3.12/site-packages/cesnet_models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "research/2026-09-22_plan_support/.venv/lib/python3.12/site-packages/cesnet_models/_models_meta.py": "09ad6e433accdb89d61d0bd20bab563e737bcb411c5d39d259a0d8bca97ffb36",
+    "research/2026-09-22_plan_support/.venv/lib/python3.12/site-packages/cesnet_models/architectures/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "research/2026-09-22_plan_support/.venv/lib/python3.12/site-packages/cesnet_models/architectures/cnn_resblock.py": "67a37c0f2d1530351280940a8257b2ed5e1f083b959f82dfe9f43953999c2790",
+    "research/2026-09-22_plan_support/.venv/lib/python3.12/site-packages/cesnet_models/architectures/embedding_model_wrapper.py": "1099e79aaa4d3993742916918a360100d43126dc3863d476b0600682a1fe6e62",
+    "research/2026-09-22_plan_support/.venv/lib/python3.12/site-packages/cesnet_models/architectures/multimodal_cesnet.py": "694b7d3c7f54a78961739ef5c67aff20aff186de489683244d97aace086e0b11",
+    "research/2026-09-22_plan_support/.venv/lib/python3.12/site-packages/cesnet_models/architectures/multimodal_cesnet_enhanced.py": "665c2a1e2e81ecf70bc520862e6b2ff0b4e643697d9c0f8f40911e9eff63b533",
+    "research/2026-09-22_plan_support/.venv/lib/python3.12/site-packages/cesnet_models/constants.py": "2750f7aec1cb541a7d631dabc05192aaa56984a3a7c97a27108919d3bdff3166",
+    "research/2026-09-22_plan_support/.venv/lib/python3.12/site-packages/cesnet_models/helpers.py": "105e3c84a2670daf211918c0048785885fea6fc4b65e0b92be2db22c4e5ef398",
+    "research/2026-09-22_plan_support/.venv/lib/python3.12/site-packages/cesnet_models/models.py": "b88bbaa88aac381566c098c56912af709d8a94776371dc1e6fbddff044a57d52",
+    "research/2026-09-22_plan_support/.venv/lib/python3.12/site-packages/cesnet_models/transforms.py": "8034422581347477b3dce79c4671ed3c045dd2005a7b72c5c0d000e5b94e4bd3"
+  },
+  "registered_utc": "2026-10-04T04:15:49.829006+00:00",
+  "draft_source_sha256": "636c3eefa529c56e68f5c14ccddf1cea284e6f3539ded2541afefda295911480"
+}

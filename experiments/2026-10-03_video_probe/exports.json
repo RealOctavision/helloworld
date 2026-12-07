@@ -1,0 +1,72 @@
+{
+  "rows": [
+    {
+      "experiment": "2026-10-03_video_probe",
+      "folder": "youtube_fullpage",
+      "command": [
+        "docker",
+        "run",
+        "--rm",
+        "--network",
+        "none",
+        "--cap-drop",
+        "ALL",
+        "--read-only",
+        "--tmpfs",
+        "/tmp",
+        "--mount",
+        "type=bind,src=~/Dev/캡스톤디자인/experiments/2026-10-03_video_probe/captures/youtube_fullpage/capture.pcap,dst=/input.pcap,readonly",
+        "--mount",
+        "type=bind,src=~/Dev/캡스톤디자인/experiments/2026-10-03_video_probe/captures/youtube_fullpage,dst=/output",
+        "sha256:a012230fb6d6eea2fb75dd80884bcacc5a451ccbe7b57ea2676a3b76a89931fe",
+        "-i",
+        "pcap;file=/input.pcap",
+        "-s",
+        "cache;active=300;inactive=30",
+        "-p",
+        "pstats",
+        "-p",
+        "quic",
+        "-o",
+        "text;file=/output/exporter.txt;mac"
+      ],
+      "image_id": "sha256:a012230fb6d6eea2fb75dd80884bcacc5a451ccbe7b57ea2676a3b76a89931fe",
+      "pcap_sha256": "1cec987a04dc7ac99c2f86ecc004cf944f24341dacc096c137f25223f4c87808",
+      "export_sha256": "833b7360d48ec58a5507ebc792f8532717e4e4528d79df4252582fb1b4546268"
+    },
+    {
+      "experiment": "2026-10-03_video_ready_probe",
+      "folder": "youtube_fullpage",
+      "command": [
+        "docker",
+        "run",
+        "--rm",
+        "--network",
+        "none",
+        "--cap-drop",
+        "ALL",
+        "--read-only",
+        "--tmpfs",
+        "/tmp",
+        "--mount",
+        "type=bind,src=~/Dev/캡스톤디자인/experiments/2026-10-03_video_ready_probe/captures/youtube_fullpage/capture.pcap,dst=/input.pcap,readonly",
+        "--mount",
+        "type=bind,src=~/Dev/캡스톤디자인/experiments/2026-10-03_video_ready_probe/captures/youtube_fullpage,dst=/output",
+        "sha256:a012230fb6d6eea2fb75dd80884bcacc5a451ccbe7b57ea2676a3b76a89931fe",
+        "-i",
+        "pcap;file=/input.pcap",
+        "-s",
+        "cache;active=300;inactive=30",
+        "-p",
+        "pstats",
+        "-p",
+        "quic",
+        "-o",
+        "text;file=/output/exporter.txt;mac"
+      ],
+      "image_id": "sha256:a012230fb6d6eea2fb75dd80884bcacc5a451ccbe7b57ea2676a3b76a89931fe",
+      "pcap_sha256": "83b3d1cdd5a4a072d791bc58c5d7b91c482ff31d644c9bfce0c7e574596e2cee",
+      "export_sha256": "9f2410d861763353d34475008a20348ea209dec18adb9b874b1960df9aff0314"
+    }
+  ]
+}

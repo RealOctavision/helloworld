@@ -1,0 +1,360 @@
+[
+  {
+    "member": "MIRAGE-AppAct-2024/ClashRoyale/1674214082_1e:65:95:7e:34:0b_com.supercell.clashroyale_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "1554eff6c98099511c52328b8cb6d71eaf20511d510ad127df201067990c6961",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 3,
+      "quic_marked_flows": 1,
+      "quic_short": 1
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/ClashRoyale/1674731932_1e:65:95:7e:34:0b_com.supercell.clashroyale_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "600b8948e523b0013d994a42a1225d30a2e413918de371524cd6bc5d5e144683",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 2
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/Crunchyroll/1673357679_2c:ae:2b:fb:3a:67_com.crunchyroll.crunchyroid_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "94e1ce0466d9c911a0003be3d71ad42db05d46402541734b70d271039a1d6ef7",
+    "kept": 0,
+    "counts": {},
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/Crunchyroll/1674727654_1e:65:95:7e:34:0b_com.crunchyroll.crunchyroid_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "43adfe41c28539ffd258a6af377ef941f4888f16842721856024d39c6bb4d9d8",
+    "kept": 0,
+    "counts": {},
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/Discord/1626169950_com.discord_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "9f3629e2d7d0d28d07ae2d733326cdec4f58f1b6cc8d1a788b8065d68554236e",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 10
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/Discord/1700584358_6a:f3:4e:82:90:ee_com.discord_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "80439307754579edfe1dde108f7df524bb9e907a8552e849a4e665b6f4565727",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 10
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/GotoMeeting/1620661799_com.gotomeeting_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "75cfd344deb232b0a0cae9f27a6cf665009f3ea59e7c741562abaab6f7b17a61",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 5
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/GotoMeeting/1645183912_1e:65:95:7e:34:0b_com.gotomeeting_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "a7629c148fc99dfc6a9001d00d2fa464730d6b355fc2ba6d8634da4328d8d73e",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 3
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/JitsiMeet/1621348018_org.jitsi.meet_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "920d53050f2a3ecd6896cd15645160e21929f15b99c6814af19691831acc8bea",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 8
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/JitsiMeet/1673524943_1e:65:95:7e:34:0b_org.jitsi.meet_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "6b4a5ee14309d6a4c93ef391c605582c747b234935a0c642c137da0025f6e72e",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 2
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/KakaoTalk/1670255967_1e:65:95:7e:34:0b_com.kakao.talk_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "73856d1a521341fc5e1d81f857ca6cdce815127e49c70fbf988badf93071bd5c",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 4
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/KakaoTalk/1670260444_1e:65:95:7e:34:0b_com.kakao.talk_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "b9314571c78c30b4d4d63bb5db34d8f7ef184989de6f7f3cfce442cdf5049ce1",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 6
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/Line/1670254116_f4:42:8f:b1:64:2f_jp.naver.line.android_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "319c337a41fa5093f1e2a5b3de818c9dc5e8d7e2871b57dc82dee56605a3b3d5",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 4
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/Line/1673260671_1e:65:95:7e:34:0b_jp.naver.line.android_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "251110ed61d4d1852c138ec33060ed060fdd8cfd4fc20cb58b302f614ecd1d43",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 4
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/Meet/1619084680_com.google.android.apps.meetings_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "5b670b20aabb1510e26388bf67c75bde76e83934e0fc2e8d7e54bcbae25eef5b",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 12,
+      "quic_marked_flows": 8,
+      "quic_short": 8
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/Meet/1700576924_6a:f3:4e:82:90:ee_com.google.android.apps.meetings_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "d4f65e6c2065557a67fcaa4bddb726d1a3e2fc06932c2a1dc4114bd7b0da6ffa",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 13,
+      "quic_marked_flows": 1,
+      "quic_short": 1
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/Messenger/1634811011_com.facebook.orca_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "21f5c0b838b5eff248c75c5d59f6e8a1ee4c636930df3be1fa42535c8a53b6f1",
+    "kept": 0,
+    "counts": {},
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/Messenger/1702567472_6a:f3:4e:82:90:ee_com.facebook.orca_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "698f7154f202245851fdde350c87159fa1e92b0d15f298dd968a2f15be8d3bef",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 23,
+      "quic_marked_flows": 7,
+      "nonexact_quic": 7
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/Omlet/1671182160_1e:65:95:7e:34:0b_mobisocial.arcade_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "7cb35f84fc300850d2b54dbe0de56eac5010b4fd71256c649d50ff267d792f51",
+    "kept": 0,
+    "counts": {},
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/Omlet/1679050235_1e:65:95:7e:34:0b_mobisocial.arcade_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "d36ddbab2ebf685a886d4768afdd3a30cf1c707012cb1f68e28a5cdbbc846a5c",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 20
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/Signal/1620987152_org.thoughtcrime.securesms_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "2f0068205f193e1a68161d0071e0ea22e7d3050128fdc9945148e05e9204f0d8",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 2
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/Signal/1671633819_1e:65:95:7e:34:0b_org.thoughtcrime.securesms_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "6970f8ba0e0157a2b60fdd90eb2eeb64e0336c43371cf3e85264ff2100187654",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 12
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/Skype/1570439348_com.skype.raider_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "4b3c8319130cd8af9240605e626ca323b832035b743ab11a4d077ae3f2a25b6b",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 24
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/Skype/1700848523_6a:f3:4e:82:90:ee_com.skype.raider_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "963f3204dc4635d2441150b7f8e2be68b40823a1499094ed06ee306124f083dd",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 25
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/Slack/1636104984_com.Slack_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "3bea50e6605b15656b9189c3458133eed490fd7fd68f5338a0e9ed0ea63dd143",
+    "kept": 0,
+    "counts": {},
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/Slack/1702562615_6a:f3:4e:82:90:ee_com.Slack_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "94c64e0d16b09833cdd32f0e52798e5e95a4a54c2c60ac5b58c71da1530a21c2",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 4
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/Teams/1619005750_com.microsoft.teams_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "f95ce57cf601ad61d1eee33f56bc058640f3cc752a40eacb62d7b26e87a4e104",
+    "kept": 1,
+    "counts": {
+      "udp_flows": 65,
+      "quic_marked_flows": 5,
+      "quic_short": 4
+    },
+    "labels": {
+      "com.google.android.googlequicksearchbox:search": 1
+    }
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/Teams/1655716031_1e:65:95:7e:34:0b_com.microsoft.teams_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "5bf3c87e7b079aa8435ffb27c32059156a69cb95c27dbef82d5426a66dcea663",
+    "kept": 0,
+    "counts": {},
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/Telegram/1634024322_org.telegram.messenger_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "40757d4fa2b64637735007cd39402532d61cdf1f5cff6a4f34156028ccde3142",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 18
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/Telegram/1670862112_1e:65:95:7e:34:0b_org.telegram.messenger_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "ac64c1eda0b03c6b12b93ac995f021b1ea849d154a4eb2bc8985a320e1373ae6",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 6
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/Trueconf/1668770060_1e:65:95:7e:34:0b_com.trueconf.videochat_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "e7f6cb634c9319a9557c4d1c60be133492e5ccb17cb2907f156f6048372e4d31",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 8
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/Trueconf/1673348296_1e:65:95:7e:34:0b_com.trueconf.videochat_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "cc7972ee0ab193b5cca5c8ece5fa779e4ae600d6399a698aef5062c33b9ca35f",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 1
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/Twitch/1670836390_1e:65:95:7e:34:0b_tv.twitch.android.app_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "091b84daad08f4d6c9e324a7984bd4c7b377fb90be89a6fd1d5d8a1625d4ebc2",
+    "kept": 0,
+    "counts": {},
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/Twitch/1679046728_1e:65:95:7e:34:0b_tv.twitch.android.app_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "446f746ce4339a8c2fd5def4fef3271613f0f330009ae48aa1e1a9543a2f456d",
+    "kept": 0,
+    "counts": {},
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/Webex/1620045733_com.cisco.webex.meetings_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "e108983af73af613e97fdd811b0d3416109e60458279147f5d2cac11bad770ee",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 2
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/Webex/1639476076_com.cisco.webex.meetings_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "f1fbdc39e8df0c9046a44089749b7e7556a468d71aa7df0df8c71761303511d1",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 13
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/WhatsApp/1620812892_com.whatsapp_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "326a029fd9c3a5accdd0c1a4c75772e211df56fa23304384adbd7e965e06925f",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 10
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/WhatsApp/1669305612_2c:ae:2b:fb:3a:67_com.whatsapp_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "ac6d270ccc2a659a5d645b7dfcb7f7d489853d1537ea011c4fdf142ed597affa",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 14
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/Zoom/1570124959_us.zoom.videomeetings_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "3d5802fb404b031dc21d92279dd905c1ea4f85c0ee33ec276482cf9b3b873cfa",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 2,
+      "quic_marked_flows": 2,
+      "quic_short": 2
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE-AppAct-2024/Zoom/1700842889_6a:f3:4e:82:90:ee_us.zoom.videomeetings_mirage2020dataset_labeled_biflows_all_packets_encryption_metadata.json",
+    "sha256": "39c067c940a3fd04e139566d01021bae42dee064db60e8d9aa7367ef47f78da2",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 12
+    },
+    "labels": {}
+  }
+]

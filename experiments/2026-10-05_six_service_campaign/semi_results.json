@@ -1,0 +1,56 @@
+{
+  "seed42_n50": {
+    "embedded_supervised_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed42_n50_student_embedded_supervised_CE",
+    "embedded_supervised_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed42_n50_student_embedded_supervised_KD",
+    "embedded_pseudo_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed42_n50_student_embedded_pseudo_CE",
+    "embedded_pseudo_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed42_n50_student_embedded_pseudo_KD"
+  },
+  "seed42_n1000": {
+    "embedded_supervised_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed42_n1000_student_embedded_supervised_CE",
+    "embedded_supervised_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed42_n1000_student_embedded_supervised_KD",
+    "embedded_pseudo_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed42_n1000_student_embedded_pseudo_CE",
+    "embedded_pseudo_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed42_n1000_student_embedded_pseudo_KD"
+  },
+  "seed43_n50": {
+    "embedded_supervised_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed43_n50_student_embedded_supervised_CE",
+    "embedded_supervised_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed43_n50_student_embedded_supervised_KD",
+    "embedded_pseudo_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed43_n50_student_embedded_pseudo_CE",
+    "embedded_pseudo_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed43_n50_student_embedded_pseudo_KD"
+  },
+  "seed44_n50": {
+    "embedded_supervised_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed44_n50_student_embedded_supervised_CE",
+    "embedded_supervised_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed44_n50_student_embedded_supervised_KD",
+    "embedded_pseudo_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed44_n50_student_embedded_pseudo_CE",
+    "embedded_pseudo_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed44_n50_student_embedded_pseudo_KD"
+  },
+  "seed42_n200": {
+    "embedded_supervised_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed42_n200_student_embedded_supervised_CE",
+    "embedded_supervised_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed42_n200_student_embedded_supervised_KD",
+    "embedded_pseudo_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed42_n200_student_embedded_pseudo_CE",
+    "embedded_pseudo_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed42_n200_student_embedded_pseudo_KD"
+  },
+  "seed43_n200": {
+    "embedded_supervised_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed43_n200_student_embedded_supervised_CE",
+    "embedded_supervised_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed43_n200_student_embedded_supervised_KD",
+    "embedded_pseudo_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed43_n200_student_embedded_pseudo_CE",
+    "embedded_pseudo_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed43_n200_student_embedded_pseudo_KD"
+  },
+  "seed44_n200": {
+    "embedded_supervised_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed44_n200_student_embedded_supervised_CE",
+    "embedded_supervised_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed44_n200_student_embedded_supervised_KD",
+    "embedded_pseudo_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed44_n200_student_embedded_pseudo_CE",
+    "embedded_pseudo_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed44_n200_student_embedded_pseudo_KD"
+  },
+  "seed43_n1000": {
+    "embedded_supervised_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed43_n1000_student_embedded_supervised_CE",
+    "embedded_supervised_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed43_n1000_student_embedded_supervised_KD",
+    "embedded_pseudo_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed43_n1000_student_embedded_pseudo_CE",
+    "embedded_pseudo_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed43_n1000_student_embedded_pseudo_KD"
+  },
+  "seed44_n1000": {
+    "embedded_supervised_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed44_n1000_student_embedded_supervised_CE",
+    "embedded_supervised_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed44_n1000_student_embedded_supervised_KD",
+    "embedded_pseudo_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed44_n1000_student_embedded_pseudo_CE",
+    "embedded_pseudo_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed44_n1000_student_embedded_pseudo_KD"
+  }
+}

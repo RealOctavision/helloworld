@@ -1,0 +1,25 @@
+{
+  "binding": {
+    "checkpoint_sha256": "79afff65c511e6ab48006bac4dd19385cc36ed7e65e37ba273cd8d7392b65ac8",
+    "train_sha256": "93edd3be18ec925c7a98e1bc56143dba45b61d6b9f9c90bc8d47bdd801b45a31",
+    "packets": 5,
+    "classes": [
+      "youtube",
+      "instagram",
+      "tiktok",
+      "snapchat",
+      "spotify",
+      "discord",
+      "microsoft-outlook",
+      "unitygames",
+      "jsdelivr",
+      "cloudflare-cdnjs",
+      "apple-privaterelay",
+      "dns-doh",
+      "openx",
+      "connectad",
+      "usercentrics"
+    ]
+  },
+  "sha256": "130571541a50f56e756ecc4f8280621952f9bfc8b78614be38c6d0df41199c75"
+}

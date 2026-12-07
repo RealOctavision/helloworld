@@ -1,0 +1,18 @@
+{
+  "status": "registered_before_download_and_admission",
+  "registered_utc": "2026-10-03T22:36:51.061213+00:00",
+  "design_sha256": "e68a5fb7390c785101bc2e70ec535c835618c2c87b221771e34d9e08bf484692",
+  "admission_script_sha256": "71e193ceeac26e7f1b9a470b740cfd6d04608fe68d82ba6fca73a9574fc1b88d",
+  "required_admitted": 4,
+  "novelty_policy": {
+    "exclude_prior_capture_id": true,
+    "exclude_prior_pcap": true,
+    "exclude_prior_raw500_tensor": true,
+    "exclude_within_U_duplicate_pcap": true,
+    "exclude_within_U_duplicate_raw500_tensor": true,
+    "required_admitted": 4,
+    "partial_admission_action": "stop_without_refill"
+  },
+  "new_model_forwards": 0,
+  "new_fits": 0
+}

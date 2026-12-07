@@ -1,0 +1,210 @@
+{
+  "bytes": 59470343,
+  "sha256": "9b59817a15837354aa8f173b524d8d1288e1bf2b350f9c33cb04779d64b529df",
+  "files": {
+    "code/run_deadline_entropy_transfer.py": {
+      "bytes": 9093,
+      "sha256": "5d846334328a5a609d54af38c84d069e1555b5b6ddd62e7c82072f4c8e67fd0e"
+    },
+    "code/run_deadline_score_probe.py": {
+      "bytes": 11056,
+      "sha256": "faea6135a039e3cbbc74cf83b7ce1162d2bc665f905acff8179801b58c480dc4"
+    },
+    "deadline_entropy_transfer/clean_trainable/202410_baseline.json": {
+      "bytes": 131805,
+      "sha256": "dd6ae4a3c678d94a84807e9fd937e36c5772682288ff5ee963c3718b0775c4f6"
+    },
+    "deadline_entropy_transfer/clean_trainable/202410_baseline_scores.npz": {
+      "bytes": 3092019,
+      "sha256": "f6cd6971edceb5d2fefc10459cc4f531b1f192c249c9252b95b3126d2883e955"
+    },
+    "deadline_entropy_transfer/clean_trainable/202503_baseline.json": {
+      "bytes": 87452,
+      "sha256": "cef62a7b9bf0d0ab69b1e1073279d1ba553dec6a0eb58aae96baa0893d80337c"
+    },
+    "deadline_entropy_transfer/clean_trainable/202503_baseline_scores.npz": {
+      "bytes": 2896385,
+      "sha256": "d8b5142a954e34b1c5227176716bdc9154104de27c0c54b7e9649baacdfb1122"
+    },
+    "deadline_entropy_transfer/clean_trainable/202503_size0.95.json": {
+      "bytes": 88015,
+      "sha256": "e8c0ddc87af07b5f0d028ad12c198afe5c09b12eabcf3f0884a0f977e7c57bb4"
+    },
+    "deadline_entropy_transfer/clean_trainable/202503_size0.95_scores.npz": {
+      "bytes": 2921551,
+      "sha256": "df1359ddd995502e0d0c87cbbf7bae60305d6cfa9a12584c912b76d838e094a1"
+    },
+    "deadline_entropy_transfer/clean_trainable/202503_size1.05.json": {
+      "bytes": 87805,
+      "sha256": "44e4ad12982553f91fc98547b540d4248a13e7395127c805b3c7dcb128974c33"
+    },
+    "deadline_entropy_transfer/clean_trainable/202503_size1.05_scores.npz": {
+      "bytes": 2919407,
+      "sha256": "9d5ff7213ab2b99cf598e41ad8c1a63ceb367fe02563f0cccede88961a3f916f"
+    },
+    "deadline_entropy_transfer/clean_trainable/202504_baseline.json": {
+      "bytes": 87551,
+      "sha256": "595a633d1f159d0a9c08397feeb1b7cedd32f15caf83f5b5bcd0f679c3a459b2"
+    },
+    "deadline_entropy_transfer/clean_trainable/202504_baseline_scores.npz": {
+      "bytes": 2934243,
+      "sha256": "8a6e028bd38e58b15a63cb7d717dc60fd47289949679c433958c9d110a48db4f"
+    },
+    "deadline_entropy_transfer/clean_trainable/202504_size0.95.json": {
+      "bytes": 87989,
+      "sha256": "d19f3582027af5bb480558d1b4b885d099a2a4be14cb3eeeb11e4ded2a42b4c7"
+    },
+    "deadline_entropy_transfer/clean_trainable/202504_size0.95_scores.npz": {
+      "bytes": 2957515,
+      "sha256": "ff78cb665e966b9529890a41a128c51eef6582e8588afaad9de20d1ec2c2efa8"
+    },
+    "deadline_entropy_transfer/clean_trainable/202504_size1.05.json": {
+      "bytes": 87799,
+      "sha256": "42edc28288a868df4b1c994f89d81bb0edebd12a1fb005571a8ea12d08e8b5a6"
+    },
+    "deadline_entropy_transfer/clean_trainable/202504_size1.05_scores.npz": {
+      "bytes": 2956832,
+      "sha256": "0a47b8b0240540e83004be64b79c3d1dea4670cb8073263c791aeb40d084ec7c"
+    },
+    "deadline_entropy_transfer/clean_trainable/202505_baseline.json": {
+      "bytes": 87516,
+      "sha256": "d9e01de53a80517e17e97b58828f2bf4a51751881bed6f4cb16833d75b1091bc"
+    },
+    "deadline_entropy_transfer/clean_trainable/202505_baseline_scores.npz": {
+      "bytes": 2949677,
+      "sha256": "f3b5f1022d12698c4d7ad849db4836f6b892db5ed8abe93f9e143970797df1b2"
+    },
+    "deadline_entropy_transfer/clean_trainable/202505_size0.95.json": {
+      "bytes": 87846,
+      "sha256": "e80adff604f747c49580cfdb327258ce74bf4d7ec0330f5f2903afb9d91ed5f6"
+    },
+    "deadline_entropy_transfer/clean_trainable/202505_size0.95_scores.npz": {
+      "bytes": 2971393,
+      "sha256": "943a96c93aad936ed645287b1b6c3c7d14c025253fd696286cb896bd7bc96ccc"
+    },
+    "deadline_entropy_transfer/clean_trainable/202505_size1.05.json": {
+      "bytes": 87689,
+      "sha256": "ee80ce11bf130473b6db915e9474117f07423b3c9af7ec4f646e3401435223e4"
+    },
+    "deadline_entropy_transfer/clean_trainable/202505_size1.05_scores.npz": {
+      "bytes": 2970125,
+      "sha256": "9e6002fb8c67a9d3b2471e0419755e569ea02694b5198fdc6b805837fe4ea97e"
+    },
+    "deadline_entropy_transfer/clean_trainable/calibration.json": {
+      "bytes": 292,
+      "sha256": "22e70861a68bbd30a19d5b6e686ea110aaca84ce15ef2c163a67b45a16ff8add"
+    },
+    "deadline_entropy_transfer/clean_trainable/validation_scores.npz": {
+      "bytes": 56920,
+      "sha256": "e2c4c76d5b731c9c0d117fa5c1c247df8bd81f401a6ab2c52a5e89a7240447fd"
+    },
+    "deadline_entropy_transfer/joint_trainable/202410_baseline.json": {
+      "bytes": 131855,
+      "sha256": "926fa49aba328e96f0bb26a9e4abfd224f78d9e403dc047ed767cbfd6760dc49"
+    },
+    "deadline_entropy_transfer/joint_trainable/202410_baseline_scores.npz": {
+      "bytes": 3093480,
+      "sha256": "ad902deef5c6e934ae56e56d271f4d24bc79b76d9382eb256b949cde90996a5e"
+    },
+    "deadline_entropy_transfer/joint_trainable/202503_baseline.json": {
+      "bytes": 87597,
+      "sha256": "a10b1bc5e8070818dcf124b8cc7961ffb9dd1138ec57535676441de4d9698265"
+    },
+    "deadline_entropy_transfer/joint_trainable/202503_baseline_scores.npz": {
+      "bytes": 2901934,
+      "sha256": "0457618f55c1b5f6ccb8efe74df8c48a98f38df903606e0dfa04f66513b39dec"
+    },
+    "deadline_entropy_transfer/joint_trainable/202503_size0.95.json": {
+      "bytes": 87701,
+      "sha256": "603a5f07c5b78ead4903a96de61a0f1a33cea9668101c4d11f71afabfb25f3d0"
+    },
+    "deadline_entropy_transfer/joint_trainable/202503_size0.95_scores.npz": {
+      "bytes": 2911553,
+      "sha256": "6d620bece3598749b34137a75590ccd27a951a2095084fb9538df3e8dc887e22"
+    },
+    "deadline_entropy_transfer/joint_trainable/202503_size1.05.json": {
+      "bytes": 87452,
+      "sha256": "69d6f7886c7fe664ce673b16dd7bced7e2f81e5bd3405c8f1ea1470b87c8a265"
+    },
+    "deadline_entropy_transfer/joint_trainable/202503_size1.05_scores.npz": {
+      "bytes": 2907625,
+      "sha256": "4d03e078a326cdeb8b50a47afd7353545efb92439b5a70de6067799909b8023b"
+    },
+    "deadline_entropy_transfer/joint_trainable/202504_baseline.json": {
+      "bytes": 87565,
+      "sha256": "56795836eaf847313995b88ab702cab1432598c3875675767e134cea64a7253d"
+    },
+    "deadline_entropy_transfer/joint_trainable/202504_baseline_scores.npz": {
+      "bytes": 2940015,
+      "sha256": "ca5c561a7f8a6f91e402c5ab77170a34a094626d1a0aabf9b465a399fd49bb5a"
+    },
+    "deadline_entropy_transfer/joint_trainable/202504_size0.95.json": {
+      "bytes": 87482,
+      "sha256": "880c6c74de54fc0f1406790f92a13f3e29f2f1e7f68e6962ec4e080782b6d647"
+    },
+    "deadline_entropy_transfer/joint_trainable/202504_size0.95_scores.npz": {
+      "bytes": 2948656,
+      "sha256": "0667226c4261fa3594d2dccbab53631f5c6010c70aea013608a5257b433380d6"
+    },
+    "deadline_entropy_transfer/joint_trainable/202504_size1.05.json": {
+      "bytes": 87603,
+      "sha256": "71f0bbf014bc156497df89702979981ff9957a964050ee6bbd4b6c74755076d7"
+    },
+    "deadline_entropy_transfer/joint_trainable/202504_size1.05_scores.npz": {
+      "bytes": 2945545,
+      "sha256": "956b681c7192f0ab747ca09cb2e798521ef7ef6a7c677adfc8165ebfbbe65a88"
+    },
+    "deadline_entropy_transfer/joint_trainable/202505_baseline.json": {
+      "bytes": 87537,
+      "sha256": "9e7107aaf3d86edcafef1257eb7a77ba0bb1429c1c0159b89ef3f93871473d72"
+    },
+    "deadline_entropy_transfer/joint_trainable/202505_baseline_scores.npz": {
+      "bytes": 2954569,
+      "sha256": "5f19c09a5f0efd7151ba3094fe924d8b056a26304728e4a7d51417a75252afbb"
+    },
+    "deadline_entropy_transfer/joint_trainable/202505_size0.95.json": {
+      "bytes": 87583,
+      "sha256": "c7861bab2df4073828651c2b534fa2544a77df58c37b090c3eacbf0fbcf3ce42"
+    },
+    "deadline_entropy_transfer/joint_trainable/202505_size0.95_scores.npz": {
+      "bytes": 2962579,
+      "sha256": "11e4e12de7dd0ee98bf7ac69c0fbf0c9c6a2d4a397c1c5d3ec7ddd81a50f6a37"
+    },
+    "deadline_entropy_transfer/joint_trainable/202505_size1.05.json": {
+      "bytes": 87423,
+      "sha256": "2a5e14b202ce77a1ee9437faf567c3e0f136ef97eaa751792d9fdf616ba667ea"
+    },
+    "deadline_entropy_transfer/joint_trainable/202505_size1.05_scores.npz": {
+      "bytes": 2959513,
+      "sha256": "6c66e339d8d0db642f057660fa781cb7a313ff2ac76cd5aa51e37165935ae26d"
+    },
+    "deadline_entropy_transfer/joint_trainable/calibration.json": {
+      "bytes": 293,
+      "sha256": "75c4ee81207d55f6cb22257d1a977de4611d7cbe373c74b91b78e4d02b0209e4"
+    },
+    "deadline_entropy_transfer/joint_trainable/validation_scores.npz": {
+      "bytes": 57110,
+      "sha256": "dff41fb4f5ea9ee525b9e14962ec41540543de2327f627c655bf5be241b66aef"
+    },
+    "deadline_entropy_transfer/plan.json": {
+      "bytes": 35778,
+      "sha256": "3e87d40587e867ebc0939b6446b1b2ad6174cffc542697e8f3f476478a05cd84"
+    },
+    "deadline_entropy_transfer/progress.json": {
+      "bytes": 92,
+      "sha256": "53ecd1d0d12d1798abf36288e4a3aab3e646f20d282b20b1b752f212ef341180"
+    },
+    "deadline_entropy_transfer/summary.json": {
+      "bytes": 2170861,
+      "sha256": "d75b133cfef0c410ee95d50a6c2618b051d2e394d1ff017cf6ffe2451673955c"
+    },
+    "entropy_transfer_references.json": {
+      "bytes": 33946,
+      "sha256": "52f704d6b039e985ef59679cff0bd2364c0d47f88ad0704c64e1c39dee042d3f"
+    },
+    "trainable_runtime_environment.json": {
+      "bytes": 207,
+      "sha256": "f0c8c933bbe62840b5eca9fcf3f6f12499e7039ab8884bf0dea8a807406de16c"
+    }
+  }
+}

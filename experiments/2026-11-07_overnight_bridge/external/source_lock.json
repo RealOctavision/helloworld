@@ -1,0 +1,204 @@
+{
+  "protocol": "61f251999eebd0a8ec3348fe9a28812619bd1ad865cc77d3b5b045e161e4d949",
+  "planner": "ce461c37e663d03083c18c71fd7ec905d45d0491c0926ae06c056f4530ddb6c1",
+  "catalogues": {
+    "96jwzrp7fd": {
+      "sha256": "ae4e9788d4ed8d0fadb88f331fe1e2bb5dfb7c428255183e9c1dd69bf8a6a5f2",
+      "rows": 53
+    },
+    "zsffy3j9y6": {
+      "sha256": "39736652b941bd63729db42424670839de01c17adbbaca868ad03df6a04b8ae0",
+      "rows": 46
+    },
+    "9frgkybxhn": {
+      "sha256": "2e90f127b2805499bf380174a1fdb6c13d04e3947682786c8981d596bd832f2c",
+      "rows": 50
+    },
+    "4b9xpz4gd3": {
+      "sha256": "2aad6f8232436de7d626fc776ae07e1de24c4216f0f7262349718086a3996ef6",
+      "rows": 25
+    }
+  },
+  "sources": [
+    {
+      "site": "Qom",
+      "dataset": "96jwzrp7fd",
+      "uid": "94223c61-5a5d-42c3-b733-7f4b8c7ca1d8",
+      "name": "Qom-02.rar",
+      "bytes": 89404454,
+      "sha256": "3a9cf9f74f8c5c852b8d361fba332c4c2b6d410eec536b440d8985e0370a8244",
+      "rank": "190417a1abf34fcabeab50620bcc6eb27d752ce024105bcdc70ac489fd9f2d8d",
+      "url": "https://data.mendeley.com/public-files/datasets/96jwzrp7fd/files/94223c61-5a5d-42c3-b733-7f4b8c7ca1d8/file_downloaded"
+    },
+    {
+      "site": "Qom",
+      "dataset": "96jwzrp7fd",
+      "uid": "5106fa3e-8acc-4b1d-b6ca-369396a3b77a",
+      "name": "Qom-20.rar",
+      "bytes": 64126026,
+      "sha256": "4360bd221fc657736a71cd6b2f7b18939533de1b0705c2cdd50cde61108a3526",
+      "rank": "234f5111ae4538ac7e4a72ca31bda88c8224f529f73e32ca4aef0a7fce5c98d5",
+      "url": "https://data.mendeley.com/public-files/datasets/96jwzrp7fd/files/5106fa3e-8acc-4b1d-b6ca-369396a3b77a/file_downloaded"
+    },
+    {
+      "site": "Qom",
+      "dataset": "96jwzrp7fd",
+      "uid": "9fe73213-1787-4e2b-a83e-cbf28dcc1c04",
+      "name": "Qom-24.rar",
+      "bytes": 58293771,
+      "sha256": "1dafb094d6501ac71c1f1627a3afdcc1619162f65c90672e02e9c3d3ad0481b1",
+      "rank": "26648af74ae4631326998b75683e5ee2a2d6626d79d7f36865370aaa41214107",
+      "url": "https://data.mendeley.com/public-files/datasets/96jwzrp7fd/files/9fe73213-1787-4e2b-a83e-cbf28dcc1c04/file_downloaded"
+    },
+    {
+      "site": "Qom",
+      "dataset": "96jwzrp7fd",
+      "uid": "77438dad-a125-4723-a284-8df1c6bef929",
+      "name": "Qom-30.rar",
+      "bytes": 89370451,
+      "sha256": "94ebd44c5aa2e3310de3d8e61bfbcf8c5ab21720eabceb39503d20712c1d3d8a",
+      "rank": "2b62b17d8c68630551141cc060bdba75fe5d8bc6b616f99909fa62bf162d2146",
+      "url": "https://data.mendeley.com/public-files/datasets/96jwzrp7fd/files/77438dad-a125-4723-a284-8df1c6bef929/file_downloaded"
+    },
+    {
+      "site": "Baghdad",
+      "dataset": "zsffy3j9y6",
+      "uid": "53e5a789-cf08-4285-b867-f4f77038190c",
+      "name": "Iraq-21.rar",
+      "bytes": 61581553,
+      "sha256": "553b6a8840511538b514f350dc7f49521dab7f154936139b4d18df7adcb45df1",
+      "rank": "01b9fd78cbe9f6dee82bf4064ecd81d181944676eb5922cf7b707cccf93d7589",
+      "url": "https://data.mendeley.com/public-files/datasets/zsffy3j9y6/files/53e5a789-cf08-4285-b867-f4f77038190c/file_downloaded"
+    },
+    {
+      "site": "Baghdad",
+      "dataset": "zsffy3j9y6",
+      "uid": "7d8df3f5-a883-41e0-a35b-0732ecd24cd9",
+      "name": "Iraq-06.rar",
+      "bytes": 66654960,
+      "sha256": "f55871193c76601e5287a5c6a2a2c39106ee948917795ac790befef43d23cc7c",
+      "rank": "047adaef9b1c6285459ce3493c19cd3432dd608d3d1f86f48f832a34ef7ff790",
+      "url": "https://data.mendeley.com/public-files/datasets/zsffy3j9y6/files/7d8df3f5-a883-41e0-a35b-0732ecd24cd9/file_downloaded"
+    },
+    {
+      "site": "Baghdad",
+      "dataset": "zsffy3j9y6",
+      "uid": "812a81e3-cae1-4695-89d5-1c605ee619e7",
+      "name": "Iraq-27.rar",
+      "bytes": 31615972,
+      "sha256": "7f134693df91246aaa7d7921da3ad6bd7d27373a1700128de6ffad0fdb98ad09",
+      "rank": "0e16f2b7f1b8d67df24b6198edbe0c564e80735085732265170f082f8e25b5e3",
+      "url": "https://data.mendeley.com/public-files/datasets/zsffy3j9y6/files/812a81e3-cae1-4695-89d5-1c605ee619e7/file_downloaded"
+    },
+    {
+      "site": "Baghdad",
+      "dataset": "zsffy3j9y6",
+      "uid": "1fa0e4cf-7e52-480f-baf4-1fcfed1afc9a",
+      "name": "Iraq-07.rar",
+      "bytes": 67337094,
+      "sha256": "64f1dadf059e2ecda7937ca43cc9b7def0d99149080fb09235277bbdf9b6687e",
+      "rank": "19b1005cf74c61f1e260bb768d677704ccacb2ec2c7706b745229717357ebc7d",
+      "url": "https://data.mendeley.com/public-files/datasets/zsffy3j9y6/files/1fa0e4cf-7e52-480f-baf4-1fcfed1afc9a/file_downloaded"
+    },
+    {
+      "site": "Baghdad",
+      "dataset": "zsffy3j9y6",
+      "uid": "ccfed743-cf22-4a1a-b3e7-7428baa8237f",
+      "name": "Iraq-33.rar",
+      "bytes": 46479707,
+      "sha256": "50ccdab55415ae89e14f7f22b0783e5e17358915b681725daf1ef1afe94445ff",
+      "rank": "598dd64eb334c8162f03918f9d491be1dbedfa36db8cc94b4fc42f2e17d61c4d",
+      "url": "https://data.mendeley.com/public-files/datasets/zsffy3j9y6/files/ccfed743-cf22-4a1a-b3e7-7428baa8237f/file_downloaded"
+    },
+    {
+      "site": "Baghdad",
+      "dataset": "zsffy3j9y6",
+      "uid": "3612cab2-4712-423e-b2eb-1745d76e501d",
+      "name": "Iraq-17.rar",
+      "bytes": 6546745,
+      "sha256": "b68c118d5395f9d58e3a1de95eb8db8fb13da1b3a8ed32a53febe4bf6d90f17b",
+      "rank": "64bf7dbddca3f5412f4ee1f810c446708dd18adc0c2a0636bc6bc6ac58b8b188",
+      "url": "https://data.mendeley.com/public-files/datasets/zsffy3j9y6/files/3612cab2-4712-423e-b2eb-1745d76e501d/file_downloaded"
+    },
+    {
+      "site": "Baghdad",
+      "dataset": "zsffy3j9y6",
+      "uid": "b9b78ad1-4311-44e3-9134-efbe220c0432",
+      "name": "Iraq-28.rar",
+      "bytes": 17743390,
+      "sha256": "6fe3e0faf3a4396fb64597a8e3834b705a9bc46d05b555c37e068587a197e61c",
+      "rank": "80fbf5b428567fce5d50efc4a8f707221af8f829f0594c9af5fa82f619bb255a",
+      "url": "https://data.mendeley.com/public-files/datasets/zsffy3j9y6/files/b9b78ad1-4311-44e3-9134-efbe220c0432/file_downloaded"
+    },
+    {
+      "site": "Baghdad",
+      "dataset": "zsffy3j9y6",
+      "uid": "9ae13670-3c56-4748-ab40-2ac7a01275cd",
+      "name": "Iraq-12.rar",
+      "bytes": 16863441,
+      "sha256": "f678d86c09b30f803c1bc9542aa4e6e9af2d819061dd72f8e326113dd400d921",
+      "rank": "ba6464523d4ebda053019ee20b59013c4388b78084550ca2d7b9940f7064f5d5",
+      "url": "https://data.mendeley.com/public-files/datasets/zsffy3j9y6/files/9ae13670-3c56-4748-ab40-2ac7a01275cd/file_downloaded"
+    },
+    {
+      "site": "Tehran",
+      "dataset": "9frgkybxhn",
+      "uid": "47887b56-d3c1-494f-b4fa-9fa3f1b857c1",
+      "name": "Tehran-15.rar",
+      "bytes": 96397725,
+      "sha256": "d6a428a4114f4da2323cc03c5591099fef62578fc73d0077190ee599e55959e6",
+      "rank": "1cd7a8b50afff1c0094e6f22ce359176f403aedc146258d54ce63540ae62f4a9",
+      "url": "https://data.mendeley.com/public-files/datasets/9frgkybxhn/files/47887b56-d3c1-494f-b4fa-9fa3f1b857c1/file_downloaded"
+    },
+    {
+      "site": "Tehran",
+      "dataset": "4b9xpz4gd3",
+      "uid": "9d561c30-cf6d-45a2-b996-e548113e13f3",
+      "name": "Tehran-75.rar",
+      "bytes": 25799587,
+      "sha256": "a6ca103947ec105c75bfafec62afef8eaf34b2cbd76ad509656474265dd9486c",
+      "rank": "23c8a9562fd95b16b9bccc7c7b419e1f6771f50008a56136c693820d009a0e49",
+      "url": "https://data.mendeley.com/public-files/datasets/4b9xpz4gd3/files/9d561c30-cf6d-45a2-b996-e548113e13f3/file_downloaded"
+    },
+    {
+      "site": "Tehran",
+      "dataset": "9frgkybxhn",
+      "uid": "d9009174-aeef-4ac5-bb73-4aa9eff47c43",
+      "name": "Tehran-44.rar",
+      "bytes": 90439344,
+      "sha256": "483e9ec2d0b16d28884f979c54c5cfc6097718dc2cf42a9522bab39e7c62f6ee",
+      "rank": "25c6a1f1da58891f107f59b517b0906fc16422459fc965b344e95c9b30e2404b",
+      "url": "https://data.mendeley.com/public-files/datasets/9frgkybxhn/files/d9009174-aeef-4ac5-bb73-4aa9eff47c43/file_downloaded"
+    },
+    {
+      "site": "Tehran",
+      "dataset": "9frgkybxhn",
+      "uid": "360bb390-81b6-479d-b58b-e6d418c3581b",
+      "name": "Tehran-46.rar",
+      "bytes": 33016862,
+      "sha256": "d191a18102a04e4be43ce85659e2532b8701091b2db9dc189eb8707f207c8166",
+      "rank": "2656d4f07eee6b5fb3a86b30a76e3071eac8479f8429bc5c398a3d8a9ea0e32c",
+      "url": "https://data.mendeley.com/public-files/datasets/9frgkybxhn/files/360bb390-81b6-479d-b58b-e6d418c3581b/file_downloaded"
+    },
+    {
+      "site": "Tehran",
+      "dataset": "9frgkybxhn",
+      "uid": "668458db-b31d-4d15-8db9-af935b92af3f",
+      "name": "Tehran-29.rar",
+      "bytes": 58983694,
+      "sha256": "913baa7ee27216854ed3403228ed7338573542cdfa91f3f0ee4e3caf5fd3b2e1",
+      "rank": "29ac92ed257c596af5c82f5b13c8f5848d121195d71a1901e6ec9b8765cc900d",
+      "url": "https://data.mendeley.com/public-files/datasets/9frgkybxhn/files/668458db-b31d-4d15-8db9-af935b92af3f/file_downloaded"
+    },
+    {
+      "site": "Tehran",
+      "dataset": "9frgkybxhn",
+      "uid": "65cd4546-d182-4fb2-9d3d-b943ec2fa70e",
+      "name": "Tehran-47.rar",
+      "bytes": 12143910,
+      "sha256": "ea2c3a8f91a12be26368ae2c93dd367c70c318dccbedafa5161bbac9c90d0390",
+      "rank": "97fcabbf76d17968d2fcc4610a610f193f2bc11d3e7821b90b480ce494f5b2e6",
+      "url": "https://data.mendeley.com/public-files/datasets/9frgkybxhn/files/65cd4546-d182-4fb2-9d3d-b943ec2fa70e/file_downloaded"
+    }
+  ]
+}

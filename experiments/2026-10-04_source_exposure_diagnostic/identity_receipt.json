@@ -1,0 +1,147 @@
+{
+  "status": "identity_and_exposure_verified_before_scoring",
+  "created_utc": "2026-10-03T23:29:02.479201+00:00",
+  "seeds": {
+    "42": {
+      "B_outside_draws": 6400,
+      "B_outside_unique": 4753,
+      "U_outside_draws": 4800,
+      "U_outside_unique": 3832,
+      "strata": {
+        "seen_by_both_final_stages": {
+          "rows": 3832,
+          "background_rows": 1906,
+          "named_outside_rows": 1926,
+          "indices_sha256": "7dcb84508c0aa228aea4e1ae448239fed8b8e62e100cc7b2779b5f86300252f1"
+        },
+        "B_continuation_only": {
+          "rows": 921,
+          "background_rows": 460,
+          "named_outside_rows": 461,
+          "indices_sha256": "e5ffe2d4a67d93d0f3c41377fb5d02797a8f5280b204b3b98297b6e11a87c0f5"
+        },
+        "U_head_only": {
+          "rows": 0,
+          "background_rows": 0,
+          "named_outside_rows": 0,
+          "indices_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "neither_final_stage": {
+          "rows": 5247,
+          "background_rows": 2634,
+          "named_outside_rows": 2613,
+          "indices_sha256": "f3fd92c7fd67fe99701b7d46cdf6f88401f68ef809f2b8c54c9bb6907db0914a"
+        }
+      },
+      "all_rows_unique_exhaustive": true,
+      "M_V_U_overlap_feature_exact": true,
+      "source_index_ID_file_row_exact": true,
+      "M_A_extractor_matches_U": true,
+      "extractor_state_sha256": "78a92a20e903d637df53797dc41591910f0bc68fa0b9ba7e0a2448ce9953b4c8",
+      "outside_schedule_sha256": "61adc55389dbed3354f5c0ffe0d600cd5dbd91d15e107f5eab9b069f66aab30f",
+      "source_normalized_sha256": "1e46c60fdc8c88f15539212594d9a435f52563f77e300238c73cd86dc897d9ab",
+      "new_U_indices_sha256": "f1bbea8b0154b14f880839f31de3e3545ca0d8c6710d100d24616c57d53a2cdb",
+      "reused_U_logits_sha256": "d407708fd024bb9c2dd0326d929c88b68d05ae62974853cf124e63bb1000b4c2"
+    },
+    "43": {
+      "B_outside_draws": 6400,
+      "B_outside_unique": 4728,
+      "U_outside_draws": 4800,
+      "U_outside_unique": 3801,
+      "strata": {
+        "seen_by_both_final_stages": {
+          "rows": 3801,
+          "background_rows": 1965,
+          "named_outside_rows": 1836,
+          "indices_sha256": "0b66b5d0e48340845a9c109954c35347ab41e6923f8ba4017c2fce4b0c8a4bd9"
+        },
+        "B_continuation_only": {
+          "rows": 927,
+          "background_rows": 463,
+          "named_outside_rows": 464,
+          "indices_sha256": "84b1d9b7ce5629bd2b3e199617e9026b50a3f5650ec5c5a36e7755f880ddce0d"
+        },
+        "U_head_only": {
+          "rows": 0,
+          "background_rows": 0,
+          "named_outside_rows": 0,
+          "indices_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "neither_final_stage": {
+          "rows": 5272,
+          "background_rows": 2572,
+          "named_outside_rows": 2700,
+          "indices_sha256": "ec0043d2d7bdb327c68667a9d3f65826270a4f25a33535cc702f298f4ff165e2"
+        }
+      },
+      "all_rows_unique_exhaustive": true,
+      "M_V_U_overlap_feature_exact": true,
+      "source_index_ID_file_row_exact": true,
+      "M_A_extractor_matches_U": true,
+      "extractor_state_sha256": "977306ae9cb61a5e0b4c878ec12e6def6616719a5d5b812a5b1519b73979795e",
+      "outside_schedule_sha256": "3af0b2ae681a00988157d0ada4ead87b0dd99407b771105fe735a6e6a034b909",
+      "source_normalized_sha256": "1e46c60fdc8c88f15539212594d9a435f52563f77e300238c73cd86dc897d9ab",
+      "new_U_indices_sha256": "ced4760b9cc5b7b00b8077ed7c12ccd4debc96369506317b1f4bc93b87c70afb",
+      "reused_U_logits_sha256": "66483d6f9baf925044453d4a85b1847a5272c9bb5194aa600bcecfa679c0281a"
+    },
+    "44": {
+      "B_outside_draws": 6400,
+      "B_outside_unique": 4717,
+      "U_outside_draws": 4800,
+      "U_outside_unique": 3818,
+      "strata": {
+        "seen_by_both_final_stages": {
+          "rows": 3818,
+          "background_rows": 1884,
+          "named_outside_rows": 1934,
+          "indices_sha256": "d34d7abf8d3a6f4f6e50237c723a57361218d0a5a65ddc8b11783b5a90ce8dea"
+        },
+        "B_continuation_only": {
+          "rows": 899,
+          "background_rows": 462,
+          "named_outside_rows": 437,
+          "indices_sha256": "2a0f3c0230fc10ae9fb2bb7fe3cbd065e60d3a9c586b1b39e3c9237cb3bb4fe7"
+        },
+        "U_head_only": {
+          "rows": 0,
+          "background_rows": 0,
+          "named_outside_rows": 0,
+          "indices_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "neither_final_stage": {
+          "rows": 5283,
+          "background_rows": 2654,
+          "named_outside_rows": 2629,
+          "indices_sha256": "6edd3c6e1b6ef29a0a2b87e84df2d4164a85b3d58ab4794975e8d4c6d27b7de7"
+        }
+      },
+      "all_rows_unique_exhaustive": true,
+      "M_V_U_overlap_feature_exact": true,
+      "source_index_ID_file_row_exact": true,
+      "M_A_extractor_matches_U": true,
+      "extractor_state_sha256": "7ddff3fb605e3206e3de6cb271339bcb6b81ce38b5a643aecac0b10dbcc456f6",
+      "outside_schedule_sha256": "8e72df5ac899bfbf9fbeafbd77aa55a31c09b991f42ef42003d31176c430c2af",
+      "source_normalized_sha256": "1e46c60fdc8c88f15539212594d9a435f52563f77e300238c73cd86dc897d9ab",
+      "new_U_indices_sha256": "81d5e46618d283cd932b65f8d774afc78703effc636466478d8b016cb31e3976",
+      "reused_U_logits_sha256": "c44a1b2a2f7a124564b0aa81a3e3feedc4dbba3aa8db77154d4c01efc5d2e43e"
+    }
+  },
+  "B_schedule_evidence": {
+    "trainer": "experiments/2026-10-03_domain_adaptation/train_pilot.py",
+    "trainer_sha256": "3d9f435cc72d74ddfd3f4469c1bd51a2938f73b55bdc1d9a3736b1017bc2ac18",
+    "confirmation_trainer": "experiments/2026-10-04_native_oe_confirmation/train.py",
+    "expression": "data['outside'][draws['outside'][step]]",
+    "steps": 100,
+    "per_step_rows": 64
+  },
+  "background_mapping": {
+    "0": "default-background",
+    "51": "google-background",
+    "52": "facebook-background"
+  },
+  "background_rows": 5000,
+  "named_outside_rows": 5000,
+  "V_synthetic_calculation_inherited": "Unchanged V.logit_stats; V prior calculation passed. W introduces no new probability/weight formula.",
+  "all_inputs_TRAIN": true,
+  "model_scores_before_registration": 0
+}

@@ -1,0 +1,30 @@
+{
+  "first30_no_ipt": {
+    "device": "mps",
+    "rows": 8192,
+    "cuda_validation_prediction_agreement": 0.9998779296875,
+    "seconds": 0.442460666061379,
+    "rows_per_second": 18514.640121396893
+  },
+  "first30_with_ipt": {
+    "device": "mps",
+    "rows": 8192,
+    "cuda_validation_prediction_agreement": 0.9998779296875,
+    "seconds": 0.35590050008613616,
+    "rows_per_second": 23017.669258731996
+  },
+  "whole_flow_no_ipt": {
+    "device": "mps",
+    "rows": 8192,
+    "cuda_validation_prediction_agreement": 0.9998779296875,
+    "seconds": 1.0643754580523819,
+    "rows_per_second": 7696.53221335064
+  },
+  "whole_flow_with_ipt": {
+    "device": "mps",
+    "rows": 8192,
+    "cuda_validation_prediction_agreement": 0.9998779296875,
+    "seconds": 1.0670254579745233,
+    "rows_per_second": 7677.417571226867
+  }
+}

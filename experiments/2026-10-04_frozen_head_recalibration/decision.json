@@ -1,0 +1,254 @@
+{
+  "status": "separate_L_policy_recalibration_diagnostic_complete",
+  "readout_sha256": "a1c035b1eb483063e5a6f83606c354ab7bf7aa4ac56d37fbb551d847401e4d19",
+  "frozen_calibration_sha256": "47c48b6b8b5227c1c57990fb960fc174854d66b497ea7d0210cf2e64d7e61fa3",
+  "per_seed": {
+    "42": {
+      "source_vs_fixed_B": {
+        "202505": {
+          "correct_accept_delta_vs_B": -2,
+          "unknown_accept_delta_vs_B": -1,
+          "checks": {
+            "correct_accept_loss_at_most_two": true,
+            "unknown_no_increase": true
+          }
+        },
+        "QUIC22_Week47": {
+          "correct_accept_delta_vs_B": 2,
+          "unknown_accept_delta_vs_B": 3,
+          "checks": {
+            "correct_accept_loss_at_most_two": true,
+            "unknown_no_increase": false
+          }
+        }
+      },
+      "native_vs_L": {
+        "fresh_native": {
+          "correct_accept_delta_vs_L": 0,
+          "raw_correct_delta_vs_L": 0,
+          "unknown_accept_delta_vs_L": 0,
+          "checks": {
+            "correct_accept_loss_at_most_one": true,
+            "raw_argmax_unchanged": true,
+            "unknown_no_increase": true
+          }
+        },
+        "O_cloud": {
+          "correct_accept_delta_vs_L": 0,
+          "raw_correct_delta_vs_L": 0,
+          "unknown_accept_delta_vs_L": 0,
+          "checks": {
+            "correct_accept_loss_at_most_one": true,
+            "raw_argmax_unchanged": true,
+            "unknown_no_increase": true
+          }
+        }
+      },
+      "all_declared_count_checks_pass": false,
+      "interpretation": "Predeclared development count diagnostics only; no deployment-quality or full-O-cohort pass is defined"
+    },
+    "43": {
+      "source_vs_fixed_B": {
+        "202505": {
+          "correct_accept_delta_vs_B": 1,
+          "unknown_accept_delta_vs_B": 1,
+          "checks": {
+            "correct_accept_loss_at_most_two": true,
+            "unknown_no_increase": false
+          }
+        },
+        "QUIC22_Week47": {
+          "correct_accept_delta_vs_B": 4,
+          "unknown_accept_delta_vs_B": 2,
+          "checks": {
+            "correct_accept_loss_at_most_two": true,
+            "unknown_no_increase": false
+          }
+        }
+      },
+      "native_vs_L": {
+        "fresh_native": {
+          "correct_accept_delta_vs_L": 0,
+          "raw_correct_delta_vs_L": 0,
+          "unknown_accept_delta_vs_L": 0,
+          "checks": {
+            "correct_accept_loss_at_most_one": true,
+            "raw_argmax_unchanged": true,
+            "unknown_no_increase": true
+          }
+        },
+        "O_cloud": {
+          "correct_accept_delta_vs_L": 0,
+          "raw_correct_delta_vs_L": 0,
+          "unknown_accept_delta_vs_L": 0,
+          "checks": {
+            "correct_accept_loss_at_most_one": true,
+            "raw_argmax_unchanged": true,
+            "unknown_no_increase": true
+          }
+        }
+      },
+      "all_declared_count_checks_pass": false,
+      "interpretation": "Predeclared development count diagnostics only; no deployment-quality or full-O-cohort pass is defined"
+    },
+    "44": {
+      "source_vs_fixed_B": {
+        "202505": {
+          "correct_accept_delta_vs_B": 0,
+          "unknown_accept_delta_vs_B": 2,
+          "checks": {
+            "correct_accept_loss_at_most_two": true,
+            "unknown_no_increase": false
+          }
+        },
+        "QUIC22_Week47": {
+          "correct_accept_delta_vs_B": -3,
+          "unknown_accept_delta_vs_B": 8,
+          "checks": {
+            "correct_accept_loss_at_most_two": false,
+            "unknown_no_increase": false
+          }
+        }
+      },
+      "native_vs_L": {
+        "fresh_native": {
+          "correct_accept_delta_vs_L": 0,
+          "raw_correct_delta_vs_L": 0,
+          "unknown_accept_delta_vs_L": 0,
+          "checks": {
+            "correct_accept_loss_at_most_one": true,
+            "raw_argmax_unchanged": true,
+            "unknown_no_increase": true
+          }
+        },
+        "O_cloud": {
+          "correct_accept_delta_vs_L": 0,
+          "raw_correct_delta_vs_L": 0,
+          "unknown_accept_delta_vs_L": 0,
+          "checks": {
+            "correct_accept_loss_at_most_one": true,
+            "raw_argmax_unchanged": true,
+            "unknown_no_increase": true
+          }
+        }
+      },
+      "all_declared_count_checks_pass": false,
+      "interpretation": "Predeclared development count diagnostics only; no deployment-quality or full-O-cohort pass is defined"
+    }
+  },
+  "all_declared_count_checks_pass": false,
+  "O_cohort_status": "partial",
+  "model_quality_pass_not_defined": true,
+  "candidate_selected": false,
+  "policy_adopted": false,
+  "final_test_opened": false,
+  "prior_L_K_M_and_recalibration_failures_preserved": true,
+  "completed_utc": "2026-10-03T20:51:59.495744+00:00",
+  "source_aggregate_predictions": {
+    "B": {
+      "n": 3072,
+      "known": 1536,
+      "unknown": 1536,
+      "argmax_correct": 1084,
+      "correct_accepts": 935,
+      "wrong_accepts": 258,
+      "known_rejections": 343,
+      "unknown_accepts": 329,
+      "unknown_rejections": 1207
+    },
+    "L": {
+      "n": 3072,
+      "known": 1536,
+      "unknown": 1536,
+      "argmax_correct": 1077,
+      "correct_accepts": 937,
+      "wrong_accepts": 246,
+      "known_rejections": 353,
+      "unknown_accepts": 338,
+      "unknown_rejections": 1198
+    },
+    "P": {
+      "n": 3072,
+      "known": 1536,
+      "unknown": 1536,
+      "argmax_correct": 1077,
+      "correct_accepts": 937,
+      "wrong_accepts": 253,
+      "known_rejections": 346,
+      "unknown_accepts": 344,
+      "unknown_rejections": 1192
+    }
+  },
+  "source_aggregate_units": "1536 known and1536outside predictions =256 percohort x2cohorts x3seeds; notindependent1536data",
+  "native_final_prediction_comparison": {
+    "42": {
+      "fresh_native": {
+        "input_count": 48,
+        "changed_final_predictions": 0
+      },
+      "O_cloud": {
+        "input_count": 46,
+        "changed_final_predictions": 0
+      }
+    },
+    "43": {
+      "fresh_native": {
+        "input_count": 48,
+        "changed_final_predictions": 0
+      },
+      "O_cloud": {
+        "input_count": 46,
+        "changed_final_predictions": 0
+      }
+    },
+    "44": {
+      "fresh_native": {
+        "input_count": 48,
+        "changed_final_predictions": 0
+      },
+      "O_cloud": {
+        "input_count": 46,
+        "changed_final_predictions": 0
+      }
+    }
+  },
+  "interpretation_ko": [
+    "세시드의L가중치를고정하고 기존2월검증4000개에서각각온도와하위10%확신경계를한번정했다. 세보정을모두고정한뒤저장된개발logits만재평가했다.",
+    "기존참조에서정답수락합계는L937→P937로같았지만 알려진오수락246→253,외부수락338→344로늘었다. 각분모1536은256×2참조×3시드예측합계이며독립표본수가아니다.",
+    "로컬fresh48과O클라우드46의최종예측은세시드모두한행도바뀌지않았다. P의사전등록개발개수조건은세시드모두미충족이다.",
+    "이February-only일괄보정절차는L의남은보호문제를해결하지못했다. 모든가능한보정방법이불가능하다는뜻은아니며개발점수를보고온도나경계를더탐색하지않는다."
+  ],
+  "next_direction": "Test known services absent from native adaptation, with fixed models and previously adapted service controls. First establish public endpoint, unique label, HTTP3/200 and no-login feasibility; no follow-up capture or model plan registered yet.",
+  "new_neural_fits": 0,
+  "new_scalar_temperature_fits": 3,
+  "calibration_forward_rows": 12000,
+  "calibration_forward_batches": 189,
+  "evaluation_model_forwards": 0,
+  "next_endpoint_readiness": {
+    "status": "read_only_feasibility_selection_not_registered",
+    "new_network_capture_sessions": 0,
+    "new_model_forwards": 0,
+    "local_mapping_observations": {
+      "www.tiktok.com": [],
+      "www.google.com": [
+        "google-background",
+        "google-www"
+      ],
+      "www.google.cz": [
+        "google-www"
+      ],
+      "outlook.live.com": [
+        "microsoft-outlook"
+      ]
+    },
+    "availability_note": "These mapping observations do not demonstrate present HTTP3/200/no-redirect availability. Outlook requires actualpublicresponseverification. No login, authentication, or access bypass authorized by candidate readiness.",
+    "google_country_domain_policy": {
+      "source": "https://blog.google/products-and-platforms/products/search/country-code-top-level-domains/",
+      "published": "2025-04-15",
+      "accessed_utc": "2026-10-03T20:58:01.446770+00:00",
+      "fact": "Google announced a gradual redirect of country-code search domains to google.com.",
+      "inference": "Do not register google.cz as a ready no-redirect endpoint from an old service mapping alone. Actual google.cz transport was not tested."
+    },
+    "stage_gate": "Establish unchanged-contract publicendpointfeasibility or explicitly version a defensible label rule before fresh fixed-cohortregistration; no silent alias removal or endpoint substitution."
+  }
+}

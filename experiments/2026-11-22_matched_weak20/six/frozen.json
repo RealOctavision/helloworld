@@ -1,0 +1,94 @@
+{
+  "prior20": {
+    "baseline": {
+      "rows": 240000,
+      "macro_f1": 0.8981859407861383,
+      "accuracy": 0.93635,
+      "weak_macro_f1": 0.8017249924764247,
+      "weak_fp": 5357,
+      "weak_fn": 5361
+    },
+    "matched": {
+      "cohort": "prior20",
+      "arm": "matched",
+      "rank": 6,
+      "scale": 0.75,
+      "rows": 240000,
+      "macro_f1": 0.9002341863270705,
+      "accuracy": 0.9347416666666667,
+      "weak_macro_f1": 0.8068124244389703,
+      "weak_fp": 5888,
+      "weak_fn": 5457
+    },
+    "random": {
+      "cohort": "prior20",
+      "arm": "random",
+      "rank": 6,
+      "scale": 0.75,
+      "rows": 240000,
+      "macro_f1": 0.8992512376073049,
+      "accuracy": 0.934575,
+      "weak_macro_f1": 0.8041359433133575,
+      "weak_fp": 5981,
+      "weak_fn": 5404
+    },
+    "random_independent_validation": {
+      "cohort": "prior20",
+      "arm": "random",
+      "rank": 6,
+      "scale": 0.5,
+      "rows": 240000,
+      "macro_f1": 0.8992928990663344,
+      "accuracy": 0.9358916666666667,
+      "weak_macro_f1": 0.8044327269938745,
+      "weak_fp": 5720,
+      "weak_fn": 5294
+    }
+  },
+  "dev20": {
+    "baseline": {
+      "rows": 240000,
+      "macro_f1": 0.8981859407861383,
+      "accuracy": 0.93635,
+      "weak_macro_f1": 0.8006751667850522,
+      "weak_fp": 3204,
+      "weak_fn": 3446
+    },
+    "matched": {
+      "cohort": "dev20",
+      "arm": "matched",
+      "rank": 6,
+      "scale": 0.75,
+      "rows": 240000,
+      "macro_f1": 0.9005212905612012,
+      "accuracy": 0.9363875,
+      "weak_macro_f1": 0.8067232885520053,
+      "weak_fp": 3775,
+      "weak_fn": 3116
+    },
+    "random": {
+      "cohort": "dev20",
+      "arm": "random",
+      "rank": 6,
+      "scale": 0.75,
+      "rows": 240000,
+      "macro_f1": 0.8992578403908181,
+      "accuracy": 0.9364166666666667,
+      "weak_macro_f1": 0.8033555130492273,
+      "weak_fp": 3803,
+      "weak_fn": 3081
+    },
+    "random_independent_validation": {
+      "cohort": "dev20",
+      "arm": "random",
+      "rank": 6,
+      "scale": 0.75,
+      "rows": 240000,
+      "macro_f1": 0.8992578403908181,
+      "accuracy": 0.9364166666666667,
+      "weak_macro_f1": 0.8033555130492273,
+      "weak_fp": 3803,
+      "weak_fn": 3081
+    }
+  }
+}

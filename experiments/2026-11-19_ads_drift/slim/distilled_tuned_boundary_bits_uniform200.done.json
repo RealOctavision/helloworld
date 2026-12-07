@@ -1,0 +1,15 @@
+{
+  "bytes": 570086,
+  "full_dev_accuracy": 0.19190833333333332,
+  "full_dev_macro_f1": 0.023107617968380557,
+  "parent": "distilled_tuned_boundary",
+  "pilot": {
+    "tag": "distilled_tuned_boundary_bits_uniform200",
+    "mode": "uniform",
+    "average": 2.0,
+    "bytes": 570086,
+    "acc": 0.19107142857142856,
+    "f1": 0.022197966207498965
+  },
+  "source": "2304 training flows; signed margin Jacobian probes; standalone reloaded FP32 CPU classification"
+}

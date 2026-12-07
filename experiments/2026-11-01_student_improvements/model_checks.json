@@ -1,0 +1,52 @@
+[
+  {
+    "variant": "baseline",
+    "parameters": 20180,
+    "finite_forward_backward": true
+  },
+  {
+    "variant": "long150",
+    "parameters": 20180,
+    "finite_forward_backward": true
+  },
+  {
+    "variant": "size_embedding",
+    "parameters": 32860,
+    "finite_forward_backward": true
+  },
+  {
+    "variant": "rf19",
+    "parameters": 20180,
+    "finite_forward_backward": true
+  },
+  {
+    "variant": "position_pool",
+    "parameters": 22740,
+    "finite_forward_backward": true
+  },
+  {
+    "variant": "ppi_stats",
+    "parameters": 20772,
+    "finite_forward_backward": true
+  },
+  {
+    "variant": "full_stats",
+    "parameters": 21108,
+    "finite_forward_backward": true
+  },
+  {
+    "variant": "pair_relations",
+    "parameters": 20564,
+    "finite_forward_backward": true
+  },
+  {
+    "variant": "phase_direction",
+    "parameters": 20836,
+    "finite_forward_backward": true
+  },
+  {
+    "variant": "long_gap",
+    "parameters": 20756,
+    "finite_forward_backward": true
+  }
+]

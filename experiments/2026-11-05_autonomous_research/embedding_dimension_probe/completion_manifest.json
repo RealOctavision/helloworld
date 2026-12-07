@@ -1,0 +1,17 @@
+{
+  "source_code_sha256": "b924f45b114a80c2b5e414ac40a63f89efbc0f40b3688fd7264e7de30a57c8f7",
+  "protocol_sha256": "41de58cb2e39c8422047b2a6e1981d070d37c9ea4a3a88a07ac8d17db30d1c7c",
+  "report_sha256": "3055f48c59444ae2ebb37e3a3c4b41e883cc9cc81ce0a7f3d57a8f1653c02088",
+  "results_sha256": "145e65c2fc3ab7a9c043f9ae8f2fbea1aaa30291f3d07b34169dc7193c7cffcc",
+  "summary_sha256": "295124af6a7a7a0139517ec5aa310f31b7311defbc42b2364e4249c010b43ad1",
+  "readouts": 72,
+  "new_searches": 48,
+  "reused_existing": 24,
+  "float64_audit_rows": 1536,
+  "float64_id_disagreements": 0,
+  "fit_support_only": true,
+  "query_fitted": false,
+  "source_weights_unchanged": true,
+  "encoder_feature_reextraction": 0,
+  "formal_latency_claim": false
+}

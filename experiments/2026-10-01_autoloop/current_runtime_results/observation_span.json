@@ -1,0 +1,328 @@
+{
+  "rows": {
+    "202503": {
+      "known": {
+        "rows": 100000,
+        "stored_packet_count_quantiles": [
+          30.0,
+          30.0,
+          30.0,
+          30.0
+        ],
+        "stored_prefix_span_ms_quantiles": [
+          154.0,
+          15011.0,
+          23385.34999999992,
+          102153.01
+        ],
+        "deadlines": {
+          "100": {
+            "rows_losing_stored_packets": 0.63435,
+            "mean_packets_available": 18.39004
+          },
+          "500": {
+            "rows_losing_stored_packets": 0.2788,
+            "mean_packets_available": 22.31987
+          },
+          "1000": {
+            "rows_losing_stored_packets": 0.23234,
+            "mean_packets_available": 22.80441
+          },
+          "5000": {
+            "rows_losing_stored_packets": 0.16421,
+            "mean_packets_available": 23.48019
+          }
+        },
+        "thirty_packet_rows": 54415
+      },
+      "background": {
+        "rows": 91821,
+        "stored_packet_count_quantiles": [
+          27.0,
+          30.0,
+          30.0,
+          30.0
+        ],
+        "stored_prefix_span_ms_quantiles": [
+          83.0,
+          1850.0,
+          6701.0,
+          39767.200000000186
+        ],
+        "deadlines": {
+          "100": {
+            "rows_losing_stored_packets": 0.43515100031583187,
+            "mean_packets_available": 16.026410080482677
+          },
+          "500": {
+            "rows_losing_stored_packets": 0.1551496934252513,
+            "mean_packets_available": 19.23422746430555
+          },
+          "1000": {
+            "rows_losing_stored_packets": 0.12499319327822611,
+            "mean_packets_available": 19.606767515056468
+          },
+          "5000": {
+            "rows_losing_stored_packets": 0.07065921739035733,
+            "mean_packets_available": 20.07784711558358
+          }
+        },
+        "thirty_packet_rows": 38055
+      },
+      "named_outside": {
+        "rows": 8179,
+        "stored_packet_count_quantiles": [
+          30.0,
+          30.0,
+          30.0,
+          30.0
+        ],
+        "stored_prefix_span_ms_quantiles": [
+          162.0,
+          6413.2,
+          15031.999999999989,
+          36330.12000000001
+        ],
+        "deadlines": {
+          "100": {
+            "rows_losing_stored_packets": 0.612422056486123,
+            "mean_packets_available": 20.43599462036924
+          },
+          "500": {
+            "rows_losing_stored_packets": 0.23755960386355301,
+            "mean_packets_available": 24.29649101357134
+          },
+          "1000": {
+            "rows_losing_stored_packets": 0.19831275217019195,
+            "mean_packets_available": 24.758283408729675
+          },
+          "5000": {
+            "rows_losing_stored_packets": 0.12250886416432327,
+            "mean_packets_available": 25.443575009169827
+          }
+        },
+        "thirty_packet_rows": 4557
+      }
+    },
+    "202504": {
+      "known": {
+        "rows": 100000,
+        "stored_packet_count_quantiles": [
+          30.0,
+          30.0,
+          30.0,
+          30.0
+        ],
+        "stored_prefix_span_ms_quantiles": [
+          143.0,
+          6787.0,
+          23056.04999999999,
+          102280.0
+        ],
+        "deadlines": {
+          "100": {
+            "rows_losing_stored_packets": 0.61405,
+            "mean_packets_available": 19.18209
+          },
+          "500": {
+            "rows_losing_stored_packets": 0.24761,
+            "mean_packets_available": 23.27502
+          },
+          "1000": {
+            "rows_losing_stored_packets": 0.19709,
+            "mean_packets_available": 23.80037
+          },
+          "5000": {
+            "rows_losing_stored_packets": 0.12254,
+            "mean_packets_available": 24.51101
+          }
+        },
+        "thirty_packet_rows": 58428
+      },
+      "background": {
+        "rows": 91545,
+        "stored_packet_count_quantiles": [
+          27.0,
+          30.0,
+          30.0,
+          30.0
+        ],
+        "stored_prefix_span_ms_quantiles": [
+          83.0,
+          1935.0,
+          6976.600000000006,
+          43516.03999999998
+        ],
+        "deadlines": {
+          "100": {
+            "rows_losing_stored_packets": 0.4337538915287564,
+            "mean_packets_available": 16.102310339177453
+          },
+          "500": {
+            "rows_losing_stored_packets": 0.15902561581735758,
+            "mean_packets_available": 19.310557649243542
+          },
+          "1000": {
+            "rows_losing_stored_packets": 0.12814462832486756,
+            "mean_packets_available": 19.691321208149
+          },
+          "5000": {
+            "rows_losing_stored_packets": 0.07254355781309739,
+            "mean_packets_available": 20.173444753946146
+          }
+        },
+        "thirty_packet_rows": 38798
+      },
+      "named_outside": {
+        "rows": 8455,
+        "stored_packet_count_quantiles": [
+          30.0,
+          30.0,
+          30.0,
+          30.0
+        ],
+        "stored_prefix_span_ms_quantiles": [
+          162.0,
+          6344.000000000002,
+          14986.19999999999,
+          36135.77999999979
+        ],
+        "deadlines": {
+          "100": {
+            "rows_losing_stored_packets": 0.6087522176227085,
+            "mean_packets_available": 20.571614429331756
+          },
+          "500": {
+            "rows_losing_stored_packets": 0.23867534003548196,
+            "mean_packets_available": 24.292134831460675
+          },
+          "1000": {
+            "rows_losing_stored_packets": 0.20177409816676523,
+            "mean_packets_available": 24.726907155529272
+          },
+          "5000": {
+            "rows_losing_stored_packets": 0.11969248965109403,
+            "mean_packets_available": 25.4602010644589
+          }
+        },
+        "thirty_packet_rows": 4688
+      }
+    },
+    "202505": {
+      "known": {
+        "rows": 100000,
+        "stored_packet_count_quantiles": [
+          30.0,
+          30.0,
+          30.0,
+          30.0
+        ],
+        "stored_prefix_span_ms_quantiles": [
+          142.0,
+          6958.100000000006,
+          20164.24999999994,
+          76614.06999999996
+        ],
+        "deadlines": {
+          "100": {
+            "rows_losing_stored_packets": 0.61295,
+            "mean_packets_available": 19.76041
+          },
+          "500": {
+            "rows_losing_stored_packets": 0.24615,
+            "mean_packets_available": 23.78159
+          },
+          "1000": {
+            "rows_losing_stored_packets": 0.19745,
+            "mean_packets_available": 24.27899
+          },
+          "5000": {
+            "rows_losing_stored_packets": 0.12465,
+            "mean_packets_available": 24.9755
+          }
+        },
+        "thirty_packet_rows": 59934
+      },
+      "background": {
+        "rows": 91844,
+        "stored_packet_count_quantiles": [
+          27.0,
+          30.0,
+          30.0,
+          30.0
+        ],
+        "stored_prefix_span_ms_quantiles": [
+          84.0,
+          1935.0,
+          7068.0,
+          39959.52999999978
+        ],
+        "deadlines": {
+          "100": {
+            "rows_losing_stored_packets": 0.43825399590610165,
+            "mean_packets_available": 16.319204302948478
+          },
+          "500": {
+            "rows_losing_stored_packets": 0.15817037585471017,
+            "mean_packets_available": 19.500391968990897
+          },
+          "1000": {
+            "rows_losing_stored_packets": 0.12675841644527677,
+            "mean_packets_available": 19.863442358782283
+          },
+          "5000": {
+            "rows_losing_stored_packets": 0.0730804407473542,
+            "mean_packets_available": 20.327566308087626
+          }
+        },
+        "thirty_packet_rows": 39020
+      },
+      "named_outside": {
+        "rows": 8156,
+        "stored_packet_count_quantiles": [
+          30.0,
+          30.0,
+          30.0,
+          30.0
+        ],
+        "stored_prefix_span_ms_quantiles": [
+          158.5,
+          6491.5,
+          15516.75,
+          39813.34999999994
+        ],
+        "deadlines": {
+          "100": {
+            "rows_losing_stored_packets": 0.5931829328102011,
+            "mean_packets_available": 20.685875429131926
+          },
+          "500": {
+            "rows_losing_stored_packets": 0.24190779794016676,
+            "mean_packets_available": 24.217508582638548
+          },
+          "1000": {
+            "rows_losing_stored_packets": 0.20414418832761158,
+            "mean_packets_available": 24.655223148602257
+          },
+          "5000": {
+            "rows_losing_stored_packets": 0.12665522314860225,
+            "mean_packets_available": 25.392471799901912
+          }
+        },
+        "thirty_packet_rows": 4507
+      }
+    }
+  },
+  "data_sha256": {
+    "202503": "69029b5d76ae117997e84a22fd20763802be5f7bd5f30421d301f8cc09545203",
+    "202504": "7bd5d913edf14d36706c0d97e8c72ea911ee6aa4913613a03dc6dd198b93f448",
+    "202505": "9f7001ca5308429def7c4663c3ac59b594154f0c27d0fb9ad1fff1c7b73160ae"
+  },
+  "source_sha256": "8382c26716a1c4df6db227600dffc013a42df7140c56d81932c751ef70ed21f5",
+  "interpretation": "Raw IPT milliseconds from first packet, before clipping. Descriptive only; no cropped-input model evaluation yet.",
+  "limitations": [
+    "Not end-to-end deployment latency: packet exporter/flow termination timeout, capture and application overhead excluded.",
+    "Fewerthan30recordedpackets doesnot prove online flow completion at lastrecordedpacket.",
+    "Stored-input span, not fullflow duration. Cohorts intentionally50/50known/outside."
+  ]
+}

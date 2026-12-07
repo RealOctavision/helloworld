@@ -1,0 +1,134 @@
+{
+  "bytes": 72132340,
+  "sha256": "4cd64dc588fe9edc557325340ad5132df9c4e84d10e9c04c5c29bb272f5cf9b8",
+  "files": {
+    "code/run_deadline_frozen_quic22.py": {
+      "bytes": 5510,
+      "sha256": "cef80fb7d2ab80348e9d97d006d2ea9eae2b6d3234c8171b21bed5d75821fea1"
+    },
+    "code/run_deadline_latency_budget.py": {
+      "bytes": 10035,
+      "sha256": "b87e3d3dd95a745b5ca5dd0ba02f4da954a0732b2b15a455320a5459bba50886"
+    },
+    "code/run_deadline_staged_exit.py": {
+      "bytes": 8605,
+      "sha256": "5e3d79e4c405977b9ee0e60832562e4fe7360b4e2494fbad8e74d9b3cbc8101d"
+    },
+    "code/run_deadline_staged_quic22.py": {
+      "bytes": 7465,
+      "sha256": "62fcd39a943cc5c2b832d30d35bc4a5fd74eece802926399a2a392e6965f9dd7"
+    },
+    "code/run_deadline_staged_quic22_v1.py": {
+      "bytes": 6599,
+      "sha256": "aa896605d9b94c0909d8786f75e0126a5a2fb9a79d6d41aae1417df1831ccef9"
+    },
+    "code/run_quic22_week47.py": {
+      "bytes": 9332,
+      "sha256": "9962ee05609c0bb219794524ece574871d90d8cba10008bd0a85948b0ce36bd9"
+    },
+    "deadline_frozen_quic22/comparison.csv": {
+      "bytes": 602,
+      "sha256": "343a93493440ec9e0b79ac432dde8dcf1c2327ff501e9b22a1881232e30fe139"
+    },
+    "deadline_frozen_quic22/deadline_frozen_public_pooled_predictions.npz": {
+      "bytes": 17223464,
+      "sha256": "7582bd39590145f2885a4b070db88883fff3058272e04dc5ffa51d2a10403fd7"
+    },
+    "deadline_frozen_quic22/deadline_frozen_public_predictions.npz": {
+      "bytes": 17232545,
+      "sha256": "5baf723f65ddeaa64eb43a30d48ac09b229ab601054ac28346b5d557c6942ede"
+    },
+    "deadline_frozen_quic22/deadline_frozen_teacher_predictions.npz": {
+      "bytes": 17286357,
+      "sha256": "54222657f616477d991c2df527e073ced3956e34791bf2be46d4b606fd502758"
+    },
+    "deadline_frozen_quic22/plan.json": {
+      "bytes": 2396,
+      "sha256": "4a0e635c02643aef1dc0e828d4fb8fa4c0a5ab462ad8a54069419784d1d9fa38"
+    },
+    "deadline_frozen_quic22/readout.json": {
+      "bytes": 1263,
+      "sha256": "15c534ef8aab544909d1c33872eefe599489a5449805c4e51b1eb990c12cbca9"
+    },
+    "deadline_frozen_quic22/summary.json": {
+      "bytes": 162296,
+      "sha256": "1c452f8a854f737b3686c61a893efe1db7c70846c3a0f3f04edb6faa4d144286"
+    },
+    "deadline_frozen_quic22.log": {
+      "bytes": 691,
+      "sha256": "306dc276e6c0458f529ee31df025ce015ae85c7c0c6a5ac67c34c6e90fc44361"
+    },
+    "deadline_frozen_quic22_plan.json": {
+      "bytes": 1792,
+      "sha256": "738c51c06b4a0bf9db056256c31c5d614d8dc2842e65e4fae5d780a7d2d73c71"
+    },
+    "deadline_frozen_quic22_process.json": {
+      "bytes": 30,
+      "sha256": "2c18293fe72869b2a2313ca420ae6b667d990c721dac8dec7031dc0a8284d825"
+    },
+    "deadline_staged_quic22_seed_confirmation/comparison.csv": {
+      "bytes": 1089,
+      "sha256": "ab2ca9773fa830464e8b7b7c0fe386a063a827f3f2c69542705bdf506114cc44"
+    },
+    "deadline_staged_quic22_seed_confirmation/readout.json": {
+      "bytes": 5762,
+      "sha256": "42be8fdb1eff84bc8c0320c1fbeaecd2147a19ee653049c41e396b7273e26c26"
+    },
+    "deadline_staged_quic22_seed_confirmation/seed43/1000_predictions.npz": {
+      "bytes": 2632779,
+      "sha256": "fea5217da4c6fe685ef73ed57c62974ab9ffd8f5e98393c200a2b8adb7a2befa"
+    },
+    "deadline_staged_quic22_seed_confirmation/seed43/250_predictions.npz": {
+      "bytes": 2579045,
+      "sha256": "723e7ccc621d5a32539a44f68ae1d3f6aef53b0587d2310be2f535d859686aa8"
+    },
+    "deadline_staged_quic22_seed_confirmation/seed43/500_predictions.npz": {
+      "bytes": 2610501,
+      "sha256": "44bac954205e45cf56517bbfe9c0fd8c674606cdd9321dd5d63c0423648e95fb"
+    },
+    "deadline_staged_quic22_seed_confirmation/seed43/plan.json": {
+      "bytes": 1856,
+      "sha256": "da7c96abc77ae1501896f892c30b657c1d01484908b570e61f2aef606bdbc0bb"
+    },
+    "deadline_staged_quic22_seed_confirmation/seed43/staged_predictions.npz": {
+      "bytes": 2639670,
+      "sha256": "aaf26c985d1316d8423731e0089cc44943ad899654ff0d4fffc6debcc1d3dcb7"
+    },
+    "deadline_staged_quic22_seed_confirmation/seed43/summary.json": {
+      "bytes": 129771,
+      "sha256": "f8d76acdc1e42517e4d45aef435de4fbc6daae11e0b5f8e92bed41075a50b61e"
+    },
+    "deadline_staged_quic22_seed_confirmation/seed44/1000_predictions.npz": {
+      "bytes": 2631927,
+      "sha256": "d6f6b9fb215da961a9c866ba4e45975d2e54e3418e0c333f4ab56c1b02f2525c"
+    },
+    "deadline_staged_quic22_seed_confirmation/seed44/250_predictions.npz": {
+      "bytes": 2578669,
+      "sha256": "d30d5cb8877ffa5b3cfbf5fb47d4f33438bd679f94832d0cdae606669ec54c70"
+    },
+    "deadline_staged_quic22_seed_confirmation/seed44/500_predictions.npz": {
+      "bytes": 2610316,
+      "sha256": "fee75bb3b02b92919484595cbd8040973f9940621946d9f60c65e6bb102a3624"
+    },
+    "deadline_staged_quic22_seed_confirmation/seed44/plan.json": {
+      "bytes": 1856,
+      "sha256": "b6d49cf4c1870121c470f211896853d07f1160f023ddaae7c1460b40972eeb2d"
+    },
+    "deadline_staged_quic22_seed_confirmation/seed44/staged_predictions.npz": {
+      "bytes": 2641306,
+      "sha256": "01146caa7729de423631624d329f99ff3cd3fc4e3e65a3192a28cfe73d39419a"
+    },
+    "deadline_staged_quic22_seed_confirmation/seed44/summary.json": {
+      "bytes": 129612,
+      "sha256": "9dd7030d58dc00169a61908f06f6f4be909c61944a37767b2210dc92093005a4"
+    },
+    "deadline_staged_quic22_seed_confirmation.log": {
+      "bytes": 1173,
+      "sha256": "a2e3c0f148760bb705930a869ace4ed5f62232a044acd33f22797d0d9f373c56"
+    },
+    "deadline_staged_quic22_seed_confirmation_queue.json": {
+      "bytes": 131,
+      "sha256": "95cff56c2b3d8af8d2a8393ba5516d6cca6c0aadd0b6b1c80dae794a3f47f6a6"
+    }
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "asof": "2026-11-07T00:08:34.139350+00:00",
+  "source": "6b323c4c53b7c9d0ec9011f895b3c5ba6b35247576e41ef19fe84ab8632810ab",
+  "plan": "554d621f7f441a529ecba31e42e526d192e65f1ccf136b4f04997fd23b004360",
+  "code": {
+    "acquire.py": "2bb4011442f25dc5f16d71b0ff7618292ab1c115e3ef2cbf9ba074950e5f9dd9",
+    "common.py": "ac04860b70f058bb74031df3b37b6e19b42a3e13c851d8653cdab2d043e7041b"
+  },
+  "months": {
+    "202504": {
+      "population": 217274,
+      "ordered": {
+        "order_202504_1103.npz": "c146fa426ab292734a776b60b186dfb7c8ad166091e7bddd1ec868f816f39552",
+        "order_202504_2207.npz": "23d7096476b4ff0095820b88ed5dc4489515bb4a7aea835ea1235f844e132f4b",
+        "order_202504_3313.npz": "c77fd9edee5747755c871c858a6135df266fa4031a76421e10791858b1697a30",
+        "order_202504_4421.npz": "5c9f9b24af2cd051fb65d4919d995e31b695c64c7fd694fbc5e1ca926f866511",
+        "order_202504_5527.npz": "ea19eff1ddd53c319e52e013b821136955d69ad1e58ad6c537326d34a074706f"
+      },
+      "calendar_checks": [
+        {
+          "node": "D20250331",
+          "total": 42504,
+          "eligible": 0,
+          "minimum_first": 1743368400.0,
+          "maximum_first": 1743454800.0
+        },
+        {
+          "node": "D20250401",
+          "total": 44977,
+          "eligible": 43576,
+          "minimum_first": 1743454800.0,
+          "maximum_first": 1743541200.0
+        },
+        {
+          "node": "D20250402",
+          "total": 42873,
+          "eligible": 42873,
+          "minimum_first": 1743541200.0,
+          "maximum_first": 1743627600.0
+        },
+        {
+          "node": "D20250403",
+          "total": 37742,
+          "eligible": 37742,
+          "minimum_first": 1743627600.0,
+          "maximum_first": 1743714000.0
+        },
+        {
+          "node": "D20250404",
+          "total": 26198,
+          "eligible": 26198,
+          "minimum_first": 1743714000.0,
+          "maximum_first": 1743800400.0
+        },
+        {
+          "node": "D20250405",
+          "total": 11706,
+          "eligible": 11706,
+          "minimum_first": 1743800400.0,
+          "maximum_first": 1743886800.0
+        },
+        {
+          "node": "D20250406",
+          "total": 13232,
+          "eligible": 13232,
+          "minimum_first": 1743886800.0,
+          "maximum_first": 1743973200.0
+        },
+        {
+          "node": "D20250407",
+          "total": 40653,
+          "eligible": 40653,
+          "minimum_first": 1743973200.0,
+          "maximum_first": 1744059600.0
+        },
+        {
+          "node": "D20250408",
+          "total": 42311,
+          "eligible": 1294,
+          "minimum_first": 1744059600.0,
+          "maximum_first": 1744146000.0
+        },
+        {
+          "node": "D20250409",
+          "total": 38610,
+          "eligible": 0,
+          "minimum_first": 1744146000.0,
+          "maximum_first": 1744232400.0
+        }
+      ],
+      "fields": [
+        "ID",
+        "TIME_FIRST",
+        "TIME_LAST"
+      ]
+    },
+    "202505": {
+      "population": 170552,
+      "ordered": {
+        "order_202505_1103.npz": "3ccccf190d8366326e82dd6125acad9af1289912d438f283e3faa728c2f1760c",
+        "order_202505_2207.npz": "5c632477dea033414fc6ba56f53c504a0ffce4e58e4b8fa21e9ae44dc82fdcfe",
+        "order_202505_3313.npz": "b6073aee059baa6e0a0917d81fd5c47ff5919eebb26a6dfa3331cb2b8c9e5ebd",
+        "order_202505_4421.npz": "893271e147fac6625ce74d8ca70cbde7b51c893b1ffcf4069186370e063d1a94",
+        "order_202505_5527.npz": "2b17611ab4edec838ed16b6fec8f260d6f99030ba4eb7ac828e3cefa985ea46a"
+      },
+      "calendar_checks": [
+        {
+          "node": "D20250430",
+          "total": 35695,
+          "eligible": 0,
+          "minimum_first": 1745960400.0,
+          "maximum_first": 1746046800.0
+        },
+        {
+          "node": "D20250501",
+          "total": 13495,
+          "eligible": 12544,
+          "minimum_first": 1746046800.0,
+          "maximum_first": 1746133200.0
+        },
+        {
+          "node": "D20250502",
+          "total": 19387,
+          "eligible": 19387,
+          "minimum_first": 1746133200.0,
+          "maximum_first": 1746219600.0
+        },
+        {
+          "node": "D20250503",
+          "total": 11479,
+          "eligible": 11479,
+          "minimum_first": 1746219600.0,
+          "maximum_first": 1746306000.0
+        },
+        {
+          "node": "D20250504",
+          "total": 13627,
+          "eligible": 13627,
+          "minimum_first": 1746306000.0,
+          "maximum_first": 1746392400.0
+        },
+        {
+          "node": "D20250505",
+          "total": 37074,
+          "eligible": 37074,
+          "minimum_first": 1746392400.0,
+          "maximum_first": 1746478800.0
+        },
+        {
+          "node": "D20250506",
+          "total": 39894,
+          "eligible": 39894,
+          "minimum_first": 1746478800.0,
+          "maximum_first": 1746565200.0
+        },
+        {
+          "node": "D20250507",
+          "total": 35563,
+          "eligible": 35563,
+          "minimum_first": 1746565200.0,
+          "maximum_first": 1746651600.0
+        },
+        {
+          "node": "D20250508",
+          "total": 14421,
+          "eligible": 984,
+          "minimum_first": 1746651600.0,
+          "maximum_first": 1746738000.0
+        },
+        {
+          "node": "D20250509",
+          "total": 19135,
+          "eligible": 0,
+          "minimum_first": 1746738000.0,
+          "maximum_first": 1746824400.0
+        }
+      ],
+      "fields": [
+        "ID",
+        "TIME_FIRST",
+        "TIME_LAST"
+      ]
+    }
+  },
+  "queried_labels": 0
+}

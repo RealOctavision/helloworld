@@ -1,0 +1,46 @@
+{
+  "status": "registered_before_training",
+  "registered_utc": "2026-10-03T14:01:20.113024+00:00",
+  "steps": 100,
+  "output_dir": "pilot_seed42",
+  "design_path": "experiments/2026-10-03_domain_adaptation/training_design.json",
+  "input_manifest_path": "experiments/2026-10-03_domain_adaptation/admitted_data/input_manifest.json",
+  "inputs_path": "experiments/2026-10-03_domain_adaptation/admitted_data/inputs.npz",
+  "design_sha256": "47b3b4362c4b842f8cfcf25be8cbfd992141425d40ce04ac7bc55d2cce95e50a",
+  "trainer_sha256": "3d9f435cc72d74ddfd3f4469c1bd51a2938f73b55bdc1d9a3736b1017bc2ac18",
+  "evaluator_sha256": "81a3fe1dc3e1b2585b92b1b237d80da66937b9ec9930895d518011ac9488a918",
+  "input_manifest_sha256": "329669378fcccf2f1023af906b78e79783763c9f149a288a3dcc7607f067db37",
+  "inputs_sha256": "c610d34ddec7374a7dc2848fa6088ddc44e78b8c5f8adeb645944a3d5929b278",
+  "expected_train_sessions_per_class": 4,
+  "model_seed": 42,
+  "new_neural_fits": 2,
+  "checkpoint_selection": "Last100steps only, both arms complete before any model readout",
+  "scope": "Native supervised adaptation feasibility using four endpoint classes; development, not final test",
+  "data_counts": {
+    "native_train_connections": 18,
+    "native_train_sessions": 16,
+    "native_development_connections": 15,
+    "native_development_sessions": 14,
+    "known_development_connections": 9,
+    "outside_development_connections": 6,
+    "test_rows": 0
+  },
+  "arms": {
+    "A": "Frozen originalteacher",
+    "B": "Source-only continuation:48sharedsource+16labelmatchedsource+64OE perstep",
+    "C": "Same48source+16newnative+same64OE; uniformnative session thenrow withinclass"
+  },
+  "causal_contrast": "B->C controls source per-slot classlabels, known/OE draws, updatecount, initialweights, dropout,optimizer, BN and trainable layers. A->B also changes500ms exposure andclassweighting; describe separately.",
+  "advance_criterion": {
+    "purpose": "Decide whether to repeatseeds before opening anytest; not deployment adoption.",
+    "native_development": "C gains at least2 fixed-gate correctknown accepts over B and ungatedcorrect count is not lower; netfixed-gate gains occur in at least2knownendpointclasses.",
+    "unknown": "C has no more unknownaccepts thanB separately on local6,May256 andQUIC22_256.",
+    "source_forgetting": "C correctknownaccepts not morethan2belowB separatelyonMay256andQUIC22_256.",
+    "if_pass": "Repeatcommon recipe seeds43/44, then freeze candidate andcollectnewheldouttest.",
+    "if_fail": "Preservefailedtradeoffs and inspect class/role errors before defining one changedtrainingvariable. Nohyperparametergrid onthese development sessions."
+  },
+  "fixed_gate": "Frozen originalseed42 temperature/gate forA/B/C; nofit or threshold search. Rawargmax reported toavoidconflating classification withgatecalibration.",
+  "observed_data_policy": "Earlier35andallpreflightinputs excludedfromtraining anddevelopmentreadout. Source reference cohorts alreadyobserved. Native futuretestnotcollected/opened.",
+  "native_source_crop_difference": "Nativecutrawus500thenfloor;sourcecropcumulativeintegerIPT500. Producerparityunresolved.",
+  "inference_performed_before_registration": false
+}

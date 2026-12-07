@@ -1,0 +1,214 @@
+{
+  "asof": "2026-11-07T00:09:43.133177+00:00",
+  "plan": "554d621f7f441a529ecba31e42e526d192e65f1ccf136b4f04997fd23b004360",
+  "script": "8a823f77d7bff03cb4d08fa5c63babfff3c2172098e3ea1340f190beb475eb0c",
+  "purchase": "a9e227ee1d57558cb318637a5d67d644f866e198a8c2907cfb557dd0bdcc378f",
+  "panels": {
+    "202504": {
+      "raw_suffix_n": 64234,
+      "post_mask_n": 64232,
+      "distinct_days": 23,
+      "acquired_id_match": 0,
+      "acquired_canonical_hash_match": 2,
+      "suffix_sha": "f8527d4c5df4847a0adabfac7dc311e336d2618656ff116ce961a0035fbef663",
+      "original_panel_sha": "587ae7fcbaebafc58b296261fd42c4f30067ea8807c6238c444bf415aa9906d8",
+      "query_and_test_ids_disjoint": true,
+      "raw_H_preserved_all": true
+    },
+    "202505": {
+      "raw_suffix_n": 66474,
+      "post_mask_n": 66473,
+      "distinct_days": 24,
+      "acquired_id_match": 0,
+      "acquired_canonical_hash_match": 1,
+      "suffix_sha": "f99aa32b8c0d3a14d55c12919da0ebc560ec481ce8fa6937b5a3a3375cd05910",
+      "original_panel_sha": "6c1705fd13043a0339b1ef4a78e93668481ac480a765bceb0b7828492d7e816f",
+      "query_and_test_ids_disjoint": true,
+      "raw_H_preserved_all": true
+    }
+  },
+  "gate": [
+    {
+      "month": 202504,
+      "model": "teacher_fusion",
+      "seed": 501,
+      "mean_natural_delta_pp": 0.41727885508908,
+      "mean_uniform_delta_pp": -0.05676507082038427,
+      "passed": true,
+      "per_draw_natural_delta_pp": [
+        0.291406931220493,
+        0.46163363190957796,
+        0.49695286932190186,
+        0.3411606542886858,
+        0.4952401887047415
+      ],
+      "per_draw_uniform_delta_pp": [
+        -0.058536753773893224,
+        0.01530120668564905,
+        -0.13250403120215992,
+        -0.05807318933757699,
+        -0.050012586473940246
+      ]
+    },
+    {
+      "month": 202504,
+      "model": "student447_archived",
+      "seed": 501,
+      "mean_natural_delta_pp": 0.2521679319614279,
+      "mean_uniform_delta_pp": -0.13839895468758812,
+      "passed": true,
+      "per_draw_natural_delta_pp": [
+        0.2613263973795341,
+        0.209953226100545,
+        0.29977306048104424,
+        0.2018909759522458,
+        0.28789599989377024
+      ],
+      "per_draw_uniform_delta_pp": [
+        -0.11794294275672712,
+        -0.1292580201478586,
+        -0.1434297974364256,
+        -0.15703553303040962,
+        -0.14432848006651966
+      ]
+    },
+    {
+      "month": 202504,
+      "model": "teacher_fusion",
+      "seed": 502,
+      "mean_natural_delta_pp": 0.4167690163708073,
+      "mean_uniform_delta_pp": -0.10258597980007948,
+      "passed": true,
+      "per_draw_natural_delta_pp": [
+        0.381681402840357,
+        0.5350547425739762,
+        0.5782463500166841,
+        0.16886649526796305,
+        0.4199960911550562
+      ],
+      "per_draw_uniform_delta_pp": [
+        -0.12446568509960798,
+        -0.05087421600529751,
+        -0.111975956278755,
+        -0.0849606285575959,
+        -0.14065341305914103
+      ]
+    },
+    {
+      "month": 202504,
+      "model": "student447_archived",
+      "seed": 502,
+      "mean_natural_delta_pp": 0.29646603399143456,
+      "mean_uniform_delta_pp": -0.042438910177324374,
+      "passed": true,
+      "per_draw_natural_delta_pp": [
+        0.32840163773423114,
+        0.3013445070254903,
+        0.38708809774342257,
+        0.11644945753209157,
+        0.34904646992193733
+      ],
+      "per_draw_uniform_delta_pp": [
+        -0.04110052599561698,
+        -0.04243679877143336,
+        -0.04638143920730897,
+        -0.03445193964864757,
+        -0.047823847263614994
+      ]
+    },
+    {
+      "month": 202505,
+      "model": "teacher_fusion",
+      "seed": 501,
+      "mean_natural_delta_pp": 1.3097470180829731,
+      "mean_uniform_delta_pp": -0.08456670736071033,
+      "passed": true,
+      "per_draw_natural_delta_pp": [
+        1.5911504561538834,
+        1.2265491429222806,
+        1.2219879017877275,
+        1.1288099432492515,
+        1.3802376463017225
+      ],
+      "per_draw_uniform_delta_pp": [
+        -0.10092805973985719,
+        -0.06933964669877923,
+        -0.06400147209750173,
+        -0.0988254542534861,
+        -0.08973890401392737
+      ]
+    },
+    {
+      "month": 202505,
+      "model": "student447_archived",
+      "seed": 501,
+      "mean_natural_delta_pp": 0.16992112199214376,
+      "mean_uniform_delta_pp": -0.1208014242820525,
+      "passed": true,
+      "per_draw_natural_delta_pp": [
+        0.31257196981866997,
+        0.11258396491418665,
+        0.0813326638113736,
+        0.09611178918627417,
+        0.24700522223021437
+      ],
+      "per_draw_uniform_delta_pp": [
+        -0.08212521442611376,
+        -0.08168026068494783,
+        -0.19347024429059445,
+        -0.08490410000615611,
+        -0.16182730200245032
+      ]
+    },
+    {
+      "month": 202505,
+      "model": "teacher_fusion",
+      "seed": 502,
+      "mean_natural_delta_pp": 0.23509212114410047,
+      "mean_uniform_delta_pp": -0.15736361868030713,
+      "passed": true,
+      "per_draw_natural_delta_pp": [
+        0.4853796317342045,
+        0.08609156743074209,
+        0.17797646899578012,
+        0.1565335368559886,
+        0.26947940070378706
+      ],
+      "per_draw_uniform_delta_pp": [
+        -0.12305208893795339,
+        -0.22184975783511618,
+        -0.15338956585135577,
+        -0.10223478919617435,
+        -0.18629189158093595
+      ]
+    },
+    {
+      "month": 202505,
+      "model": "student447_archived",
+      "seed": 502,
+      "mean_natural_delta_pp": 0.04723525425721533,
+      "mean_uniform_delta_pp": -0.09195136845407034,
+      "passed": true,
+      "per_draw_natural_delta_pp": [
+        0.1440258290784655,
+        -0.01663177816886474,
+        0.023817003864301967,
+        -0.03152699345817922,
+        0.11649220997035314
+      ],
+      "per_draw_uniform_delta_pp": [
+        -0.12544139316281644,
+        -0.10543823151503773,
+        -0.06186540954195152,
+        -0.09932245863706157,
+        -0.06768934941348448
+      ]
+    }
+  ],
+  "both_models_months_seeds_all_pass": true,
+  "files": {
+    "scores.csv": "e07a2374fbeed21476fbd5916d892e73a287b36c324c09f5bc8ac5577a2099f1",
+    "service_rows.csv": "ea913008784ab9f1a2c239b83008db3ddd48106e3ea2c74c1741819bbca9c56b",
+    "evaluation_days.csv": "002fc57123b276c24f7e775ea9adc445277ea3d7c11e1dee096de81cf646880d"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "bytes": 260711,
+  "sha256": "a7dc7632b167e7ea04badd29a111904cf245c2759314e1b644f3b232abdda751",
+  "files": {
+    "benchmark_deadline_temporal_gate.py": {
+      "bytes": 12839,
+      "sha256": "d48966ec3e23e3fa4c8f9fcc02ac55d530407fdddafbf343c4f9925caea359fa"
+    },
+    "deadline_temporal_gate_cpu_cost.log": {
+      "bytes": 210,
+      "sha256": "4c9d59bf4b264a69f13dbf3f9366cdd5be33a33eb6686a6f7d9188cdbd36855a"
+    },
+    "current_runtime_results/deadline_temporal_gate_cpu_cost/202505_half_pool.npz": {
+      "bytes": 39117,
+      "sha256": "3e99b9102ddcbd91e550ef233d72f1afa230de384386367f6be0906ea98533cd"
+    },
+    "current_runtime_results/deadline_temporal_gate_cpu_cost/202505_known_pool.npz": {
+      "bytes": 40934,
+      "sha256": "bad50eac84174a87d60d708922ace6b67b64c5b96e38849a42155d7172165f90"
+    },
+    "current_runtime_results/deadline_temporal_gate_cpu_cost/QUIC22_Week47_half_pool.npz": {
+      "bytes": 42697,
+      "sha256": "f7ec63916caf90d5bec22ec3c6b9db8f68dcf037de10ea63e0757c292f88ee33"
+    },
+    "current_runtime_results/deadline_temporal_gate_cpu_cost/QUIC22_Week47_known_pool.npz": {
+      "bytes": 42424,
+      "sha256": "8e7cdff94daab24ec8057fb5f0e2ac7e64eedb9500848520bc8cd4ecadd22573"
+    },
+    "current_runtime_results/deadline_temporal_gate_cpu_cost/cascade_b1.json": {
+      "bytes": 3759,
+      "sha256": "a6fdbb2b58d357c7818938c003e36b6d633a2b1d48725c3af1d8879d2a5a242d"
+    },
+    "current_runtime_results/deadline_temporal_gate_cpu_cost/cascade_b1.log": {
+      "bytes": 2181,
+      "sha256": "c74d1763f63c3a48374a919ad8141706d7f0b6dcc8e1569026e9d750401e97e4"
+    },
+    "current_runtime_results/deadline_temporal_gate_cpu_cost/cascade_b1_202505_half_timings.npz": {
+      "bytes": 9003,
+      "sha256": "d8a277d15ba38c820182e67e553c4047fcf28909e64e21c372a2d938c26307ef"
+    },
+    "current_runtime_results/deadline_temporal_gate_cpu_cost/cascade_b1_202505_known_timings.npz": {
+      "bytes": 8733,
+      "sha256": "09a7f97fcacd4d9573937cfc74ce43284528041c794a4c1fc70a6561994ef161"
+    },
+    "current_runtime_results/deadline_temporal_gate_cpu_cost/cascade_b1_QUIC22_Week47_half_timings.npz": {
+      "bytes": 9244,
+      "sha256": "ab1cdb11882c601ea521fdaa987b6f3a11ae02ed73a3e3b7d14dd18a2e943cb2"
+    },
+    "current_runtime_results/deadline_temporal_gate_cpu_cost/cascade_b1_QUIC22_Week47_known_timings.npz": {
+      "bytes": 9557,
+      "sha256": "92fea8d30940c5c34526393d9ac78166c1a08b9363c6203c7aa9df680935133b"
+    },
+    "current_runtime_results/deadline_temporal_gate_cpu_cost/cascade_b64.json": {
+      "bytes": 3759,
+      "sha256": "1011601edf3fdecf142f0baa6f8284de05401909fedd1c79d9aa8c14cae66063"
+    },
+    "current_runtime_results/deadline_temporal_gate_cpu_cost/cascade_b64.log": {
+      "bytes": 2180,
+      "sha256": "44ecb2333e9f61e16ea7f19144da74a3c6dfe9da8567ae86cd054ffa193ee120"
+    },
+    "current_runtime_results/deadline_temporal_gate_cpu_cost/cascade_b64_202505_half_timings.npz": {
+      "bytes": 2358,
+      "sha256": "86f41e3213da8d7bf2916a378b05db12727996f9b5c54aa5f1fa486929510142"
+    },
+    "current_runtime_results/deadline_temporal_gate_cpu_cost/cascade_b64_202505_known_timings.npz": {
+      "bytes": 2376,
+      "sha256": "0c99a26997849d6d9c358d1335a107c7a2cbce96411526d1eef5af3ed15eda4d"
+    },
+    "current_runtime_results/deadline_temporal_gate_cpu_cost/cascade_b64_QUIC22_Week47_half_timings.npz": {
+      "bytes": 2360,
+      "sha256": "0881f8a5e2b8acddd0689bb027d932aaa862cf0644a049e126a8a232fef55c54"
+    },
+    "current_runtime_results/deadline_temporal_gate_cpu_cost/cascade_b64_QUIC22_Week47_known_timings.npz": {
+      "bytes": 2379,
+      "sha256": "d3a02a6cd51824ee125d7bbec4f3061f76f8cd9ef2b4657a6882ea8ea345aa83"
+    },
+    "current_runtime_results/deadline_temporal_gate_cpu_cost/original_b1.json": {
+      "bytes": 3738,
+      "sha256": "292648942dc4e1e28427adeac58a24afd6d93fb59a68c832106774178fb1cc0e"
+    },
+    "current_runtime_results/deadline_temporal_gate_cpu_cost/original_b1.log": {
+      "bytes": 2157,
+      "sha256": "23c8083d00c97e8863a49ae735dd438a2967407cfabba5285c831b79de3b7337"
+    },
+    "current_runtime_results/deadline_temporal_gate_cpu_cost/original_b1_202505_half_timings.npz": {
+      "bytes": 8154,
+      "sha256": "19590c513786a19f722340bd25573b89c3890cb8f4e74fbcac3c229718f18ce1"
+    },
+    "current_runtime_results/deadline_temporal_gate_cpu_cost/original_b1_202505_known_timings.npz": {
+      "bytes": 7355,
+      "sha256": "e337123cea23f97f2dc196f6fddfc8316f305881df1777f617a58dc19fc0d622"
+    },
+    "current_runtime_results/deadline_temporal_gate_cpu_cost/original_b1_QUIC22_Week47_half_timings.npz": {
+      "bytes": 7826,
+      "sha256": "9936573cb2f0881c222bda583c58a4cad68f7593ab7e4a9714a545ec36c1049d"
+    },
+    "current_runtime_results/deadline_temporal_gate_cpu_cost/original_b1_QUIC22_Week47_known_timings.npz": {
+      "bytes": 7819,
+      "sha256": "ce69303886e4952ad2d8080436fbf3b2af2526f75227d2144a17adc40ac3a010"
+    },
+    "current_runtime_results/deadline_temporal_gate_cpu_cost/original_b64.json": {
+      "bytes": 3715,
+      "sha256": "77a70bb70b8eed497ce45716dd17f08bce2b4a86a542b2430a96a2da4eca6219"
+    },
+    "current_runtime_results/deadline_temporal_gate_cpu_cost/original_b64.log": {
+      "bytes": 2133,
+      "sha256": "52555a9ccccf575d709c9dcda1bb3eba64ae6c65070980e9d72f6bbea5ec3977"
+    },
+    "current_runtime_results/deadline_temporal_gate_cpu_cost/original_b64_202505_half_timings.npz": {
+      "bytes": 2305,
+      "sha256": "45d7b2f79a7ba5282e0950dadb1920ca7ab8292b7eed5dddb95c5eb739d68a07"
+    },
+    "current_runtime_results/deadline_temporal_gate_cpu_cost/original_b64_202505_known_timings.npz": {
+      "bytes": 2345,
+      "sha256": "7a3269a123cb2fecb2d939934642c0905543fb1233cab35d728efe6911810a62"
+    },
+    "current_runtime_results/deadline_temporal_gate_cpu_cost/original_b64_QUIC22_Week47_half_timings.npz": {
+      "bytes": 2325,
+      "sha256": "ec8e7bd12c51adef2ed52d75602ca27c2cf18cf143e4a0a42e324009ce4d88ad"
+    },
+    "current_runtime_results/deadline_temporal_gate_cpu_cost/original_b64_QUIC22_Week47_known_timings.npz": {
+      "bytes": 2350,
+      "sha256": "95f537c8dd96e98b807caed74f4e32d97b78a3e0244301758677154ac7ee3d13"
+    },
+    "current_runtime_results/deadline_temporal_gate_cpu_cost/plan.json": {
+      "bytes": 5606,
+      "sha256": "d6929584dbee520557cefd53288873bc891562046f98c7d8edf24acd9aa4c57b"
+    },
+    "current_runtime_results/deadline_temporal_gate_cpu_cost/progress.json": {
+      "bytes": 51,
+      "sha256": "4b7657afaa56f66d1488f728549b066e22413e0192ed834399e2dd0291676dee"
+    },
+    "current_runtime_results/deadline_temporal_gate_cpu_cost/summary.json": {
+      "bytes": 37026,
+      "sha256": "88d2f79db05373d7241c236d23da3becfff28813125053fbadb4ee7c82ea4813"
+    }
+  }
+}

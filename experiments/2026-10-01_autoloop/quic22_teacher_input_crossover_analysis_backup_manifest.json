@@ -1,0 +1,26 @@
+{
+  "bytes": 7737,
+  "sha256": "3d56976ee4897cacdce4c9e850dd51b2bbde06f3726803f17e768462f6a1404d",
+  "files": {
+    "current_runtime_results/quic22_teacher_input_crossover/readout.json": {
+      "bytes": 24418,
+      "sha256": "d18c48557c4bd6648d20f99d5e76d463e97bedc84117af80b21e3be121caa3ec"
+    },
+    "current_runtime_results/quic22_teacher_input_crossover/means.csv": {
+      "bytes": 690,
+      "sha256": "3b547c428755fcf0b0bc6dac2eb56b86b67c7a921b24d43b8bcf34359d742117"
+    },
+    "current_runtime_results/quic22_teacher_input_crossover/per_class.csv": {
+      "bytes": 7970,
+      "sha256": "58f9806f571f30b8d02b6896e93cbaba57989025e6da23c5f5a6da89991bd4f7"
+    },
+    "read_quic22_teacher_input_crossover.py": {
+      "bytes": 4149,
+      "sha256": "7bfe65ed4d6920b3a5f25d948e02c8806c4534e86a6420d7bb1c68b9b814d8c6"
+    },
+    "quic22_teacher_input_crossover_readout.log": {
+      "bytes": 4183,
+      "sha256": "51c9b535881e79656034bf6f795885d6aa6cf0c0c856e86cef8d6e07ac30a629"
+    }
+  }
+}

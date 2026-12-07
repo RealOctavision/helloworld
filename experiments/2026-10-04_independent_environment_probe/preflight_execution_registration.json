@@ -1,0 +1,14 @@
+{
+  "registered_utc": "2026-10-03T19:34:09.798456+00:00",
+  "before_capture": true,
+  "payload_sha256": "d4bc257073507037baa3d2969958f6255b65c8e51df9b990170074152841ca6f",
+  "files_sha256": {
+    "run_cloud_preflight.py": "2c1c31ee479ba991922240f384ecf7241c29097b40eae5a4d0c037fc46c5e7b4",
+    "controller_colab.cjs": "19a7c5e4ae04ac1705ec4f7720c7f2af1f71fb462d24b6e7df4c032d0a5366bc",
+    "design.json": "5dbe7675f79fa919ac3482b98d2464a46f39eb5d96917eabb19d5969077c7aac",
+    "sandbox_authorization.json": "77706bf5d7600b6475246d6953c76bc37c1adaa73b4f821effb48439954f22dc"
+  },
+  "runtime": "authorized fresh Colab CPU runtime; all8transportpreflight only; zero scoring",
+  "actual_environment_plan": "cloud runner writes8rowplan with actualversion/hash/interface/DNS beforefirsttcpdump",
+  "planned_sessions": 8
+}

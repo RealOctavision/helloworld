@@ -1,0 +1,131 @@
+{
+  "public_sha256": "dc4b3333388239ac25b8c028c922965e2333cc151dd5fad951950099e86fabc4",
+  "script_sha256": "b0cac1efb202a5061844d446392592ce449b63949e5fbacae4b4267d15ca306c",
+  "protocol_sha256": "5e19d6e0268edb9cfb37785c779c975c4167fea6b8870a97e8d15f4fa1209d87",
+  "classes": [
+    "youtube",
+    "instagram",
+    "tiktok",
+    "snapchat",
+    "spotify",
+    "discord",
+    "google-www",
+    "google-play",
+    "google-services",
+    "google-gstatic",
+    "google-usercontent",
+    "google-authentication",
+    "google-fonts",
+    "google-drive",
+    "google-docs",
+    "google-translate",
+    "google-ads",
+    "google-safebrowsing",
+    "google-imasdk",
+    "google-calendar"
+  ],
+  "validation_sha256": "787d7ed7f446e2b96fb6e3a5587f274ec3e63ab6dfc448b28f781c3e0b3ff155",
+  "seeds": {
+    "301": {
+      "fitting_source_sha256": "3101383aea3ba711b73504940d6aba3bfbfc52a82ffc5f49a1723c8ead4d97da",
+      "indices_sha256": "244e6046328012a5905829d93a0155b9e73b90e717584c4fd51ed2f34be53473",
+      "cells": {
+        "jan4000": {
+          "n": 4000,
+          "counts_per_class_month": [
+            200,
+            0,
+            0
+          ],
+          "id_sha256": "da238f58082aafc849ab55bb6574087fdbe7794f62668d7a40f99149e82e8cdc",
+          "earliest": 1735689600.0,
+          "latest": 1738364442.27696
+        },
+        "jan16000": {
+          "n": 16000,
+          "counts_per_class_month": [
+            800,
+            0,
+            0
+          ],
+          "id_sha256": "3f5a0872a84f68d08b2264efc2673697e37b31e9a7cbd9f1c96b692b1cd8d74c",
+          "earliest": 1735689600.0,
+          "latest": 1738364442.27696
+        },
+        "q14000": {
+          "n": 4000,
+          "counts_per_class_month": [
+            67,
+            67,
+            66
+          ],
+          "id_sha256": "8dd13aa931f7e80a96bdbcb392b15f07749e83e2f50494c663889c28c4750c03",
+          "earliest": 1735689600.0,
+          "latest": 1742857201.346202
+        },
+        "q116000": {
+          "n": 16000,
+          "counts_per_class_month": [
+            267,
+            267,
+            266
+          ],
+          "id_sha256": "5b305149fdcf57dff5536b272837a4e6bc4197ddd5197a912c14574fcea3cf45",
+          "earliest": 1735689600.0,
+          "latest": 1742857223.286935
+        }
+      }
+    },
+    "302": {
+      "fitting_source_sha256": "5676fb0f39fcbb995b32aef77ce6eece3c3838b6f33bffda26e2dbb135eb5d0f",
+      "indices_sha256": "5d84a2dd0fc520aa7d00592cd2f7ea11b0e25908cbdc83691b4885e76632a1aa",
+      "cells": {
+        "jan4000": {
+          "n": 4000,
+          "counts_per_class_month": [
+            200,
+            0,
+            0
+          ],
+          "id_sha256": "78c62b270be3721a3fcd773bcc4eb3b65290442ca03e33ffe191aa31b6b23ab8",
+          "earliest": 1735693200.0,
+          "latest": 1738364442.27696
+        },
+        "jan16000": {
+          "n": 16000,
+          "counts_per_class_month": [
+            800,
+            0,
+            0
+          ],
+          "id_sha256": "c5a0b3710b15b565238d5eb2752d0a2d311a7cfb2ffa471cf459ff12afd01358",
+          "earliest": 1735689600.0,
+          "latest": 1738364442.27696
+        },
+        "q14000": {
+          "n": 4000,
+          "counts_per_class_month": [
+            67,
+            67,
+            66
+          ],
+          "id_sha256": "58d3621da8b406245e57f939f8b1211acfa8eb4de099b078e031db561e5f108f",
+          "earliest": 1735693200.0,
+          "latest": 1742857200.088599
+        },
+        "q116000": {
+          "n": 16000,
+          "counts_per_class_month": [
+            267,
+            267,
+            266
+          ],
+          "id_sha256": "9c0cc6dc2db52bab690150083cc95d643cbb9402bb7e3b9040abbbe69e060711",
+          "earliest": 1735689600.0,
+          "latest": 1742857223.019385
+        }
+      }
+    }
+  },
+  "validation_n": 87145
+}

@@ -1,0 +1,1203 @@
+{
+  "status": "known_consistency_decision_complete",
+  "completed_utc": "2026-10-03T15:43:53.856072+00:00",
+  "per_seed": {
+    "42": {
+      "project_guard": {
+        "before": "B",
+        "after": "F",
+        "original_criteria": {
+          "purpose": "Decide whether to repeatseeds before opening anytest; not deployment adoption.",
+          "native_development": "C gains at least2 fixed-gate correctknown accepts over B and ungatedcorrect count is not lower; netfixed-gate gains occur in at least2knownendpointclasses.",
+          "unknown": "C has no more unknownaccepts thanB separately on local6,May256 andQUIC22_256.",
+          "source_forgetting": "C correctknownaccepts not morethan2belowB separatelyonMay256andQUIC22_256.",
+          "if_pass": "Repeatcommon recipe seeds43/44, then freeze candidate andcollectnewheldouttest.",
+          "if_fail": "Preservefailedtradeoffs and inspect class/role errors before defining one changedtrainingvariable. Nohyperparametergrid onthese development sessions."
+        },
+        "checks": {
+          "native_correct_accept_gain_at_least_two": true,
+          "native_argmax_not_lower": true,
+          "native_net_correct_accept_gains_in_at_least_two_classes": true,
+          "unknown_no_increase_in_each_cohort": false,
+          "source_correct_accept_loss_at_most_two_in_each_cohort": true
+        },
+        "passed": false,
+        "native_correct_accept_delta": 4,
+        "native_argmax_delta": 6,
+        "native_per_class_correct_accept_deltas": {
+          "instagram": 1,
+          "snapchat": 1,
+          "spotify": 0,
+          "youtube": 2
+        },
+        "unknown_accept_deltas": {
+          "native_development": -1,
+          "202505": -2,
+          "QUIC22_Week47": 3
+        },
+        "source_correct_accept_deltas": {
+          "202505": -1,
+          "QUIC22_Week47": 3
+        },
+        "interpretation": "Progression to seed confirmation only; never deployment adoption or final test validation."
+      },
+      "preservation_guard": {
+        "before": "D",
+        "after": "F",
+        "criterion": {
+          "native_correct_accept_loss_at_most": 1,
+          "native_argmax_loss_at_most": 1,
+          "source_correct_accept_no_decrease": true,
+          "source_unknown_accept_no_increase": true,
+          "local_unknown_accept_no_increase": true,
+          "native_known_groups": [
+            "native",
+            "new_native"
+          ],
+          "source_groups": [
+            "202505",
+            "QUIC22_Week47"
+          ],
+          "local_unknown_groups": [
+            "old_native",
+            "new_OE_services",
+            "new_Bing"
+          ]
+        },
+        "source_known_loss_limit": 0,
+        "native_groups": {
+          "native": {
+            "known": 9,
+            "before": {
+              "n": 15,
+              "known": 9,
+              "unknown": 6,
+              "argmax_correct": 7,
+              "correct_accepts": 5,
+              "wrong_accepts": 0,
+              "known_rejections": 4,
+              "unknown_accepts": 0,
+              "unknown_rejections": 6
+            },
+            "after": {
+              "n": 15,
+              "known": 9,
+              "unknown": 6,
+              "argmax_correct": 7,
+              "correct_accepts": 5,
+              "wrong_accepts": 0,
+              "known_rejections": 4,
+              "unknown_accepts": 0,
+              "unknown_rejections": 6
+            },
+            "correct_accept_delta": 0,
+            "argmax_delta": 0
+          },
+          "new_native": {
+            "known": 9,
+            "before": {
+              "n": 17,
+              "known": 9,
+              "unknown": 8,
+              "argmax_correct": 7,
+              "correct_accepts": 6,
+              "wrong_accepts": 1,
+              "known_rejections": 2,
+              "unknown_accepts": 0,
+              "unknown_rejections": 8
+            },
+            "after": {
+              "n": 17,
+              "known": 9,
+              "unknown": 8,
+              "argmax_correct": 7,
+              "correct_accepts": 6,
+              "wrong_accepts": 1,
+              "known_rejections": 2,
+              "unknown_accepts": 0,
+              "unknown_rejections": 8
+            },
+            "correct_accept_delta": 0,
+            "argmax_delta": 0
+          }
+        },
+        "source_groups": {
+          "202505": {
+            "before": {
+              "n": 512,
+              "known": 256,
+              "unknown": 256,
+              "argmax_correct": 207,
+              "correct_accepts": 180,
+              "wrong_accepts": 26,
+              "known_rejections": 50,
+              "unknown_accepts": 27,
+              "unknown_rejections": 229
+            },
+            "after": {
+              "n": 512,
+              "known": 256,
+              "unknown": 256,
+              "argmax_correct": 205,
+              "correct_accepts": 181,
+              "wrong_accepts": 28,
+              "known_rejections": 47,
+              "unknown_accepts": 28,
+              "unknown_rejections": 228
+            },
+            "correct_accept_delta": 1,
+            "unknown_accept_delta": 1
+          },
+          "QUIC22_Week47": {
+            "before": {
+              "n": 512,
+              "known": 256,
+              "unknown": 256,
+              "argmax_correct": 157,
+              "correct_accepts": 133,
+              "wrong_accepts": 66,
+              "known_rejections": 57,
+              "unknown_accepts": 67,
+              "unknown_rejections": 189
+            },
+            "after": {
+              "n": 512,
+              "known": 256,
+              "unknown": 256,
+              "argmax_correct": 157,
+              "correct_accepts": 135,
+              "wrong_accepts": 66,
+              "known_rejections": 55,
+              "unknown_accepts": 72,
+              "unknown_rejections": 184
+            },
+            "correct_accept_delta": 2,
+            "unknown_accept_delta": 5
+          }
+        },
+        "local_unknown_groups": {
+          "old_native": {
+            "n": 6,
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          },
+          "new_OE_services": {
+            "n": 6,
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          },
+          "new_Bing": {
+            "n": 2,
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          }
+        },
+        "checks": {
+          "native_correct_accept_loss_at_most_one": true,
+          "native_argmax_loss_at_most_one": true,
+          "source_correct_accept_within_registered_loss_limit": true,
+          "source_unknown_accept_no_increase": false,
+          "local_unknown_accept_no_increase": true
+        },
+        "passed": false
+      },
+      "component_guard": {
+        "before": "E",
+        "after": "F",
+        "criterion": {
+          "source_known_correct_accept_loss_at_most": 1,
+          "native_correct_accept_loss_at_most": 1,
+          "native_argmax_loss_at_most": 1,
+          "source_unknown_no_increase": true,
+          "local_unknown_no_increase": true,
+          "strict_source_unknown_decrease_at_least_one_cell": true
+        },
+        "source_known_loss_limit": 1,
+        "native_groups": {
+          "native": {
+            "known": 9,
+            "before": {
+              "n": 15,
+              "known": 9,
+              "unknown": 6,
+              "argmax_correct": 7,
+              "correct_accepts": 5,
+              "wrong_accepts": 0,
+              "known_rejections": 4,
+              "unknown_accepts": 0,
+              "unknown_rejections": 6
+            },
+            "after": {
+              "n": 15,
+              "known": 9,
+              "unknown": 6,
+              "argmax_correct": 7,
+              "correct_accepts": 5,
+              "wrong_accepts": 0,
+              "known_rejections": 4,
+              "unknown_accepts": 0,
+              "unknown_rejections": 6
+            },
+            "correct_accept_delta": 0,
+            "argmax_delta": 0
+          },
+          "new_native": {
+            "known": 9,
+            "before": {
+              "n": 17,
+              "known": 9,
+              "unknown": 8,
+              "argmax_correct": 7,
+              "correct_accepts": 6,
+              "wrong_accepts": 1,
+              "known_rejections": 2,
+              "unknown_accepts": 0,
+              "unknown_rejections": 8
+            },
+            "after": {
+              "n": 17,
+              "known": 9,
+              "unknown": 8,
+              "argmax_correct": 7,
+              "correct_accepts": 6,
+              "wrong_accepts": 1,
+              "known_rejections": 2,
+              "unknown_accepts": 0,
+              "unknown_rejections": 8
+            },
+            "correct_accept_delta": 0,
+            "argmax_delta": 0
+          }
+        },
+        "source_groups": {
+          "202505": {
+            "before": {
+              "n": 512,
+              "known": 256,
+              "unknown": 256,
+              "argmax_correct": 206,
+              "correct_accepts": 182,
+              "wrong_accepts": 27,
+              "known_rejections": 47,
+              "unknown_accepts": 28,
+              "unknown_rejections": 228
+            },
+            "after": {
+              "n": 512,
+              "known": 256,
+              "unknown": 256,
+              "argmax_correct": 205,
+              "correct_accepts": 181,
+              "wrong_accepts": 28,
+              "known_rejections": 47,
+              "unknown_accepts": 28,
+              "unknown_rejections": 228
+            },
+            "correct_accept_delta": -1,
+            "unknown_accept_delta": 0
+          },
+          "QUIC22_Week47": {
+            "before": {
+              "n": 512,
+              "known": 256,
+              "unknown": 256,
+              "argmax_correct": 156,
+              "correct_accepts": 135,
+              "wrong_accepts": 66,
+              "known_rejections": 55,
+              "unknown_accepts": 72,
+              "unknown_rejections": 184
+            },
+            "after": {
+              "n": 512,
+              "known": 256,
+              "unknown": 256,
+              "argmax_correct": 157,
+              "correct_accepts": 135,
+              "wrong_accepts": 66,
+              "known_rejections": 55,
+              "unknown_accepts": 72,
+              "unknown_rejections": 184
+            },
+            "correct_accept_delta": 0,
+            "unknown_accept_delta": 0
+          }
+        },
+        "local_unknown_groups": {
+          "old_native": {
+            "n": 6,
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          },
+          "new_OE_services": {
+            "n": 6,
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          },
+          "new_Bing": {
+            "n": 2,
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          }
+        },
+        "checks": {
+          "native_correct_accept_loss_at_most_one": true,
+          "native_argmax_loss_at_most_one": true,
+          "source_correct_accept_within_registered_loss_limit": true,
+          "source_unknown_accept_no_increase": true,
+          "local_unknown_accept_no_increase": true
+        },
+        "passed": true
+      },
+      "original_D_source_guard": {
+        "before": "B",
+        "after": "D",
+        "changes": {
+          "202505": {
+            "correct_accept_delta": -2,
+            "unknown_accept_delta": -3
+          },
+          "QUIC22_Week47": {
+            "correct_accept_delta": 1,
+            "unknown_accept_delta": -2
+          }
+        },
+        "checks": {
+          "unknown_no_increase": true,
+          "correct_accept_loss_at_most_two": true
+        },
+        "passed": true
+      },
+      "F_source_guard": {
+        "before": "B",
+        "after": "F",
+        "changes": {
+          "202505": {
+            "correct_accept_delta": -1,
+            "unknown_accept_delta": -2
+          },
+          "QUIC22_Week47": {
+            "correct_accept_delta": 3,
+            "unknown_accept_delta": 3
+          }
+        },
+        "checks": {
+          "unknown_no_increase": false,
+          "correct_accept_loss_at_most_two": true
+        },
+        "passed": false
+      },
+      "failed_source_guard_recovered": false
+    },
+    "43": {
+      "project_guard": {
+        "before": "B",
+        "after": "F",
+        "original_criteria": {
+          "purpose": "Decide whether to repeatseeds before opening anytest; not deployment adoption.",
+          "native_development": "C gains at least2 fixed-gate correctknown accepts over B and ungatedcorrect count is not lower; netfixed-gate gains occur in at least2knownendpointclasses.",
+          "unknown": "C has no more unknownaccepts thanB separately on local6,May256 andQUIC22_256.",
+          "source_forgetting": "C correctknownaccepts not morethan2belowB separatelyonMay256andQUIC22_256.",
+          "if_pass": "Repeatcommon recipe seeds43/44, then freeze candidate andcollectnewheldouttest.",
+          "if_fail": "Preservefailedtradeoffs and inspect class/role errors before defining one changedtrainingvariable. Nohyperparametergrid onthese development sessions."
+        },
+        "checks": {
+          "native_correct_accept_gain_at_least_two": true,
+          "native_argmax_not_lower": true,
+          "native_net_correct_accept_gains_in_at_least_two_classes": true,
+          "unknown_no_increase_in_each_cohort": false,
+          "source_correct_accept_loss_at_most_two_in_each_cohort": true
+        },
+        "passed": false,
+        "native_correct_accept_delta": 3,
+        "native_argmax_delta": 7,
+        "native_per_class_correct_accept_deltas": {
+          "instagram": 0,
+          "snapchat": 0,
+          "spotify": 1,
+          "youtube": 2
+        },
+        "unknown_accept_deltas": {
+          "native_development": -1,
+          "202505": 1,
+          "QUIC22_Week47": 3
+        },
+        "source_correct_accept_deltas": {
+          "202505": 1,
+          "QUIC22_Week47": 9
+        },
+        "interpretation": "Progression to seed confirmation only; never deployment adoption or final test validation."
+      },
+      "preservation_guard": {
+        "before": "D",
+        "after": "F",
+        "criterion": {
+          "native_correct_accept_loss_at_most": 1,
+          "native_argmax_loss_at_most": 1,
+          "source_correct_accept_no_decrease": true,
+          "source_unknown_accept_no_increase": true,
+          "local_unknown_accept_no_increase": true,
+          "native_known_groups": [
+            "native",
+            "new_native"
+          ],
+          "source_groups": [
+            "202505",
+            "QUIC22_Week47"
+          ],
+          "local_unknown_groups": [
+            "old_native",
+            "new_OE_services",
+            "new_Bing"
+          ]
+        },
+        "source_known_loss_limit": 0,
+        "native_groups": {
+          "native": {
+            "known": 9,
+            "before": {
+              "n": 15,
+              "known": 9,
+              "unknown": 6,
+              "argmax_correct": 9,
+              "correct_accepts": 5,
+              "wrong_accepts": 0,
+              "known_rejections": 4,
+              "unknown_accepts": 0,
+              "unknown_rejections": 6
+            },
+            "after": {
+              "n": 15,
+              "known": 9,
+              "unknown": 6,
+              "argmax_correct": 9,
+              "correct_accepts": 5,
+              "wrong_accepts": 0,
+              "known_rejections": 4,
+              "unknown_accepts": 0,
+              "unknown_rejections": 6
+            },
+            "correct_accept_delta": 0,
+            "argmax_delta": 0
+          },
+          "new_native": {
+            "known": 9,
+            "before": {
+              "n": 17,
+              "known": 9,
+              "unknown": 8,
+              "argmax_correct": 9,
+              "correct_accepts": 9,
+              "wrong_accepts": 0,
+              "known_rejections": 0,
+              "unknown_accepts": 1,
+              "unknown_rejections": 7
+            },
+            "after": {
+              "n": 17,
+              "known": 9,
+              "unknown": 8,
+              "argmax_correct": 9,
+              "correct_accepts": 8,
+              "wrong_accepts": 0,
+              "known_rejections": 1,
+              "unknown_accepts": 1,
+              "unknown_rejections": 7
+            },
+            "correct_accept_delta": -1,
+            "argmax_delta": 0
+          }
+        },
+        "source_groups": {
+          "202505": {
+            "before": {
+              "n": 512,
+              "known": 256,
+              "unknown": 256,
+              "argmax_correct": 201,
+              "correct_accepts": 183,
+              "wrong_accepts": 24,
+              "known_rejections": 49,
+              "unknown_accepts": 35,
+              "unknown_rejections": 221
+            },
+            "after": {
+              "n": 512,
+              "known": 256,
+              "unknown": 256,
+              "argmax_correct": 200,
+              "correct_accepts": 186,
+              "wrong_accepts": 26,
+              "known_rejections": 44,
+              "unknown_accepts": 37,
+              "unknown_rejections": 219
+            },
+            "correct_accept_delta": 3,
+            "unknown_accept_delta": 2
+          },
+          "QUIC22_Week47": {
+            "before": {
+              "n": 512,
+              "known": 256,
+              "unknown": 256,
+              "argmax_correct": 162,
+              "correct_accepts": 126,
+              "wrong_accepts": 52,
+              "known_rejections": 78,
+              "unknown_accepts": 76,
+              "unknown_rejections": 180
+            },
+            "after": {
+              "n": 512,
+              "known": 256,
+              "unknown": 256,
+              "argmax_correct": 167,
+              "correct_accepts": 131,
+              "wrong_accepts": 52,
+              "known_rejections": 73,
+              "unknown_accepts": 77,
+              "unknown_rejections": 179
+            },
+            "correct_accept_delta": 5,
+            "unknown_accept_delta": 1
+          }
+        },
+        "local_unknown_groups": {
+          "old_native": {
+            "n": 6,
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          },
+          "new_OE_services": {
+            "n": 6,
+            "before": 1,
+            "after": 1,
+            "delta": 0
+          },
+          "new_Bing": {
+            "n": 2,
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          }
+        },
+        "checks": {
+          "native_correct_accept_loss_at_most_one": true,
+          "native_argmax_loss_at_most_one": true,
+          "source_correct_accept_within_registered_loss_limit": true,
+          "source_unknown_accept_no_increase": false,
+          "local_unknown_accept_no_increase": true
+        },
+        "passed": false
+      },
+      "component_guard": {
+        "before": "E",
+        "after": "F",
+        "criterion": {
+          "source_known_correct_accept_loss_at_most": 1,
+          "native_correct_accept_loss_at_most": 1,
+          "native_argmax_loss_at_most": 1,
+          "source_unknown_no_increase": true,
+          "local_unknown_no_increase": true,
+          "strict_source_unknown_decrease_at_least_one_cell": true
+        },
+        "source_known_loss_limit": 1,
+        "native_groups": {
+          "native": {
+            "known": 9,
+            "before": {
+              "n": 15,
+              "known": 9,
+              "unknown": 6,
+              "argmax_correct": 8,
+              "correct_accepts": 4,
+              "wrong_accepts": 0,
+              "known_rejections": 5,
+              "unknown_accepts": 0,
+              "unknown_rejections": 6
+            },
+            "after": {
+              "n": 15,
+              "known": 9,
+              "unknown": 6,
+              "argmax_correct": 9,
+              "correct_accepts": 5,
+              "wrong_accepts": 0,
+              "known_rejections": 4,
+              "unknown_accepts": 0,
+              "unknown_rejections": 6
+            },
+            "correct_accept_delta": 1,
+            "argmax_delta": 1
+          },
+          "new_native": {
+            "known": 9,
+            "before": {
+              "n": 17,
+              "known": 9,
+              "unknown": 8,
+              "argmax_correct": 9,
+              "correct_accepts": 8,
+              "wrong_accepts": 0,
+              "known_rejections": 1,
+              "unknown_accepts": 1,
+              "unknown_rejections": 7
+            },
+            "after": {
+              "n": 17,
+              "known": 9,
+              "unknown": 8,
+              "argmax_correct": 9,
+              "correct_accepts": 8,
+              "wrong_accepts": 0,
+              "known_rejections": 1,
+              "unknown_accepts": 1,
+              "unknown_rejections": 7
+            },
+            "correct_accept_delta": 0,
+            "argmax_delta": 0
+          }
+        },
+        "source_groups": {
+          "202505": {
+            "before": {
+              "n": 512,
+              "known": 256,
+              "unknown": 256,
+              "argmax_correct": 201,
+              "correct_accepts": 186,
+              "wrong_accepts": 23,
+              "known_rejections": 47,
+              "unknown_accepts": 36,
+              "unknown_rejections": 220
+            },
+            "after": {
+              "n": 512,
+              "known": 256,
+              "unknown": 256,
+              "argmax_correct": 200,
+              "correct_accepts": 186,
+              "wrong_accepts": 26,
+              "known_rejections": 44,
+              "unknown_accepts": 37,
+              "unknown_rejections": 219
+            },
+            "correct_accept_delta": 0,
+            "unknown_accept_delta": 1
+          },
+          "QUIC22_Week47": {
+            "before": {
+              "n": 512,
+              "known": 256,
+              "unknown": 256,
+              "argmax_correct": 167,
+              "correct_accepts": 129,
+              "wrong_accepts": 51,
+              "known_rejections": 76,
+              "unknown_accepts": 76,
+              "unknown_rejections": 180
+            },
+            "after": {
+              "n": 512,
+              "known": 256,
+              "unknown": 256,
+              "argmax_correct": 167,
+              "correct_accepts": 131,
+              "wrong_accepts": 52,
+              "known_rejections": 73,
+              "unknown_accepts": 77,
+              "unknown_rejections": 179
+            },
+            "correct_accept_delta": 2,
+            "unknown_accept_delta": 1
+          }
+        },
+        "local_unknown_groups": {
+          "old_native": {
+            "n": 6,
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          },
+          "new_OE_services": {
+            "n": 6,
+            "before": 1,
+            "after": 1,
+            "delta": 0
+          },
+          "new_Bing": {
+            "n": 2,
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          }
+        },
+        "checks": {
+          "native_correct_accept_loss_at_most_one": true,
+          "native_argmax_loss_at_most_one": true,
+          "source_correct_accept_within_registered_loss_limit": true,
+          "source_unknown_accept_no_increase": false,
+          "local_unknown_accept_no_increase": true
+        },
+        "passed": false
+      },
+      "original_D_source_guard": {
+        "before": "B",
+        "after": "D",
+        "changes": {
+          "202505": {
+            "correct_accept_delta": -2,
+            "unknown_accept_delta": -1
+          },
+          "QUIC22_Week47": {
+            "correct_accept_delta": 4,
+            "unknown_accept_delta": 2
+          }
+        },
+        "checks": {
+          "unknown_no_increase": false,
+          "correct_accept_loss_at_most_two": true
+        },
+        "passed": false
+      },
+      "F_source_guard": {
+        "before": "B",
+        "after": "F",
+        "changes": {
+          "202505": {
+            "correct_accept_delta": 1,
+            "unknown_accept_delta": 1
+          },
+          "QUIC22_Week47": {
+            "correct_accept_delta": 9,
+            "unknown_accept_delta": 3
+          }
+        },
+        "checks": {
+          "unknown_no_increase": false,
+          "correct_accept_loss_at_most_two": true
+        },
+        "passed": false
+      },
+      "failed_source_guard_recovered": false
+    },
+    "44": {
+      "project_guard": {
+        "before": "B",
+        "after": "F",
+        "original_criteria": {
+          "purpose": "Decide whether to repeatseeds before opening anytest; not deployment adoption.",
+          "native_development": "C gains at least2 fixed-gate correctknown accepts over B and ungatedcorrect count is not lower; netfixed-gate gains occur in at least2knownendpointclasses.",
+          "unknown": "C has no more unknownaccepts thanB separately on local6,May256 andQUIC22_256.",
+          "source_forgetting": "C correctknownaccepts not morethan2belowB separatelyonMay256andQUIC22_256.",
+          "if_pass": "Repeatcommon recipe seeds43/44, then freeze candidate andcollectnewheldouttest.",
+          "if_fail": "Preservefailedtradeoffs and inspect class/role errors before defining one changedtrainingvariable. Nohyperparametergrid onthese development sessions."
+        },
+        "checks": {
+          "native_correct_accept_gain_at_least_two": true,
+          "native_argmax_not_lower": true,
+          "native_net_correct_accept_gains_in_at_least_two_classes": false,
+          "unknown_no_increase_in_each_cohort": false,
+          "source_correct_accept_loss_at_most_two_in_each_cohort": false
+        },
+        "passed": false,
+        "native_correct_accept_delta": 2,
+        "native_argmax_delta": 4,
+        "native_per_class_correct_accept_deltas": {
+          "instagram": 0,
+          "snapchat": 0,
+          "spotify": 0,
+          "youtube": 2
+        },
+        "unknown_accept_deltas": {
+          "native_development": 0,
+          "202505": 6,
+          "QUIC22_Week47": 2
+        },
+        "source_correct_accept_deltas": {
+          "202505": -3,
+          "QUIC22_Week47": 4
+        },
+        "interpretation": "Progression to seed confirmation only; never deployment adoption or final test validation."
+      },
+      "preservation_guard": {
+        "before": "D",
+        "after": "F",
+        "criterion": {
+          "native_correct_accept_loss_at_most": 1,
+          "native_argmax_loss_at_most": 1,
+          "source_correct_accept_no_decrease": true,
+          "source_unknown_accept_no_increase": true,
+          "local_unknown_accept_no_increase": true,
+          "native_known_groups": [
+            "native",
+            "new_native"
+          ],
+          "source_groups": [
+            "202505",
+            "QUIC22_Week47"
+          ],
+          "local_unknown_groups": [
+            "old_native",
+            "new_OE_services",
+            "new_Bing"
+          ]
+        },
+        "source_known_loss_limit": 0,
+        "native_groups": {
+          "native": {
+            "known": 9,
+            "before": {
+              "n": 15,
+              "known": 9,
+              "unknown": 6,
+              "argmax_correct": 9,
+              "correct_accepts": 5,
+              "wrong_accepts": 0,
+              "known_rejections": 4,
+              "unknown_accepts": 0,
+              "unknown_rejections": 6
+            },
+            "after": {
+              "n": 15,
+              "known": 9,
+              "unknown": 6,
+              "argmax_correct": 8,
+              "correct_accepts": 5,
+              "wrong_accepts": 0,
+              "known_rejections": 4,
+              "unknown_accepts": 0,
+              "unknown_rejections": 6
+            },
+            "correct_accept_delta": 0,
+            "argmax_delta": -1
+          },
+          "new_native": {
+            "known": 9,
+            "before": {
+              "n": 17,
+              "known": 9,
+              "unknown": 8,
+              "argmax_correct": 9,
+              "correct_accepts": 7,
+              "wrong_accepts": 0,
+              "known_rejections": 2,
+              "unknown_accepts": 0,
+              "unknown_rejections": 8
+            },
+            "after": {
+              "n": 17,
+              "known": 9,
+              "unknown": 8,
+              "argmax_correct": 9,
+              "correct_accepts": 7,
+              "wrong_accepts": 0,
+              "known_rejections": 2,
+              "unknown_accepts": 0,
+              "unknown_rejections": 8
+            },
+            "correct_accept_delta": 0,
+            "argmax_delta": 0
+          }
+        },
+        "source_groups": {
+          "202505": {
+            "before": {
+              "n": 512,
+              "known": 256,
+              "unknown": 256,
+              "argmax_correct": 202,
+              "correct_accepts": 179,
+              "wrong_accepts": 29,
+              "known_rejections": 48,
+              "unknown_accepts": 43,
+              "unknown_rejections": 213
+            },
+            "after": {
+              "n": 512,
+              "known": 256,
+              "unknown": 256,
+              "argmax_correct": 201,
+              "correct_accepts": 181,
+              "wrong_accepts": 29,
+              "known_rejections": 46,
+              "unknown_accepts": 43,
+              "unknown_rejections": 213
+            },
+            "correct_accept_delta": 2,
+            "unknown_accept_delta": 0
+          },
+          "QUIC22_Week47": {
+            "before": {
+              "n": 512,
+              "known": 256,
+              "unknown": 256,
+              "argmax_correct": 157,
+              "correct_accepts": 132,
+              "wrong_accepts": 56,
+              "known_rejections": 68,
+              "unknown_accepts": 85,
+              "unknown_rejections": 171
+            },
+            "after": {
+              "n": 512,
+              "known": 256,
+              "unknown": 256,
+              "argmax_correct": 157,
+              "correct_accepts": 134,
+              "wrong_accepts": 58,
+              "known_rejections": 64,
+              "unknown_accepts": 85,
+              "unknown_rejections": 171
+            },
+            "correct_accept_delta": 2,
+            "unknown_accept_delta": 0
+          }
+        },
+        "local_unknown_groups": {
+          "old_native": {
+            "n": 6,
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          },
+          "new_OE_services": {
+            "n": 6,
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          },
+          "new_Bing": {
+            "n": 2,
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          }
+        },
+        "checks": {
+          "native_correct_accept_loss_at_most_one": true,
+          "native_argmax_loss_at_most_one": true,
+          "source_correct_accept_within_registered_loss_limit": true,
+          "source_unknown_accept_no_increase": true,
+          "local_unknown_accept_no_increase": true
+        },
+        "passed": true
+      },
+      "component_guard": {
+        "before": "E",
+        "after": "F",
+        "criterion": {
+          "source_known_correct_accept_loss_at_most": 1,
+          "native_correct_accept_loss_at_most": 1,
+          "native_argmax_loss_at_most": 1,
+          "source_unknown_no_increase": true,
+          "local_unknown_no_increase": true,
+          "strict_source_unknown_decrease_at_least_one_cell": true
+        },
+        "source_known_loss_limit": 1,
+        "native_groups": {
+          "native": {
+            "known": 9,
+            "before": {
+              "n": 15,
+              "known": 9,
+              "unknown": 6,
+              "argmax_correct": 8,
+              "correct_accepts": 5,
+              "wrong_accepts": 0,
+              "known_rejections": 4,
+              "unknown_accepts": 0,
+              "unknown_rejections": 6
+            },
+            "after": {
+              "n": 15,
+              "known": 9,
+              "unknown": 6,
+              "argmax_correct": 8,
+              "correct_accepts": 5,
+              "wrong_accepts": 0,
+              "known_rejections": 4,
+              "unknown_accepts": 0,
+              "unknown_rejections": 6
+            },
+            "correct_accept_delta": 0,
+            "argmax_delta": 0
+          },
+          "new_native": {
+            "known": 9,
+            "before": {
+              "n": 17,
+              "known": 9,
+              "unknown": 8,
+              "argmax_correct": 9,
+              "correct_accepts": 7,
+              "wrong_accepts": 0,
+              "known_rejections": 2,
+              "unknown_accepts": 0,
+              "unknown_rejections": 8
+            },
+            "after": {
+              "n": 17,
+              "known": 9,
+              "unknown": 8,
+              "argmax_correct": 9,
+              "correct_accepts": 7,
+              "wrong_accepts": 0,
+              "known_rejections": 2,
+              "unknown_accepts": 0,
+              "unknown_rejections": 8
+            },
+            "correct_accept_delta": 0,
+            "argmax_delta": 0
+          }
+        },
+        "source_groups": {
+          "202505": {
+            "before": {
+              "n": 512,
+              "known": 256,
+              "unknown": 256,
+              "argmax_correct": 201,
+              "correct_accepts": 183,
+              "wrong_accepts": 28,
+              "known_rejections": 45,
+              "unknown_accepts": 43,
+              "unknown_rejections": 213
+            },
+            "after": {
+              "n": 512,
+              "known": 256,
+              "unknown": 256,
+              "argmax_correct": 201,
+              "correct_accepts": 181,
+              "wrong_accepts": 29,
+              "known_rejections": 46,
+              "unknown_accepts": 43,
+              "unknown_rejections": 213
+            },
+            "correct_accept_delta": -2,
+            "unknown_accept_delta": 0
+          },
+          "QUIC22_Week47": {
+            "before": {
+              "n": 512,
+              "known": 256,
+              "unknown": 256,
+              "argmax_correct": 159,
+              "correct_accepts": 134,
+              "wrong_accepts": 56,
+              "known_rejections": 66,
+              "unknown_accepts": 87,
+              "unknown_rejections": 169
+            },
+            "after": {
+              "n": 512,
+              "known": 256,
+              "unknown": 256,
+              "argmax_correct": 157,
+              "correct_accepts": 134,
+              "wrong_accepts": 58,
+              "known_rejections": 64,
+              "unknown_accepts": 85,
+              "unknown_rejections": 171
+            },
+            "correct_accept_delta": 0,
+            "unknown_accept_delta": -2
+          }
+        },
+        "local_unknown_groups": {
+          "old_native": {
+            "n": 6,
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          },
+          "new_OE_services": {
+            "n": 6,
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          },
+          "new_Bing": {
+            "n": 2,
+            "before": 0,
+            "after": 0,
+            "delta": 0
+          }
+        },
+        "checks": {
+          "native_correct_accept_loss_at_most_one": true,
+          "native_argmax_loss_at_most_one": true,
+          "source_correct_accept_within_registered_loss_limit": false,
+          "source_unknown_accept_no_increase": true,
+          "local_unknown_accept_no_increase": true
+        },
+        "passed": false
+      },
+      "original_D_source_guard": {
+        "before": "B",
+        "after": "D",
+        "changes": {
+          "202505": {
+            "correct_accept_delta": -5,
+            "unknown_accept_delta": 6
+          },
+          "QUIC22_Week47": {
+            "correct_accept_delta": 2,
+            "unknown_accept_delta": 2
+          }
+        },
+        "checks": {
+          "unknown_no_increase": false,
+          "correct_accept_loss_at_most_two": false
+        },
+        "passed": false
+      },
+      "F_source_guard": {
+        "before": "B",
+        "after": "F",
+        "changes": {
+          "202505": {
+            "correct_accept_delta": -3,
+            "unknown_accept_delta": 6
+          },
+          "QUIC22_Week47": {
+            "correct_accept_delta": 4,
+            "unknown_accept_delta": 2
+          }
+        },
+        "checks": {
+          "unknown_no_increase": false,
+          "correct_accept_loss_at_most_two": false
+        },
+        "passed": false
+      },
+      "failed_source_guard_recovered": false
+    }
+  },
+  "all_seeds_preservation_passed": false,
+  "recovered_failed_source_seeds": [],
+  "diagnostic_progress": false,
+  "all_original_project_guards_passed": false,
+  "candidate_freeze_eligible": false,
+  "component_value_passed": false,
+  "strict_component_improvement_cells": [
+    {
+      "seed": "44",
+      "cohort": "QUIC22_Week47",
+      "delta": -2
+    }
+  ],
+  "original_D_failures_preserved": true,
+  "candidate_frozen": false,
+  "policy_adopted": false,
+  "test_readout_performed": false,
+  "readout_sha256": "213c3a8c794f85dd5a0347894d3f122ff8e9e12d322a16bdd6d5ff55f9e7798a"
+}

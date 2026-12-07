@@ -1,0 +1,66 @@
+{
+  "status": "designed_before_implementation_and_training",
+  "registered_utc": "2026-10-03T16:44:39.806408+00:00",
+  "arm": "H",
+  "question": "At the same native data, source slots, optimizer budget and loss, can training only the final classifier retain G native gains while recovering source preservation?",
+  "control": "G full897641 trainable parameters; initialize both from same perseed originalA",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "changed_variable": "Only requires_grad mask: backbone.classifier.weight and backbone.classifier.bias trainable; all other parameters frozen.",
+  "head_parameters": {
+    "backbone.classifier.weight": {
+      "shape": [
+        20,
+        448
+      ],
+      "elements": 8960
+    },
+    "backbone.classifier.bias": {
+      "shape": [
+        20
+      ],
+      "elements": 20
+    }
+  },
+  "trainable_parameters": 8980,
+  "full_G_trainable_parameters": 897641,
+  "keep_fixed": [
+    "G58trainingconnections/56sessions and exact saved native mode/session/connection schedules",
+    "same source/common labels/nativeclass/OEservices/sourceindices",
+    "100steps AdamW1e-5 weight_decay1e-4; knownCE+.1uniformOE; no E/Fconsistency",
+    "same initial perseedA weights, originalT/gate, Last100 checkpoint only",
+    "same backbone training/dropout behavior and exact paired random streams, BN buffers frozen",
+    "no fresh data capture; old32 and observedfresh48 remain evaluation-only"
+  ],
+  "implementation_constraint": "Keep teacher config freeze=none and apply requires_grad manually. teacher_lab.Teacher.train with freeze=head calls backbone.eval and changes dropout; that would add a second variable. Verify first known loss and RNG against G exactly, then frozen backbone weights and BN buffers unchanged at completion.",
+  "diagnostic_guards": {
+    "source_preservation": "All3seeds pass originalB sourceguard separatelyMay/QUIC22: knowncorrectaccept loss<=2 and unknownaccepts no increase. Record whetherfailedG43/44recover.",
+    "native_preservation_vs_G": "Eachseed knowncorrectaccept and rawcorrect loss<=1 separatelyfreshknown24,oldnative9,newnative9. Unknownaccepts noincrease separatelyfreshtraining-services18,Bing6,fullpage12,document_only12,old6,newOE6,Bing2.",
+    "success": "All source and native preservation guards pass; this answers the restricted mask contrast only.",
+    "if_fail": "Preserve result and diagnose optimization/representation separately; same-budget failure does not prove frozen representations intrinsically insufficient. No LR/step/temperature grid on these development rows."
+  },
+  "interpretation_limits": [
+    "Same100stepLR controls the contrast, not an optimized head-only recipe.",
+    "Head-only may still change confidence and produce forgetting; reduction is a hypothesis.",
+    "G/E/F/D prior failures remain unchanged. H diagnostic success does not reclassify the G data-expansion experiment as passed.",
+    "Head-only diagnostic success does not establish deployment readiness. Final validation must use a separately registered untouched cohort within the existing autonomous research scope.",
+    "Native environment, small observeddevelopment and endpoint/migration exclusions still apply."
+  ],
+  "training_executed": false,
+  "neural_fits": 0,
+  "model_forwards": 0,
+  "calibrations": 0,
+  "source_sha256": {
+    "experiments/2026-10-04_native_diversity/design.json": "0222676cebce898e7035daf381a20621c6730692fcc98e7f464ccce634983c4e",
+    "experiments/2026-10-04_native_diversity/training_plan.json": "fdc06aace1298baff742e0ece748d90e8b0ec4f64abea0e2ad6484153910c198",
+    "experiments/2026-10-04_native_diversity/train_expanded.py": "7cc9b4c5b2835e3a22b7aed33ed84a709757ed52a624e32beed355011dee435f",
+    "experiments/2026-10-04_native_diversity/runs/summary.json": "65a7012470bcd8f7a0cfcccefdcad919508082824691b29143a291c0acce47c7",
+    "experiments/2026-10-04_native_diversity/evaluation_plan.json": "d7db25c9619f9eccad77fbfb444d4e088f0b69bddb48d313579bf459d4d62587",
+    "experiments/2026-10-04_native_diversity/readout.json": "e09df98251dcf49c38c71a02191e249b63f58198a9957c651c78531c98912ee8",
+    "experiments/2026-10-04_native_diversity/decision.json": "c5c6c88ea48a5f970b69a628efae7facfceca7ce5e1f59d2681190a1f313e9cb",
+    "experiments/2026-10-04_native_diversity/saved_output_diagnosis.json": "fb0ce03c07105013231c5617a65d6975ce3666656ad8e7caeb3402f18d373ed2"
+  }
+}

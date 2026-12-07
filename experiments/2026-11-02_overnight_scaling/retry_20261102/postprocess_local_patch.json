@@ -1,0 +1,8 @@
+{
+  "base_file": "postprocess.py",
+  "base_sha256": "7d4971a8f9a739bc37c90678c9add423a42c312eae224234a841cad4c77ac86a",
+  "local_file": "postprocess_local.py",
+  "local_sha256": "50da60d260a90cdde662b459f19cb66f347c8d41982204c3428fa62fa4c5fca1",
+  "change": "Accept the campaign runner declared terminal state budget_limited_queue; retain every archive, checkpoint, identity, count and metric verification.",
+  "remote_overlay_changed": false
+}

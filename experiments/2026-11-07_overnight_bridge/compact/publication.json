@@ -1,0 +1,32 @@
+{
+  "utc": "2026-11-06T22:48:23.736355+00:00",
+  "new_teacher_joined": true,
+  "sources": {
+    "experiments/2026-11-07_overnight_bridge/compact/choices.py": "4084582c8ddb9a7d1bf469f67e8864ee4e5e92ba3f46de29632c031b7cca22c2",
+    "experiments/2026-11-07_overnight_bridge/compact/report.py": "989b40bd736882cbb91076ff0baac564d89aad5aec9c8e2da84d5661978932e2",
+    "experiments/2026-11-07_overnight_bridge/compact/RESULTS.md": "ce35fa62517fa6bf59b9daa0efcaac9928e3b679c67b6cd5c783410bb6816315",
+    "experiments/2026-11-07_overnight_bridge/compact/STUDENT_CHOICES.md": "f251b6fc579f32bfca5a5090f4b8da46773bfcfa0e7e64f14c8c27c28783b475",
+    "experiments/2026-11-07_overnight_bridge/compact/results/scores.csv": "ad2aa2194e0ed2b9eed4ccfa21983627d5c6d643c444fb31c9e035634b1db7cb",
+    "experiments/2026-11-07_overnight_bridge/compact/early_gate/scores.csv": "920794af552bb25d9db612aca84eb8630fb31f95297071a232d9350b731d3b6b",
+    "experiments/2026-11-07_overnight_bridge/compact/deployment/cpu_crossed.csv": "17a02323cf546c5328c3a56280f4106098541fe456ef541c5c62d7592a2f20a6",
+    "experiments/2026-11-07_overnight_bridge/compact/conditional_prefix.csv": "09ee281574e96728f6f022b0465b3510980de5f3f12d674d1d9d8173ad23455e",
+    "experiments/2026-11-07_overnight_bridge/compact/conditional_sensitivity.csv": "1db0d8ed96368871dfa928252b6e3c4df090d4e60e10d53c0a04d0e700e1cfe4",
+    "experiments/2026-11-07_overnight_bridge/compact/dual/scores.csv": "214eed3056a2883dd3b653bb31f4b99c3fd70071843d29374c543d2ee015e9e8",
+    "experiments/2026-11-07_overnight_bridge/compact/tiny_recovery/scores.csv": "2c7b7e6797f1178ed9b991494f4ea1ed44a36dac0e91bfa3ea4ccc2ccd763dc6",
+    "experiments/2026-11-07_overnight_bridge/kd/representations/results/scores.csv": "d102c18c89f93108a7d6f84b8bfba94150090d3c1cecb0776481e5f0fbdf3531",
+    "experiments/2026-11-07_overnight_bridge/kd/representations/lock.json": "af198658ca153d4b39482bf4d9e282432275c6cf1f77545bf1b62c0969708dba",
+    "experiments/2026-11-07_overnight_bridge/teacher/extended/scores.csv": "0ad6c88a1b49be302e1ad260eae0f8600215b77b985bb21c724ed42928cf1723",
+    "experiments/2026-11-07_overnight_bridge/student_support/lock.json": "c901886efcc08cf589afbfcdf0d1c2942e48d96a8c532dca93baad2fc21e49f5",
+    "experiments/2026-11-07_overnight_bridge/compact/deployment/operating_latency.csv": "7f48fa9ad98713c11afbf6d464b0f5bbe3e20a1182b13012d092abe4546f87de",
+    "experiments/2026-11-07_overnight_bridge/compact/deployment/operating_receipt.json": "e32f3909c59bd580be6dda0856081e35d04a3540d189d513f621500320fa6c65",
+    "experiments/2026-11-07_overnight_bridge/pair_policy/202504_scores.csv": "e256fad1bab028a7de79c7d63111726243ada53374a4a39ae8a10732252763bf",
+    "experiments/2026-11-07_overnight_bridge/pair_policy/202505_scores.csv": "26dfcdf043e761ce823bf29ce61d04fc4f5c58d4e680cb8eb283abdf5db87fe9",
+    "experiments/2026-11-07_overnight_bridge/pair_policy/may_S_scores.csv": "656ed973b6cdc79599bc93881ded7b420cefd9ae98c439f031c9506ef46560d1",
+    "experiments/2026-11-07_overnight_bridge/student_support/202504_reference_goals.csv": "c3dbc6aa715bcf7da61ec3f394d904aa8aef6183a4e9c0b89f1d49b642a9a2be",
+    "experiments/2026-11-07_overnight_bridge/student_support/202505_reference_goals.csv": "2db4178c83ba10885b199fedf5dde887d66df8f6dbe93dccb289074d88a4c201",
+    "experiments/2026-11-07_overnight_bridge/student_support/S_May_goals.csv": "c8edfacd1af80ba3d715af53f031961989a759872536bf2d3cc4f2f772f55fe5",
+    "experiments/2026-11-07_overnight_bridge/student_support/202504_reference_scores.csv": "98a974ccce1b521e8ac92ba29475ced7d9c4e1635220c0fec86c8a131d30c39d",
+    "experiments/2026-11-07_overnight_bridge/student_support/202505_reference_scores.csv": "8483af898fbe1db84b52c3ab2c86dc14633a4e9144f7ff986714e5ed15ff73a0",
+    "experiments/2026-11-07_overnight_bridge/student_support/S_May_scores.csv": "6388245b31b0c8caad1f6b9a4b73c7981154993ddef6bf18aa0381809eb3939b"
+  }
+}

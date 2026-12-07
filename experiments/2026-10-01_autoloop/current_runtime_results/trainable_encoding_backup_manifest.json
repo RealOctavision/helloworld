@@ -1,0 +1,358 @@
+{
+  "bytes": 34353100,
+  "sha256": "2d690b647cce0b56780721e6d573f2f23fd8bc8825fbbc119e30aaba815c4c76",
+  "files": {
+    "code/run_deadline_trainable_encoding.py": {
+      "bytes": 13360,
+      "sha256": "2bde18a415d03420a71d7e9acc65d67ed6d6bd748f382389435466aa3dd944c1"
+    },
+    "code/student_trainable_encoding.py": {
+      "bytes": 4531,
+      "sha256": "6fc7608cb2268b8d35a87ed33626d7e930276249c295082b183c23c1deeb99fa"
+    },
+    "deadline_trainable_encoding/initial_agreement.json": {
+      "bytes": 385,
+      "sha256": "dc5a4f9d54f7f42b9424d28653cb5e5448a38f90f02b9a8b1f0c38d83da2b408"
+    },
+    "deadline_trainable_encoding/plan.json": {
+      "bytes": 12781,
+      "sha256": "ab235520b6e90ab623ff8f118893a75be2ea1b2337b80adfa4df330974478022"
+    },
+    "deadline_trainable_encoding/progress.json": {
+      "bytes": 77,
+      "sha256": "152d003eb774880fafd89a676032cce62040ea1ac5a98db68e24159fe2765999"
+    },
+    "deadline_trainable_encoding/summary.json": {
+      "bytes": 1665329,
+      "sha256": "034ede196124f50e21e4af338c8061ac53da101253faccf6fff8ad890ad47776"
+    },
+    "deadline_trainable_encoding/targets.json": {
+      "bytes": 2666,
+      "sha256": "74f17533c6e76390f961bf5b9be8b8b3af52f95cc19c0dd4efe7a29490e3dbbf"
+    },
+    "deadline_trainable_encoding/work/clean/data_manifest.json": {
+      "bytes": 1395,
+      "sha256": "83fca2308f21855a0ab0b881c1b8dbf6250616bc95a582e78587f4da4235683c"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/best.pt": {
+      "bytes": 1425865,
+      "sha256": "ebac6df4afbe0922a90c59fe095637757b301d97fc6c03282c112cdaf699fe2f"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/config.json": {
+      "bytes": 895,
+      "sha256": "c23631971c4916fc2c36b3b6384847f89ea57cac92736e693f5eae5e9b8de8c5"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/embedding_changes.json": {
+      "bytes": 211,
+      "sha256": "8990988f0a374a02f9d92811f91e1ea7d8f9b3efd388e2de66e34ef79ec81e87"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/generalization/open_set_202410_1000ms/baseline.json": {
+      "bytes": 12100,
+      "sha256": "ee08a1e6f47e3a7586f789152b67f8aca51e10cccf50911d35299bb4e85aca0c"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/generalization/open_set_202410_1000ms/baseline_predictions.npz": {
+      "bytes": 1613487,
+      "sha256": "58983c321a40dced4bb1a2ebd98c12489c573ea4a10da2a1239b48943895d80c"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/generalization/open_set_202410_1000ms/calibration.json": {
+      "bytes": 414,
+      "sha256": "215b1ffeb3d4809add07107598f142c098bc9d05cab650b8684210a758fb363c"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/generalization/open_set_202410_1000ms/plan.json": {
+      "bytes": 2240,
+      "sha256": "3511c435df650f507d20a3c1509425ce540cc7032b8ffb48567318e306863e13"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/generalization/open_set_202410_1000ms/summary.json": {
+      "bytes": 17670,
+      "sha256": "18e176c93711365f4178b74bca3403c395ba6494dc820c0ab6bfc9d5f5791b3d"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/generalization/open_set_202503_1000ms/baseline.json": {
+      "bytes": 12010,
+      "sha256": "a773d66c23a0e294d040a5f179a45d2d9254441e60515c70f4053bad12c6b7b8"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/generalization/open_set_202503_1000ms/baseline_predictions.npz": {
+      "bytes": 1548232,
+      "sha256": "f126e62d968612d4952ea9bc11931bb93e9ec063074710487d15279e42674280"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/generalization/open_set_202503_1000ms/calibration.json": {
+      "bytes": 414,
+      "sha256": "215b1ffeb3d4809add07107598f142c098bc9d05cab650b8684210a758fb363c"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/generalization/open_set_202503_1000ms/plan.json": {
+      "bytes": 2272,
+      "sha256": "199ccbd463321623058cb4655a27687369f12615baccc7b5825ce8872a349080"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/generalization/open_set_202503_1000ms/size0.95.json": {
+      "bytes": 12140,
+      "sha256": "54477bfa3a1e84b28c48c0d59018db3cdf70f7b38e2fa636949fcf3febb97742"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/generalization/open_set_202503_1000ms/size0.95_predictions.npz": {
+      "bytes": 1564009,
+      "sha256": "90b1149e56f1f74945d2129b6cfcce006a64d05b0085f8b3f5e58b80ebcebac1"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/generalization/open_set_202503_1000ms/size1.05.json": {
+      "bytes": 12094,
+      "sha256": "27f216767cc7ae94151628a06dcb536d054492766e687ca931deb7844818a493"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/generalization/open_set_202503_1000ms/size1.05_predictions.npz": {
+      "bytes": 1563633,
+      "sha256": "92f076c67bee09006d029d3d5fec20b296e6b31cc0f6ad0954336fa5af9a5232"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/generalization/open_set_202503_1000ms/summary.json": {
+      "bytes": 47332,
+      "sha256": "7e1e0e28492b41c646372a59a652be30b4aedcb245580e1bf72203784ddb20fe"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/generalization/open_set_202504_1000ms/baseline.json": {
+      "bytes": 12032,
+      "sha256": "d517a682387499ebb40bdcb79ebf2de5b90acab139e1c96188ae6f04ebc4c855"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/generalization/open_set_202504_1000ms/baseline_predictions.npz": {
+      "bytes": 1562380,
+      "sha256": "58bccebc9b5247da5c8973ade1f4315cba0a18699940fc64ab9aed7616becf6f"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/generalization/open_set_202504_1000ms/calibration.json": {
+      "bytes": 414,
+      "sha256": "215b1ffeb3d4809add07107598f142c098bc9d05cab650b8684210a758fb363c"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/generalization/open_set_202504_1000ms/plan.json": {
+      "bytes": 2272,
+      "sha256": "6b450074c847e65f2b396d6b7be6d64469a705aee49f7384c71665a28cf2e8a8"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/generalization/open_set_202504_1000ms/size0.95.json": {
+      "bytes": 12158,
+      "sha256": "658649d88d203a28af5a776df911dda3647bbeed8af62b63471793efc39a669e"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/generalization/open_set_202504_1000ms/size0.95_predictions.npz": {
+      "bytes": 1577176,
+      "sha256": "8ca4238064bdd783dfa77c926b692d1c814a62bda11b9c3379a39845e5d30076"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/generalization/open_set_202504_1000ms/size1.05.json": {
+      "bytes": 12118,
+      "sha256": "c3f57a0316c6bde04921e8cde04b1d973b6d49866f3f312600289c327bf112fa"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/generalization/open_set_202504_1000ms/size1.05_predictions.npz": {
+      "bytes": 1577520,
+      "sha256": "e9337b6c994c28b63034e80309776db1acccfa13318c3c92e7bfa5127b608e8f"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/generalization/open_set_202504_1000ms/summary.json": {
+      "bytes": 47396,
+      "sha256": "ed1e85ec098dacaede44a9d67c519c5ffd3506d27d511238a677b759a5cb0d04"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/generalization/open_set_202505_1000ms/baseline.json": {
+      "bytes": 12015,
+      "sha256": "696ddef345fea7867fcd6c5281e8a2689e98b351518588f4cf2708530b914f1c"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/generalization/open_set_202505_1000ms/baseline_predictions.npz": {
+      "bytes": 1566928,
+      "sha256": "ed2be6f2d6e0f74f645961d9b4e6997b6821aea76c1b6f04d0f0658c9e691977"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/generalization/open_set_202505_1000ms/calibration.json": {
+      "bytes": 414,
+      "sha256": "215b1ffeb3d4809add07107598f142c098bc9d05cab650b8684210a758fb363c"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/generalization/open_set_202505_1000ms/plan.json": {
+      "bytes": 2272,
+      "sha256": "914a9cbbbc569c18d9a399aa630a8c94dcee63a84aaab0cd157cbcb099983edf"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/generalization/open_set_202505_1000ms/size0.95.json": {
+      "bytes": 12110,
+      "sha256": "74ce69273809fd985d46e9630671e71a100330909de5b81d49a0168e5bde5129"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/generalization/open_set_202505_1000ms/size0.95_predictions.npz": {
+      "bytes": 1580562,
+      "sha256": "5bda5e1f822f4be43b722ed348f4861625acc5a59321d5fa5684b8f832348cfc"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/generalization/open_set_202505_1000ms/size1.05.json": {
+      "bytes": 12082,
+      "sha256": "d29fe1c8aca2de221fe200c28e148fc0429952994078420704aba3cd13f2b52c"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/generalization/open_set_202505_1000ms/size1.05_predictions.npz": {
+      "bytes": 1580836,
+      "sha256": "3f6c47203ba6affa636038762975f212345b810ec8850ff97555a5cc4a9c6fa4"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/generalization/open_set_202505_1000ms/summary.json": {
+      "bytes": 47295,
+      "sha256": "0c2cd03eaea028b91253c3bf3ca5246830fecd74669b849b1930e87a48a8320a"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/history.csv": {
+      "bytes": 1628,
+      "sha256": "12fa4b7c6678e14c09b59d463c9c93aa1641c2a8bc4f18baa03bfbe78d330fa7"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/metrics.json": {
+      "bytes": 13096,
+      "sha256": "76c7c4761125d14f9f385a9ff2b6832c44954ed757465e291892e3d679bf6db0"
+    },
+    "deadline_trainable_encoding/work/clean/runs/seed42_n5000/Deadline_trainable_encoding_clean/validation_predictions.npz": {
+      "bytes": 2014,
+      "sha256": "f93048ccf24ba187f4599bd31961dcdd2364b37047e7214a5574a3327357af7f"
+    },
+    "deadline_trainable_encoding/work/joint/data_manifest.json": {
+      "bytes": 2047,
+      "sha256": "be770dd5f8094aee73149e527df967b0ae3e68e4a0bd31fbbb6b4b47325ce49b"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/best.pt": {
+      "bytes": 1425865,
+      "sha256": "24ca75b97c661d266ec4906a7b46c9d4b0ac5eca28c0c9e01f294d8410f5c514"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/config.json": {
+      "bytes": 986,
+      "sha256": "a12bc01fdbf6ed73a658493510a0d57727d65616c0cb3e7b7c1bcbcd1437649e"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/embedding_changes.json": {
+      "bytes": 212,
+      "sha256": "ef44d71f923daca0cdffcad53af5bf61cfe1964ad8428d9930cfcde34d0cc475"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/generalization/open_set_202410_1000ms/baseline.json": {
+      "bytes": 12089,
+      "sha256": "9b2bdee47d4cc3c7719e4e1486a2583d88b0f83edce1144b2310f9384c6a4d4f"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/generalization/open_set_202410_1000ms/baseline_predictions.npz": {
+      "bytes": 1614354,
+      "sha256": "bb5ed50f09fed01bfd947080893fbd8d89da1914ff0f18be287c366f4c1ae3e3"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/generalization/open_set_202410_1000ms/calibration.json": {
+      "bytes": 414,
+      "sha256": "a43ca6baa51d49abe792a2e2e3714a3120a101ed76c9cb54a864fd091b140b46"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/generalization/open_set_202410_1000ms/plan.json": {
+      "bytes": 2335,
+      "sha256": "9bc16ec4a1d6d8ae01378b17cb24dff89289162a7193b79bac4e7c498ce70a58"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/generalization/open_set_202410_1000ms/summary.json": {
+      "bytes": 17758,
+      "sha256": "b3482503fdcb19ac6fcba99d8adbd81e549f46dd6df37b2be5daaab485c6bb06"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/generalization/open_set_202503_1000ms/baseline.json": {
+      "bytes": 12026,
+      "sha256": "a844cb89b4be6e7630f245d933a32aa27c27964869ba38fa1bd88fb404ab5596"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/generalization/open_set_202503_1000ms/baseline_predictions.npz": {
+      "bytes": 1551326,
+      "sha256": "8008645e52746c9e28a2b4e9f1f565b1b33d7a7f905bfffafe34c3b8f560a612"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/generalization/open_set_202503_1000ms/calibration.json": {
+      "bytes": 414,
+      "sha256": "a43ca6baa51d49abe792a2e2e3714a3120a101ed76c9cb54a864fd091b140b46"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/generalization/open_set_202503_1000ms/plan.json": {
+      "bytes": 2367,
+      "sha256": "9586a7aaf6450aa011187d2fff991ad1e2271d85e16ef74b9017bebd93ee17d4"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/generalization/open_set_202503_1000ms/size0.95.json": {
+      "bytes": 12059,
+      "sha256": "1cc7190641222d4b65132cba55048288557287bd3be9b947536c5f8a195fca89"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/generalization/open_set_202503_1000ms/size0.95_predictions.npz": {
+      "bytes": 1557816,
+      "sha256": "4e15911e7e85727fd7bbef448f930767fa87e3a722b7b95487513224b3ff88d6"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/generalization/open_set_202503_1000ms/size1.05.json": {
+      "bytes": 12045,
+      "sha256": "76068cef2283e6b34434193b659488687bf2f834020cc13b637d313c2e41f5ca"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/generalization/open_set_202503_1000ms/size1.05_predictions.npz": {
+      "bytes": 1556864,
+      "sha256": "8f2bb36c323125df48fa0db8e608980c67f9155de9163b1a8e955adaa9b4699d"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/generalization/open_set_202503_1000ms/summary.json": {
+      "bytes": 47317,
+      "sha256": "2a747f1c70ef9dc7528bc7e6ed243c46c25285945d6b919e2d674cebd7a2a647"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/generalization/open_set_202504_1000ms/baseline.json": {
+      "bytes": 12034,
+      "sha256": "cd3d70e36ed66608d9e358757c2a9b0fb86ed5dd88e737362cda98972138c9c0"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/generalization/open_set_202504_1000ms/baseline_predictions.npz": {
+      "bytes": 1565693,
+      "sha256": "2bfec0aefbf40be874bd402d5305cf8766fee62c3e999c8007c39543dcee2f7e"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/generalization/open_set_202504_1000ms/calibration.json": {
+      "bytes": 414,
+      "sha256": "a43ca6baa51d49abe792a2e2e3714a3120a101ed76c9cb54a864fd091b140b46"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/generalization/open_set_202504_1000ms/plan.json": {
+      "bytes": 2367,
+      "sha256": "b6585cced8a4a95e08f24f24e9335a8dd153528808c04a3c265ef558809ff447"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/generalization/open_set_202504_1000ms/size0.95.json": {
+      "bytes": 12039,
+      "sha256": "faaf4b63a6b47df8941581c598c6bb43a99957cbbfeb2631967b52b22916475a"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/generalization/open_set_202504_1000ms/size0.95_predictions.npz": {
+      "bytes": 1571330,
+      "sha256": "1e7b7856290b14e05563163506a3d4118268a8ef276fb9e3857e947d4ff4bd40"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/generalization/open_set_202504_1000ms/size1.05.json": {
+      "bytes": 12060,
+      "sha256": "b66178d1e9d98d776848624b300b0e8b98c5f63c194a11266a2b633a393d4c93"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/generalization/open_set_202504_1000ms/size1.05_predictions.npz": {
+      "bytes": 1570883,
+      "sha256": "7f93735db33e58150db35cd511306c538848c3f1e216c96a353e76ab9757a8e1"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/generalization/open_set_202504_1000ms/summary.json": {
+      "bytes": 47320,
+      "sha256": "81f5d4e191b9a8d7aceb3e6fb53b896af5fad1e64f54f2b80e594623f944b3ee"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/generalization/open_set_202505_1000ms/baseline.json": {
+      "bytes": 12010,
+      "sha256": "91d48557612510f55a120763348b966943f337b15d0b4c38c83e14519b9b9dee"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/generalization/open_set_202505_1000ms/baseline_predictions.npz": {
+      "bytes": 1569561,
+      "sha256": "6cdebc2a19ea908b69dcc0dcb7ff83504ffaa4c14dd88bb0cd52b6c43d0d547d"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/generalization/open_set_202505_1000ms/calibration.json": {
+      "bytes": 414,
+      "sha256": "a43ca6baa51d49abe792a2e2e3714a3120a101ed76c9cb54a864fd091b140b46"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/generalization/open_set_202505_1000ms/plan.json": {
+      "bytes": 2367,
+      "sha256": "03322b1c78ce31756ecaea9d065fc24f576d96285d63be0aebad72bb1e65effb"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/generalization/open_set_202505_1000ms/size0.95.json": {
+      "bytes": 12043,
+      "sha256": "a9bf18b0f96271e8a9d51e27a977a43ce67e3e4f6dd35e71d980bd773434bef4"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/generalization/open_set_202505_1000ms/size0.95_predictions.npz": {
+      "bytes": 1575104,
+      "sha256": "6f7e1a288d253a19522e081a1addc2dbbf614ea73b99085917467189b714eb33"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/generalization/open_set_202505_1000ms/size1.05.json": {
+      "bytes": 12027,
+      "sha256": "b19c76b89ba43d10e31b93bb25fac4adf85cb358b390227b28235639bc2a6e65"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/generalization/open_set_202505_1000ms/size1.05_predictions.npz": {
+      "bytes": 1574282,
+      "sha256": "c35d5f1f8fcea3065b298e01e7cf138146e738b7636514c0b2349c4a8a3d8176"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/generalization/open_set_202505_1000ms/summary.json": {
+      "bytes": 47267,
+      "sha256": "03d86f1187bef18d492daccd27dc5fe6edb28651c340e095bd36dd0cb0334cc7"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/history.csv": {
+      "bytes": 1628,
+      "sha256": "ef0a78b923d626a878a3b1a7ea9635ed999e16d39e744210cdcd6bf605fe5383"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/metrics.json": {
+      "bytes": 13193,
+      "sha256": "5560f94fff7162eeb08721c89bb5acbe7093f65b8ed927cce1151b892b4bbc2b"
+    },
+    "deadline_trainable_encoding/work/joint/runs/seed42_n5000/Deadline_trainable_encoding_joint/validation_predictions.npz": {
+      "bytes": 2093,
+      "sha256": "3523e177dc3d3f25beb810417bec1739b4607135fb92e91c2d45245b52b7f9c7"
+    },
+    "trainable_runtime_environment.json": {
+      "bytes": 207,
+      "sha256": "f0c8c933bbe62840b5eca9fcf3f6f12499e7039ab8884bf0dea8a807406de16c"
+    }
+  },
+  "local_verification": {
+    "archive_sha256": true,
+    "all_member_hashes": true,
+    "checkpoints": 2,
+    "evaluation_predictions": 20,
+    "validation_predictions": 2,
+    "files": 86
+  }
+}

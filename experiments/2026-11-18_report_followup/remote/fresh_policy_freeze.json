@@ -1,0 +1,27 @@
+{
+  "frozen_before_fresh_evaluation": true,
+  "files": {
+    "assets/context_stats_with_ipt.pt": "3c104148fb43ec6dc999ff7e91b64c36686a8afa90fcc82cc3d7241d0a129abd",
+    "assets/expanded_control_no_ipt.pt": "66a08598250bf486787d506d46376905eb48d3faa42c2150b0e3e32c2b080c94",
+    "context_model.py": "e13ab2cf07dfa7beaa35651e3dcce126eb3019e83c38c2d36a05893ab0a3f832",
+    "core.py": "a7f4f728851c6558d198d60bd864a889bbd48d49ba6d4ac5b4c2c2762ae8c1b9",
+    "evaluate.py": "1df427039dc835edb5ece9a5fdb9d0d1ad3916a05995f66dcca1c344832aabf3",
+    "features.py": "2555fd515ac99719aa35824acba37d444728403054ad48383b873323c0842159",
+    "flow_core.py": "ce036da9379ca8bf32bc098189d0c406b93228a75ad96a40bdd0311d1187cda0",
+    "full_candidates/first30_no_ipt_0/bias.json": "8c2b679d3b3954f263c37fbe8cac5a1b93339456cca83480e7b0eb6bbf88930d",
+    "full_candidates/whole_flow_with_ipt_0/bias.json": "98d8bb4bf73b1c737571de9a7f90fb0ec46e778d5099980a01ef7ffb44663eaa",
+    "hybrid_core.py": "09e0fa5f5ffd2e058692372db0cf51870f81a6bdacc6e2e9bfc57b6f5b56ed66",
+    "inference_api.py": "2cfe791be4f1760f7a62d1c456fecb3dfb8aca4b7ade47fe8b4e00ae1b64e552",
+    "legacy_inference.py": "5c8b980b0a4332dbf2e58887eb5efded54381fe151e93aabb030e20137c0687f",
+    "macos_python.py": "47f03b6e3cf950d026cf3dc3b7845aa4717c076a374be7c381cd046cf12d505a",
+    "manifest.json": "95a7230a5ec4c13d822236e64cc766d1dea4daf2961fec2c6c84df2a42d59081",
+    "residual_tree.py": "f2944d6c1ac478ee7f1622cb711635483a6d91a67295c0a51a5de6af9f606f57",
+    "runs/combo_context_stats_stats_with_ipt_d9_r400_augmented/model.ubj": "bc47ce69e18fc1f4ade2f16e9dec96d69fea6e338fcfd8696960b4ed4a5beca9",
+    "stats_model.py": "7167989477a05a44bc6c72f0de7436519a31f1d3578e3d3a15d8d6eddd7c0f0a",
+    "update_frozen.json": "fbfe125233fd7a2fccfeaffc76b99f16dfca1b32279f5ae2e1275f0f6836d0fa",
+    "fusion_frozen.json": "90ee6cfd51c72697d5f096472471439ac23518af8c099b4dc51d139888a77bb5",
+    "order_frozen.json": "a10c9738c61c9675bf4cad16a602cd1a49d7c810b9b164532c3dc846ae9eaf15"
+  },
+  "selected_fusion": "temperature",
+  "cohort_results_accessed": false
+}

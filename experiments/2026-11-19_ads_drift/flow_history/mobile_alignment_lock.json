@@ -1,0 +1,27 @@
+{
+  "source": "A/B/E leave one site out",
+  "winner": "merge",
+  "choices": {
+    "ordered": [
+      "ordered",
+      3,
+      0.04
+    ],
+    "merge": [
+      "merge",
+      3,
+      0.0
+    ],
+    "bursts": [
+      "bursts",
+      3,
+      0.0
+    ],
+    "combined": [
+      "combined",
+      3,
+      0.0
+    ]
+  },
+  "source_rows": 296
+}

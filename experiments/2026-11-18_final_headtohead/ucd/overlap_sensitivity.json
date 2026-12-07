@@ -1,0 +1,38 @@
+{
+  "size_direction_human": {
+    "removed": 0,
+    "retained": 83,
+    "scores": {
+      "team": 0.7263610037147589,
+      "flowclip501": 0.8461969637063431,
+      "flowclip502": 0.7426513532407869
+    }
+  },
+  "size_direction_script": {
+    "removed": 1,
+    "retained": 149,
+    "scores": {
+      "team": 0.9801020594131584,
+      "flowclip501": 1.0,
+      "flowclip502": 0.9933314809669355
+    }
+  },
+  "all_channels_human": {
+    "removed": 0,
+    "retained": 83,
+    "scores": {
+      "team": 0.7263610037147589,
+      "flowclip501": 0.8461969637063431,
+      "flowclip502": 0.7426513532407869
+    }
+  },
+  "all_channels_script": {
+    "removed": 0,
+    "retained": 150,
+    "scores": {
+      "team": 0.9801020594131584,
+      "flowclip501": 1.0,
+      "flowclip502": 0.9933314809669355
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "bytes": 5560455,
+  "sha256": "b58c9ef4f6a7ac51664ae7eb82f8549454f63957b42254e155b6e0187b0e74ef",
+  "files": {
+    "code/run_quic22_teacher_input_crossover.py": {
+      "bytes": 10708,
+      "sha256": "54035eb123853f576897728f3e8376cc0368ec90397450b45f636457dea2afe7"
+    },
+    "quic22_teacher_input_crossover/202503_predictions.npz": {
+      "bytes": 1260255,
+      "sha256": "7eba73aea237df0310ac47ea140509cf172e82dd22864eee0d74a21945be3448"
+    },
+    "quic22_teacher_input_crossover/202504_predictions.npz": {
+      "bytes": 1261298,
+      "sha256": "a691d42a59fb1e5e1d3f28bb82dd8833803bc0bf773f5db54da46664bcbcb6a1"
+    },
+    "quic22_teacher_input_crossover/202505_predictions.npz": {
+      "bytes": 1259254,
+      "sha256": "04018f551abdfd42e71ec298862d924e9ba712bf31d5d24440473fb0fb7b1535"
+    },
+    "quic22_teacher_input_crossover/QUIC22_Week47_predictions.npz": {
+      "bytes": 1663289,
+      "sha256": "3d0e6ebf04d27b7a760e8389aad8ba9f8400cf929c3b7d334cb94e0704cc88ce"
+    },
+    "quic22_teacher_input_crossover/evaluated_inputs.json": {
+      "bytes": 453596,
+      "sha256": "8bcb70601673823d7e3b3b12ae3c518ffde49b9e97d96c602ec8fc1032c30bc2"
+    },
+    "quic22_teacher_input_crossover/plan.json": {
+      "bytes": 2196,
+      "sha256": "a1e6b3b57e3f3054b5eb8d4c4185ec85d3b40184b6f83e3f21547ed5cf5fa038"
+    },
+    "quic22_teacher_input_crossover/progress.json": {
+      "bytes": 90,
+      "sha256": "e65c3b9cf42dee775253c0d9ddc6fff45a494ff339a2f5b890d304a055ec37d3"
+    },
+    "quic22_teacher_input_crossover/summary.json": {
+      "bytes": 542565,
+      "sha256": "26483c47d0053c694b0661bf0589f71ac942423cb9e8c8a4305c95ec93fac87d"
+    },
+    "quic22_teacher_input_crossover.log": {
+      "bytes": 13736,
+      "sha256": "66d990ff6d41715faebd6bda42a2fecb8b8e4ceb8138ae5f20abde111658d0d5"
+    },
+    "quic22_teacher_input_crossover_process.json": {
+      "bytes": 59,
+      "sha256": "7365ac9c38d014882250ffcfd51943bdfd1e2e60e138b1959cb2fa3ed9b0ba27"
+    },
+    "quic22_teacher_input_crossover_references.json": {
+      "bytes": 10131,
+      "sha256": "83ba830687d19e98f96ea9d294d03dfd6d60b4e2b9d10431f11b7e2e265d9245"
+    },
+    "quic22_teacher_input_crossover_restore_manifest.json": {
+      "bytes": 4143,
+      "sha256": "9f65a3e2b02fa3fd5005e223681aedb4a29f10a80bf4b9365ec37ee2955e81ed"
+    },
+    "code/run_quic22_teacher_input_crossover_v1.py": {
+      "bytes": 9227,
+      "sha256": "a66c13198fbb1b1b4747f56ded0685f7bd7bbda44b2afe29efb936a141384630"
+    },
+    "quic22_teacher_input_crossover_failed_v1.log": {
+      "bytes": 14304,
+      "sha256": "49e2e70ec4332fc36353f0287513fed922eb16eaecb5d80676cd92e3994525d8"
+    },
+    "quic22_teacher_input_crossover_failed_v1_process.json": {
+      "bytes": 51,
+      "sha256": "4cdcf573ef83f08ff34204e97bef802dca6887f333c95e2fcb8d4243ed7b398d"
+    },
+    "quic22_teacher_input_crossover_failed_v1/plan.json": {
+      "bytes": 2133,
+      "sha256": "0a30dd5f523705e67b54c507bcfbd849748553aa0ae4c66fe3d6e41230428c23"
+    },
+    "quic22_teacher_input_crossover_failed_v1/progress.json": {
+      "bytes": 220,
+      "sha256": "b54781535f2246467f6fe0614ef6ff8c0db26a89fdbad87f8a0fc489f148e516"
+    }
+  }
+}

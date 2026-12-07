@@ -1,0 +1,15 @@
+{
+  "n_comparisons": 1086,
+  "n_score_cells": 384,
+  "n_service_scores": 7680,
+  "n_confusions": 384,
+  "query_day_bootstrap_draws": 500,
+  "details": "Day clusters in same query month resampled identically across candidates and both fixed seeds. Population/sample per true class multiplier held fixed. Percentile intervals pointwise and conditional on temporal coverage/sampled flows; no familywise correction. Full old panel is exhaustive on those dataset rows.",
+  "files": {
+    "scores.csv": "bdeb3a632f75fac34c667146173a45e0f80aae983851edabf55a6abddfeaf3ff",
+    "service_scores.csv": "782cb0d005c13ec8ce2822cfd337efa3b5982d5ddb58c8676231367a2b18a8dc",
+    "contrasts.csv": "547f096b90767d365b62492950ff9cf370a08b83e63e4ec9861dccba4558d6e4",
+    "confusions.npz": "3241c16361ea104cd9bbcadf95a35224f5a9ed71425f176b45ae63bf9796d8f3",
+    "freeze.json": "99446dfaf15dc17dccd81837355925117377c6c5f20251aa8ef18548d65823ff"
+  }
+}

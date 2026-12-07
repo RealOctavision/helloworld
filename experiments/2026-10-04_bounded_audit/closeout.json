@@ -1,0 +1,49 @@
+{
+  "status": "bounded_audit_complete_stopped",
+  "training_runs": 0,
+  "new_captures": 0,
+  "a100_usage": 0,
+  "results_conditions": 27,
+  "new_full_inference_conditions": 21,
+  "reused_baselines": 6,
+  "replay_rows": 480,
+  "unique_evaluation_flows": 4000,
+  "evaluation_scope": "Observed February development validation only; original n200 three seeds; no March extension",
+  "report": "reports/2026-10-03_experiment_review/quic_experiment_review.html",
+  "anchor": "bounded-audit",
+  "conclusions": [
+    "SIZE−5%에서 M2 하락은 공식 사후 기본 보정으로 회복되지 않았다.",
+    "−5% 유효 패킷의 미관측 크기 비율은0%; 단순 미관측 크기만의 설명은 지지되지 않는다.",
+    "기존 M1/M2 BN은 모두 갱신; 동일학생 LR.003 KD 이득 +1.6611pp도 기존 결과에 존재한다.",
+    "99조건 재학습 필요 근거 미확인; 원인 인과 및 실환경 일반화는 미확정."
+  ],
+  "preparation_issues": [
+    {
+      "stage": "before_plan",
+      "issue": "Local torch environment lacks pandas",
+      "resolution": "Reuse installed bundled pandas through appended site-packages; no package installation; no inference attempted"
+    },
+    {
+      "stage": "before_plan",
+      "issue": "runpy relative __file__ in hash collection",
+      "resolution": "Resolve path before relative_to; fixed before plan freeze and evaluation"
+    },
+    {
+      "stage": "report_render",
+      "issue": "Sandbox denied Chromium MachPort registration",
+      "resolution": "Same local-only rendering check passed after approved sandbox escalation"
+    }
+  ],
+  "original_checkpoints_unchanged": true,
+  "automatic_research_resume_authorized": false,
+  "next_stage": null,
+  "evidence_sha256": {
+    "size_plan.json": "fc91f682c850a77908d122c0cb6ce6d6efa5598de948723561085bffb0f3c344",
+    "size_results.json": "35ad6fa0cbb907c98e5ee48d1ee32e50fb56690b5b247c705368a6bfe223c140",
+    "protocol_audit.json": "f99d00d2e045825e7d309e33b807999c8d14684cdf2799e136330b645d9271c0",
+    "numeric_verification.json": "e191afd127baecc562ff681ba034d4f20656283eaf8483ecb82e3913c3e97e12",
+    "report_verification.json": "91fe3182337a09094d42a3355c5718d4f9612e90ccc7565bc19090e6e5f7b172"
+  },
+  "report_sha256": "78cc2b469590e3aaade275ce385a8fc92a61bd36322acef4da0a68ef11807e18",
+  "runtime_invocation": "research/2026-09-22_plan_support/.venv/bin/python; append ~/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages; runpy.run_path(run_size_audit.py, run_name='__main__'); first --prepare then no arguments"
+}

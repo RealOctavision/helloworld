@@ -1,0 +1,15 @@
+{
+  "bytes": 786402,
+  "full_dev_accuracy": 0.41301666666666664,
+  "full_dev_macro_f1": 0.11232064434605021,
+  "parent": "distilled_tuned_boundary",
+  "pilot": {
+    "tag": "distilled_tuned_boundary_bits_mse265",
+    "mode": "mse",
+    "average": 2.65,
+    "bytes": 786402,
+    "acc": 0.4112142857142857,
+    "f1": 0.10622168136203129
+  },
+  "source": "2304 training flows; signed margin Jacobian probes; standalone reloaded FP32 CPU classification"
+}

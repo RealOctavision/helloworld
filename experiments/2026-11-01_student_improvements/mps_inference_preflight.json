@@ -1,0 +1,52 @@
+[
+  {
+    "variant": "baseline",
+    "max_abs_logit_difference": 8.940696716308594e-08,
+    "sequences_per_second": 156040.47318187662
+  },
+  {
+    "variant": "long150",
+    "max_abs_logit_difference": 8.940696716308594e-08,
+    "sequences_per_second": 234911.78125588107
+  },
+  {
+    "variant": "size_embedding",
+    "max_abs_logit_difference": 8.940696716308594e-08,
+    "sequences_per_second": 209318.48239184835
+  },
+  {
+    "variant": "rf19",
+    "max_abs_logit_difference": 8.940696716308594e-08,
+    "sequences_per_second": 161660.393590045
+  },
+  {
+    "variant": "position_pool",
+    "max_abs_logit_difference": 8.940696716308594e-08,
+    "sequences_per_second": 174364.15144514546
+  },
+  {
+    "variant": "ppi_stats",
+    "max_abs_logit_difference": 9.685754776000977e-08,
+    "sequences_per_second": 171146.35580538985
+  },
+  {
+    "variant": "full_stats",
+    "max_abs_logit_difference": 1.7881393432617188e-07,
+    "sequences_per_second": 193160.16848360255
+  },
+  {
+    "variant": "pair_relations",
+    "max_abs_logit_difference": 1.043081283569336e-07,
+    "sequences_per_second": 146716.7849118668
+  },
+  {
+    "variant": "phase_direction",
+    "max_abs_logit_difference": 6.705522537231445e-08,
+    "sequences_per_second": 312525.4458418441
+  },
+  {
+    "variant": "long_gap",
+    "max_abs_logit_difference": 8.940696716308594e-08,
+    "sequences_per_second": 114374.64566090069
+  }
+]

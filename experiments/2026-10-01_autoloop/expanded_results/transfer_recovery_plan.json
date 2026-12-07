@@ -1,0 +1,37 @@
+{
+  "failed_trial": {
+    "status": "failed",
+    "config": {
+      "model": "M2",
+      "seed": 42,
+      "budget": 1000,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null,
+      "tap": "pooled",
+      "bn_freeze": true,
+      "bn_affine_freeze": false,
+      "schedule": "cosine",
+      "max_epochs": 120,
+      "patience": 20,
+      "batch": 256,
+      "freeze": "none",
+      "lr_mult": 1.0,
+      "l2sp": 0.0,
+      "ldifs": 0.0,
+      "weight_decay": 0.0001,
+      "warmup_epochs": 5.0,
+      "name": "Transfer_P_masked_public",
+      "encoder_path": "/content/quic_autoloop_20261001/expanded/pretraining/P_masked_public/encoder.pt"
+    },
+    "run_dir": "/content/quic_autoloop_20261001/expanded/runs/seed42_n1000/Transfer_P_masked_public",
+    "error": "Nonfinite training objective",
+    "last_logged_epoch": 40,
+    "saved_checkpoint_sha256": "5c7a55dc4cd9f5b47c61afdd4cd844d0ae82bb89789f20a2531b6e5f866c0d33",
+    "mechanism": "GeM FP32 underflow is supported by isolated gradient checks; terminal batch unavailable",
+    "recovery": "Fresh lower-LR run from the same encoder, with a matched public control; failed artifacts preserved"
+  },
+  "driver_sha256": "0ec970e7fed6e5664c2f9a90b47b561eca6dfb96483a2102c3b65232be7ef994",
+  "selection": "February validation only"
+}

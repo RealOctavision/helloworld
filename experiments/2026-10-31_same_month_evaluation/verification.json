@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "independent_sklearn_weighted_metrics": [
+    {
+      "model": "M2",
+      "seed": 201,
+      "weighted_f1_difference": 4.440892098500626e-16
+    },
+    {
+      "model": "M2",
+      "seed": 205,
+      "weighted_f1_difference": 4.440892098500626e-16
+    },
+    {
+      "model": "M5",
+      "seed": 201,
+      "weighted_f1_difference": 1.609823385706477e-15
+    },
+    {
+      "model": "M5",
+      "seed": 205,
+      "weighted_f1_difference": 1.609823385706477e-15
+    }
+  ],
+  "all_30_models_january_higher_than_april_and_may": true,
+  "parity_n": 12000,
+  "all_parity_labels_match": true,
+  "report_local_links_exist": true,
+  "chart_visually_reviewed": true,
+  "report_sha256": "0f44d7beb674ac0171ce8aa6a6241d6dfb682af5a759dc102ca1fd41872127b6",
+  "chart_sha256": "3e4935a72f1651c45e86a0569480411e217e7eb2199d00ea37f588213fcc77f8"
+}

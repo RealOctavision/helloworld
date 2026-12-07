@@ -1,0 +1,6 @@
+{
+  "reason": "At36k and48k validation the retrained model trails the baseline; isolate physical deletion from retraining trajectory by a deterministic conversion of the fitted baseline.",
+  "rule": "Preserve all fitted non-time weights and original bias; delete only time embedding,bins and first10 columns of first-block conv1 and projection. No fitting, hyperparameter search or test-driven choices.",
+  "timing": "Declared before the conversion control test inference. Existing test outcomes were previously observed for the baseline; this is a deterministic requested follow-up, not a new blind test.",
+  "evaluation": "Verify fitted-model equivalence on2048 calibration rows then freeze converted weights/bias and evaluate same912170 test rows. Measure all3 models together."
+}

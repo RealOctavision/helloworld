@@ -1,0 +1,72 @@
+{
+  "packet5_seed45_n50": {
+    "robust_teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed45_n50_teacher",
+    "robust_embedded_supervised_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed45_n50_student_robust_embedded_supervised_CE",
+    "robust_embedded_supervised_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed45_n50_student_robust_embedded_supervised_KD",
+    "robust_embedded_pseudo_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed45_n50_student_robust_embedded_pseudo_CE",
+    "robust_embedded_pseudo_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed45_n50_student_robust_embedded_pseudo_KD"
+  },
+  "packet5_seed46_n50": {
+    "robust_teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed46_n50_teacher",
+    "robust_embedded_supervised_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed46_n50_student_robust_embedded_supervised_CE",
+    "robust_embedded_supervised_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed46_n50_student_robust_embedded_supervised_KD",
+    "robust_embedded_pseudo_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed46_n50_student_robust_embedded_pseudo_CE",
+    "robust_embedded_pseudo_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed46_n50_student_robust_embedded_pseudo_KD"
+  },
+  "packet5_seed47_n50": {
+    "robust_teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed47_n50_teacher",
+    "robust_embedded_supervised_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed47_n50_student_robust_embedded_supervised_CE",
+    "robust_embedded_supervised_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed47_n50_student_robust_embedded_supervised_KD",
+    "robust_embedded_pseudo_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed47_n50_student_robust_embedded_pseudo_CE",
+    "robust_embedded_pseudo_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed47_n50_student_robust_embedded_pseudo_KD"
+  },
+  "packet5_seed48_n50": {
+    "robust_teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed48_n50_teacher",
+    "robust_embedded_supervised_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed48_n50_student_robust_embedded_supervised_CE",
+    "robust_embedded_supervised_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed48_n50_student_robust_embedded_supervised_KD",
+    "robust_embedded_pseudo_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed48_n50_student_robust_embedded_pseudo_CE",
+    "robust_embedded_pseudo_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed48_n50_student_robust_embedded_pseudo_KD"
+  },
+  "packet5_seed49_n50": {
+    "robust_teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed49_n50_teacher",
+    "robust_embedded_supervised_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed49_n50_student_robust_embedded_supervised_CE",
+    "robust_embedded_supervised_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed49_n50_student_robust_embedded_supervised_KD",
+    "robust_embedded_pseudo_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed49_n50_student_robust_embedded_pseudo_CE",
+    "robust_embedded_pseudo_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed49_n50_student_robust_embedded_pseudo_KD"
+  },
+  "packet5_seed50_n50": {
+    "robust_teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed50_n50_teacher",
+    "robust_embedded_supervised_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed50_n50_student_robust_embedded_supervised_CE",
+    "robust_embedded_supervised_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed50_n50_student_robust_embedded_supervised_KD",
+    "robust_embedded_pseudo_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed50_n50_student_robust_embedded_pseudo_CE",
+    "robust_embedded_pseudo_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed50_n50_student_robust_embedded_pseudo_KD"
+  },
+  "packet5_seed51_n50": {
+    "robust_teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed51_n50_teacher",
+    "robust_embedded_supervised_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed51_n50_student_robust_embedded_supervised_CE",
+    "robust_embedded_supervised_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed51_n50_student_robust_embedded_supervised_KD",
+    "robust_embedded_pseudo_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed51_n50_student_robust_embedded_pseudo_CE",
+    "robust_embedded_pseudo_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed51_n50_student_robust_embedded_pseudo_KD"
+  },
+  "packet5_seed52_n50": {
+    "robust_teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed52_n50_teacher",
+    "robust_embedded_supervised_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed52_n50_student_robust_embedded_supervised_CE",
+    "robust_embedded_supervised_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed52_n50_student_robust_embedded_supervised_KD",
+    "robust_embedded_pseudo_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed52_n50_student_robust_embedded_pseudo_CE",
+    "robust_embedded_pseudo_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed52_n50_student_robust_embedded_pseudo_KD"
+  },
+  "packet5_seed53_n50": {
+    "robust_teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed53_n50_teacher",
+    "robust_embedded_supervised_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed53_n50_student_robust_embedded_supervised_CE",
+    "robust_embedded_supervised_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed53_n50_student_robust_embedded_supervised_KD",
+    "robust_embedded_pseudo_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed53_n50_student_robust_embedded_pseudo_CE",
+    "robust_embedded_pseudo_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed53_n50_student_robust_embedded_pseudo_KD"
+  },
+  "packet5_seed54_n50": {
+    "robust_teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed54_n50_teacher",
+    "robust_embedded_supervised_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed54_n50_student_robust_embedded_supervised_CE",
+    "robust_embedded_supervised_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed54_n50_student_robust_embedded_supervised_KD",
+    "robust_embedded_pseudo_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed54_n50_student_robust_embedded_pseudo_CE",
+    "robust_embedded_pseudo_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed54_n50_student_robust_embedded_pseudo_KD"
+  }
+}

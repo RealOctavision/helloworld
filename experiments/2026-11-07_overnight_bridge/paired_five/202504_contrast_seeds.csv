@@ -1,0 +1,136 @@
+population,family,condition,effect,metric,seed,delta_pp
+202504,student and teacher design,q116000,global_teacher - single_teacher,natural,301,-0.5321567843154851
+202504,student and teacher design,q116000,global_teacher - single_teacher,natural,302,0.4755165561948216
+202504,student and teacher design,q116000,global_teacher - single_teacher,natural,303,1.2232781420312033
+202504,student and teacher design,q116000,global_teacher - single_teacher,natural,304,0.3234475319445762
+202504,student and teacher design,q116000,global_teacher - single_teacher,natural,305,0.7668490377432224
+202504,student and teacher design,q116000,middle readout conditional on raw and global,natural,301,0.25084087618495454
+202504,student and teacher design,q116000,middle readout conditional on raw and global,natural,302,0.049835971857892236
+202504,student and teacher design,q116000,middle readout conditional on raw and global,natural,303,-0.17704555200027672
+202504,student and teacher design,q116000,middle readout conditional on raw and global,natural,304,0.025769890267113293
+202504,student and teacher design,q116000,middle readout conditional on raw and global,natural,305,-0.5116804213254
+202504,student and teacher design,q116000,adapted initialization under CE,natural,301,0.5325437590391946
+202504,student and teacher design,q116000,adapted initialization under CE,natural,302,0.5022808006211354
+202504,student and teacher design,q116000,adapted initialization under CE,natural,303,0.49811701451616397
+202504,student and teacher design,q116000,adapted initialization under CE,natural,304,0.3211881782445025
+202504,student and teacher design,q116000,adapted initialization under CE,natural,305,0.19421525009495344
+202504,student and teacher design,q116000,KD with public initialization,natural,301,0.21104719853273224
+202504,student and teacher design,q116000,KD with public initialization,natural,302,0.3177316640327166
+202504,student and teacher design,q116000,KD with public initialization,natural,303,0.220269551331298
+202504,student and teacher design,q116000,KD with public initialization,natural,304,0.27324738633024426
+202504,student and teacher design,q116000,KD with public initialization,natural,305,0.46387873451573247
+202504,student and teacher design,q116000,KD with adapted initialization,natural,301,0.29114450727663055
+202504,student and teacher design,q116000,KD with adapted initialization,natural,302,0.11727863198278676
+202504,student and teacher design,q116000,KD with adapted initialization,natural,303,-0.11387217762801605
+202504,student and teacher design,q116000,KD with adapted initialization,natural,304,0.3328864860866365
+202504,student and teacher design,q116000,KD with adapted initialization,natural,305,0.14655223928262684
+202504,student and teacher design,q116000,initialization by KD interaction,natural,301,0.08009730874389831
+202504,student and teacher design,q116000,initialization by KD interaction,natural,302,-0.2004530320499298
+202504,student and teacher design,q116000,initialization by KD interaction,natural,303,-0.33414172895931404
+202504,student and teacher design,q116000,initialization by KD interaction,natural,304,0.059639099756392255
+202504,student and teacher design,q116000,initialization by KD interaction,natural,305,-0.31732649523310563
+202504,student and teacher design,q116000,change soft targets from single to dual,natural,301,-0.4262738306303415
+202504,student and teacher design,q116000,change soft targets from single to dual,natural,302,-0.2556236426996539
+202504,student and teacher design,q116000,change soft targets from single to dual,natural,303,0.4152448109215223
+202504,student and teacher design,q116000,change soft targets from single to dual,natural,304,-0.5548785561204528
+202504,student and teacher design,q116000,change soft targets from single to dual,natural,305,-0.10165012397921336
+202504,student and teacher design,q116000,adapted KD minus dual teacher,natural,301,-1.3734504934021285
+202504,student and teacher design,q116000,adapted KD minus dual teacher,natural,302,-1.541839261227973
+202504,student and teacher design,q116000,adapted KD minus dual teacher,natural,303,-1.548444911061908
+202504,student and teacher design,q116000,adapted KD minus dual teacher,natural,304,-1.858235964625099
+202504,student and teacher design,q116000,adapted KD minus dual teacher,natural,305,-1.9622509572138402
+202504,student and teacher design,q116000,adapted KD minus single teacher,natural,301,-1.2284925709023176
+202504,student and teacher design,q116000,adapted KD minus single teacher,natural,302,-0.7608630904756053
+202504,student and teacher design,q116000,adapted KD minus single teacher,natural,303,-0.9174571319525038
+202504,student and teacher design,q116000,adapted KD minus single teacher,natural,304,-0.9541399862929567
+202504,student and teacher design,q116000,adapted KD minus single teacher,natural,305,-1.6054322168168045
+202504,student and teacher design,q116000,global_teacher - single_teacher,uniform,301,0.39217454761691917
+202504,student and teacher design,q116000,global_teacher - single_teacher,uniform,302,0.35195593397655545
+202504,student and teacher design,q116000,global_teacher - single_teacher,uniform,303,0.5421003015118164
+202504,student and teacher design,q116000,global_teacher - single_teacher,uniform,304,0.5964231445245161
+202504,student and teacher design,q116000,global_teacher - single_teacher,uniform,305,0.4240479212788473
+202504,student and teacher design,q116000,middle readout conditional on raw and global,uniform,301,0.0325561158053822
+202504,student and teacher design,q116000,middle readout conditional on raw and global,uniform,302,0.1498893347383623
+202504,student and teacher design,q116000,middle readout conditional on raw and global,uniform,303,-0.21974968255027427
+202504,student and teacher design,q116000,middle readout conditional on raw and global,uniform,304,-0.1615779019384478
+202504,student and teacher design,q116000,middle readout conditional on raw and global,uniform,305,0.20091087435107902
+202504,student and teacher design,q116000,adapted initialization under CE,uniform,301,0.09193228605726134
+202504,student and teacher design,q116000,adapted initialization under CE,uniform,302,0.15555713808090843
+202504,student and teacher design,q116000,adapted initialization under CE,uniform,303,0.3707946073643442
+202504,student and teacher design,q116000,adapted initialization under CE,uniform,304,0.48845739288815304
+202504,student and teacher design,q116000,adapted initialization under CE,uniform,305,0.34104557817250525
+202504,student and teacher design,q116000,KD with public initialization,uniform,301,0.3915585276838329
+202504,student and teacher design,q116000,KD with public initialization,uniform,302,0.2164859658440932
+202504,student and teacher design,q116000,KD with public initialization,uniform,303,0.10238739495956883
+202504,student and teacher design,q116000,KD with public initialization,uniform,304,0.11803220227794009
+202504,student and teacher design,q116000,KD with public initialization,uniform,305,0.12586154077595113
+202504,student and teacher design,q116000,KD with adapted initialization,uniform,301,0.11303527348784925
+202504,student and teacher design,q116000,KD with adapted initialization,uniform,302,0.3225587653379436
+202504,student and teacher design,q116000,KD with adapted initialization,uniform,303,0.20779205078925722
+202504,student and teacher design,q116000,KD with adapted initialization,uniform,304,0.21801440662269078
+202504,student and teacher design,q116000,KD with adapted initialization,uniform,305,0.03520105850040034
+202504,student and teacher design,q116000,initialization by KD interaction,uniform,301,-0.27852325419598367
+202504,student and teacher design,q116000,initialization by KD interaction,uniform,302,0.1060727994938504
+202504,student and teacher design,q116000,initialization by KD interaction,uniform,303,0.10540465582968839
+202504,student and teacher design,q116000,initialization by KD interaction,uniform,304,0.09998220434475069
+202504,student and teacher design,q116000,initialization by KD interaction,uniform,305,-0.09066048227555079
+202504,student and teacher design,q116000,change soft targets from single to dual,uniform,301,-0.20159338925207493
+202504,student and teacher design,q116000,change soft targets from single to dual,uniform,302,-0.01931031984866438
+202504,student and teacher design,q116000,change soft targets from single to dual,uniform,303,-0.05744027939316165
+202504,student and teacher design,q116000,change soft targets from single to dual,uniform,304,-0.14100142469444243
+202504,student and teacher design,q116000,change soft targets from single to dual,uniform,305,-0.07839900934408783
+202504,student and teacher design,q116000,adapted KD minus dual teacher,uniform,301,-1.3973865673254315
+202504,student and teacher design,q116000,adapted KD minus dual teacher,uniform,302,-1.9435110853227355
+202504,student and teacher design,q116000,adapted KD minus dual teacher,uniform,303,-1.3095882658663016
+202504,student and teacher design,q116000,adapted KD minus dual teacher,uniform,304,-1.4307464907694745
+202504,student and teacher design,q116000,adapted KD minus dual teacher,uniform,305,-1.4349484396223189
+202504,student and teacher design,q116000,adapted KD minus single teacher,uniform,301,-0.7710625146510552
+202504,student and teacher design,q116000,adapted KD minus single teacher,uniform,302,-1.4223554967591534
+202504,student and teacher design,q116000,adapted KD minus single teacher,uniform,303,-0.9297973675115978
+202504,student and teacher design,q116000,adapted KD minus single teacher,uniform,304,-0.8548998234889638
+202504,student and teacher design,q116000,adapted KD minus single teacher,uniform,305,-0.7315906346483048
+202504,student and teacher design,q116000,global_teacher - single_teacher,accuracy,301,0.04491312366787792
+202504,student and teacher design,q116000,global_teacher - single_teacher,accuracy,302,0.34681435731711563
+202504,student and teacher design,q116000,global_teacher - single_teacher,accuracy,303,0.879659404382882
+202504,student and teacher design,q116000,global_teacher - single_teacher,accuracy,304,0.35717892431740283
+202504,student and teacher design,q116000,global_teacher - single_teacher,accuracy,305,0.4677343056537442
+202504,student and teacher design,q116000,middle readout conditional on raw and global,accuracy,301,0.19639525674893799
+202504,student and teacher design,q116000,middle readout conditional on raw and global,accuracy,302,0.22270531144195083
+202504,student and teacher design,q116000,middle readout conditional on raw and global,accuracy,303,-0.2048995168517198
+202504,student and teacher design,q116000,middle readout conditional on raw and global,accuracy,304,0.03880068671899828
+202504,student and teacher design,q116000,middle readout conditional on raw and global,accuracy,305,-0.10577173502852588
+202504,student and teacher design,q116000,adapted initialization under CE,accuracy,301,0.6683816924540675
+202504,student and teacher design,q116000,adapted initialization under CE,accuracy,302,0.36063377998416524
+202504,student and teacher design,q116000,adapted initialization under CE,accuracy,303,0.33804433908610765
+202504,student and teacher design,q116000,adapted initialization under CE,accuracy,304,0.16636458826093659
+202504,student and teacher design,q116000,adapted initialization under CE,accuracy,305,0.547727502245654
+202504,student and teacher design,q116000,KD with public initialization,accuracy,301,0.09381261925895945
+202504,student and teacher design,q116000,KD with public initialization,accuracy,302,0.22536289272407917
+202504,student and teacher design,q116000,KD with public initialization,accuracy,303,0.10151960497711832
+202504,student and teacher design,q116000,KD with public initialization,accuracy,304,0.30482457305957
+202504,student and teacher design,q116000,KD with public initialization,accuracy,305,0.30455881493135495
+202504,student and teacher design,q116000,KD with adapted initialization,accuracy,301,0.1916116104411003
+202504,student and teacher design,q116000,KD with adapted initialization,accuracy,302,0.10789780005421301
+202504,student and teacher design,q116000,KD with adapted initialization,accuracy,303,0.02205792464162748
+202504,student and teacher design,q116000,KD with adapted initialization,accuracy,304,0.19240888482573437
+202504,student and teacher design,q116000,KD with adapted initialization,accuracy,305,0.1979898055182061
+202504,student and teacher design,q116000,initialization by KD interaction,accuracy,301,0.09779899118214086
+202504,student and teacher design,q116000,initialization by KD interaction,accuracy,302,-0.11746509266986616
+202504,student and teacher design,q116000,initialization by KD interaction,accuracy,303,-0.07946168033549084
+202504,student and teacher design,q116000,initialization by KD interaction,accuracy,304,-0.11241568823383563
+202504,student and teacher design,q116000,initialization by KD interaction,accuracy,305,-0.10656900941314884
+202504,student and teacher design,q116000,change soft targets from single to dual,accuracy,301,-0.29658607108498103
+202504,student and teacher design,q116000,change soft targets from single to dual,accuracy,302,-0.1004565724642692
+202504,student and teacher design,q116000,change soft targets from single to dual,accuracy,303,0.2142010513391579
+202504,student and teacher design,q116000,change soft targets from single to dual,accuracy,304,-0.4733152263462048
+202504,student and teacher design,q116000,change soft targets from single to dual,accuracy,305,0.11401023700309265
+202504,student and teacher design,q116000,adapted KD minus dual teacher,accuracy,301,-1.3976219962687608
+202504,student and teacher design,q116000,adapted KD minus dual teacher,accuracy,302,-1.8278844058445487
+202504,student and teacher design,q116000,adapted KD minus dual teacher,accuracy,303,-1.2708553691114677
+202504,student and teacher design,q116000,adapted KD minus dual teacher,accuracy,304,-1.7431075629448123
+202504,student and teacher design,q116000,adapted KD minus dual teacher,accuracy,305,-1.7340717865855892
+202504,student and teacher design,q116000,adapted KD minus single teacher,accuracy,301,-0.8597275447669639
+202504,student and teacher design,q116000,adapted KD minus single teacher,accuracy,302,-1.157908164621213
+202504,student and teacher design,q116000,adapted KD minus single teacher,accuracy,303,-0.8102965329194634
+202504,student and teacher design,q116000,adapted KD minus single teacher,accuracy,304,-0.8738127255622063
+202504,student and teacher design,q116000,adapted KD minus single teacher,accuracy,305,-1.4861194529634636

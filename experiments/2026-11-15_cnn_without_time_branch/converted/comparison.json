@@ -1,0 +1,12 @@
+{
+  "operation": "Deterministic deletion, retain original bias; no test-dependent choice",
+  "new_training_updates": 0,
+  "rows": 912170,
+  "prediction_disagreements_vs_baseline": 0,
+  "max_logit_difference_vs_cached_baseline": 0.0,
+  "macro_f1_pct": 84.91200659264237,
+  "accuracy_pct": 90.77419779207823,
+  "elapsed_seconds": 69.14174120803364,
+  "checkpoint_sha256": "36df88ba8f29d414e822aea21ab7e905606f64bafd33bb9640e47777029b0da0",
+  "frozen_before_test": true
+}

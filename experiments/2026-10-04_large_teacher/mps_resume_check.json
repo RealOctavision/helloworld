@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "check": "CPU FP64 GeM forward/gradients; weights and MPS RNG restored exactly before next batch; continued objectives within 1e-4",
+  "quality_evaluated": false,
+  "parameter_bit_equality": false,
+  "resume_max_abs": 0.0034283766290172935,
+  "uninterrupted_repeat_max_abs": 0.001958554028533399,
+  "source_sha256": {
+    "model.py": "b06b62b45856d2419f64b37df21e5fefe0e753ffb117665eaa8949a23e93fc3f",
+    "run_experiment.py": "9c233c26b8d0300664a417304865e847f71eec0091b57a43681776d876e84d01"
+  }
+}

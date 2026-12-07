@@ -1,0 +1,117 @@
+{
+  "status": "complete",
+  "stage": "collection_feasibility_only",
+  "capture_script_sha256": "2777a700889b9eaddf3b0c4f80c6f4c2cdf31aea9aa543b170e732e0df92909b",
+  "started_utc": "2026-10-03T11:21:27.123907+00:00",
+  "image_id": "sha256:d19ccc29bd63a8d4715d01d0c9ae0927e334ba8f20713a156c8a8281cbf0eba6",
+  "curl_version": "curl 8.14.1 (aarch64-unknown-linux-gnu) libcurl/8.14.1 OpenSSL/3.5.7 zlib/1.3.1 brotli/1.1.0 zstd/1.5.7 libidn2/2.3.8 libpsl/0.21.2 libssh2/1.11.1 nghttp2/1.64.0 nghttp3/1.8.0 librtmp/2.3 OpenLDAP/2.6.10\nRelease-Date: 2025-06-04, security patched: 8.14.1-2+deb13u5\nProtocols: dict file ftp ftps gopher gophers http https imap imaps ipfs ipns ldap ldaps mqtt pop3 pop3s rtmp rtsp scp sftp smb smbs smtp smtps telnet tftp ws wss\nFeatures: alt-svc AsynchDNS brotli GSS-API HSTS HTTP2 HTTP3 HTTPS-proxy IDN IPv6 Kerberos Largefile libz NTLM PSL SPNEGO SSL threadsafe TLS-SRP UnixSockets zstd\n",
+  "order": [
+    "snapchat",
+    "instagram",
+    "spotify",
+    "discord",
+    "youtube"
+  ],
+  "seed": 42,
+  "attempts_per_service": 1,
+  "request_limit_seconds": 12,
+  "response_limit_bytes": 2097152,
+  "capture_buffer_kib": 16384,
+  "protocol": "HTTP3 only, no TCP fallback",
+  "browser_used": false,
+  "personal_profile_used": false,
+  "accuracy_evaluated": false,
+  "capture_scope": "one isolated container eth0, UDP/443; no host interface",
+  "runs": [
+    {
+      "service": "snapchat",
+      "url": "https://www.snapchat.com/",
+      "curl_exit": 0,
+      "http_version": "3",
+      "http_code": 200,
+      "http3_response_received": true,
+      "capture_counts": {
+        "captured": 176,
+        "received": 176,
+        "dropped": 0
+      },
+      "capture_quality_pass": true,
+      "downloaded_bytes": 137352,
+      "exported_flows": 1,
+      "inferred_flows": 1,
+      "pcap_sha256": "0804ffc6523944702e319d202498c956d8d5103ee33fa77f435f5d98f3409cb7"
+    },
+    {
+      "service": "instagram",
+      "url": "https://www.instagram.com/",
+      "curl_exit": 0,
+      "http_version": "3",
+      "http_code": 200,
+      "http3_response_received": true,
+      "capture_counts": {
+        "captured": 507,
+        "received": 507,
+        "dropped": 0
+      },
+      "capture_quality_pass": true,
+      "downloaded_bytes": 418914,
+      "exported_flows": 1,
+      "inferred_flows": 1,
+      "pcap_sha256": "c77ee333401d98317c760d881c0e8a0a3fc5d4ea86f4f0bff837a71281aad407"
+    },
+    {
+      "service": "spotify",
+      "url": "https://open.spotify.com/",
+      "curl_exit": 0,
+      "http_version": "3",
+      "http_code": 200,
+      "http3_response_received": true,
+      "capture_counts": {
+        "captured": 458,
+        "received": 458,
+        "dropped": 0
+      },
+      "capture_quality_pass": true,
+      "downloaded_bytes": 306382,
+      "exported_flows": 1,
+      "inferred_flows": 1,
+      "pcap_sha256": "00fe07447d6f268dcd2a6b2c33cabe4f14516aa9869e7bbd3879879d9270c182"
+    },
+    {
+      "service": "discord",
+      "url": "https://discord.com/",
+      "curl_exit": 0,
+      "http_version": "3",
+      "http_code": 200,
+      "http3_response_received": true,
+      "capture_counts": {
+        "captured": 227,
+        "received": 227,
+        "dropped": 0
+      },
+      "capture_quality_pass": true,
+      "downloaded_bytes": 170374,
+      "exported_flows": 1,
+      "inferred_flows": 1,
+      "pcap_sha256": "baf11d34ab549cf3ec2520d63697384b25ee347c5ab4b1bac2333ac93229781c"
+    },
+    {
+      "service": "youtube",
+      "url": "https://www.youtube.com/",
+      "curl_exit": 0,
+      "http_version": "3",
+      "http_code": 200,
+      "http3_response_received": true,
+      "capture_counts": {
+        "captured": 1062,
+        "received": 1062,
+        "dropped": 0
+      },
+      "capture_quality_pass": true,
+      "downloaded_bytes": 892428,
+      "exported_flows": 1,
+      "inferred_flows": 1,
+      "pcap_sha256": "a12d76fecc0f1cc58abbf59f2fdd9c013c98d8d2b1c39c6cfef04a0a0dcac9a8"
+    }
+  ]
+}

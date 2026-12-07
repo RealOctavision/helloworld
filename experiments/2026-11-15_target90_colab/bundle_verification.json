@@ -1,0 +1,50 @@
+{
+  "first30_no_ipt": {
+    "exact_prediction_parity_rows": 8192,
+    "no_timing_invariance": true,
+    "batch1_median_ms": 1.8268959829583764,
+    "batch1_p95_ms": 2.5065121531952155,
+    "batch8192_rows_per_second": 27756.687409380436,
+    "checkpoint_bytes": 4719382,
+    "device": "Apple MPS neural inference; XGBoost CPU",
+    "note": "inference only; observation delay excluded; isolated after all evaluation workers finish",
+    "cpu_smoke_rows": 1024,
+    "cpu_mps_prediction_agreement": 1.0
+  },
+  "first30_with_ipt": {
+    "exact_prediction_parity_rows": 8192,
+    "no_timing_invariance": null,
+    "batch1_median_ms": 1.734749530442059,
+    "batch1_p95_ms": 1.93525850190781,
+    "batch8192_rows_per_second": 27640.52589179477,
+    "checkpoint_bytes": 4719382,
+    "device": "Apple MPS neural inference; XGBoost CPU",
+    "note": "inference only; observation delay excluded; isolated after all evaluation workers finish",
+    "cpu_smoke_rows": 1024,
+    "cpu_mps_prediction_agreement": 1.0
+  },
+  "whole_flow_no_ipt": {
+    "exact_prediction_parity_rows": 8192,
+    "no_timing_invariance": true,
+    "batch1_median_ms": 4.65029152110219,
+    "batch1_p95_ms": 5.1884151820559055,
+    "batch8192_rows_per_second": 8159.193921525199,
+    "checkpoint_bytes": 109771921,
+    "device": "Apple MPS neural inference; XGBoost CPU",
+    "note": "inference only; observation delay excluded; isolated after all evaluation workers finish",
+    "cpu_smoke_rows": 1024,
+    "cpu_mps_prediction_agreement": 1.0
+  },
+  "whole_flow_with_ipt": {
+    "exact_prediction_parity_rows": 8192,
+    "no_timing_invariance": null,
+    "batch1_median_ms": 5.015083530452102,
+    "batch1_p95_ms": 6.056576827540992,
+    "batch8192_rows_per_second": 8208.611496999285,
+    "checkpoint_bytes": 113752273,
+    "device": "Apple MPS neural inference; XGBoost CPU",
+    "note": "inference only; observation delay excluded; isolated after all evaluation workers finish",
+    "cpu_smoke_rows": 1024,
+    "cpu_mps_prediction_agreement": 1.0
+  }
+}

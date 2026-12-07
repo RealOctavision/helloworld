@@ -1,0 +1,85 @@
+{
+  "cohort": "google_only20",
+  "classes": [
+    "google-www",
+    "google-play",
+    "google-services",
+    "google-gstatic",
+    "google-usercontent",
+    "google-authentication",
+    "google-fonts",
+    "google-drive",
+    "google-docs",
+    "google-photos",
+    "google-translate",
+    "youtube",
+    "google-hangouts",
+    "google-ads",
+    "google-safebrowsing",
+    "google-recaptcha",
+    "google-imasdk",
+    "google-calendar",
+    "google-autofill",
+    "firebase-crashlytics"
+  ],
+  "seeds": [
+    201,
+    202,
+    203,
+    204,
+    205
+  ],
+  "months": [
+    "202501",
+    "202504",
+    "202505"
+  ],
+  "methods": [
+    "public448",
+    "finetuned_M2_448",
+    "student_baseline64",
+    "student_embedding64",
+    "raw_first10_L1"
+  ],
+  "support_per_class": 200,
+  "support_selection": "Existing fixed January training IDs; source-ID ascending for tie handling",
+  "metric": "Cosine similarity after L2 normalization; raw method L1 distance",
+  "query_selection": "All original same-month and temporal nonoverlap populations; no new sampling",
+  "populations": {
+    "202501": {
+      "n": 14344,
+      "source_sha256": "df0379135bb43d366ede5ac53e4097f669845b5e09ab31ca2eeb456eab4d7c7e",
+      "source_id_overlap": 0,
+      "exact_ppi_overlap": 0,
+      "source": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202501.npz"
+    },
+    "202504": {
+      "n": 234763,
+      "source_sha256": "a3b79fb3b318f5be3a881c8a915463ef00988e37779ae204549e9fd6f3142e39",
+      "source_id_overlap": 0,
+      "exact_ppi_overlap": 0,
+      "source": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202504.npz"
+    },
+    "202505": {
+      "n": 231584,
+      "source_sha256": "05ab26c2fde1877e7598b147d3013cbd7e1a22d004e65ed089149e2fae16265d",
+      "source_id_overlap": 0,
+      "exact_ppi_overlap": 0,
+      "source": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202505.npz"
+    }
+  },
+  "fitting_steps": 0,
+  "device": "mps",
+  "preflight_only": false,
+  "sources": [
+    "https://arxiv.org/html/2502.12930v2#S5.SS1",
+    "https://github.com/CESNET/tc-transfer/blob/main/tc_transfer/input_space_baseline.py",
+    "https://github.com/CESNET/tc-transfer/blob/main/tc_transfer/model_utils.py"
+  ],
+  "limitations": [
+    "Only public448 is transfer without downstream backbone fitting.",
+    "M2 and student encoders already used these support labels during supervised training.",
+    "Previously inspected evaluation months; post-hoc diagnostic, not a blind transfer test.",
+    "This evaluates existing known-service splits, not the paper full cross-dataset protocol."
+  ]
+}

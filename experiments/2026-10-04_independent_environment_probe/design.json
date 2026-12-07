@@ -1,0 +1,182 @@
+{
+  "status": "registered_before_environment_probe_or_capture",
+  "registered_utc": "2026-10-03T18:45:04.527856+00:00",
+  "stage": "N_independent_environment_feasibility",
+  "question": "Can an authorized Colab cloud environment supply correctly admitted public-page QUIC sessions independently of the local host/network used in native adaptation?",
+  "trigger": "M full sourceOE still fails all-seed source guards and K native outside retention; stop optimizing coefficients on these observed cohorts.",
+  "scope": "Feasibility only first; no training, calibration, candidate selection or final test.",
+  "runtime_observation": {
+    "notebook_url": "<private-colab-link>",
+    "visible_status": "Connect / A100 in screenshot; no current live runtime verified",
+    "old_saved_GPU_outputs_are_not_live_evidence": true,
+    "read_only_tab_inspection_performed": true,
+    "new_code_execution": false
+  },
+  "first_step": "Create a dedicated experiment notebook or clearly isolated new cell, inspect OS/Python, installed browser/capture/curl versions and existing raw-socket capability. No security-setting changes. Compute tasks need no GPU; do not assume the previous VM/files still exist.",
+  "transport_preflight": {
+    "planned_sessions": 8,
+    "services": [
+      "youtube",
+      "spotify",
+      "cloudflare",
+      "python"
+    ],
+    "modes": [
+      "fullpage",
+      "document_only"
+    ],
+    "repetitions_per_service_mode": 1,
+    "purpose": "Verify public-page HTTP3 response/certificate/main-endpoint identity and loss-free bounded capture before a larger cohort; all preflight sessions excluded from training/development/finaltest and never model-scored.",
+    "source_urls": "Use exact public URLs from the existing admitted native capture design; no personal profiles, login, authentication data or unrelated traffic.",
+    "implementation": "Reuse existing input contract and controller where compatible; register actual collector/environment hashes before capture; inspect capability before installing/building larger tooling.",
+    "failure_policy": "Preserve transport/controller/capture failures. No model-scored retry or substitution; report any missing service/mode. Do not label TCP fallback as QUIC."
+  },
+  "future_fixed_comparison": {
+    "candidates": {
+      "42": {
+        "B": {
+          "kind": "temporal_teacher",
+          "checkpoint_path": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed42/runs/seed42_n5000/Deadline_temporal50_1000ms/best.pt",
+          "checkpoint_sha256": "7306a68f532cc3e7209035e169b85fa2e4d06117a2ba3dd1a7ded95ff929b47d"
+        },
+        "A_encoder": {
+          "checkpoint_path": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_1000ms/best.pt",
+          "checkpoint_sha256": "150dfa7755058ae3fbaa80c6d429f61580c617ea290dbd3eaf77ffe2cb85075e"
+        },
+        "operating_point": {
+          "score": "one_minus_normalized_entropy",
+          "temperature": 1.058585204378138,
+          "accept_threshold": 0.450607270898978,
+          "handoff_threshold": 0.8731788589862569,
+          "accept_operator": ">=",
+          "handoff_operator": "<=",
+          "handoff_quantile": 0.3,
+          "handoff_quantile_population": "all 4000 February known validation rows, not accepted rows",
+          "validation_handoff_fraction_of_all_known": 0.20025,
+          "validation_known_retention": 0.90025,
+          "source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline500_entropy_control/seed42/summary.json",
+          "handoff_source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_selective_route_readout/summary.json"
+        },
+        "K": {
+          "kind": "frozen_A_encoder_with_terminal_head",
+          "head_path": "experiments/2026-10-04_frozen_head_consistency/runs/seed42/terminal_head.pt",
+          "head_sha256": "769b4c88a998621d620d66d7768d2ee82530334fb81946c5bbf88d32204e68a9"
+        },
+        "L": {
+          "kind": "frozen_A_encoder_with_terminal_head",
+          "head_path": "experiments/2026-10-04_full_source_head/runs/seed42/terminal_head.pt",
+          "head_sha256": "180ef8644ae023f46d8cd00edf15b590e420a25723093176a0905e971c963435"
+        },
+        "M": {
+          "kind": "frozen_A_encoder_with_terminal_head",
+          "head_path": "experiments/2026-10-04_full_source_oe_head/runs/seed42/terminal_head.pt",
+          "head_sha256": "6eff719c41ee03a70a69bc742542ec2a114680698ec5c441b02c03953e9e6c68"
+        }
+      },
+      "43": {
+        "B": {
+          "kind": "temporal_teacher",
+          "checkpoint_path": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed43/runs/seed43_n5000/Deadline_temporal50_1000ms/best.pt",
+          "checkpoint_sha256": "3922bd7d546350a2832beb0c1e03c9ab720e4ac092ac4e6d1c97bb785057569e"
+        },
+        "A_encoder": {
+          "checkpoint_path": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed43/mix25/runs/seed43_n5000/Deadline_teacher_1000ms/best.pt",
+          "checkpoint_sha256": "75ccc8218b98adc9328ea2ca5a9610aed28f3c3a7b1c2d0bf49d7a5a500452ad"
+        },
+        "operating_point": {
+          "score": "one_minus_normalized_entropy",
+          "temperature": 1.0775446553270271,
+          "accept_threshold": 0.46732825782566656,
+          "handoff_threshold": 0.8762751175111243,
+          "accept_operator": ">=",
+          "handoff_operator": "<=",
+          "handoff_quantile": 0.3,
+          "handoff_quantile_population": "all 4000 February known validation rows, not accepted rows",
+          "validation_handoff_fraction_of_all_known": 0.20025,
+          "validation_known_retention": 0.90025,
+          "source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline500_entropy_control/seed43/summary.json",
+          "handoff_source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_selective_route_readout/summary.json"
+        },
+        "K": {
+          "kind": "frozen_A_encoder_with_terminal_head",
+          "head_path": "experiments/2026-10-04_frozen_head_consistency/runs/seed43/terminal_head.pt",
+          "head_sha256": "3b030b0363955ec83ce8468a458f3391630bdea06c63705957624a6e7c113f38"
+        },
+        "L": {
+          "kind": "frozen_A_encoder_with_terminal_head",
+          "head_path": "experiments/2026-10-04_full_source_head/runs/seed43/terminal_head.pt",
+          "head_sha256": "5d0d924d2663b504e5bcf8f344abbadd052bde55a6597a317a49cb97b3f46145"
+        },
+        "M": {
+          "kind": "frozen_A_encoder_with_terminal_head",
+          "head_path": "experiments/2026-10-04_full_source_oe_head/runs/seed43/terminal_head.pt",
+          "head_sha256": "049edab7804c0d7f8929b8ce3baa5c70790ce023f7f5c0451b137b9a47374bfb"
+        }
+      },
+      "44": {
+        "B": {
+          "kind": "temporal_teacher",
+          "checkpoint_path": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed44/runs/seed44_n5000/Deadline_temporal50_1000ms/best.pt",
+          "checkpoint_sha256": "37459e44d2b40af26b7faac1592742b59d0ffeb8413fffbc8d000ad7ba36e754"
+        },
+        "A_encoder": {
+          "checkpoint_path": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed44/mix25/runs/seed44_n5000/Deadline_teacher_1000ms/best.pt",
+          "checkpoint_sha256": "71fb4f177c29395cd1d9fea78842867bb0c36dceb0b23b2db878b95be74f5023"
+        },
+        "operating_point": {
+          "score": "one_minus_normalized_entropy",
+          "temperature": 1.0316904564561242,
+          "accept_threshold": 0.48220280357484846,
+          "handoff_threshold": 0.8816454409419531,
+          "accept_operator": ">=",
+          "handoff_operator": "<=",
+          "handoff_quantile": 0.3,
+          "handoff_quantile_population": "all 4000 February known validation rows, not accepted rows",
+          "validation_handoff_fraction_of_all_known": 0.20025,
+          "validation_known_retention": 0.90025,
+          "source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline500_entropy_control/seed44/summary.json",
+          "handoff_source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_selective_route_readout/summary.json"
+        },
+        "K": {
+          "kind": "frozen_A_encoder_with_terminal_head",
+          "head_path": "experiments/2026-10-04_frozen_head_consistency/runs/seed44/terminal_head.pt",
+          "head_sha256": "54470d903079404d3cdd1fd60f882056a90ac66c7fa924975b45d97443239a02"
+        },
+        "L": {
+          "kind": "frozen_A_encoder_with_terminal_head",
+          "head_path": "experiments/2026-10-04_full_source_head/runs/seed44/terminal_head.pt",
+          "head_sha256": "a6baf8f550a14529a09420656b75a80655b180d89502ce35c7930ec9a2e0aed1"
+        },
+        "M": {
+          "kind": "frozen_A_encoder_with_terminal_head",
+          "head_path": "experiments/2026-10-04_full_source_oe_head/runs/seed44/terminal_head.pt",
+          "head_sha256": "011430345d07bb5d93da39c06042e236c6a168e22b53d4e31cc092a76caf52ef"
+        }
+      }
+    },
+    "new_head_fits": 0,
+    "new_calibrations": 0,
+    "scoring_runtime": "After feasible collection, import admitted inputs and score frozen candidates on same local CPU1/FP32 path; no model compute on cloud required.",
+    "cohort_registration": "Register complete service/mode/session allocation and admission checks before full collection and before model scores. Separate N preflight from actual new development.",
+    "decision": "Report raw accuracy, correct/wrong known accepts, known rejects and outside accepts per seed/service/mode with paired sessions and all missing cells. Do not pick best seed/gate/checkpoint or adopt policy from this diagnostic."
+  },
+  "limits": [
+    "Cloud client, OS, browser version, endpoint selection and network may change together; this is environment transportability, not a causal network-only comparison.",
+    "A second cloud environment is not representative user-device coverage or a final deployment test.",
+    "If cloud feasibility fails, preserve failure and consider a different independently collected public-domain cohort after validating labels/input measurement; do not relabel old May/QUIC22/native development as untouched."
+  ],
+  "sources_sha256": {
+    "experiments/2026-10-04_full_source_oe_head/design.json": "6c366f649c3ecc70d363c3ea7693067dd5900e38a221df7e66fa539910ad4b1d",
+    "experiments/2026-10-04_full_source_oe_head/readout.json": "144f4e9f832f1c54d9c574f58c523bd3f4ce5014e52757ca09b21c8ee80fea51",
+    "experiments/2026-10-04_full_source_oe_head/decision.json": "17ea8a2259373de5448f66c20c5996423ad00bb39918bc6b619bc1a6e0814606",
+    "experiments/2026-10-03_input_contract/frozen_protocol.json": "127d42aff765c0811c0e49ff65a637cfa31b227ef3194ed60273cdc1144521d2",
+    "experiments/2026-10-04_native_diversity/design.json": "0222676cebce898e7035daf381a20621c6730692fcc98e7f464ccce634983c4e",
+    "experiments/2026-10-04_native_diversity/controller_shutdown10.cjs": "277b0b10e0d5732edfa03dc07296c9658382562726e6812550382232119be272"
+  },
+  "new_capture_sessions": 0,
+  "new_model_forwards": 0,
+  "new_head_fits": 0,
+  "new_calibrations": 0,
+  "final_test_opened": false,
+  "policy_adopted": false
+}

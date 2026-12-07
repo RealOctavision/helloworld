@@ -1,0 +1,65 @@
+[
+  {
+    "cohort": "google_only20",
+    "month": "202501",
+    "n": 14344,
+    "source_sha256": "ff2d098a6e79e73e9d6cecf7fddcf377fc61d3656348d5abed4ba1bbf4c4c4b9",
+    "source": "experiments/2026-11-01_flow_diagnosis/evaluation_joins/google_only20_202501.npz"
+  },
+  {
+    "cohort": "google_only20",
+    "month": "202504",
+    "n": 234763,
+    "source_sha256": "0af17485d189e578c992447ace1f95dbb82dc4bc7718a44ffaedf6c81f8c496c",
+    "source": "experiments/2026-11-01_flow_diagnosis/evaluation_joins/google_only20_202504.npz"
+  },
+  {
+    "cohort": "google_only20",
+    "month": "202505",
+    "n": 231584,
+    "source_sha256": "9ec138beb1eb9b80f977541ad82e5db895c0648aa6f93b5a6a5c77eedd772e0d",
+    "source": "experiments/2026-11-01_flow_diagnosis/evaluation_joins/google_only20_202505.npz"
+  },
+  {
+    "cohort": "non_google13",
+    "month": "202501",
+    "n": 12838,
+    "source_sha256": "0f6e1c8ab7fc2adad0d5d9ade34094af6e6f6ddc14f78954344571f4c50cfa3b",
+    "source": "experiments/2026-11-01_flow_diagnosis/evaluation_joins/non_google13_202501.npz"
+  },
+  {
+    "cohort": "non_google13",
+    "month": "202504",
+    "n": 251967,
+    "source_sha256": "c55a330b69ad2f5c1be26515ce6ad18e7e480ff9a9f92b89f16a495020961bb2",
+    "source": "experiments/2026-11-01_flow_diagnosis/evaluation_joins/non_google13_202504.npz"
+  },
+  {
+    "cohort": "non_google13",
+    "month": "202505",
+    "n": 224305,
+    "source_sha256": "660e3be4c219f5c53ae610ce8901c8427c6089c56fabe00a6aa91cec2bd5aa5e",
+    "source": "experiments/2026-11-01_flow_diagnosis/evaluation_joins/non_google13_202505.npz"
+  },
+  {
+    "cohort": "google_included20",
+    "month": "202501",
+    "n": 17257,
+    "source_sha256": "68ab0bbf3fa92923c9db55f17ee3721bbb293f794891b4f091ec713e5b3bed15",
+    "source": "experiments/2026-11-01_flow_diagnosis/evaluation_joins/google_included20_202501.npz"
+  },
+  {
+    "cohort": "google_included20",
+    "month": "202504",
+    "n": 376282,
+    "source_sha256": "15e6982bcc02cb08927456300e1fc1670c857a0e84396fa06bcc6bfeddbb9cdd",
+    "source": "experiments/2026-11-01_flow_diagnosis/evaluation_joins/google_included20_202504.npz"
+  },
+  {
+    "cohort": "google_included20",
+    "month": "202505",
+    "n": 362336,
+    "source_sha256": "d08963dd061b7a71706e2649a0656b445cdb0ab9063aa74c0833ee3229d36ae5",
+    "source": "experiments/2026-11-01_flow_diagnosis/evaluation_joins/google_included20_202505.npz"
+  }
+]

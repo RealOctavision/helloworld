@@ -1,0 +1,9 @@
+{
+  "seed": 8916,
+  "steps": 16000,
+  "rows": 4734409,
+  "device": "mps",
+  "batch": 128,
+  "batch_order_sha256": "3a3418d944e60ae9265b692906254edbd6f77891fd73c72bb8e1e6a88ae6e7d2",
+  "official_pretraining": "mmv2_CESNET_QUIC22_Week44.pth"
+}

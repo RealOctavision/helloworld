@@ -1,0 +1,286 @@
+{
+  "cohort": "previously examined original M reference",
+  "rows": 4327793,
+  "features_used_for_training": false,
+  "identifiers_exported": false,
+  "definition": "same anonymous DST_IP observed with multiple APP labels within the reference; no individual address is saved",
+  "limitation": "Association only. Shared hosting does not prove the cause of prediction errors; the destination can serve different apps at different times.",
+  "services": {
+    "usercentrics": {
+      "rows": 1328,
+      "unique_destination_identifiers": 16,
+      "multi_label_destination_pct": 59.713855421686745,
+      "wrong_multi_label_destination_pct": 60.17316017316018,
+      "correct_multi_label_destination_pct": 59.21259842519685,
+      "wrong_predicted_label_also_seen_at_destination_pct": 54.54545454545454,
+      "confusers": [
+        {
+          "service": "default-background",
+          "errors": 630,
+          "other_label_also_seen_at_same_destination_pct": 60.0
+        },
+        {
+          "service": "snapchat",
+          "errors": 22,
+          "other_label_also_seen_at_same_destination_pct": 0.0
+        },
+        {
+          "service": "spotify",
+          "errors": 16,
+          "other_label_also_seen_at_same_destination_pct": 0.0
+        },
+        {
+          "service": "google-play",
+          "errors": 15,
+          "other_label_also_seen_at_same_destination_pct": 0.0
+        },
+        {
+          "service": "google-ads",
+          "errors": 4,
+          "other_label_also_seen_at_same_destination_pct": 0.0
+        }
+      ]
+    },
+    "google-imasdk": {
+      "rows": 4929,
+      "unique_destination_identifiers": 36,
+      "multi_label_destination_pct": 100.0,
+      "wrong_multi_label_destination_pct": 100.0,
+      "correct_multi_label_destination_pct": 100.0,
+      "wrong_predicted_label_also_seen_at_destination_pct": 64.24338206242591,
+      "confusers": [
+        {
+          "service": "google-background",
+          "errors": 981,
+          "other_label_also_seen_at_same_destination_pct": 100.0
+        },
+        {
+          "service": "google-ads",
+          "errors": 885,
+          "other_label_also_seen_at_same_destination_pct": 0.0
+        },
+        {
+          "service": "google-fonts",
+          "errors": 572,
+          "other_label_also_seen_at_same_destination_pct": 100.0
+        },
+        {
+          "service": "youtube",
+          "errors": 53,
+          "other_label_also_seen_at_same_destination_pct": 100.0
+        },
+        {
+          "service": "google-gstatic",
+          "errors": 20,
+          "other_label_also_seen_at_same_destination_pct": 0.0
+        }
+      ]
+    },
+    "google-drive": {
+      "rows": 3783,
+      "unique_destination_identifiers": 48,
+      "multi_label_destination_pct": 99.9735659529474,
+      "wrong_multi_label_destination_pct": 99.94652406417113,
+      "correct_multi_label_destination_pct": 100.0,
+      "wrong_predicted_label_also_seen_at_destination_pct": 91.8716577540107,
+      "confusers": [
+        {
+          "service": "youtube",
+          "errors": 398,
+          "other_label_also_seen_at_same_destination_pct": 99.74874371859298
+        },
+        {
+          "service": "google-play",
+          "errors": 389,
+          "other_label_also_seen_at_same_destination_pct": 100.0
+        },
+        {
+          "service": "google-background",
+          "errors": 345,
+          "other_label_also_seen_at_same_destination_pct": 100.0
+        },
+        {
+          "service": "google-www",
+          "errors": 332,
+          "other_label_also_seen_at_same_destination_pct": 63.55421686746988
+        },
+        {
+          "service": "google-ads",
+          "errors": 201,
+          "other_label_also_seen_at_same_destination_pct": 99.50248756218906
+        }
+      ]
+    },
+    "facebook-messenger": {
+      "rows": 598,
+      "unique_destination_identifiers": 9,
+      "multi_label_destination_pct": 100.0,
+      "wrong_multi_label_destination_pct": 100.0,
+      "correct_multi_label_destination_pct": 100.0,
+      "wrong_predicted_label_also_seen_at_destination_pct": 84.68085106382979,
+      "confusers": [
+        {
+          "service": "facebook-web",
+          "errors": 171,
+          "other_label_also_seen_at_same_destination_pct": 100.0
+        },
+        {
+          "service": "facebook-graph",
+          "errors": 16,
+          "other_label_also_seen_at_same_destination_pct": 100.0
+        },
+        {
+          "service": "instagram",
+          "errors": 15,
+          "other_label_also_seen_at_same_destination_pct": 0.0
+        },
+        {
+          "service": "facebook-media",
+          "errors": 14,
+          "other_label_also_seen_at_same_destination_pct": 0.0
+        },
+        {
+          "service": "default-background",
+          "errors": 8,
+          "other_label_also_seen_at_same_destination_pct": 87.5
+        }
+      ]
+    },
+    "google-translate": {
+      "rows": 6641,
+      "unique_destination_identifiers": 47,
+      "multi_label_destination_pct": 99.95482608040957,
+      "wrong_multi_label_destination_pct": 99.87024221453287,
+      "correct_multi_label_destination_pct": 100.0,
+      "wrong_predicted_label_also_seen_at_destination_pct": 75.77854671280276,
+      "confusers": [
+        {
+          "service": "google-background",
+          "errors": 911,
+          "other_label_also_seen_at_same_destination_pct": 99.89023051591658
+        },
+        {
+          "service": "google-ads",
+          "errors": 650,
+          "other_label_also_seen_at_same_destination_pct": 27.076923076923077
+        },
+        {
+          "service": "google-www",
+          "errors": 191,
+          "other_label_also_seen_at_same_destination_pct": 69.63350785340315
+        },
+        {
+          "service": "google-play",
+          "errors": 162,
+          "other_label_also_seen_at_same_destination_pct": 100.0
+        },
+        {
+          "service": "youtube",
+          "errors": 143,
+          "other_label_also_seen_at_same_destination_pct": 100.0
+        }
+      ]
+    },
+    "joinhoney": {
+      "rows": 355,
+      "unique_destination_identifiers": 5,
+      "multi_label_destination_pct": 30.985915492957744,
+      "wrong_multi_label_destination_pct": 44.66019417475729,
+      "correct_multi_label_destination_pct": 25.396825396825395,
+      "wrong_predicted_label_also_seen_at_destination_pct": 42.71844660194174,
+      "confusers": [
+        {
+          "service": "default-background",
+          "errors": 93,
+          "other_label_also_seen_at_same_destination_pct": 47.31182795698925
+        },
+        {
+          "service": "snapchat",
+          "errors": 8,
+          "other_label_also_seen_at_same_destination_pct": 0.0
+        },
+        {
+          "service": "google-play",
+          "errors": 1,
+          "other_label_also_seen_at_same_destination_pct": 0.0
+        },
+        {
+          "service": "youtube",
+          "errors": 1,
+          "other_label_also_seen_at_same_destination_pct": 0.0
+        }
+      ]
+    },
+    "google-docs": {
+      "rows": 5249,
+      "unique_destination_identifiers": 57,
+      "multi_label_destination_pct": 99.92379500857305,
+      "wrong_multi_label_destination_pct": 99.77653631284916,
+      "correct_multi_label_destination_pct": 100.0,
+      "wrong_predicted_label_also_seen_at_destination_pct": 95.58659217877094,
+      "confusers": [
+        {
+          "service": "youtube",
+          "errors": 620,
+          "other_label_also_seen_at_same_destination_pct": 100.0
+        },
+        {
+          "service": "google-background",
+          "errors": 426,
+          "other_label_also_seen_at_same_destination_pct": 100.0
+        },
+        {
+          "service": "google-www",
+          "errors": 285,
+          "other_label_also_seen_at_same_destination_pct": 76.49122807017544
+        },
+        {
+          "service": "google-play",
+          "errors": 210,
+          "other_label_also_seen_at_same_destination_pct": 100.0
+        },
+        {
+          "service": "google-drive",
+          "errors": 71,
+          "other_label_also_seen_at_same_destination_pct": 100.0
+        }
+      ]
+    },
+    "google-fonts": {
+      "rows": 71543,
+      "unique_destination_identifiers": 167,
+      "multi_label_destination_pct": 99.99021567448946,
+      "wrong_multi_label_destination_pct": 99.96295610298203,
+      "correct_multi_label_destination_pct": 99.99819318469267,
+      "wrong_predicted_label_also_seen_at_destination_pct": 58.09100450700747,
+      "confusers": [
+        {
+          "service": "google-ads",
+          "errors": 5902,
+          "other_label_also_seen_at_same_destination_pct": 0.0
+        },
+        {
+          "service": "google-gstatic",
+          "errors": 5038,
+          "other_label_also_seen_at_same_destination_pct": 99.08693926161175
+        },
+        {
+          "service": "google-background",
+          "errors": 2971,
+          "other_label_also_seen_at_same_destination_pct": 99.8653651969034
+        },
+        {
+          "service": "youtube",
+          "errors": 828,
+          "other_label_also_seen_at_same_destination_pct": 11.594202898550725
+        },
+        {
+          "service": "google-imasdk",
+          "errors": 421,
+          "other_label_also_seen_at_same_destination_pct": 99.5249406175772
+        }
+      ]
+    }
+  },
+  "elapsed": 85.76849024998955
+}

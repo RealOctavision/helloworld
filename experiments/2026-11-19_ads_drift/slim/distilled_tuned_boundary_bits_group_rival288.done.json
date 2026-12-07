@@ -1,0 +1,14 @@
+{
+  "bytes": 837492,
+  "full_dev_accuracy": 0.9284166666666667,
+  "full_dev_macro_f1": 0.8583142982244252,
+  "parent": "distilled_tuned_boundary",
+  "pilot": {
+    "tag": "distilled_tuned_boundary_bits_group_rival288",
+    "average": 2.88,
+    "bytes": 837492,
+    "acc": 0.9277142857142857,
+    "f1": 0.804167988699327
+  },
+  "mode": "rival"
+}

@@ -1,0 +1,338 @@
+{
+  "202501_202504": {
+    "source_class_balanced_0rtt_share": 0.3913000000000001,
+    "target_class_balanced_0rtt_share": 0.2661875021503778,
+    "target_natural_0rtt_share": 0.18358412844085087,
+    "source_google_service_mean": 0.44553333333333334,
+    "target_google_service_mean": 0.27470968042620253,
+    "source_non_google_service_mean": 0.2286,
+    "target_non_google_service_mean": 0.2406209673229034,
+    "mean_absolute_service_share_change_pp": 13.193952463232254,
+    "services": {
+      "youtube": {
+        "source": 0.285,
+        "target": 0.13061109172192584,
+        "difference_pp": -15.438890827807414
+      },
+      "instagram": {
+        "source": 0.006999999999999999,
+        "target": 0.004526076586474356,
+        "difference_pp": -0.24739234135256438
+      },
+      "tiktok": {
+        "source": 0.06,
+        "target": 0.12117656917791,
+        "difference_pp": 6.117656917791001
+      },
+      "snapchat": {
+        "source": 0.28400000000000003,
+        "target": 0.2910936986490928,
+        "difference_pp": 0.7093698649092761
+      },
+      "spotify": {
+        "source": 0.0,
+        "target": 0.0,
+        "difference_pp": 0.0
+      },
+      "discord": {
+        "source": 0.792,
+        "target": 0.7863084922010398,
+        "difference_pp": -0.5691507798960216
+      },
+      "google-www": {
+        "source": 0.403,
+        "target": 0.21815000897182846,
+        "difference_pp": -18.484999102817156
+      },
+      "google-play": {
+        "source": 0.849,
+        "target": 0.5563873845173622,
+        "difference_pp": -29.26126154826377
+      },
+      "google-services": {
+        "source": 0.526,
+        "target": 0.3777843954734961,
+        "difference_pp": -14.82156045265039
+      },
+      "google-gstatic": {
+        "source": 0.673,
+        "target": 0.5320662170447579,
+        "difference_pp": -14.093378295524218
+      },
+      "google-usercontent": {
+        "source": 0.13,
+        "target": 0.03613071895424837,
+        "difference_pp": -9.386928104575164
+      },
+      "google-authentication": {
+        "source": 0.46699999999999997,
+        "target": 0.18448004201680673,
+        "difference_pp": -28.251995798319324
+      },
+      "google-fonts": {
+        "source": 0.371,
+        "target": 0.18518518518518517,
+        "difference_pp": -18.581481481481482
+      },
+      "google-drive": {
+        "source": 0.45999999999999996,
+        "target": 0.3268101761252446,
+        "difference_pp": -13.318982387475536
+      },
+      "google-docs": {
+        "source": 0.369,
+        "target": 0.2620760534429599,
+        "difference_pp": -10.692394655704007
+      },
+      "google-translate": {
+        "source": 0.6060000000000001,
+        "target": 0.34555984555984554,
+        "difference_pp": -26.044015444015457
+      },
+      "google-ads": {
+        "source": 0.47700000000000004,
+        "target": 0.14748753356348293,
+        "difference_pp": -32.95124664365171
+      },
+      "google-safebrowsing": {
+        "source": 0.646,
+        "target": 0.6336753168376584,
+        "difference_pp": -1.2324683162341588
+      },
+      "google-imasdk": {
+        "source": 0.362,
+        "target": 0.16878402903811252,
+        "difference_pp": -19.321597096188746
+      },
+      "google-calendar": {
+        "source": 0.05900000000000001,
+        "target": 0.015457207940123658,
+        "difference_pp": -4.354279205987635
+      }
+    }
+  },
+  "202407_202411": {
+    "source_class_balanced_0rtt_share": 0.44284999999999997,
+    "target_class_balanced_0rtt_share": 0.3715827593950348,
+    "target_natural_0rtt_share": 0.35960432383325863,
+    "source_google_service_mean": 0.5074000000000001,
+    "target_google_service_mean": 0.4159071042731146,
+    "source_non_google_service_mean": 0.2492,
+    "target_non_google_service_mean": 0.23860972476079523,
+    "mean_absolute_service_share_change_pp": 9.26489349448941,
+    "services": {
+      "youtube": {
+        "source": 0.44800000000000006,
+        "target": 0.28650332814049,
+        "difference_pp": -16.149667185951007
+      },
+      "instagram": {
+        "source": 0.022,
+        "target": 0.06762394235421816,
+        "difference_pp": 4.5623942354218165
+      },
+      "tiktok": {
+        "source": 0.03,
+        "target": 0.11120134578571843,
+        "difference_pp": 8.120134578571843
+      },
+      "snapchat": {
+        "source": 0.341,
+        "target": 0.2788215577313222,
+        "difference_pp": -6.21784422686778
+      },
+      "spotify": {
+        "source": 0.0,
+        "target": 0.0,
+        "difference_pp": 0.0
+      },
+      "discord": {
+        "source": 0.853,
+        "target": 0.7354017779327174,
+        "difference_pp": -11.759822206728254
+      },
+      "google-www": {
+        "source": 0.568,
+        "target": 0.44785766642233626,
+        "difference_pp": -12.014233357766368
+      },
+      "google-play": {
+        "source": 0.774,
+        "target": 0.7374444250426466,
+        "difference_pp": -3.65555749573534
+      },
+      "google-services": {
+        "source": 0.654,
+        "target": 0.4865519519330586,
+        "difference_pp": -16.74480480669414
+      },
+      "google-gstatic": {
+        "source": 0.7230000000000001,
+        "target": 0.561845666019736,
+        "difference_pp": -16.11543339802641
+      },
+      "google-usercontent": {
+        "source": 0.19,
+        "target": 0.13150207312476442,
+        "difference_pp": -5.849792687523559
+      },
+      "google-authentication": {
+        "source": 0.532,
+        "target": 0.3578694433319984,
+        "difference_pp": -17.413055666800165
+      },
+      "google-fonts": {
+        "source": 0.438,
+        "target": 0.39963647081941445,
+        "difference_pp": -3.836352918058555
+      },
+      "google-drive": {
+        "source": 0.528,
+        "target": 0.43564356435643564,
+        "difference_pp": -9.235643564356439
+      },
+      "google-docs": {
+        "source": 0.47000000000000003,
+        "target": 0.3849056603773585,
+        "difference_pp": -8.50943396226415
+      },
+      "google-translate": {
+        "source": 0.637,
+        "target": 0.5616784630940344,
+        "difference_pp": -7.532153690596566
+      },
+      "google-ads": {
+        "source": 0.30600000000000005,
+        "target": 0.3929916552593521,
+        "difference_pp": 8.699165525935204
+      },
+      "google-safebrowsing": {
+        "source": 0.767,
+        "target": 0.6389357316844669,
+        "difference_pp": -12.806426831553308
+      },
+      "google-imasdk": {
+        "source": 0.386,
+        "target": 0.35864297253634897,
+        "difference_pp": -2.735702746365104
+      },
+      "google-calendar": {
+        "source": 0.19,
+        "target": 0.05659749195427811,
+        "difference_pp": -13.34025080457219
+      }
+    }
+  },
+  "202407_202412": {
+    "source_class_balanced_0rtt_share": 0.44284999999999997,
+    "target_class_balanced_0rtt_share": 0.3954952472471224,
+    "target_natural_0rtt_share": 0.39033099965051127,
+    "source_google_service_mean": 0.5074000000000001,
+    "target_google_service_mean": 0.4472151896020912,
+    "source_non_google_service_mean": 0.2492,
+    "target_non_google_service_mean": 0.24033542018221618,
+    "mean_absolute_service_share_change_pp": 7.5872524340198355,
+    "services": {
+      "youtube": {
+        "source": 0.44800000000000006,
+        "target": 0.2912023609627029,
+        "difference_pp": -15.679763903729715
+      },
+      "instagram": {
+        "source": 0.022,
+        "target": 0.009715803646155525,
+        "difference_pp": -1.2284196353844474
+      },
+      "tiktok": {
+        "source": 0.03,
+        "target": 0.1470237449853627,
+        "difference_pp": 11.702374498536269
+      },
+      "snapchat": {
+        "source": 0.341,
+        "target": 0.2905071725327271,
+        "difference_pp": -5.0492827467272905
+      },
+      "spotify": {
+        "source": 0.0,
+        "target": 0.0,
+        "difference_pp": 0.0
+      },
+      "discord": {
+        "source": 0.853,
+        "target": 0.7544303797468355,
+        "difference_pp": -9.856962025316452
+      },
+      "google-www": {
+        "source": 0.568,
+        "target": 0.4428231218878545,
+        "difference_pp": -12.517687811214545
+      },
+      "google-play": {
+        "source": 0.774,
+        "target": 0.7747095621090259,
+        "difference_pp": 0.07095621090258408
+      },
+      "google-services": {
+        "source": 0.654,
+        "target": 0.5381982084783477,
+        "difference_pp": -11.580179152165238
+      },
+      "google-gstatic": {
+        "source": 0.7230000000000001,
+        "target": 0.6451441541507703,
+        "difference_pp": -7.785584584922978
+      },
+      "google-usercontent": {
+        "source": 0.19,
+        "target": 0.13008966632368074,
+        "difference_pp": -5.9910333676319265
+      },
+      "google-authentication": {
+        "source": 0.532,
+        "target": 0.44095279093126705,
+        "difference_pp": -9.104720906873299
+      },
+      "google-fonts": {
+        "source": 0.438,
+        "target": 0.3814912744579588,
+        "difference_pp": -5.650872554204122
+      },
+      "google-drive": {
+        "source": 0.528,
+        "target": 0.5016666666666667,
+        "difference_pp": -2.633333333333332
+      },
+      "google-docs": {
+        "source": 0.47000000000000003,
+        "target": 0.4049079754601227,
+        "difference_pp": -6.509202453987734
+      },
+      "google-translate": {
+        "source": 0.637,
+        "target": 0.5819397993311036,
+        "difference_pp": -5.506020066889638
+      },
+      "google-ads": {
+        "source": 0.30600000000000005,
+        "target": 0.44174529373457116,
+        "difference_pp": 13.57452937345711
+      },
+      "google-safebrowsing": {
+        "source": 0.767,
+        "target": 0.6595074455899198,
+        "difference_pp": -10.749255441008021
+      },
+      "google-imasdk": {
+        "source": 0.386,
+        "target": 0.4176991150442478,
+        "difference_pp": 3.1699115044247774
+      },
+      "google-calendar": {
+        "source": 0.19,
+        "target": 0.0561504089031279,
+        "difference_pp": -13.38495910968721
+      }
+    }
+  }
+}

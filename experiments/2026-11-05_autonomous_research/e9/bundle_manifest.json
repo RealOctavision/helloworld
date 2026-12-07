@@ -1,0 +1,12 @@
+{
+  "bundle_sha256": "f8094ad0f2ffa43baf56a1b94a3cb261e0ba26ef3a2bbe9d85b941001a47915f",
+  "bytes": 7481656,
+  "files": 18,
+  "public_sha256": "dc4b3333388239ac25b8c028c922965e2333cc151dd5fad951950099e86fabc4",
+  "smoke_optimizer_updates": 8,
+  "formal_fits_started": 0,
+  "parent_sources_unchanged": true,
+  "cli_preflight": "python train_campaign.py --protocol protocol_preflight.json --device cuda --output preflight",
+  "cli_formal": "python train_campaign.py --protocol protocol.json --device cuda --output results",
+  "pip": "python -m pip install cesnet-models==0.4.1"
+}

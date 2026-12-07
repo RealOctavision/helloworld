@@ -1,0 +1,11 @@
+{
+  "raw_fields": [
+    "QUIC_CLIENT_VERSION",
+    "QUIC_VERSION",
+    "QUIC_TOKEN_LENGTH",
+    "QUIC_ZERO_RTT"
+  ],
+  "scope": "whole observed flow",
+  "excluded": "IP, ports, SNI, user agent, CID/token values, TLS extension contents, absolute time and IDs",
+  "fitting": false
+}

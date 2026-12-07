@@ -1,0 +1,31 @@
+{
+  "completed": "2026-11-06T22:51:47.050862+00:00",
+  "files": {
+    "kd/lock.json": "0acd30fc174bf611bbc368db858ccd6b4f9e83f70efc9caed3739faf9c6679b6",
+    "kd/crossed/lock.json": "b47f0ae0aa58419df9728c9d61b0fbe0879138eca69c05db2f8378325aae994a",
+    "kd/representations/lock.json": "af198658ca153d4b39482bf4d9e282432275c6cf1f77545bf1b62c0969708dba",
+    "kd/champion_transfer/lock.json": "51b16fce009004fb1086d8ae8e8269b0ca6bea51a9cf78028a1edd5a7235dfa7",
+    "kd/results/receipt.json": "9f3184b76894a767a79c788247d41ef1033bc2c1ef7a550e075a1956e3c2daf5",
+    "kd/crossed/results/receipt.json": "5cddff6f0137422fdb45f777d14ef95a3afab0b2cbfe7eab6f277c1c3a841c8c",
+    "kd/representations/results/receipt.json": "cedafb7fb837cd56244db5d04dcb6242682e35b61a4e68e500ad03a304b2f4f7",
+    "kd/representations/benchmark.json": "2f382b362ab53fbdacc7232fd469fed6ebea4001ff3438d1c0c2c4181c329914",
+    "kd/champion_transfer/receipt.json": "0232748b9c7e1bb7169a4ca7994a15e29a5fd2090767fea1b8eae0412ddeafa0",
+    "kd/strict_receipt.json": "a19a7377b443d0606b7e5e490c1572b43b524326da8798a6807d8977935c4f00",
+    "kd/weights/receipt.json": "99775ba301b58748f662ef1e7585ee7695da719ca1395a93fc448d0ecb3fd8fe",
+    "kd/weights/rollback/receipt.json": "81921a4687e31cf9327c8c9c9ea969b5c4acb43a8ebd79d91fc3e944ff25c3f5",
+    "kd/provenance/two_threads/receipt.json": "2a201ab312ddac74073b3623086c33c554bfe8c7596f8554097d83a3a8ed2a99",
+    "kd/cache/full_target_verification.json": "0aa3611569c4ef8fcc02ced6ca127f1d0a88cfd910c40034610f07b5f0a8a5ef",
+    "review/drift_explain/XS_with_champion/receipt.json": "b4f0866c0b7203ccce19aa73822702ca978bcca0a75787f4a4a115396e405505",
+    "review/drift_explain/S_with_champion/receipt.json": "c7ea82e6809b003180917bdfee028c5847d16c22b51dbdc5b8f2f1ad39e0baf8",
+    "kd/RESULTS.md": "7a527f4ef5dd4a96d11a3ec468e9aa06ec43145407a2bb86e40374c8fc63eae0",
+    "kd/REPRODUCIBILITY.md": "383eb4d5b5d36b5c15290c1b8e6302115d4ab9997feadccf9129796c46c5bb95",
+    "review/drift_explain/RESULTS.md": "0208cc555617964b80d6e59ea45699e611cf8609ce013f7ab1b696e4bfa66260"
+  },
+  "training_counts": {
+    "paired_final_stage_unique": 30,
+    "residual_readout_fits": 16,
+    "champion_substitution_new_fits": 4,
+    "original_cpu2_reproduction_fits": 2
+  },
+  "purpose": "Fixed checkpoints and conditional crossed, precision, rollback, and frequency/confusion analyses. No release/update chosen from tests."
+}

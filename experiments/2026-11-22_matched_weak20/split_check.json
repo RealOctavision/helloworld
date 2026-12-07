@@ -1,0 +1,27 @@
+{
+  "unique_training_ids": 239938,
+  "unique_training_patterns": 238852,
+  "used_rows_by_source": {
+    "train": 118778,
+    "trainplus": 93333,
+    "spare": 2395,
+    "archive": 25432
+  },
+  "overlap": {
+    "valid": {
+      "rows": 240000,
+      "id_hits": 0,
+      "pattern_hits": 0
+    },
+    "test": {
+      "rows": 2371448,
+      "id_hits": 0,
+      "pattern_hits": 0
+    },
+    "blind": {
+      "rows": 556687,
+      "id_hits": 0,
+      "pattern_hits": 0
+    }
+  }
+}

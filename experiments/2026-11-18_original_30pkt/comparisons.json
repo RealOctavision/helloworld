@@ -1,0 +1,143 @@
+{
+  "pilot": {
+    "per_run": {
+      "author": [
+        {
+          "accuracy": 0.8696473864823195,
+          "macro_recall": 0.530967881263139
+        },
+        {
+          "accuracy": 0.868851643706172,
+          "macro_recall": 0.5107809977034647
+        },
+        {
+          "accuracy": 0.8644750584373602,
+          "macro_recall": 0.5114663184134821
+        }
+      ],
+      "three_regions": [
+        {
+          "accuracy": 0.8575620430695777,
+          "macro_recall": 0.49216083367263824
+        },
+        {
+          "accuracy": 0.853434127418312,
+          "macro_recall": 0.503692981286376
+        },
+        {
+          "accuracy": 0.8616402247973343,
+          "macro_recall": 0.4951731999769943
+        }
+      ]
+    },
+    "means": {
+      "author": {
+        "accuracy": 0.8676580295419506,
+        "macro_recall": 0.5177383991266953
+      },
+      "three_regions": {
+        "accuracy": 0.8575454650950748,
+        "macro_recall": 0.4970090049786695
+      }
+    },
+    "delta_macro_recall_interval_resampling_test_domains": [
+      -0.038307310996570254,
+      -0.0031942789683521828
+    ]
+  },
+  "ucd_knn": {
+    "author_gem": {
+      "human": 0.8481927710843374,
+      "script": 1.0
+    },
+    "same_weights_three_regions": {
+      "human": 0.7975903614457832,
+      "script": 1.0
+    },
+    "team_53_trained": {
+      "human": 0.8,
+      "script": 0.9933333333333334
+    }
+  },
+  "ucd_finetune": {
+    "author_avg": {
+      "human": 0.8831325301204821,
+      "script": 0.982
+    },
+    "avg_three_regions": {
+      "human": 0.844578313253012,
+      "script": 0.986
+    }
+  },
+  "full": {
+    "per_run": {
+      "author": [
+        {
+          "accuracy": 0.958849,
+          "macro_recall": 0.791693974123728
+        }
+      ],
+      "three_regions": [
+        {
+          "accuracy": 0.958395,
+          "macro_recall": 0.7909637335314276
+        }
+      ]
+    },
+    "means": {
+      "author": {
+        "accuracy": 0.958849,
+        "macro_recall": 0.791693974123728
+      },
+      "three_regions": {
+        "accuracy": 0.958395,
+        "macro_recall": 0.7909637335314276
+      }
+    },
+    "delta_macro_recall_interval_resampling_test_domains": [
+      -0.004384884264320272,
+      0.0028454260829922943
+    ],
+    "published_checkpoint": {
+      "accuracy": 0.958155,
+      "macro_recall": 0.7916473721973943
+    },
+    "quartiles_by_test_frequency": [
+      {
+        "author": 0.9045054012659576,
+        "three_regions": 0.9042255196961105
+      },
+      {
+        "author": 0.8026500223225927,
+        "three_regions": 0.7990626568934734
+      },
+      {
+        "author": 0.7307845330411985,
+        "three_regions": 0.7315308796720486
+      },
+      {
+        "author": 0.7288359398651634,
+        "three_regions": 0.7290358778640783
+      }
+    ],
+    "changed_answers": {
+      "only_author_correct": 9519,
+      "only_team_correct": 9065
+    },
+    "literal_only_n_domains": 491,
+    "literal_only": {
+      "author": {
+        "accuracy": 0.9581753799956859,
+        "macro_recall": 0.7893423595684647
+      },
+      "three_regions": {
+        "accuracy": 0.9578454132486455,
+        "macro_recall": 0.7886693226739366
+      },
+      "published": {
+        "accuracy": 0.9575282607442085,
+        "macro_recall": 0.7892740665158886
+      }
+    }
+  }
+}

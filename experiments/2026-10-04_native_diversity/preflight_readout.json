@@ -1,0 +1,57 @@
+{
+  "status": "fullpage_outside_preflight_complete",
+  "completed_utc": "2026-10-03T15:56:17.226340+00:00",
+  "failed_original_preflight_sessions": 1,
+  "attempted_sessions_total": 5,
+  "successful_newcontroller_sessions": 4,
+  "admitted_connections": 4,
+  "rows": [
+    {
+      "service": "discord",
+      "packets": 34854,
+      "dropped": 0,
+      "client_exit": 0,
+      "shutdown_ms_after_observation": 5024.113,
+      "admitted_connections": 1
+    },
+    {
+      "service": "cloudflare",
+      "packets": 3449,
+      "dropped": 0,
+      "client_exit": 0,
+      "shutdown_ms_after_observation": 114.807,
+      "admitted_connections": 1
+    },
+    {
+      "service": "python",
+      "packets": 647,
+      "dropped": 0,
+      "client_exit": 0,
+      "shutdown_ms_after_observation": 52.347,
+      "admitted_connections": 1
+    },
+    {
+      "service": "bing",
+      "packets": 1871,
+      "dropped": 0,
+      "client_exit": 0,
+      "shutdown_ms_after_observation": 41.479,
+      "admitted_connections": 1
+    }
+  ],
+  "new_neural_fits": 0,
+  "model_forwards": 0,
+  "calibrations": 0,
+  "all_preflight_excluded_from_training_and_evaluation": true,
+  "conclusion": "Four outside services admit exact verified main-endpoint inputs under fullpage loading. Discord clean shutdown after observation took about5s, longer than old3s wait. This is collection feasibility, no model-quality result.",
+  "source_sha256": {
+    "experiments/2026-10-04_native_diversity/preflight/plan.json": "1d07df0296c7552884d83e1de394f055ddc4425d32d5e3ccef2024c49e982dd6",
+    "experiments/2026-10-04_native_diversity/preflight/diagnosis.json": "1c6eafdc9a28633ec9855afaf5667968e8c6a7a99bcd1c596f6990241980f2f9",
+    "experiments/2026-10-04_native_diversity/preflight_shutdown10/plan.json": "c62e896e3216e559005cc99ac045735862b49dac5095d049196aec014619a454",
+    "experiments/2026-10-04_native_diversity/preflight_shutdown10/captures/manifest.json": "3abc9909e7930184dcf6dce04575561639691cc99af48eda85603dabb19b20b7",
+    "experiments/2026-10-04_native_diversity/preflight_shutdown10/input_manifest.json": "157c2230422e371825767f6c666b5c5944de49edd6bcd78ceb24a4861e9fe9b6",
+    "experiments/2026-10-04_native_diversity/preparation_registration.json": "46a2d72c3892823dd56a88db402711b0db2eeb25c2de8447e39a6913f53dcc35",
+    "experiments/2026-10-04_native_diversity/controller_shutdown10.cjs": "277b0b10e0d5732edfa03dc07296c9658382562726e6812550382232119be272",
+    "experiments/2026-10-04_native_diversity/prepare_fullpage_sessions.py": "7ee11924ead3283cec7c8de0107ee5a71cf872652df2f657f1e08ce6f5179eb6"
+  }
+}

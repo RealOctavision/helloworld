@@ -1,0 +1,58 @@
+{
+  "utc": "2026-11-06T14:25:47.508219+00:00",
+  "arms": [
+    "P_randomCE",
+    "P_publicCE",
+    "P_publicOldKD"
+  ],
+  "primary_supplement": "P_publicCE; publicOldKD is secondary",
+  "scope": "Separate review-driven supplementary study. Prior April/May months are familiar. This architecture/recipe was chosen without reading primary A/B experiment test results.",
+  "pairing": "Starts from same 20-way 1-block architecture/head initialization/dropout stream/optimizer. CE control uses official no-checkpoint initializer. Public includes both encoder learned weights and original BN running statistics. Both arms subsequently update BN on the identical January batches.",
+  "params": 85096,
+  "buffer_entries": 2665,
+  "stored_tensor_entries": 87761,
+  "data": "same January fitting IDs and February validation as main experiment, 4,000 each; no extra downstream records",
+  "architecture": "Earlier single-block 53-way pilot adapted to 20 outputs. Front packet embeddings and first 192-channel residual block; 32-channel projection/depthwise time convolution; 4 pooled means and max; 64-d LayerNorm/GELU MLP head with .12 dropout. Original readout pools all 30 canonical positions, including padded positions. This is separate from A/B masked readout.",
+  "public_source_sha256": "dc4b3333388239ac25b8c028c922965e2333cc151dd5fad951950099e86fabc4",
+  "train": "50 epochs\u00d732=1,600 steps, batch 128, 5 epoch warmup and cosine. AdamW encoder LR 0.0003 and new head 0.0015 for all arms, weight decay 0.0001. Train both groups. Fixed validation selection (Feb general Macro-F1; CE, earliest epoch tiebreak).",
+  "kd": "T=1, 0.5 CE + 0.5 KL, original matching seed M2",
+  "endpoint": "Same-seed M2-student ordinary Macro-F1 <=2 percentage points AND M2/student parameters >=5; report April school_full, May school_full, and common_nonoverlap separately.",
+  "no_test_selection": "Report all 15 fits, no changes from April/May. P_publicCE is the primary supplemental KPI comparison.",
+  "paired_protocol_sha256": "b559eab54afd918c56a740fca28c0bcd5f504f98e3ac0c4e5b508e56c194dd0f",
+  "inputs": {
+    "google_included20_s201.npz": "a62b3ce8a4c4586d810d56b316cf2cae47df12c443e89ed820054b307b4a4fe0",
+    "google_included20_s202.npz": "7fb60da9500f8e1b862f375b4c42736faec8a120f5d45c889fed1b0ee38e6966",
+    "google_included20_s203.npz": "5cf44821755cc709fc547c4e6cdb9a9662b6b0bd4d9419ffc0bb8558e402efa8",
+    "google_included20_s204.npz": "8cc35914bcd86339caa7d76c8696e81ab6737195ef52c774427fa04552c84bc9",
+    "google_included20_s205.npz": "3e5613ced17cfa7d725b82705ba84221659e83b491888e1cf5801db5ac567d23",
+    "google_included20_validation.npz": "f84c3874040dfb8ed57a2039429901bdb7336f493e36593d684ea26a63dbf49b"
+  },
+  "classes": [
+    "youtube",
+    "instagram",
+    "tiktok",
+    "snapchat",
+    "spotify",
+    "discord",
+    "google-www",
+    "google-play",
+    "google-services",
+    "google-gstatic",
+    "google-usercontent",
+    "google-authentication",
+    "google-fonts",
+    "google-drive",
+    "google-docs",
+    "google-translate",
+    "google-ads",
+    "google-safebrowsing",
+    "google-imasdk",
+    "google-calendar"
+  ],
+  "source_sha256": {
+    "experiments/2026-11-06_mixed20_paired_final/pretrained_control/train.py": "860ba1c9580a5e913240076c0524c0abd4fdeb986e12f75922ba3abaadd10579",
+    "experiments/2026-11-06_mixed20_paired_final/pretrained_control/public_prefix.py": "d655d36e2ee9fe4fb2f7c2597d16431771fbbc48ca5afcf4a8d1f7b92ef67740",
+    "side_experiments/2026-11-06_overnight53/students/student_middle.py": "37809b8237bc1249c659c4e5ab9d8e3c8cbfa7f2a6856a0f6813170358460221",
+    "experiments/2026-11-05_autonomous_research/e9/models.py": "7d39357c562dc7054136e37f2dd06ab386ac99d5b9a6ad4f2345fb3c09b1e700"
+  }
+}

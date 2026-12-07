@@ -1,0 +1,181 @@
+{
+  "passed": true,
+  "prepared_manifest_sha256": "00be4feafe87eeaf2a43bc15761381029355f6b419cd2defc3451efb3213fd9e",
+  "verification_code_sha256": "d03e892eafcdddc504f7b395d3a346f8ce5643d5be9eaeb34878436a14eda5f7",
+  "records": [
+    {
+      "dataset": "e2_validation",
+      "rows": 55089,
+      "sha256": "c4f175c32ba386b553033aa12ee13f880b1882cce940a96f75af8b9faff7c31c",
+      "source_id_label_day_match": true
+    },
+    {
+      "dataset": "e2_january_s401",
+      "rows": 3847,
+      "sha256": "e948159dd97ee7678fb893fcefe3e3a17ef912ca31cf64f0a4b4534e00e36479",
+      "source_id_label_day_match": true
+    },
+    {
+      "dataset": "e2_march_s401",
+      "rows": 3847,
+      "sha256": "81957662b21176b5f31712bab1103ea54201bcbf42a354005693ffaf708bf42b",
+      "source_id_label_day_match": true
+    },
+    {
+      "dataset": "e2_q1mix_s401",
+      "rows": 3847,
+      "sha256": "bd63721dd7a1b88242313ebc79ecbf8b51b9500febee70c407da5ca6f44bd9ae",
+      "source_id_label_day_match": true
+    },
+    {
+      "dataset": "e2_january_s402",
+      "rows": 3847,
+      "sha256": "a70c29479313979ff3aa3ace7db358599a51975b244f093e313a9035b25e8294",
+      "source_id_label_day_match": true
+    },
+    {
+      "dataset": "e2_march_s402",
+      "rows": 3847,
+      "sha256": "2491909ac54dbe7e6cbda84bef1413e06b529f4ab2c4bf1daee7d2f9083776f8",
+      "source_id_label_day_match": true
+    },
+    {
+      "dataset": "e2_q1mix_s402",
+      "rows": 3847,
+      "sha256": "b59b86b2735292e1807e0289d68129b8763d6f03f52d30a48298cc64a96a8a47",
+      "source_id_label_day_match": true
+    },
+    {
+      "dataset": "e1_fit_pre0325",
+      "rows": 100000,
+      "sha256": "4cf462d636c38c36546482983a219e562cf37fac5842df439684757ca7c1f13e",
+      "source_id_label_day_match": true
+    },
+    {
+      "dataset": "e1_tune_0325_0328",
+      "rows": 31081,
+      "sha256": "25c26dc90fc68cd0df9d4de5eb9e99938540fb548c4378ed15d2ea0b7431273a",
+      "source_id_label_day_match": true
+    },
+    {
+      "dataset": "e1_holdout_0329_0331",
+      "rows": 16223,
+      "sha256": "75e2ff0d1d7ef6cda06637a556b599e2537ea15652d37ede48ec5ac160eeb29b",
+      "source_id_label_day_match": true
+    }
+  ],
+  "pairs": [
+    {
+      "train": "e2_january_s401",
+      "validation": "e2_validation",
+      "id_overlap": 0,
+      "ppi_overlap": 0,
+      "strict_absolute_time_order": true
+    },
+    {
+      "train": "e2_march_s401",
+      "validation": "e2_validation",
+      "id_overlap": 0,
+      "ppi_overlap": 0,
+      "strict_absolute_time_order": true
+    },
+    {
+      "train": "e2_q1mix_s401",
+      "validation": "e2_validation",
+      "id_overlap": 0,
+      "ppi_overlap": 0,
+      "strict_absolute_time_order": true
+    },
+    {
+      "train": "e2_january_s402",
+      "validation": "e2_validation",
+      "id_overlap": 0,
+      "ppi_overlap": 0,
+      "strict_absolute_time_order": true
+    },
+    {
+      "train": "e2_march_s402",
+      "validation": "e2_validation",
+      "id_overlap": 0,
+      "ppi_overlap": 0,
+      "strict_absolute_time_order": true
+    },
+    {
+      "train": "e2_q1mix_s402",
+      "validation": "e2_validation",
+      "id_overlap": 0,
+      "ppi_overlap": 0,
+      "strict_absolute_time_order": true
+    },
+    {
+      "earlier": "e1_fit_pre0325",
+      "later": "e1_tune_0325_0328",
+      "id_overlap": 0,
+      "ppi_overlap": 0,
+      "strict_absolute_time_order": true
+    },
+    {
+      "earlier": "e1_fit_pre0325",
+      "later": "e1_holdout_0329_0331",
+      "id_overlap": 0,
+      "ppi_overlap": 0,
+      "strict_absolute_time_order": true
+    },
+    {
+      "earlier": "e1_tune_0325_0328",
+      "later": "e1_holdout_0329_0331",
+      "id_overlap": 0,
+      "ppi_overlap": 0,
+      "strict_absolute_time_order": true
+    },
+    {
+      "calibration": "e1_fit_pre0325",
+      "old_training_seed": 301,
+      "old_training_id_overlap": 0,
+      "old_training_ppi_overlap": 0,
+      "old_validation_id_overlap": 0,
+      "old_validation_ppi_overlap": 0
+    },
+    {
+      "calibration": "e1_tune_0325_0328",
+      "old_training_seed": 301,
+      "old_training_id_overlap": 0,
+      "old_training_ppi_overlap": 0,
+      "old_validation_id_overlap": 0,
+      "old_validation_ppi_overlap": 0
+    },
+    {
+      "calibration": "e1_holdout_0329_0331",
+      "old_training_seed": 301,
+      "old_training_id_overlap": 0,
+      "old_training_ppi_overlap": 0,
+      "old_validation_id_overlap": 0,
+      "old_validation_ppi_overlap": 0
+    },
+    {
+      "calibration": "e1_fit_pre0325",
+      "old_training_seed": 302,
+      "old_training_id_overlap": 0,
+      "old_training_ppi_overlap": 0,
+      "old_validation_id_overlap": 0,
+      "old_validation_ppi_overlap": 0
+    },
+    {
+      "calibration": "e1_tune_0325_0328",
+      "old_training_seed": 302,
+      "old_training_id_overlap": 0,
+      "old_training_ppi_overlap": 0,
+      "old_validation_id_overlap": 0,
+      "old_validation_ppi_overlap": 0
+    },
+    {
+      "calibration": "e1_holdout_0329_0331",
+      "old_training_seed": 302,
+      "old_training_id_overlap": 0,
+      "old_training_ppi_overlap": 0,
+      "old_validation_id_overlap": 0,
+      "old_validation_ppi_overlap": 0
+    }
+  ],
+  "checks": "SHA, dtype, source-ID->APP label/day joins, padding, source/label counts, exact ID/PPI group disjointness, actual timestamp order, existing Q1 seed-specific training/validation exclusion"
+}

@@ -1,0 +1,69 @@
+{
+  "scope": "n200 원래 M1/M2 3시드와 M2 사후 공식 보정만 확인하고 종료",
+  "training_runs": 0,
+  "new_captures": 0,
+  "new_model_selection": false,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "arms": [
+    "M1",
+    "M2",
+    "M2_posthoc_B"
+  ],
+  "variants": [
+    "baseline",
+    "size0.95",
+    "size1.05"
+  ],
+  "evaluation": "기존 2월 4000개 전체. 반복 사용된 개발 검증이며 독립 최종 시험이 아님.",
+  "excluded": "C, M1 보정, P1/P2, 학생, n5000, 3월 추가 평가, 재학습, 새로운 수집",
+  "metric": "20개 클래스 macro-F1, 시드별 원본/교란 절대값 및 대응 차이(%p), 평균과 표본 SD",
+  "perturbation": "기존 generalization_lab.perturb 재사용: raw FP32 → np.rint(SIZE×factor) → DIR 패딩 복원 → 공식 clip. 첫 패킷도 적용.",
+  "B": "보관된 공식 replace_unseen_packet_embeddings 함수를 그대로 추출, threshold=1, small_packets_replace_with=0. 미세조정 후 모델의 메모리 복사본에만 적용.",
+  "interpretation": [
+    "정상 성능 하락으로 붕괴 폭이 작아진 것을 회복이라고 판정하지 않는다.",
+    "B−M2의 원본/교란 성능을 각각 보고하며 구현 오류·사전학습·표현 구조의 인과 원인을 확정하지 않는다.",
+    "M2−M1은 해당 학습 레시피의 관측 차이이며 시작 성능과 최적화 차이의 영향을 포함한다.",
+    "미관측/희소 비율은 저장된 공개 사전학습 히스토그램 기준이다. 미세조정 학습 이력이나 실제 환경 타당성을 뜻하지 않는다."
+  ],
+  "baseline_reuse": "기존 y/pred와 클래스별 4개(총80개) CPU 재생 일치 확인 후 원본 6행 재사용. 불일치 시 중단하여 원인 확인.",
+  "input_overlap": "기존 검증 4000개 분포를 유지. 이 감사에서 중복 제외로 표본을 재선택하지 않음.",
+  "stop": "27개 조건 결과와 기존 프로토콜 감사 내용을 기존 HTML에 추가하면 종료. 연구 자동 재개 없음.",
+  "inputs": {
+    "experiments/2026-09-30_a100/results/validation.npz": "4b271a7d9f62b0439094f1a1fd889bf37d0aef93a735054fd7a24b31f1c2e844",
+    "experiments/2026-09-30_a100/results/data_manifest.json": "0b6270d94b2374d897c2d25dff10424fa3188bc0161faad744ef1eab75508003",
+    "research/2026-09-22_plan_support/reference/tc_transfer_model_utils.py": "252f4d5276a98ec35b175ac128a4d5ccf01b6e11e9b7845a517ae36911291054",
+    "experiments/2026-10-01_autoloop/generalization_lab.py": "46d088e6cba4d48dc9e00446dd51e3c924f6d6ea75ef138ab057f2f7390d707f",
+    "experiments/2026-10-01_autoloop/runner.py": "1628dce4089efd67b3f6fa9bf6b749e90dc04183d8388b7ede8549a39448f9b6",
+    "experiments/2026-10-01_autoloop/teacher_lab.py": "7d4e140fb36c69dedc82f1fcacd0325a59844bc1a9559a93674952fec3c6be90",
+    "experiments/2026-10-01_autoloop/pilot_train.py": "57c140c8f494a54f8d029aab7b133c4f6306ceeee3b8e139c6e9b3e97110c6f6",
+    "experiments/2026-10-04_bounded_audit/run_size_audit.py": "20663eaaf8a9d8dc52b23155c2286e09090b8d80c1c5c8f6733c6bd9f97372d8",
+    "experiments/2026-09-30_a100/results/runs/seed42_n200/M1/best.pt": "6a24bb76dd4e1eefe4efd3e5a1ab4168b0d2dc7b35c251787f2898964ea90d91",
+    "experiments/2026-09-30_a100/results/runs/seed42_n200/M1/config.json": "1d3152ca540392da16a7a8ec234e0fdd00690855665240163ce959424f9fc1ed",
+    "experiments/2026-09-30_a100/results/runs/seed42_n200/M1/metrics.json": "05abf54f25beb149f1b328f2461df602febb55d9c01c942613840bd31ec476d6",
+    "experiments/2026-09-30_a100/results/runs/seed42_n200/M1/validation_predictions.npz": "69a2df89858ece0fbdfa7ce21a42c22362edc4792dd77b8b6f5617991434f867",
+    "experiments/2026-09-30_a100/results/runs/seed42_n200/M2/best.pt": "5c8b3c954f211f6e65a6fb6de4af79bea6acaf0a4a8ed7467718c04dbb726551",
+    "experiments/2026-09-30_a100/results/runs/seed42_n200/M2/config.json": "ff0a8bb3aa252d608e76afbd9d92d11bc22838c72c4f154dc48ec7d22701c081",
+    "experiments/2026-09-30_a100/results/runs/seed42_n200/M2/metrics.json": "e08c5fe77e843410669742c53fac276cf4558a49182413bf7a20f743f2d4c9f6",
+    "experiments/2026-09-30_a100/results/runs/seed42_n200/M2/validation_predictions.npz": "102e951372012190839d2a300cb6205c3a5f77a61ac1e1f6adc3bbd2e65916b1",
+    "experiments/2026-09-30_a100/results/runs/seed43_n200/M1/best.pt": "d4e961fa2ef8e2c950ae10e314c145b555079e67eaa1f74cc0f03453a5111e6f",
+    "experiments/2026-09-30_a100/results/runs/seed43_n200/M1/config.json": "aac64c17bd5c98d7b56a5c925152bdc92e947b1deb95071a48c79e14da4d2a42",
+    "experiments/2026-09-30_a100/results/runs/seed43_n200/M1/metrics.json": "4857ed88156d33001e39549c98bef061bbd390f781d3c92620f70927844074eb",
+    "experiments/2026-09-30_a100/results/runs/seed43_n200/M1/validation_predictions.npz": "665897bd239df58973099639aea13f595fdb8ef66fa943c47293adf9dc5c9b23",
+    "experiments/2026-09-30_a100/results/runs/seed43_n200/M2/best.pt": "f7f83e6f9981e40ef0fb678dc772c35ab6f057fca8c234a1c20b2f250e856b78",
+    "experiments/2026-09-30_a100/results/runs/seed43_n200/M2/config.json": "e9b49fd3dba9fc68ed552b98f409f9a66097d3b3e45909202985788571bde8e8",
+    "experiments/2026-09-30_a100/results/runs/seed43_n200/M2/metrics.json": "21903fbd0ffe8da535f52af4c3ba23e82fdb22418b23450cdfb0f8ec5f671878",
+    "experiments/2026-09-30_a100/results/runs/seed43_n200/M2/validation_predictions.npz": "4c31c3e7eb983b92022aa9ec58c623cbd27e9b7af9707d8d708f39d3ef6f5bfe",
+    "experiments/2026-09-30_a100/results/runs/seed44_n200/M1/best.pt": "2e0e972bd8bd46693aa1021c328cbd72744d1227079c3a2da307cabf5cdaebcd",
+    "experiments/2026-09-30_a100/results/runs/seed44_n200/M1/config.json": "847b3c0e6aa861c2f4637347cec73ab0348686269b0788c2dcdcbe5852fce939",
+    "experiments/2026-09-30_a100/results/runs/seed44_n200/M1/metrics.json": "a51c6cb37637e7dd3673a5870e63176081257a40168c4e0043c8593a215cafb0",
+    "experiments/2026-09-30_a100/results/runs/seed44_n200/M1/validation_predictions.npz": "de809e6fe7cf9170f36278c6c9272c5f56bc4965f810ee647ca57706dceca46a",
+    "experiments/2026-09-30_a100/results/runs/seed44_n200/M2/best.pt": "ae132cf1d4520f78a0a96ec9901532552c14f94cedc21451980e0ad48edcf576",
+    "experiments/2026-09-30_a100/results/runs/seed44_n200/M2/config.json": "c00b7567c5e20c1c6db31b86f70515cfd6d385f43b2fdf292239e21cefe44db3",
+    "experiments/2026-09-30_a100/results/runs/seed44_n200/M2/metrics.json": "97c1241b7c974993621e8f344eee0546f7880cf152a30f6be70f593350f86b63",
+    "experiments/2026-09-30_a100/results/runs/seed44_n200/M2/validation_predictions.npz": "627df8579d474d3dfda655716796d226a125c765286352167710df201889a3d4"
+  }
+}

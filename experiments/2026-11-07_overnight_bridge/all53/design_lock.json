@@ -1,0 +1,27 @@
+{
+  "files": {
+    "experiments/2026-11-07_overnight_bridge/all53/PROTOCOL.md": "8b1c92745e35b8b0b2b70eba05d1f784b0554887f323d9fd3b8bb2a82e925c66",
+    "experiments/2026-11-07_overnight_bridge/all53/paired.py": "db5fc0b25d03649f92260800b986e5da75b6db0177ce2617825d6e82c23dfe68",
+    "side_experiments/2026-11-06_specificity53/students/fit_students.py": "950f6b54dc719477b1b491b68013de7c0a5d12e7c6f60dfc679d0a48ddc7484c",
+    "side_experiments/2026-11-06_specificity53/teacher/serve.py": "6df3673da9186ef4ea86c6102ef6d07a677349f47ca70ea17649038720416a48",
+    "side_experiments/2026-11-06_specificity53/teacher/FROZEN.json": "c92f1713d0e17a870382415ba0c530e138e8ab91828d6f9612e424664324b710",
+    "side_experiments/2026-11-06_specificity53/students/selected.json": "d2bd8eeb2872aff3166f8eec8250c1bf475e005c9f43fb5b9aeecd08d967e699",
+    "side_experiments/2026-11-06_overnight53/data_m/expanded_manifest.json": "1e7f98bd7cd2aec3502af5e447710979f61b78d6de7a237ff067985e68a4b813",
+    "side_experiments/2026-11-06_drift_followup/students/train_indices.npy": "e314837eaeea79b5d09b5bdb8a67e38c08e88c384dfe6b837fcdb5c3658472d2",
+    "side_experiments/2026-11-05_all_services/benchmark/data/val_202503.npz": "f626096d4b3b02e96566a71e7f0c514d78cae84970564a006c9e56c8a3c6dfbe"
+  },
+  "seeds": [
+    501,
+    502
+  ],
+  "arms": [
+    "ce",
+    "march",
+    "fusion"
+  ],
+  "strength": {
+    "student447": 0.85,
+    "student42": 0.5,
+    "student36": 0.5
+  }
+}

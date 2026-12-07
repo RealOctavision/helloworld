@@ -1,0 +1,42 @@
+{
+  "teacher/teacher": {
+    "matched": 2048,
+    "rows": 2048,
+    "zip_bytes": 280881369
+  },
+  "hybrid/hybrid": {
+    "matched": 2048,
+    "rows": 2048,
+    "zip_bytes": 41363043
+  },
+  "students/accurate": {
+    "matched": 2048,
+    "rows": 2048,
+    "zip_bytes": 28006262
+  },
+  "students/compact": {
+    "matched": 2048,
+    "rows": 2048,
+    "zip_bytes": 28006262
+  },
+  "students/g1": {
+    "matched": 2048,
+    "rows": 2048,
+    "zip_bytes": 28006262
+  },
+  "students/g3": {
+    "matched": 2048,
+    "rows": 2048,
+    "zip_bytes": 28006262
+  },
+  "students/single_small": {
+    "matched": 2048,
+    "rows": 2048,
+    "zip_bytes": 28006262
+  },
+  "single_student/single_small": {
+    "matched": 2048,
+    "rows": 2048,
+    "zip_bytes": 3689849
+  }
+}

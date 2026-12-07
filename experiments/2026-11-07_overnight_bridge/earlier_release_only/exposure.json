@@ -1,0 +1,20 @@
+{
+  "rows": 200000,
+  "input_index_rows": 13776481,
+  "wide_ppi": 1552,
+  "wide_numeric_id_hits": 11918,
+  "actual_namespaced_ids_shared": 0,
+  "same_family_ppi_rows": {
+    "mixed": 204,
+    "all53": 1163
+  },
+  "same_family_numeric_id_hits": {
+    "mixed": 2352,
+    "all53": 3249
+  },
+  "additional_ppi_beyond_wide": 0,
+  "strict_deployable_total": 198443,
+  "strict_53_mapped": 183114,
+  "mask_sha256": "580e6b7f04f928c9160b386a12b0c88b9dc863dc5ac353bd921c500d425b267c",
+  "note": "Exact PPI membership in training and model-selection candidate pools includes rows not necessarily sampled by optimizer. Wide index includes all QUICEXT25 XS, plus registered 53 pools. W46 public pretraining flow IDs/PPI not available. W47 and QUICEXT25 independently assigned source identifiers."
+}

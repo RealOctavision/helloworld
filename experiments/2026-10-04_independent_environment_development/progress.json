@@ -1,0 +1,37 @@
+{
+  "status": "O_fixed_readouts_and_q30_replay_complete",
+  "observed_utc": "2026-10-03T20:35:59.502075+00:00",
+  "design_path": "experiments/2026-10-04_independent_environment_development/design.json",
+  "design_sha256": "37395112d95d2552615a697f36ce53d1bce42f7e5fd58e3bef35b100148f4e87",
+  "planned_capture_sessions": 48,
+  "actual_new_capture_sessions": 48,
+  "actual_new_model_forwards": 828,
+  "new_fits": 0,
+  "new_calibrations": 0,
+  "next_action": "Updatecanonicalreport; inspectstoredsourceandclouderrorcategories before selecting next experiment.",
+  "actual_new_capture_sessions_is_lower_bound": false,
+  "capture_quality_flagged_so_far": [
+    "O_development_discord_fullpage_1",
+    "O_development_discord_fullpage_2"
+  ],
+  "execution_cell": "gD3Y84frZE5f",
+  "download_cell": "OlWkXsN2a_oe",
+  "offline_preparation_sha256": {
+    "prepare_cloud_development.py": "d30f2352c2aa93154ff551365f8869efd0b25120c8bf1c4cdeecd60a5806f78a",
+    "evaluate_frozen_candidates.py": "0c8d663d234d6e151edfd4072e59f99c4b8cadf71444c3ee170a0a8270900885"
+  },
+  "cloud_capture_quality_pass": 46,
+  "archive_sha256": "f33064e5571703f49c7ec9d35062f88e51bd4fb92de98c2babb7dcfd62dfbcc0",
+  "archive_bytes": 208899175,
+  "archive_verified": true,
+  "archive_path": "experiments/2026-10-04_independent_environment_development/cloud_receipts/O_development_capture.zip",
+  "raw_capture_path": "experiments/2026-10-04_independent_environment_development/cloud_receipts/O_development/development_capture",
+  "admitted_sessions": 46,
+  "cohort_status": "partial",
+  "actual_new_candidate_seed_readouts": 18,
+  "q30_additional_model_forwards": 0,
+  "admission_sha256": "3a3df29ff1f0e9015a2f91ab03b5d96e7e30baadb75f4fffc2eba793ecc8de28",
+  "readout_sha256": "207b656017dfb654c51145b895419254e562ef52bfa56e083b1f843b6d04139a",
+  "decision_sha256": "84a29ed9cd86d55ccb9e3e0ae6f8363cde56b7a8140279a4258dc982efcb95e8",
+  "q30_replay_sha256": "14f4e54657e3a6bd9b643a43a5728118cba0b872f682ac228fd8113137dbd25b"
+}

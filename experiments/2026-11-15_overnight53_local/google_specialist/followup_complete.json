@@ -1,0 +1,37 @@
+{
+  "parent_freeze_sha256": "a9f56e319fdc7bb307a33e16762c4337656b308261afd206a0d68600fe2ad6bf",
+  "specialist_freeze_sha256": "66344a635c2ffa3fc582598aab91e8c978de0534e7c98efb63f6e48e4e911782",
+  "bundle_verified": true,
+  "routing": {
+    "no_ipt": {
+      "base_macro_f1_pct": 84.91200659264237,
+      "bias_only_routed_macro_f1_pct": 84.95617136471532,
+      "routed_macro_f1_pct": 85.00546202523246,
+      "routed_accuracy_pct": 90.82177664251181
+    },
+    "with_ipt": {
+      "base_macro_f1_pct": 85.99203843602923,
+      "bias_only_routed_macro_f1_pct": 85.99875695271912,
+      "routed_macro_f1_pct": 86.06747059716531,
+      "routed_accuracy_pct": 91.31598276637031
+    }
+  },
+  "conditional_ci": [
+    {
+      "arm": "no_ipt",
+      "delta_pp": 0.17022365070203938,
+      "paired_day_ci95_pp": [
+        -0.17036029037697664,
+        0.5401462579312124
+      ]
+    },
+    {
+      "arm": "with_ipt",
+      "delta_pp": 0.18675718584801881,
+      "paired_day_ci95_pp": [
+        -0.05381514073967892,
+        0.43444209648833965
+      ]
+    }
+  ]
+}

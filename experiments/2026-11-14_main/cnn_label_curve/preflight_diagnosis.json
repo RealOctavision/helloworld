@@ -1,0 +1,10 @@
+{
+  "stage": "preflight_only_no_models_trained",
+  "cause": "macOS/Linux math.cos roundoff in float64 schedule multiplier hash",
+  "different_values": 451,
+  "total_values": 15650,
+  "max_multiplier_absolute_difference": 1.1102230246251565e-16,
+  "max_learning_rate_absolute_difference": 1.1102230246251566e-20,
+  "fix": "Use original Colab reference and original source formula, exact CUDA comparison; CPU-only preflight tolerance 2e-16; training formula unchanged",
+  "first_attempt_directory": "preflight_attempt_1"
+}

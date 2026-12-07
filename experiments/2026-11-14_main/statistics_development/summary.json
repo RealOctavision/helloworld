@@ -1,0 +1,12 @@
+{
+  "scope": "class-balanced validation only; model selection data; 2 training seeds",
+  "no_ipt_f1_percent": 62.287251213586444,
+  "with_ipt_f1_percent": 64.20508285543555,
+  "paired_delta_pp": [
+    1.8974906389215533,
+    1.9381726447766567
+  ],
+  "services_mean_improved": 14,
+  "saved_prediction_metric_check": "all 4 confusion matrices and Macro-F1 matched before summary serialization",
+  "test_scored": false
+}

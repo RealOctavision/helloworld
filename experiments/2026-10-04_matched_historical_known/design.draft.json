@@ -1,0 +1,127 @@
+{
+  "status": "draft_before_known_historical_admission_or_any_model_execution",
+  "stage": "Z_class_count_and_SIZE_mask_matched_historical_known_support",
+  "created_utc": "2026-10-04T00:18:16.960000+00:00",
+  "question": "With Y outside inputs fixed, does historical known-class support recover correct accepts without giving back outside rejection?",
+  "trigger": {
+    "Y_source_outside_X_to_Y": [
+      332,
+      314
+    ],
+    "Y_source_correct_accept_X_to_Y": [
+      937,
+      931
+    ],
+    "May_outside_X_to_Y": [
+      100,
+      102
+    ],
+    "QUIC22_outside_X_to_Y": [
+      232,
+      212
+    ],
+    "Y_full_criteria_passing_seeds": []
+  },
+  "hypothesis": "Historical negative-only substitution may shift confidence for historical known inputs too; test historical known supervision as one matched data contrast. This is a hypothesis, not a causal conclusion from Y.",
+  "candidate_pool": "experiments/2026-10-01_autoloop/data/domain_pretrain_train.npz",
+  "candidate_pool_sha256": "607a1be80005105865b092c8e9186215a9a34bb42d2b78c838a4e11a7cd44360",
+  "candidate_role": "Existing representation TRAIN; current known20 labels derived from APP and frozen class order, never the 256-domain y.",
+  "before_exclusion_known_APP_counts": {
+    "16": 9450,
+    "14": 11700,
+    "2": 3600,
+    "36": 4950,
+    "40": 900,
+    "4": 1350,
+    "25": 450,
+    "31": 3150,
+    "1": 2250,
+    "3": 4950,
+    "5": 3600,
+    "21": 450,
+    "8": 900,
+    "48": 3150,
+    "33": 1800,
+    "26": 1800,
+    "27": 900,
+    "6": 1800,
+    "35": 2700,
+    "17": 450
+  },
+  "selection": {
+    "planned_historical_rows_per_class": 200,
+    "planned_historical_rows": 4000,
+    "total_known_rows_per_seed": 100000,
+    "known_rows_per_class": 5000,
+    "replaced_fraction": 0.04,
+    "rationale": "One bounded all-20-class contrast; 200 is below half of the smallest pre-exclusion historical class pool (450), leaving admission headroom. Not selected by evaluation outputs and no fraction grid.",
+    "candidate_rng": "PCG64(20261005), APP numeric ascending, source IDs sorted before permutation; one common 200-ID set perAPP across all3seeds",
+    "slot_rng": "For seed s, PCG64(2026100500+s), APP numeric ascending; sample50 original SIZE-mask positions and150 original unmasked positions perAPP from canonical input indices sorted ascending; order selected200 positions ascending for crossseed candidate assignment",
+    "augmentation": "Replace raw X only at200 designated slots perclass, retaining original y/order. Reapply exact original mixture(raw,budget=5000): full100000 length, all labels, mask and per-position SIZE factors unchanged. Assert all96000 untouched actual augmented/cropped/clipped inputs byte-exact and full25000mask exact.",
+    "collision_policy": "Before final registration use exact current/evaluation ID+raw500+clipped scope extended fromY, also fixedYoutside pool. For each common historical candidate, check base raw500/clipped and actual assigned transformed input in eachseed; accept only if all3 pass. Skip deterministic candidate on any collision, preserving200commonIDs and internal uniqueness perseed; no prediction-based selection.",
+    "shortage": "Record deficits and stop materialization; revise before any features/fit, never borrow validation or relax exclusions."
+  },
+  "unchanged": {
+    "Y_source_outside": "Exact10000inputs/features/APPmasses",
+    "native_known": "Exact46",
+    "native_outside": "Exact24",
+    "source_known_total_rows": 100000,
+    "source_known_class_rows": 5000,
+    "source_known_total_weight": 100000,
+    "role_weights": [
+      0.75,
+      0.25,
+      0.075,
+      0.025
+    ],
+    "known_source_anchor": "Original A per-input KL, T2 coefficient.5 denominator100000; unchanged96000 targets exact, new4000 matching targets recomputed from originalA feature forwards",
+    "encoder": "OriginalA frozen",
+    "initialization": "OriginalA head",
+    "solver": "Same S/X/Y LBFGS500 cap sole terminal iterate",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "calibration": "OriginalA temperature/gates fixed"
+  },
+  "planned_work": {
+    "head_fits": 3,
+    "new_A_feature_rows": 12000,
+    "new_A_target_rows": 12000,
+    "feature_and_target_forward_shared": true,
+    "new_feature_forward_batches": 189,
+    "new_captures": 0,
+    "new_calibrations": 0
+  },
+  "evaluation_intent": {
+    "cohorts": "Exact Y seven repeated development cohorts, same originalA policies and runtime",
+    "global_guards": "Original B/G/I/L unchanged",
+    "native_retention": "U native known/service rawcorrect and CA no loss, wrongaccept no increase; U outside no increase in all7cohorts",
+    "source_vs_Y": "No correctaccept loss and no outsideaccept increase in each2sourcecohorts x3seeds; strict total correctaccept increase across6cells",
+    "success": "All perseed guards plus strict aggregate knownCA gain; no adoption/finaltest claim",
+    "report": "Report B/U/X/Y/Z paired counts including any loss of X orY native gains"
+  },
+  "not_executed": {
+    "admission": true,
+    "features": true,
+    "targets": true,
+    "fits": true,
+    "evaluation": true
+  },
+  "limitations": [
+    "Existing historical pretraining exposure, not globally unseen.",
+    "A4% known substitution tests this bounded amount only; failure does not disprove all historical support.",
+    "Historical inputs/domains differ withinAPP; not pure causal time effect.",
+    "Repeated development can guide hypotheses but cannot establish independent deployment generalization."
+  ],
+  "sources_sha256": {
+    "experiments/2026-10-04_matched_historical_oe/design.json": "77b98acac9b9d67af85ec65c330a680fa144bc3566b2f6983c2b98a2b955b207",
+    "experiments/2026-10-04_matched_historical_oe/admission.json": "f80e573ce0b1777153a362f2ed0105329903b4ca1ed0b9ad6208a3ba220d2d93",
+    "experiments/2026-10-04_matched_historical_oe/training_plan.json": "0a05e1090bce138716229e7fe936df7279e6c26eb32138183cfb287357836b9c",
+    "experiments/2026-10-04_matched_historical_oe/runs/summary.json": "fb7905423f249ce952039c6f6579b4c10e79bd8eaed54c354c038b3f44d7edb2",
+    "experiments/2026-10-04_matched_historical_oe/readout.json": "a0af96fc52b4208dee1931671a1a20390f61b81b58797028dd159d0dbf57e1ba",
+    "experiments/2026-10-04_matched_historical_oe/decision.json": "8feb1a24fde86e4c544e5c8053fda1c727795110f79863d60340f6513085a85e",
+    "experiments/2026-10-01_autoloop/run_scaled_size_mixture.py": "0df636050b876b3da7c419560a53b626dc4d616945ba925499f123b45bb488e8"
+  }
+}

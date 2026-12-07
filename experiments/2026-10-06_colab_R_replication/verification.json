@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "archive_sha256": "4f831d9aa2a197700542fe3279e256d65ddc1f0dd52804cac2e4e6cac55d94a5",
+  "archive_bytes": 41210204,
+  "archive_crc_and_paths": "passed",
+  "manifest_files_verified": 93,
+  "new_fits_verified": 22,
+  "epochs_per_fit": 50,
+  "frozen_checkpoints_verified": 38,
+  "temporal_predictions_verified": 35,
+  "budget_seconds": 2844.475682735443,
+  "failure_file_present": false
+}

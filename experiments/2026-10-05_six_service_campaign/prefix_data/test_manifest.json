@@ -1,0 +1,648 @@
+{
+  "available": [
+    6893,
+    6548,
+    2983,
+    19562,
+    3360,
+    1684
+  ],
+  "per_class": 200,
+  "cohort_report": {
+    "original_rows": 172787,
+    "retained_rows": 62519,
+    "ambiguous_hashes": 720,
+    "original_rows_with_ambiguous_prefix": 26525
+  },
+  "quality": {
+    "raw_quality_rows": 174471,
+    "unique_unambiguous_rows": 172787,
+    "ambiguous_hashes": 3,
+    "duplicate_or_ambiguous_removed": 1684,
+    "daily": [
+      {
+        "date": "20250301",
+        "raw_target_rows": 2959,
+        "quality_rows": 2959,
+        "rejections": {
+          "nonfinite": 0,
+          "negative_ipt": 0,
+          "first_ipt_nonzero": 0,
+          "invalid_direction": 0,
+          "nonpositive_packet_size": 0,
+          "nonzero_padding": 0,
+          "nontrailing_padding": 0,
+          "no_observation_within_1000ms": 0
+        }
+      },
+      {
+        "date": "20250302",
+        "raw_target_rows": 3677,
+        "quality_rows": 3677,
+        "rejections": {
+          "nonfinite": 0,
+          "negative_ipt": 0,
+          "first_ipt_nonzero": 0,
+          "invalid_direction": 0,
+          "nonpositive_packet_size": 0,
+          "nonzero_padding": 0,
+          "nontrailing_padding": 0,
+          "no_observation_within_1000ms": 0
+        }
+      },
+      {
+        "date": "20250303",
+        "raw_target_rows": 9667,
+        "quality_rows": 9667,
+        "rejections": {
+          "nonfinite": 0,
+          "negative_ipt": 0,
+          "first_ipt_nonzero": 0,
+          "invalid_direction": 0,
+          "nonpositive_packet_size": 0,
+          "nonzero_padding": 0,
+          "nontrailing_padding": 0,
+          "no_observation_within_1000ms": 0
+        }
+      },
+      {
+        "date": "20250304",
+        "raw_target_rows": 10231,
+        "quality_rows": 10231,
+        "rejections": {
+          "nonfinite": 0,
+          "negative_ipt": 0,
+          "first_ipt_nonzero": 0,
+          "invalid_direction": 0,
+          "nonpositive_packet_size": 0,
+          "nonzero_padding": 0,
+          "nontrailing_padding": 0,
+          "no_observation_within_1000ms": 0
+        }
+      },
+      {
+        "date": "20250305",
+        "raw_target_rows": 7170,
+        "quality_rows": 7170,
+        "rejections": {
+          "nonfinite": 0,
+          "negative_ipt": 0,
+          "first_ipt_nonzero": 0,
+          "invalid_direction": 0,
+          "nonpositive_packet_size": 0,
+          "nonzero_padding": 0,
+          "nontrailing_padding": 0,
+          "no_observation_within_1000ms": 0
+        }
+      },
+      {
+        "date": "20250306",
+        "raw_target_rows": 7566,
+        "quality_rows": 7566,
+        "rejections": {
+          "nonfinite": 0,
+          "negative_ipt": 0,
+          "first_ipt_nonzero": 0,
+          "invalid_direction": 0,
+          "nonpositive_packet_size": 0,
+          "nonzero_padding": 0,
+          "nontrailing_padding": 0,
+          "no_observation_within_1000ms": 0
+        }
+      },
+      {
+        "date": "20250307",
+        "raw_target_rows": 4914,
+        "quality_rows": 4914,
+        "rejections": {
+          "nonfinite": 0,
+          "negative_ipt": 0,
+          "first_ipt_nonzero": 0,
+          "invalid_direction": 0,
+          "nonpositive_packet_size": 0,
+          "nonzero_padding": 0,
+          "nontrailing_padding": 0,
+          "no_observation_within_1000ms": 0
+        }
+      },
+      {
+        "date": "20250308",
+        "raw_target_rows": 2561,
+        "quality_rows": 2561,
+        "rejections": {
+          "nonfinite": 0,
+          "negative_ipt": 0,
+          "first_ipt_nonzero": 0,
+          "invalid_direction": 0,
+          "nonpositive_packet_size": 0,
+          "nonzero_padding": 0,
+          "nontrailing_padding": 0,
+          "no_observation_within_1000ms": 0
+        }
+      },
+      {
+        "date": "20250309",
+        "raw_target_rows": 3311,
+        "quality_rows": 3311,
+        "rejections": {
+          "nonfinite": 0,
+          "negative_ipt": 0,
+          "first_ipt_nonzero": 0,
+          "invalid_direction": 0,
+          "nonpositive_packet_size": 0,
+          "nonzero_padding": 0,
+          "nontrailing_padding": 0,
+          "no_observation_within_1000ms": 0
+        }
+      },
+      {
+        "date": "20250310",
+        "raw_target_rows": 8601,
+        "quality_rows": 8601,
+        "rejections": {
+          "nonfinite": 0,
+          "negative_ipt": 0,
+          "first_ipt_nonzero": 0,
+          "invalid_direction": 0,
+          "nonpositive_packet_size": 0,
+          "nonzero_padding": 0,
+          "nontrailing_padding": 0,
+          "no_observation_within_1000ms": 0
+        }
+      },
+      {
+        "date": "20250311",
+        "raw_target_rows": 8541,
+        "quality_rows": 8541,
+        "rejections": {
+          "nonfinite": 0,
+          "negative_ipt": 0,
+          "first_ipt_nonzero": 0,
+          "invalid_direction": 0,
+          "nonpositive_packet_size": 0,
+          "nonzero_padding": 0,
+          "nontrailing_padding": 0,
+          "no_observation_within_1000ms": 0
+        }
+      },
+      {
+        "date": "20250312",
+        "raw_target_rows": 8506,
+        "quality_rows": 8506,
+        "rejections": {
+          "nonfinite": 0,
+          "negative_ipt": 0,
+          "first_ipt_nonzero": 0,
+          "invalid_direction": 0,
+          "nonpositive_packet_size": 0,
+          "nonzero_padding": 0,
+          "nontrailing_padding": 0,
+          "no_observation_within_1000ms": 0
+        }
+      },
+      {
+        "date": "20250313",
+        "raw_target_rows": 4560,
+        "quality_rows": 4560,
+        "rejections": {
+          "nonfinite": 0,
+          "negative_ipt": 0,
+          "first_ipt_nonzero": 0,
+          "invalid_direction": 0,
+          "nonpositive_packet_size": 0,
+          "nonzero_padding": 0,
+          "nontrailing_padding": 0,
+          "no_observation_within_1000ms": 0
+        }
+      },
+      {
+        "date": "20250314",
+        "raw_target_rows": 2978,
+        "quality_rows": 2978,
+        "rejections": {
+          "nonfinite": 0,
+          "negative_ipt": 0,
+          "first_ipt_nonzero": 0,
+          "invalid_direction": 0,
+          "nonpositive_packet_size": 0,
+          "nonzero_padding": 0,
+          "nontrailing_padding": 0,
+          "no_observation_within_1000ms": 0
+        }
+      },
+      {
+        "date": "20250315",
+        "raw_target_rows": 494,
+        "quality_rows": 494,
+        "rejections": {
+          "nonfinite": 0,
+          "negative_ipt": 0,
+          "first_ipt_nonzero": 0,
+          "invalid_direction": 0,
+          "nonpositive_packet_size": 0,
+          "nonzero_padding": 0,
+          "nontrailing_padding": 0,
+          "no_observation_within_1000ms": 0
+        }
+      },
+      {
+        "date": "20250316",
+        "raw_target_rows": 599,
+        "quality_rows": 599,
+        "rejections": {
+          "nonfinite": 0,
+          "negative_ipt": 0,
+          "first_ipt_nonzero": 0,
+          "invalid_direction": 0,
+          "nonpositive_packet_size": 0,
+          "nonzero_padding": 0,
+          "nontrailing_padding": 0,
+          "no_observation_within_1000ms": 0
+        }
+      },
+      {
+        "date": "20250317",
+        "raw_target_rows": 1859,
+        "quality_rows": 1859,
+        "rejections": {
+          "nonfinite": 0,
+          "negative_ipt": 0,
+          "first_ipt_nonzero": 0,
+          "invalid_direction": 0,
+          "nonpositive_packet_size": 0,
+          "nonzero_padding": 0,
+          "nontrailing_padding": 0,
+          "no_observation_within_1000ms": 0
+        }
+      },
+      {
+        "date": "20250318",
+        "raw_target_rows": 1974,
+        "quality_rows": 1974,
+        "rejections": {
+          "nonfinite": 0,
+          "negative_ipt": 0,
+          "first_ipt_nonzero": 0,
+          "invalid_direction": 0,
+          "nonpositive_packet_size": 0,
+          "nonzero_padding": 0,
+          "nontrailing_padding": 0,
+          "no_observation_within_1000ms": 0
+        }
+      },
+      {
+        "date": "20250319",
+        "raw_target_rows": 8395,
+        "quality_rows": 8395,
+        "rejections": {
+          "nonfinite": 0,
+          "negative_ipt": 0,
+          "first_ipt_nonzero": 0,
+          "invalid_direction": 0,
+          "nonpositive_packet_size": 0,
+          "nonzero_padding": 0,
+          "nontrailing_padding": 0,
+          "no_observation_within_1000ms": 0
+        }
+      },
+      {
+        "date": "20250320",
+        "raw_target_rows": 8025,
+        "quality_rows": 8025,
+        "rejections": {
+          "nonfinite": 0,
+          "negative_ipt": 0,
+          "first_ipt_nonzero": 0,
+          "invalid_direction": 0,
+          "nonpositive_packet_size": 0,
+          "nonzero_padding": 0,
+          "nontrailing_padding": 0,
+          "no_observation_within_1000ms": 0
+        }
+      },
+      {
+        "date": "20250321",
+        "raw_target_rows": 5274,
+        "quality_rows": 5274,
+        "rejections": {
+          "nonfinite": 0,
+          "negative_ipt": 0,
+          "first_ipt_nonzero": 0,
+          "invalid_direction": 0,
+          "nonpositive_packet_size": 0,
+          "nonzero_padding": 0,
+          "nontrailing_padding": 0,
+          "no_observation_within_1000ms": 0
+        }
+      },
+      {
+        "date": "20250322",
+        "raw_target_rows": 2631,
+        "quality_rows": 2631,
+        "rejections": {
+          "nonfinite": 0,
+          "negative_ipt": 0,
+          "first_ipt_nonzero": 0,
+          "invalid_direction": 0,
+          "nonpositive_packet_size": 0,
+          "nonzero_padding": 0,
+          "nontrailing_padding": 0,
+          "no_observation_within_1000ms": 0
+        }
+      },
+      {
+        "date": "20250323",
+        "raw_target_rows": 3294,
+        "quality_rows": 3294,
+        "rejections": {
+          "nonfinite": 0,
+          "negative_ipt": 0,
+          "first_ipt_nonzero": 0,
+          "invalid_direction": 0,
+          "nonpositive_packet_size": 0,
+          "nonzero_padding": 0,
+          "nontrailing_padding": 0,
+          "no_observation_within_1000ms": 0
+        }
+      },
+      {
+        "date": "20250324",
+        "raw_target_rows": 9100,
+        "quality_rows": 9100,
+        "rejections": {
+          "nonfinite": 0,
+          "negative_ipt": 0,
+          "first_ipt_nonzero": 0,
+          "invalid_direction": 0,
+          "nonpositive_packet_size": 0,
+          "nonzero_padding": 0,
+          "nontrailing_padding": 0,
+          "no_observation_within_1000ms": 0
+        }
+      },
+      {
+        "date": "20250325",
+        "raw_target_rows": 7870,
+        "quality_rows": 7870,
+        "rejections": {
+          "nonfinite": 0,
+          "negative_ipt": 0,
+          "first_ipt_nonzero": 0,
+          "invalid_direction": 0,
+          "nonpositive_packet_size": 0,
+          "nonzero_padding": 0,
+          "nontrailing_padding": 0,
+          "no_observation_within_1000ms": 0
+        }
+      },
+      {
+        "date": "20250326",
+        "raw_target_rows": 9290,
+        "quality_rows": 9290,
+        "rejections": {
+          "nonfinite": 0,
+          "negative_ipt": 0,
+          "first_ipt_nonzero": 0,
+          "invalid_direction": 0,
+          "nonpositive_packet_size": 0,
+          "nonzero_padding": 0,
+          "nontrailing_padding": 0,
+          "no_observation_within_1000ms": 0
+        }
+      },
+      {
+        "date": "20250327",
+        "raw_target_rows": 6979,
+        "quality_rows": 6979,
+        "rejections": {
+          "nonfinite": 0,
+          "negative_ipt": 0,
+          "first_ipt_nonzero": 0,
+          "invalid_direction": 0,
+          "nonpositive_packet_size": 0,
+          "nonzero_padding": 0,
+          "nontrailing_padding": 0,
+          "no_observation_within_1000ms": 0
+        }
+      },
+      {
+        "date": "20250328",
+        "raw_target_rows": 6452,
+        "quality_rows": 6452,
+        "rejections": {
+          "nonfinite": 0,
+          "negative_ipt": 0,
+          "first_ipt_nonzero": 0,
+          "invalid_direction": 0,
+          "nonpositive_packet_size": 0,
+          "nonzero_padding": 0,
+          "nontrailing_padding": 0,
+          "no_observation_within_1000ms": 0
+        }
+      },
+      {
+        "date": "20250329",
+        "raw_target_rows": 3032,
+        "quality_rows": 3032,
+        "rejections": {
+          "nonfinite": 0,
+          "negative_ipt": 0,
+          "first_ipt_nonzero": 0,
+          "invalid_direction": 0,
+          "nonpositive_packet_size": 0,
+          "nonzero_padding": 0,
+          "nontrailing_padding": 0,
+          "no_observation_within_1000ms": 0
+        }
+      },
+      {
+        "date": "20250330",
+        "raw_target_rows": 3676,
+        "quality_rows": 3676,
+        "rejections": {
+          "nonfinite": 0,
+          "negative_ipt": 0,
+          "first_ipt_nonzero": 0,
+          "invalid_direction": 0,
+          "nonpositive_packet_size": 0,
+          "nonzero_padding": 0,
+          "nontrailing_padding": 0,
+          "no_observation_within_1000ms": 0
+        }
+      },
+      {
+        "date": "20250331",
+        "raw_target_rows": 10285,
+        "quality_rows": 10285,
+        "rejections": {
+          "nonfinite": 0,
+          "negative_ipt": 0,
+          "first_ipt_nonzero": 0,
+          "invalid_direction": 0,
+          "nonpositive_packet_size": 0,
+          "nonzero_padding": 0,
+          "nontrailing_padding": 0,
+          "no_observation_within_1000ms": 0
+        }
+      }
+    ]
+  },
+  "input_pairs_matching_development_removed": 21489,
+  "frozen_sha256": "5d657ce7bc310010361526fee52849d120874e25348f5d8876fbe4c7b666e043",
+  "artifacts": {
+    "packet5_test_march.npz": {
+      "rows": 1200,
+      "class_counts": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "sha256": "6eee8041413fa4fa610fa18f918103613b7ac2c4ce7eb4fc94ee765ccca371f2",
+      "dates": [
+        "20250301",
+        "20250302",
+        "20250303",
+        "20250304",
+        "20250305",
+        "20250306",
+        "20250307",
+        "20250308",
+        "20250309",
+        "20250310",
+        "20250311",
+        "20250312",
+        "20250313",
+        "20250314",
+        "20250315",
+        "20250316",
+        "20250317",
+        "20250318",
+        "20250319",
+        "20250320",
+        "20250321",
+        "20250322",
+        "20250323",
+        "20250324",
+        "20250325",
+        "20250326",
+        "20250327",
+        "20250328",
+        "20250329",
+        "20250330",
+        "20250331"
+      ],
+      "ambiguity": {
+        "unique_inputs": 1200,
+        "rows": 1200,
+        "identical_input_accuracy_ceiling": 1.0,
+        "conflicting_input_groups": 0
+      }
+    },
+    "packet10_test_march.npz": {
+      "rows": 1200,
+      "class_counts": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "sha256": "21909700a7d477a38d198586098d616d590afa7e05b4ec4f8f4bf1d75dd563e7",
+      "dates": [
+        "20250301",
+        "20250302",
+        "20250303",
+        "20250304",
+        "20250305",
+        "20250306",
+        "20250307",
+        "20250308",
+        "20250309",
+        "20250310",
+        "20250311",
+        "20250312",
+        "20250313",
+        "20250314",
+        "20250315",
+        "20250316",
+        "20250317",
+        "20250318",
+        "20250319",
+        "20250320",
+        "20250321",
+        "20250322",
+        "20250323",
+        "20250324",
+        "20250325",
+        "20250326",
+        "20250327",
+        "20250328",
+        "20250329",
+        "20250330",
+        "20250331"
+      ],
+      "ambiguity": {
+        "unique_inputs": 1200,
+        "rows": 1200,
+        "identical_input_accuracy_ceiling": 1.0,
+        "conflicting_input_groups": 0
+      }
+    },
+    "packet30_test_march.npz": {
+      "rows": 1200,
+      "class_counts": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "sha256": "7ea2a42915c6825965358359674eb98500fcd7fcd401852a38caf4953a7da418",
+      "dates": [
+        "20250301",
+        "20250302",
+        "20250303",
+        "20250304",
+        "20250305",
+        "20250306",
+        "20250307",
+        "20250308",
+        "20250309",
+        "20250310",
+        "20250311",
+        "20250312",
+        "20250313",
+        "20250314",
+        "20250315",
+        "20250316",
+        "20250317",
+        "20250318",
+        "20250319",
+        "20250320",
+        "20250321",
+        "20250322",
+        "20250323",
+        "20250324",
+        "20250325",
+        "20250326",
+        "20250327",
+        "20250328",
+        "20250329",
+        "20250330",
+        "20250331"
+      ],
+      "ambiguity": {
+        "unique_inputs": 1200,
+        "rows": 1200,
+        "identical_input_accuracy_ceiling": 1.0,
+        "conflicting_input_groups": 0
+      }
+    }
+  },
+  "scope": "Same-ID temporal holdout from this campaign, with cross-label short-input ambiguity retained"
+}

@@ -1,0 +1,34 @@
+{
+  "asof": "2026-11-07T00:08:44.093002+00:00",
+  "order_sha": "01c5d3faf39d34280924cc171616eed6bf57888f8b811f678280011aabcf1529",
+  "old_prior_sha": "f9d8f46cd496b622604beaa016888792d9e4a9b4204f919a11a67399d5061bdb",
+  "months": {
+    "202504": {
+      "spent_per_repetition": 256,
+      "unique_between_alternatives": 1276,
+      "repeated_across_alternatives": 4,
+      "paid": {
+        "paid_202504_1103.npz": "1551b1a5f2904d99cc2fecd816c162ab08d106751673f85ebb92e5ac9e1d4b08",
+        "paid_202504_2207.npz": "e831e87526f68423873f425826759a8e7514c07b636a78404c73f634e8abe8ed",
+        "paid_202504_3313.npz": "089c09a5742c13ab60fb3fea657d5200d096654deef8a5e8996bde4ae92a8a35",
+        "paid_202504_4421.npz": "d33cc15b39640863cb9ce93ae72a269c5d2afbcef358a01b41d88f7125c3de3c",
+        "paid_202504_5527.npz": "526d5915399dc69deda79a8daa7baf46f56bde80ced6dc9657975ebb4b85fdb4"
+      }
+    },
+    "202505": {
+      "spent_per_repetition": 256,
+      "unique_between_alternatives": 1278,
+      "repeated_across_alternatives": 2,
+      "paid": {
+        "paid_202505_1103.npz": "9755479e8873f7c226139df9d9b76b21db25071b41799d0891786fb63468c226",
+        "paid_202505_2207.npz": "0ce24a521d46c80c02848d7808154d1a6d40aa711869222ea2f014037554289d",
+        "paid_202505_3313.npz": "1ba6c9d272ff987e66b23c1141a48d183f31e83c71bf58c256f6631715bec5ef",
+        "paid_202505_4421.npz": "f1d0a3b756a8f0fcee48a1d620be56beadcb508673e441326582b259772632c0",
+        "paid_202505_5527.npz": "5d37445b6b8038ff787a65b7f2085905b394d8216156fd6d8884b5fd2c983266"
+      }
+    }
+  },
+  "summary_sha": "47aefac29411b70514162300e853e5b8b99b8c4b8f7e97468862f9bc483496d5",
+  "conditional_labels": "APP at exactly 256 paid IDs per month and salt",
+  "rare_source_definition": "old prior below 1/53"
+}

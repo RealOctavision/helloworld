@@ -1,0 +1,16 @@
+{
+  "inputs": {
+    "experiments/2026-11-10_quic_types_verified/sample.npz": "dec36e64fab36558b8fa6b77765b25153558f3e4cc5039f42f349b3397d98f33",
+    "experiments/2026-11-10_quic_types_verified/audit.json": "8c2460ddf3a798d25d99f600661e5fddba8018f8ee76433700697cb059c9edab",
+    "experiments/2026-11-10_quic_types_verified/results.json": "f8d7197ee4693061ae4f1ad7a01dc64751b30e36e4fc0f83d8b4067ba19531a7",
+    "experiments/2026-11-10_stage_feature_analysis/stage_types.py": "d09963722d2ea608c0d1cf9e34621a3ede668dd384503191c7af09f09f3bc8be",
+    "experiments/2026-11-10_stage_feature_analysis/stage_features.py": "49a7ce0adeb897a02f24ffdad5cba4fd5737b5ce1f7ca1735cf2d5b6155158c0"
+  },
+  "source_hdf5_hash_record": "experiments/2026-11-10_quic_types_verified/source_record.json",
+  "fixes": [
+    "R6 strict adjacency",
+    "actual quantile category counts",
+    "explicit bH and bS denominators",
+    "U features separate from LH-specific L"
+  ]
+}

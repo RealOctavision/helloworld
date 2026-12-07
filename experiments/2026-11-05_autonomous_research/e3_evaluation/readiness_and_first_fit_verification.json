@@ -1,0 +1,14 @@
+{
+  "script_sha256": "04cc4980e87c7d4b52cb3df2f998412f926aea82febc6a24322c8aaab95f95b0",
+  "first_fit_completion_sha256": "53d9931ef241fbbd7c3cd86bfe74b9fdb6f70c4a5f4ab097de1557c158f74701",
+  "incremental_resume_reuses_existing_results": true,
+  "original_validation_rows": 3933,
+  "gpu_cpu_argmax_disagreements": 0,
+  "max_abs_logit_difference": 8.392333984375e-05,
+  "completed_fits": 1,
+  "pending_fits": 9,
+  "overall_summary_created": false,
+  "empty_comparison_report_created": false,
+  "optimizer_steps": 0,
+  "source_frozen_after_first_fit": true
+}

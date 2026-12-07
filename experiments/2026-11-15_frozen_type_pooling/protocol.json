@@ -1,0 +1,109 @@
+{
+  "frozen_utc": "2026-11-14T16:24:28Z",
+  "sources": [
+    202407,
+    202501
+  ],
+  "seeds": [
+    801,
+    802,
+    803,
+    804,
+    805
+  ],
+  "development": [
+    [
+      202501,
+      202504
+    ],
+    [
+      202407,
+      202411
+    ]
+  ],
+  "holdout": [
+    [
+      202407,
+      202409
+    ],
+    [
+      202501,
+      202505
+    ]
+  ],
+  "exposure": "April and November previously inspected for prior methods, now development. September 2024 and May 2025 excluded from choosing this pooling method, its recipe and screening rule. Other project studies and monthly prevalence summaries have used these periods: not globally untouched, prospective, external, or independent institutions.",
+  "model": "Ten existing raw M2 checkpoints; all packet embeddings, CNN, BN buffers and affine parameters, GeM p frozen in eval mode. Original 448-d global feature retained. Pool PRE-CNN 32-d packet embeddings into four 32-d means and four presence indicators, concatenate to 580 dims.",
+  "groups": [
+    "Initial(bit1)",
+    "Handshake(bit4)",
+    "0-RTT(bit2)",
+    "Other(no bits1/2/4)"
+  ],
+  "semantics": "QUIC_PACKETS is a coalesced datagram bitmask. Preserve multi-membership. Other is not certified application/1-RTT, and Handshake is not a certificate label. Zero-RTT absence is not absence of resumption. Padding excluded; empty group = zero vector and presence zero; count-normalized means.",
+  "controls": {
+    "original": "Untouched original CNN and original 448-to-20 head; no fitting.",
+    "global": "Same frozen CNN, retrain only 448-to-20 linear head; controls for head adaptation.",
+    "typed": "Global feature + four true-type pools; retrain 580-to-20 linear head.",
+    "shuffled": "Same capacity and schedule as typed; complete types shuffled within valid prefix of each flow, independent deterministic permutation for each split and seed; counts/presence preserved.",
+    "segments": "Same capacity and schedule as typed; pool positions [0:8],[8:16],[16:23],[23:30], masked by valid prefix."
+  },
+  "parameters": {
+    "original_total": 695593,
+    "global_trainable": 8980,
+    "augmented_total": 698233,
+    "augmented_trainable": 11620,
+    "added_vs_original": 2640
+  },
+  "train_data": "Reuse exact source-only deduplicated 4000 training flows (200/service), fixed source-month 2000 validation flows (100/service) and labels from original checkpoint. No target learning. 6000 labels per fit, not a 4000-total-label claim.",
+  "standardization": "Each dimension train-only mean and population SD, floor1e-6. Old head transformed to normalized global coordinates; appended columns zero. Every arm starts with the original function. No normalization fit on validation or target.",
+  "epochs": 100,
+  "batch_size": 128,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "warmup_epochs": 5,
+  "optimizer": "AdamW; five-epoch warmup, cosine to zero; identical batch orders and 3200 updates for all four learned heads. CPU FP32 on cached frozen features. No target-driven hyperparameter search.",
+  "selection": "Best source-month validation Macro-F1, then lower CE, then earlier epoch. Include original function at epoch zero. All 40 heads frozen before development inference; no changes after development scores.",
+  "primary": "Full natural 20-service population Macro-F1; five paired seeds. Report t95 intervals for per-seed differences. Across windows average differences within seed first, n=5 not10. Same seeds/sample dependencies and only two windows limit inference.",
+  "secondary": "Accuracy, per-service confusion, observed0RTT and source-minority-type strata, common raw-PPI unseen (exclude source train AND val exact matches). No multiplicity-adjusted service significance claims.",
+  "advance_rule": "In EACH development window: typed-original >=1 pp AND typed strictly beats global-refit, shuffled and fixed-segment means. For EACH of the four comparators: lower paired-seed t95 bound of equally weighted two-window mean difference >0. Only if all pass, open BOTH reserved periods with already frozen heads. If fail, stop and preserve holdout; do not adjust recipe.",
+  "confirmation_rule": "Same numerical screen on BOTH reserved windows, with no retraining/selection. Passing is a promising candidate for broader testing, not proof of novelty or publication readiness.",
+  "pretrained_checkpoint": "research/2026-09-22_plan_support/models/30pktTCNET_256_CESNET_QUIC22_Week46_Domains.pth",
+  "pretrained_sha256": "dc4b3333388239ac25b8c028c922965e2333cc151dd5fad951950099e86fabc4",
+  "backbones": {
+    "202407_801": "478ab2997093095449e2cff39aac119cb506cd0ee9f4c0c9d28e43d5bfc17e39",
+    "202407_802": "e942d63fefbe2f2f583a41bbdfafeae3d28f9affc68f0b49b7a2f1a922d7aa54",
+    "202407_803": "d67c2950ef12c06ceabf8de3cccfd98314d775a5816702c0d415ca639c4878c9",
+    "202407_804": "016d20786d058e6f68217843c22c9bc9fb652574a1d169d0095c8848527b3cb5",
+    "202407_805": "88f82d338a06b638002833e7754b32188faf252d184616147ce9d53c916dccd6",
+    "202501_801": "5efe8d8bd75dee2b324a874b78cbfe2808d24bcf4fa2cacb66994e32169a6c48",
+    "202501_802": "0350ca20bf9c31311b467c24e6fc81a3abd4a541496c7e938f7ec6ff06ab1fa6",
+    "202501_803": "10d68a9d3b32dda51cf3deb78a0593534c6ebf586cb70152a3fbe0a23f5a8342",
+    "202501_804": "0eba1596c214c6775dce8548ec1e045629bfda3c69ce0939acfd0fe51ad2b301",
+    "202501_805": "cff22daf3b0f441670cde43af01eca3d64152cfe66050ad4b4f74acf300b1558"
+  },
+  "data_sha256": {
+    "train_202407_s801.npz": "db70f27d47a1344a275226ac5e593059caba30f438273eb5e44d60fa04588c66",
+    "train_202407_s802.npz": "6ac99160283b6eb9e65a3cbfe844e876b7a08e9247e84d3dbce36e0ca91136dc",
+    "train_202407_s803.npz": "c0a9a9d8aa41dbab784361aea2c2a5c0d1a47082c6d6e8066af017345192f394",
+    "train_202407_s804.npz": "fcfdef2319c5fcfce5abfc7653969833bfbc1a2c676ef1063f4ba1963e41d577",
+    "train_202407_s805.npz": "049608658cd507f63896514724bbc8a347300fabe4d1f36a1593fe7d1b92084c",
+    "train_202501_s801.npz": "8fcee2e5de46c52081a24f19cc45d041562f7cee95bcc6f57cf0ac6c5441d164",
+    "train_202501_s802.npz": "40139a9a8df72377f18db4596e224e6da93ee31c8205d24f4099479e0418c842",
+    "train_202501_s803.npz": "24de426f1b3d906fd480d238ddadb4536455df252ecbf5b5de4353a8a8b10b30",
+    "train_202501_s804.npz": "958ae845f6ff821a31795d4640cfea614dcb0c5e92dbf772721d490f597c3e35",
+    "train_202501_s805.npz": "4dcbd1c2e7c6602d2b1eb6a350894ede3c46fba09f07a4906f4e1a893134d1cf",
+    "val_202407.npz": "c2518176f2e2802fab9f10dc30e0bb7ff5357de52366b38d9eb6ab8fabc56845",
+    "val_202501.npz": "39b33ae074690883e3a58fbd9baa04e7ad31a40b691be3a5703f916d3dbb2e23",
+    "eval_202504.npz": "b98d49c14e3fc24ba6f6856d15eacd2011a65b07559b9eb74f0d2df802f68529",
+    "eval_202411.npz": "5f614209d04f48df0fad6f4e721cb975dacdd4c9b71d2973f6dd071505936ebe"
+  },
+  "base_model_sha256": "acbc031c0bf4ba85bf214f066542ee34b3b81063358730f7494925f50e938faf",
+  "preflight_sha256": "3910b19c8caf5daad40a3515159bd9e68f5a5acf4baf27749a32970978d16985",
+  "code_sha256": {
+    "run.py": "4dfdead19368d23d8a7256d2e69a0c2a254ee9de9e0d74b0861b596cba40fd71",
+    "analyze.py": "f4acaa6db0590a9a35e50271bcb047302b58fa268d61c3d5c2d34110b24a6a5d",
+    "preflight.py": "1f208a0b8ff2cc8cac38e59a3a32b06f3b9ed04ad01685c6514e6239dd8c2b98",
+    "prepare_holdout.py": "b71195eebb2afae1043963179a8c02e0ed955130fd51f913c8519b594caf1c46",
+    "freeze.py": "ad363881f8b7cbdc902f94dfe4dda11fda5e585a58f959c7c1ff4f4625e68c7d"
+  }
+}

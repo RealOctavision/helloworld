@@ -1,0 +1,12 @@
+{
+  "utc": "2026-11-06T19:53:29.830711+00:00",
+  "files": {
+    "assess_compact.py": "c8ab7a92f3b21ed029e3c470cb66272074459319b21d4d863e86db4fe639252d",
+    "benchmark.py": "29d00db484a56a0e9d10115f7e75ba9a27d49f75ac54fd285373a8cc8500aab8",
+    "report_compact.py": "0e7a6ab7277683a1283478733f9dd0e693baaaa9f0a13e09b0a858deb37d99c7",
+    "design_lock.json": "e20f1f26041e54d45971d2b0119f080c7d346914d994799aeaf9e7d48318bcff"
+  },
+  "primary": "rank72_KD",
+  "infer_only_after_weights_lock": true,
+  "unseen_only_after_final_family_lock": true
+}

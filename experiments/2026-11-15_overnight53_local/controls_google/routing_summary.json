@@ -1,0 +1,14 @@
+{
+  "no_ipt": {
+    "base_macro_f1_pct": 84.91200659264237,
+    "bias_only_routed_macro_f1_pct": 84.95617136471532,
+    "routed_macro_f1_pct": 85.00546202523246,
+    "routed_accuracy_pct": 90.82177664251181
+  },
+  "with_ipt": {
+    "base_macro_f1_pct": 85.99203843602923,
+    "bias_only_routed_macro_f1_pct": 85.99875695271912,
+    "routed_macro_f1_pct": 86.06747059716531,
+    "routed_accuracy_pct": 91.31598276637031
+  }
+}

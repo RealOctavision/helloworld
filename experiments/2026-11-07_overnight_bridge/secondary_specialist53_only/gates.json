@@ -1,0 +1,465 @@
+{
+  "development_files": {
+    "val202409_501.npz": "d201345c845ba8c68a3f8ad2228f646505a4c5866778eb7d83eecd5b2b7c8298",
+    "val202409_502.npz": "3caeaef6653e6e2410335b566374765c216e845191b21a116b18cf2587ace69b",
+    "val202411_501.npz": "4ef4b69dc8b8ec72649f87d2f1de14415f0d6473eee2b2c0f5b1385bd2b1fdac",
+    "val202411_502.npz": "e90f9dc11987e9ed1fd7d0ba9ecc7228b198a9d57652fd9b883311b24d52cb71"
+  },
+  "protocol": "d87027a61aece957cbeed296e006018c1acd04ec3103eb0f8ce558c808754e55",
+  "choice": {
+    "teacher": {
+      "google": {
+        "chosen": "baseline",
+        "candidates": {
+          "blend": {
+            "passed": 0,
+            "total": 4,
+            "all": false,
+            "cells": [
+              {
+                "population": "val202409",
+                "seed": 501,
+                "delta_natural": -0.5024580273564112,
+                "delta_uniform": -0.22927914229946111,
+                "passed": false
+              },
+              {
+                "population": "val202409",
+                "seed": 502,
+                "delta_natural": -0.35370601846716454,
+                "delta_uniform": -0.1608818297440422,
+                "passed": false
+              },
+              {
+                "population": "val202411",
+                "seed": 501,
+                "delta_natural": -0.524693328931022,
+                "delta_uniform": -0.3455291801410283,
+                "passed": false
+              },
+              {
+                "population": "val202411",
+                "seed": 502,
+                "delta_natural": -0.48135026264505143,
+                "delta_uniform": -0.33768015587497757,
+                "passed": false
+              }
+            ]
+          },
+          "hard": {
+            "passed": 0,
+            "total": 4,
+            "all": false,
+            "cells": [
+              {
+                "population": "val202409",
+                "seed": 501,
+                "delta_natural": -2.4126328460583295,
+                "delta_uniform": -1.6032745487501927,
+                "passed": false
+              },
+              {
+                "population": "val202409",
+                "seed": 502,
+                "delta_natural": -1.9860536693738737,
+                "delta_uniform": -1.4632822526447171,
+                "passed": false
+              },
+              {
+                "population": "val202411",
+                "seed": 501,
+                "delta_natural": -2.1756619150097976,
+                "delta_uniform": -1.9027503752446648,
+                "passed": false
+              },
+              {
+                "population": "val202411",
+                "seed": 502,
+                "delta_natural": -2.3448842552287417,
+                "delta_uniform": -1.905109113997824,
+                "passed": false
+              }
+            ]
+          }
+        }
+      },
+      "nongoogle": {
+        "chosen": "baseline",
+        "candidates": {
+          "blend": {
+            "passed": 3,
+            "total": 4,
+            "all": false,
+            "cells": [
+              {
+                "population": "val202409",
+                "seed": 501,
+                "delta_natural": 0.04474469891032129,
+                "delta_uniform": -0.01537854997927468,
+                "passed": true
+              },
+              {
+                "population": "val202409",
+                "seed": 502,
+                "delta_natural": -0.09381367703356602,
+                "delta_uniform": -0.04185267426883854,
+                "passed": false
+              },
+              {
+                "population": "val202411",
+                "seed": 501,
+                "delta_natural": 0.0354905594329864,
+                "delta_uniform": -0.02711943273413908,
+                "passed": true
+              },
+              {
+                "population": "val202411",
+                "seed": 502,
+                "delta_natural": 0.013365030366173869,
+                "delta_uniform": -0.05381593459703993,
+                "passed": true
+              }
+            ]
+          },
+          "hard": {
+            "passed": 0,
+            "total": 4,
+            "all": false,
+            "cells": [
+              {
+                "population": "val202409",
+                "seed": 501,
+                "delta_natural": -0.19327852594024364,
+                "delta_uniform": -0.1434091686401331,
+                "passed": false
+              },
+              {
+                "population": "val202409",
+                "seed": 502,
+                "delta_natural": -0.22719246613974065,
+                "delta_uniform": -0.16687611355237664,
+                "passed": false
+              },
+              {
+                "population": "val202411",
+                "seed": 501,
+                "delta_natural": -0.13782859266879655,
+                "delta_uniform": -0.16450034354234333,
+                "passed": false
+              },
+              {
+                "population": "val202411",
+                "seed": 502,
+                "delta_natural": -0.10080101943828623,
+                "delta_uniform": -0.24810188424160629,
+                "passed": false
+              }
+            ]
+          }
+        }
+      },
+      "both": {
+        "chosen": "baseline",
+        "candidates": {
+          "blend": {
+            "passed": 0,
+            "total": 4,
+            "all": false,
+            "cells": [
+              {
+                "population": "val202409",
+                "seed": 501,
+                "delta_natural": -0.4577133284460899,
+                "delta_uniform": -0.2446576922787358,
+                "passed": false
+              },
+              {
+                "population": "val202409",
+                "seed": 502,
+                "delta_natural": -0.447519695500759,
+                "delta_uniform": -0.20273450401286652,
+                "passed": false
+              },
+              {
+                "population": "val202411",
+                "seed": 501,
+                "delta_natural": -0.48920276949802854,
+                "delta_uniform": -0.37264861287513895,
+                "passed": false
+              },
+              {
+                "population": "val202411",
+                "seed": 502,
+                "delta_natural": -0.46798523227887756,
+                "delta_uniform": -0.3914960904720033,
+                "passed": false
+              }
+            ]
+          },
+          "hard": {
+            "passed": 0,
+            "total": 4,
+            "all": false,
+            "cells": [
+              {
+                "population": "val202409",
+                "seed": 501,
+                "delta_natural": -2.605911371998573,
+                "delta_uniform": -1.7466837173903542,
+                "passed": false
+              },
+              {
+                "population": "val202409",
+                "seed": 502,
+                "delta_natural": -2.2132461355136286,
+                "delta_uniform": -1.6301583661970795,
+                "passed": false
+              },
+              {
+                "population": "val202411",
+                "seed": 501,
+                "delta_natural": -2.313490507678594,
+                "delta_uniform": -2.067250718787008,
+                "passed": false
+              },
+              {
+                "population": "val202411",
+                "seed": 502,
+                "delta_natural": -2.445685274667042,
+                "delta_uniform": -2.1532109982394303,
+                "passed": false
+              }
+            ]
+          }
+        }
+      }
+    },
+    "student": {
+      "google": {
+        "chosen": "baseline",
+        "candidates": {
+          "blend": {
+            "passed": 0,
+            "total": 4,
+            "all": false,
+            "cells": [
+              {
+                "population": "val202409",
+                "seed": 501,
+                "delta_natural": -0.34687503567167965,
+                "delta_uniform": -0.05420464524350166,
+                "passed": false
+              },
+              {
+                "population": "val202409",
+                "seed": 502,
+                "delta_natural": -0.11550512408467029,
+                "delta_uniform": -0.04836829360806405,
+                "passed": false
+              },
+              {
+                "population": "val202411",
+                "seed": 501,
+                "delta_natural": -0.34547973671556065,
+                "delta_uniform": -0.13688032063063815,
+                "passed": false
+              },
+              {
+                "population": "val202411",
+                "seed": 502,
+                "delta_natural": -0.0638642747583873,
+                "delta_uniform": -0.07019421692909589,
+                "passed": false
+              }
+            ]
+          },
+          "hard": {
+            "passed": 0,
+            "total": 4,
+            "all": false,
+            "cells": [
+              {
+                "population": "val202409",
+                "seed": 501,
+                "delta_natural": -2.20388198361875,
+                "delta_uniform": -1.5756416279706542,
+                "passed": false
+              },
+              {
+                "population": "val202409",
+                "seed": 502,
+                "delta_natural": -2.021032056755338,
+                "delta_uniform": -1.5841538929536085,
+                "passed": false
+              },
+              {
+                "population": "val202411",
+                "seed": 501,
+                "delta_natural": -2.406018238283764,
+                "delta_uniform": -1.7906951336980939,
+                "passed": false
+              },
+              {
+                "population": "val202411",
+                "seed": 502,
+                "delta_natural": -1.7508377498733907,
+                "delta_uniform": -1.744012988210514,
+                "passed": false
+              }
+            ]
+          }
+        }
+      },
+      "nongoogle": {
+        "chosen": "blend",
+        "candidates": {
+          "blend": {
+            "passed": 4,
+            "total": 4,
+            "all": true,
+            "cells": [
+              {
+                "population": "val202409",
+                "seed": 501,
+                "delta_natural": 0.22771370556090176,
+                "delta_uniform": 0.10203775067547838,
+                "passed": true
+              },
+              {
+                "population": "val202409",
+                "seed": 502,
+                "delta_natural": 0.24039389368255115,
+                "delta_uniform": 0.12598336619011263,
+                "passed": true
+              },
+              {
+                "population": "val202411",
+                "seed": 501,
+                "delta_natural": 0.21822831723852687,
+                "delta_uniform": 0.1824621775579658,
+                "passed": true
+              },
+              {
+                "population": "val202411",
+                "seed": 502,
+                "delta_natural": 0.23114049150646565,
+                "delta_uniform": 0.13624227997360094,
+                "passed": true
+              }
+            ]
+          },
+          "hard": {
+            "passed": 4,
+            "total": 4,
+            "all": true,
+            "cells": [
+              {
+                "population": "val202409",
+                "seed": 501,
+                "delta_natural": 0.09517370424581628,
+                "delta_uniform": 0.010166845713101225,
+                "passed": true
+              },
+              {
+                "population": "val202409",
+                "seed": 502,
+                "delta_natural": 0.3864801024048745,
+                "delta_uniform": 0.07824668896429898,
+                "passed": true
+              },
+              {
+                "population": "val202411",
+                "seed": 501,
+                "delta_natural": 0.34585080055673956,
+                "delta_uniform": 0.23990539777585695,
+                "passed": true
+              },
+              {
+                "population": "val202411",
+                "seed": 502,
+                "delta_natural": 0.2550272150878925,
+                "delta_uniform": 0.1532193582852983,
+                "passed": true
+              }
+            ]
+          }
+        }
+      },
+      "both": {
+        "chosen": "baseline",
+        "candidates": {
+          "blend": {
+            "passed": 2,
+            "total": 4,
+            "all": false,
+            "cells": [
+              {
+                "population": "val202409",
+                "seed": 501,
+                "delta_natural": -0.11916133011074947,
+                "delta_uniform": 0.04783310543199093,
+                "passed": false
+              },
+              {
+                "population": "val202409",
+                "seed": 502,
+                "delta_natural": 0.12488876959788797,
+                "delta_uniform": 0.0776150725820628,
+                "passed": true
+              },
+              {
+                "population": "val202411",
+                "seed": 501,
+                "delta_natural": -0.12725141947702667,
+                "delta_uniform": 0.045581856927327635,
+                "passed": false
+              },
+              {
+                "population": "val202411",
+                "seed": 502,
+                "delta_natural": 0.16727621674807125,
+                "delta_uniform": 0.06604806304449085,
+                "passed": true
+              }
+            ]
+          },
+          "hard": {
+            "passed": 0,
+            "total": 4,
+            "all": false,
+            "cells": [
+              {
+                "population": "val202409",
+                "seed": 501,
+                "delta_natural": -2.1087082793729195,
+                "delta_uniform": -1.565474782257553,
+                "passed": false
+              },
+              {
+                "population": "val202409",
+                "seed": 502,
+                "delta_natural": -1.6345519543504494,
+                "delta_uniform": -1.5059072039893096,
+                "passed": false
+              },
+              {
+                "population": "val202411",
+                "seed": 501,
+                "delta_natural": -2.060167437727017,
+                "delta_uniform": -1.550789735922237,
+                "passed": false
+              },
+              {
+                "population": "val202411",
+                "seed": 502,
+                "delta_natural": -1.4958105347854982,
+                "delta_uniform": -1.5907936299252157,
+                "passed": false
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

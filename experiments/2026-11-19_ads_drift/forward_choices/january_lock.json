@@ -1,0 +1,691 @@
+{
+  "selection": "only January macro-F1, per-method settings independently frozen in January",
+  "chosen": {
+    "winner": {
+      "group": "propagation",
+      "encoder": "plain_1973",
+      "policy": "uncertain",
+      "method": "pseudo",
+      "january_f1": 0.7606845323093135,
+      "file": "past_propagation/plain_1973_{mo}.npz",
+      "column": "uncertain_pseudo"
+    },
+    "natural": {
+      "group": "head",
+      "encoder": "paired_1973",
+      "policy": "natural",
+      "method": "bias",
+      "january_f1": 0.750655756177772,
+      "file": "rolling500/paired_1973_natural_{mo}_pred.npz",
+      "column": "bias"
+    },
+    "simple": {
+      "group": "head",
+      "encoder": "paired_1973",
+      "policy": "predicted_quota",
+      "method": "bias",
+      "january_f1": 0.7525117201379382,
+      "file": "rolling500/paired_1973_predicted_quota_{mo}_pred.npz",
+      "column": "bias"
+    },
+    "frozen": {
+      "group": "head",
+      "encoder": "paired_1973",
+      "policy": "natural",
+      "method": "frozen",
+      "january_f1": 0.7481480827085457,
+      "file": "rolling500/paired_1973_natural_{mo}_pred.npz",
+      "column": "frozen"
+    },
+    "cross_month": {
+      "group": "active",
+      "encoder": "plain_1973",
+      "policy": "uncertain",
+      "method": "recent",
+      "january_f1": 0.7402069642518324,
+      "file": "rolling500/plain_1973_active_{mo}.npz",
+      "column": "uncertain_recent"
+    },
+    "propagate": {
+      "group": "propagation",
+      "encoder": "plain_1973",
+      "policy": "uncertain",
+      "method": "pseudo",
+      "january_f1": 0.7606845323093135,
+      "file": "past_propagation/plain_1973_{mo}.npz",
+      "column": "uncertain_pseudo"
+    }
+  },
+  "available": [
+    {
+      "group": "head",
+      "encoder": "plain_1973",
+      "policy": "natural",
+      "method": "frozen",
+      "january_f1": 0.7383077168004665,
+      "file": "rolling500/plain_1973_natural_{mo}_pred.npz",
+      "column": "frozen"
+    },
+    {
+      "group": "head",
+      "encoder": "plain_1973",
+      "policy": "natural",
+      "method": "bias",
+      "january_f1": 0.7427284142093721,
+      "file": "rolling500/plain_1973_natural_{mo}_pred.npz",
+      "column": "bias"
+    },
+    {
+      "group": "head",
+      "encoder": "plain_1973",
+      "policy": "natural",
+      "method": "linear",
+      "january_f1": 0.7407623769089192,
+      "file": "rolling500/plain_1973_natural_{mo}_pred.npz",
+      "column": "linear"
+    },
+    {
+      "group": "head",
+      "encoder": "plain_1973",
+      "policy": "natural",
+      "method": "shape",
+      "january_f1": 0.739345049325097,
+      "file": "rolling500/plain_1973_natural_{mo}_pred.npz",
+      "column": "shape"
+    },
+    {
+      "group": "head",
+      "encoder": "plain_1973",
+      "policy": "natural",
+      "method": "conditioned",
+      "january_f1": 0.7389849828151901,
+      "file": "rolling500/plain_1973_natural_{mo}_pred.npz",
+      "column": "conditioned"
+    },
+    {
+      "group": "head",
+      "encoder": "plain_1973",
+      "policy": "natural",
+      "method": "conditioned_shuffle",
+      "january_f1": 0.7383289802724713,
+      "file": "rolling500/plain_1973_natural_{mo}_pred.npz",
+      "column": "conditioned_shuffle"
+    },
+    {
+      "group": "head",
+      "encoder": "plain_1973",
+      "policy": "predicted_quota",
+      "method": "bias",
+      "january_f1": 0.749642217031214,
+      "file": "rolling500/plain_1973_predicted_quota_{mo}_pred.npz",
+      "column": "bias"
+    },
+    {
+      "group": "head",
+      "encoder": "plain_1973",
+      "policy": "predicted_quota",
+      "method": "linear",
+      "january_f1": 0.7470340173054814,
+      "file": "rolling500/plain_1973_predicted_quota_{mo}_pred.npz",
+      "column": "linear"
+    },
+    {
+      "group": "head",
+      "encoder": "plain_1973",
+      "policy": "predicted_quota",
+      "method": "shape",
+      "january_f1": 0.741451678392275,
+      "file": "rolling500/plain_1973_predicted_quota_{mo}_pred.npz",
+      "column": "shape"
+    },
+    {
+      "group": "head",
+      "encoder": "plain_1973",
+      "policy": "predicted_quota",
+      "method": "conditioned",
+      "january_f1": 0.7416566433031259,
+      "file": "rolling500/plain_1973_predicted_quota_{mo}_pred.npz",
+      "column": "conditioned"
+    },
+    {
+      "group": "head",
+      "encoder": "plain_1973",
+      "policy": "predicted_quota",
+      "method": "conditioned_shuffle",
+      "january_f1": 0.7384034961840559,
+      "file": "rolling500/plain_1973_predicted_quota_{mo}_pred.npz",
+      "column": "conditioned_shuffle"
+    },
+    {
+      "group": "active",
+      "encoder": "plain_1973",
+      "policy": "natural",
+      "method": "recent",
+      "january_f1": 0.7330899486457626,
+      "file": "rolling500/plain_1973_active_{mo}.npz",
+      "column": "natural_recent"
+    },
+    {
+      "group": "active",
+      "encoder": "plain_1973",
+      "policy": "natural",
+      "method": "replay",
+      "january_f1": 0.7269509384033676,
+      "file": "rolling500/plain_1973_active_{mo}.npz",
+      "column": "natural_replay"
+    },
+    {
+      "group": "active",
+      "encoder": "plain_1973",
+      "policy": "natural",
+      "method": "risk",
+      "january_f1": 0.7325096136762465,
+      "file": "rolling500/plain_1973_active_{mo}.npz",
+      "column": "natural_risk"
+    },
+    {
+      "group": "active",
+      "encoder": "plain_1973",
+      "policy": "predicted_quota",
+      "method": "recent",
+      "january_f1": 0.7363253021997883,
+      "file": "rolling500/plain_1973_active_{mo}.npz",
+      "column": "predicted_quota_recent"
+    },
+    {
+      "group": "active",
+      "encoder": "plain_1973",
+      "policy": "predicted_quota",
+      "method": "replay",
+      "january_f1": 0.7318214817147917,
+      "file": "rolling500/plain_1973_active_{mo}.npz",
+      "column": "predicted_quota_replay"
+    },
+    {
+      "group": "active",
+      "encoder": "plain_1973",
+      "policy": "predicted_quota",
+      "method": "risk",
+      "january_f1": 0.7362509448002532,
+      "file": "rolling500/plain_1973_active_{mo}.npz",
+      "column": "predicted_quota_risk"
+    },
+    {
+      "group": "active",
+      "encoder": "plain_1973",
+      "policy": "uncertain",
+      "method": "recent",
+      "january_f1": 0.7402069642518324,
+      "file": "rolling500/plain_1973_active_{mo}.npz",
+      "column": "uncertain_recent"
+    },
+    {
+      "group": "active",
+      "encoder": "plain_1973",
+      "policy": "uncertain",
+      "method": "replay",
+      "january_f1": 0.7304291335186924,
+      "file": "rolling500/plain_1973_active_{mo}.npz",
+      "column": "uncertain_replay"
+    },
+    {
+      "group": "active",
+      "encoder": "plain_1973",
+      "policy": "uncertain",
+      "method": "risk",
+      "january_f1": 0.7337557542064607,
+      "file": "rolling500/plain_1973_active_{mo}.npz",
+      "column": "uncertain_risk"
+    },
+    {
+      "group": "active",
+      "encoder": "plain_1973",
+      "policy": "risk",
+      "method": "diverse_recent",
+      "january_f1": 0.7289494482580512,
+      "file": "rolling500/plain_1973_active_{mo}.npz",
+      "column": "risk_diverse_recent"
+    },
+    {
+      "group": "active",
+      "encoder": "plain_1973",
+      "policy": "risk",
+      "method": "diverse_replay",
+      "january_f1": 0.7328278071620987,
+      "file": "rolling500/plain_1973_active_{mo}.npz",
+      "column": "risk_diverse_replay"
+    },
+    {
+      "group": "active",
+      "encoder": "plain_1973",
+      "policy": "risk",
+      "method": "diverse_risk",
+      "january_f1": 0.73729680397481,
+      "file": "rolling500/plain_1973_active_{mo}.npz",
+      "column": "risk_diverse_risk"
+    },
+    {
+      "group": "propagation",
+      "encoder": "plain_1973",
+      "policy": "natural",
+      "method": "supervised",
+      "january_f1": 0.7391868387436702,
+      "file": "past_propagation/plain_1973_{mo}.npz",
+      "column": "natural_supervised"
+    },
+    {
+      "group": "propagation",
+      "encoder": "plain_1973",
+      "policy": "natural",
+      "method": "pseudo",
+      "january_f1": 0.7407018169106498,
+      "file": "past_propagation/plain_1973_{mo}.npz",
+      "column": "natural_pseudo"
+    },
+    {
+      "group": "propagation",
+      "encoder": "plain_1973",
+      "policy": "natural",
+      "method": "diffuse",
+      "january_f1": 0.7419239395931617,
+      "file": "past_propagation/plain_1973_{mo}.npz",
+      "column": "natural_diffuse"
+    },
+    {
+      "group": "propagation",
+      "encoder": "plain_1973",
+      "policy": "natural",
+      "method": "conditional",
+      "january_f1": 0.7420802115127811,
+      "file": "past_propagation/plain_1973_{mo}.npz",
+      "column": "natural_conditional"
+    },
+    {
+      "group": "propagation",
+      "encoder": "plain_1973",
+      "policy": "predicted_quota",
+      "method": "supervised",
+      "january_f1": 0.7405435527821148,
+      "file": "past_propagation/plain_1973_{mo}.npz",
+      "column": "predicted_quota_supervised"
+    },
+    {
+      "group": "propagation",
+      "encoder": "plain_1973",
+      "policy": "predicted_quota",
+      "method": "pseudo",
+      "january_f1": 0.7463094022714184,
+      "file": "past_propagation/plain_1973_{mo}.npz",
+      "column": "predicted_quota_pseudo"
+    },
+    {
+      "group": "propagation",
+      "encoder": "plain_1973",
+      "policy": "predicted_quota",
+      "method": "diffuse",
+      "january_f1": 0.7457544350513524,
+      "file": "past_propagation/plain_1973_{mo}.npz",
+      "column": "predicted_quota_diffuse"
+    },
+    {
+      "group": "propagation",
+      "encoder": "plain_1973",
+      "policy": "predicted_quota",
+      "method": "conditional",
+      "january_f1": 0.7453628768785899,
+      "file": "past_propagation/plain_1973_{mo}.npz",
+      "column": "predicted_quota_conditional"
+    },
+    {
+      "group": "propagation",
+      "encoder": "plain_1973",
+      "policy": "uncertain",
+      "method": "supervised",
+      "january_f1": 0.7475229654011607,
+      "file": "past_propagation/plain_1973_{mo}.npz",
+      "column": "uncertain_supervised"
+    },
+    {
+      "group": "propagation",
+      "encoder": "plain_1973",
+      "policy": "uncertain",
+      "method": "pseudo",
+      "january_f1": 0.7606845323093135,
+      "file": "past_propagation/plain_1973_{mo}.npz",
+      "column": "uncertain_pseudo"
+    },
+    {
+      "group": "propagation",
+      "encoder": "plain_1973",
+      "policy": "uncertain",
+      "method": "diffuse",
+      "january_f1": 0.7508990937847476,
+      "file": "past_propagation/plain_1973_{mo}.npz",
+      "column": "uncertain_diffuse"
+    },
+    {
+      "group": "propagation",
+      "encoder": "plain_1973",
+      "policy": "uncertain",
+      "method": "conditional",
+      "january_f1": 0.7516981753409658,
+      "file": "past_propagation/plain_1973_{mo}.npz",
+      "column": "uncertain_conditional"
+    },
+    {
+      "group": "head",
+      "encoder": "paired_1973",
+      "policy": "natural",
+      "method": "frozen",
+      "january_f1": 0.7481480827085457,
+      "file": "rolling500/paired_1973_natural_{mo}_pred.npz",
+      "column": "frozen"
+    },
+    {
+      "group": "head",
+      "encoder": "paired_1973",
+      "policy": "natural",
+      "method": "bias",
+      "january_f1": 0.750655756177772,
+      "file": "rolling500/paired_1973_natural_{mo}_pred.npz",
+      "column": "bias"
+    },
+    {
+      "group": "head",
+      "encoder": "paired_1973",
+      "policy": "natural",
+      "method": "linear",
+      "january_f1": 0.745704925340374,
+      "file": "rolling500/paired_1973_natural_{mo}_pred.npz",
+      "column": "linear"
+    },
+    {
+      "group": "head",
+      "encoder": "paired_1973",
+      "policy": "natural",
+      "method": "shape",
+      "january_f1": 0.7478986388850464,
+      "file": "rolling500/paired_1973_natural_{mo}_pred.npz",
+      "column": "shape"
+    },
+    {
+      "group": "head",
+      "encoder": "paired_1973",
+      "policy": "natural",
+      "method": "conditioned",
+      "january_f1": 0.7478323242224416,
+      "file": "rolling500/paired_1973_natural_{mo}_pred.npz",
+      "column": "conditioned"
+    },
+    {
+      "group": "head",
+      "encoder": "paired_1973",
+      "policy": "natural",
+      "method": "conditioned_shuffle",
+      "january_f1": 0.7485325645413882,
+      "file": "rolling500/paired_1973_natural_{mo}_pred.npz",
+      "column": "conditioned_shuffle"
+    },
+    {
+      "group": "head",
+      "encoder": "paired_1973",
+      "policy": "predicted_quota",
+      "method": "bias",
+      "january_f1": 0.7525117201379382,
+      "file": "rolling500/paired_1973_predicted_quota_{mo}_pred.npz",
+      "column": "bias"
+    },
+    {
+      "group": "head",
+      "encoder": "paired_1973",
+      "policy": "predicted_quota",
+      "method": "linear",
+      "january_f1": 0.740317254296727,
+      "file": "rolling500/paired_1973_predicted_quota_{mo}_pred.npz",
+      "column": "linear"
+    },
+    {
+      "group": "head",
+      "encoder": "paired_1973",
+      "policy": "predicted_quota",
+      "method": "shape",
+      "january_f1": 0.7500978414591618,
+      "file": "rolling500/paired_1973_predicted_quota_{mo}_pred.npz",
+      "column": "shape"
+    },
+    {
+      "group": "head",
+      "encoder": "paired_1973",
+      "policy": "predicted_quota",
+      "method": "conditioned",
+      "january_f1": 0.7496486309566817,
+      "file": "rolling500/paired_1973_predicted_quota_{mo}_pred.npz",
+      "column": "conditioned"
+    },
+    {
+      "group": "head",
+      "encoder": "paired_1973",
+      "policy": "predicted_quota",
+      "method": "conditioned_shuffle",
+      "january_f1": 0.7484288904363913,
+      "file": "rolling500/paired_1973_predicted_quota_{mo}_pred.npz",
+      "column": "conditioned_shuffle"
+    },
+    {
+      "group": "active",
+      "encoder": "paired_1973",
+      "policy": "natural",
+      "method": "recent",
+      "january_f1": 0.7283639906114777,
+      "file": "rolling500/paired_1973_active_{mo}.npz",
+      "column": "natural_recent"
+    },
+    {
+      "group": "active",
+      "encoder": "paired_1973",
+      "policy": "natural",
+      "method": "replay",
+      "january_f1": 0.7247396961136324,
+      "file": "rolling500/paired_1973_active_{mo}.npz",
+      "column": "natural_replay"
+    },
+    {
+      "group": "active",
+      "encoder": "paired_1973",
+      "policy": "natural",
+      "method": "risk",
+      "january_f1": 0.7349125587972184,
+      "file": "rolling500/paired_1973_active_{mo}.npz",
+      "column": "natural_risk"
+    },
+    {
+      "group": "active",
+      "encoder": "paired_1973",
+      "policy": "predicted_quota",
+      "method": "recent",
+      "january_f1": 0.7303297618731621,
+      "file": "rolling500/paired_1973_active_{mo}.npz",
+      "column": "predicted_quota_recent"
+    },
+    {
+      "group": "active",
+      "encoder": "paired_1973",
+      "policy": "predicted_quota",
+      "method": "replay",
+      "january_f1": 0.7343981910001434,
+      "file": "rolling500/paired_1973_active_{mo}.npz",
+      "column": "predicted_quota_replay"
+    },
+    {
+      "group": "active",
+      "encoder": "paired_1973",
+      "policy": "predicted_quota",
+      "method": "risk",
+      "january_f1": 0.7347391029709079,
+      "file": "rolling500/paired_1973_active_{mo}.npz",
+      "column": "predicted_quota_risk"
+    },
+    {
+      "group": "active",
+      "encoder": "paired_1973",
+      "policy": "uncertain",
+      "method": "recent",
+      "january_f1": 0.7177835135329653,
+      "file": "rolling500/paired_1973_active_{mo}.npz",
+      "column": "uncertain_recent"
+    },
+    {
+      "group": "active",
+      "encoder": "paired_1973",
+      "policy": "uncertain",
+      "method": "replay",
+      "january_f1": 0.7287624403984306,
+      "file": "rolling500/paired_1973_active_{mo}.npz",
+      "column": "uncertain_replay"
+    },
+    {
+      "group": "active",
+      "encoder": "paired_1973",
+      "policy": "uncertain",
+      "method": "risk",
+      "january_f1": 0.7351888459152235,
+      "file": "rolling500/paired_1973_active_{mo}.npz",
+      "column": "uncertain_risk"
+    },
+    {
+      "group": "active",
+      "encoder": "paired_1973",
+      "policy": "risk",
+      "method": "diverse_recent",
+      "january_f1": 0.7272217306702472,
+      "file": "rolling500/paired_1973_active_{mo}.npz",
+      "column": "risk_diverse_recent"
+    },
+    {
+      "group": "active",
+      "encoder": "paired_1973",
+      "policy": "risk",
+      "method": "diverse_replay",
+      "january_f1": 0.7326900571670221,
+      "file": "rolling500/paired_1973_active_{mo}.npz",
+      "column": "risk_diverse_replay"
+    },
+    {
+      "group": "active",
+      "encoder": "paired_1973",
+      "policy": "risk",
+      "method": "diverse_risk",
+      "january_f1": 0.7351643810650791,
+      "file": "rolling500/paired_1973_active_{mo}.npz",
+      "column": "risk_diverse_risk"
+    },
+    {
+      "group": "propagation",
+      "encoder": "paired_1973",
+      "policy": "natural",
+      "method": "supervised",
+      "january_f1": 0.7398816897821301,
+      "file": "past_propagation/paired_1973_{mo}.npz",
+      "column": "natural_supervised"
+    },
+    {
+      "group": "propagation",
+      "encoder": "paired_1973",
+      "policy": "natural",
+      "method": "pseudo",
+      "january_f1": 0.7465436129289541,
+      "file": "past_propagation/paired_1973_{mo}.npz",
+      "column": "natural_pseudo"
+    },
+    {
+      "group": "propagation",
+      "encoder": "paired_1973",
+      "policy": "natural",
+      "method": "diffuse",
+      "january_f1": 0.7451324133009266,
+      "file": "past_propagation/paired_1973_{mo}.npz",
+      "column": "natural_diffuse"
+    },
+    {
+      "group": "propagation",
+      "encoder": "paired_1973",
+      "policy": "natural",
+      "method": "conditional",
+      "january_f1": 0.7447795457716221,
+      "file": "past_propagation/paired_1973_{mo}.npz",
+      "column": "natural_conditional"
+    },
+    {
+      "group": "propagation",
+      "encoder": "paired_1973",
+      "policy": "predicted_quota",
+      "method": "supervised",
+      "january_f1": 0.7340638894075973,
+      "file": "past_propagation/paired_1973_{mo}.npz",
+      "column": "predicted_quota_supervised"
+    },
+    {
+      "group": "propagation",
+      "encoder": "paired_1973",
+      "policy": "predicted_quota",
+      "method": "pseudo",
+      "january_f1": 0.7369173254702405,
+      "file": "past_propagation/paired_1973_{mo}.npz",
+      "column": "predicted_quota_pseudo"
+    },
+    {
+      "group": "propagation",
+      "encoder": "paired_1973",
+      "policy": "predicted_quota",
+      "method": "diffuse",
+      "january_f1": 0.7346486946904367,
+      "file": "past_propagation/paired_1973_{mo}.npz",
+      "column": "predicted_quota_diffuse"
+    },
+    {
+      "group": "propagation",
+      "encoder": "paired_1973",
+      "policy": "predicted_quota",
+      "method": "conditional",
+      "january_f1": 0.7348944810013226,
+      "file": "past_propagation/paired_1973_{mo}.npz",
+      "column": "predicted_quota_conditional"
+    },
+    {
+      "group": "propagation",
+      "encoder": "paired_1973",
+      "policy": "uncertain",
+      "method": "supervised",
+      "january_f1": 0.7368627080500859,
+      "file": "past_propagation/paired_1973_{mo}.npz",
+      "column": "uncertain_supervised"
+    },
+    {
+      "group": "propagation",
+      "encoder": "paired_1973",
+      "policy": "uncertain",
+      "method": "pseudo",
+      "january_f1": 0.7449438458173557,
+      "file": "past_propagation/paired_1973_{mo}.npz",
+      "column": "uncertain_pseudo"
+    },
+    {
+      "group": "propagation",
+      "encoder": "paired_1973",
+      "policy": "uncertain",
+      "method": "diffuse",
+      "january_f1": 0.7394236234460269,
+      "file": "past_propagation/paired_1973_{mo}.npz",
+      "column": "uncertain_diffuse"
+    },
+    {
+      "group": "propagation",
+      "encoder": "paired_1973",
+      "policy": "uncertain",
+      "method": "conditional",
+      "january_f1": 0.7403384391335558,
+      "file": "past_propagation/paired_1973_{mo}.npz",
+      "column": "uncertain_conditional"
+    }
+  ]
+}

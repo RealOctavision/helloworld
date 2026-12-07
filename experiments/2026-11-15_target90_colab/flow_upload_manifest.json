@@ -1,0 +1,18 @@
+{
+  "files": [
+    "large/flowstats37.npy",
+    "large/flowstats_manifest.json",
+    "data/flowstats37.npy",
+    "data/flowstats_manifest.json",
+    "flow_core.py",
+    "flow_train.py",
+    "flow_evaluate.py",
+    "flow_calibrate_full.py",
+    "run_flow_campaign.py",
+    "PROTOCOL.md"
+  ],
+  "bytes": 236601724,
+  "sha256": "ef091aea7e4a4e165376519693ca035ef9572505350d71eba678716aebdc4a05",
+  "test_included": false,
+  "scope": "whole exported flow counters, size/IPT histograms and duration, aligned to existing train/calibration/selection rows"
+}

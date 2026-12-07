@@ -1,0 +1,26 @@
+[
+  {
+    "source": 202501,
+    "target": 202504,
+    "n": 379194,
+    "sklearn_macro_f1_percent": 52.184334669093516,
+    "sklearn_accuracy_percent": 68.21125861696123,
+    "matches_saved_metrics": true
+  },
+  {
+    "source": 202407,
+    "target": 202411,
+    "n": 651644,
+    "sklearn_macro_f1_percent": 54.315728563176805,
+    "sklearn_accuracy_percent": 65.89564240597628,
+    "matches_saved_metrics": true
+  },
+  {
+    "source": 202407,
+    "target": 202412,
+    "n": 354804,
+    "sklearn_macro_f1_percent": 55.03919949362632,
+    "sklearn_accuracy_percent": 65.24221823880227,
+    "matches_saved_metrics": true
+  }
+]

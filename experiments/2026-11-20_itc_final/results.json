@@ -1,0 +1,55 @@
+{
+ "identity_check": {
+  "rows": 20000,
+  "agreement": 1.0
+ },
+ "note": "fixed weights, no external training, 53 outputs",
+ "models": {
+  "final_whole_flow": {
+   "all": {
+    "rows": 861,
+    "correct": 138,
+    "accuracy": 0.1602787456445993,
+    "f1_supported": 0.11880149776351656,
+    "services": 12
+   },
+   "new_CD": {
+    "rows": 565,
+    "correct": 80,
+    "accuracy": 0.1415929203539823,
+    "f1_supported": 0.12165766581162467,
+    "services": 11
+   }
+  },
+  "distilled_1_77MB": {
+   "all": {
+    "rows": 861,
+    "correct": 130,
+    "accuracy": 0.15098722415795587,
+    "f1_supported": 0.11177850590829468,
+    "services": 12
+   },
+   "new_CD": {
+    "rows": 565,
+    "correct": 73,
+    "accuracy": 0.12920353982300886,
+    "f1_supported": 0.11229876270030319,
+    "services": 11
+   }
+  }
+ },
+ "reference_rerank_version": {
+  "all": {
+   "rows": 861,
+   "correct": 139,
+   "accuracy": 0.16144018583042974,
+   "f1_supported": 0.1175562605154789
+  },
+  "new_CD": {
+   "rows": 565,
+   "correct": 78,
+   "accuracy": 0.13805309734513274,
+   "f1_supported": 0.12024712955553697
+  }
+ }
+}

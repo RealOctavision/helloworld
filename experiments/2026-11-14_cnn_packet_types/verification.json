@@ -1,0 +1,105 @@
+{
+  "source_checks": [
+    {
+      "month": 202407,
+      "seed": 801,
+      "n": 4000,
+      "valid_datagrams": 97047,
+      "changed_type_positions_fraction": 0.4568301956783826,
+      "unchanged_ppi_id_labels": true,
+      "per_flow_type_multiset_preserved": true
+    },
+    {
+      "month": 202407,
+      "seed": 802,
+      "n": 4000,
+      "valid_datagrams": 97440,
+      "changed_type_positions_fraction": 0.4591235632183908,
+      "unchanged_ppi_id_labels": true,
+      "per_flow_type_multiset_preserved": true
+    },
+    {
+      "month": 202407,
+      "seed": 803,
+      "n": 4000,
+      "valid_datagrams": 97432,
+      "changed_type_positions_fraction": 0.4585967649232285,
+      "unchanged_ppi_id_labels": true,
+      "per_flow_type_multiset_preserved": true
+    },
+    {
+      "month": 202407,
+      "seed": 804,
+      "n": 4000,
+      "valid_datagrams": 96043,
+      "changed_type_positions_fraction": 0.46121008298366356,
+      "unchanged_ppi_id_labels": true,
+      "per_flow_type_multiset_preserved": true
+    },
+    {
+      "month": 202407,
+      "seed": 805,
+      "n": 4000,
+      "valid_datagrams": 96932,
+      "changed_type_positions_fraction": 0.45982750794371313,
+      "unchanged_ppi_id_labels": true,
+      "per_flow_type_multiset_preserved": true
+    },
+    {
+      "month": 202501,
+      "seed": 801,
+      "n": 4000,
+      "valid_datagrams": 101008,
+      "changed_type_positions_fraction": 0.47115079993663866,
+      "unchanged_ppi_id_labels": true,
+      "per_flow_type_multiset_preserved": true
+    },
+    {
+      "month": 202501,
+      "seed": 802,
+      "n": 4000,
+      "valid_datagrams": 100742,
+      "changed_type_positions_fraction": 0.47440987870004564,
+      "unchanged_ppi_id_labels": true,
+      "per_flow_type_multiset_preserved": true
+    },
+    {
+      "month": 202501,
+      "seed": 803,
+      "n": 4000,
+      "valid_datagrams": 100927,
+      "changed_type_positions_fraction": 0.47184598769407593,
+      "unchanged_ppi_id_labels": true,
+      "per_flow_type_multiset_preserved": true
+    },
+    {
+      "month": 202501,
+      "seed": 804,
+      "n": 4000,
+      "valid_datagrams": 100439,
+      "changed_type_positions_fraction": 0.4733121596192714,
+      "unchanged_ppi_id_labels": true,
+      "per_flow_type_multiset_preserved": true
+    },
+    {
+      "month": 202501,
+      "seed": 805,
+      "n": 4000,
+      "valid_datagrams": 99688,
+      "changed_type_positions_fraction": 0.4709493620094695,
+      "unchanged_ppi_id_labels": true,
+      "per_flow_type_multiset_preserved": true
+    }
+  ],
+  "eval_mode_wiring_check": {
+    "true_vs_shuffled_max_logit_difference": 0.6089299917221069,
+    "true_vs_zero_max_logit_difference": 1.3134675025939941,
+    "true_vs_shuffled_prediction_changes": 4,
+    "n": 128,
+    "deterministic_repeat_exact": true,
+    "training_month_validation_only": true,
+    "checkpoint_sha256": "09d30caafcd3b105cbd19d10e8411a04a8be2f4b84a38f23279a8997dfa98d59",
+    "warning": "Input sensitivity proves that the trained branch is used; it does not establish improved accuracy or generalization."
+  },
+  "preflight_caveat": "Original preflight type_signal_after_update was measured in train mode and includes dropout variation; it is not used as evidence for a type effect. This deterministic eval-mode check replaces that interpretation."
+}

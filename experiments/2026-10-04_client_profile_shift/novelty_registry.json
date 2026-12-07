@@ -1,0 +1,212 @@
+{
+  "status": "frozen_before_AC_admission_and_model_readout",
+  "frozen_utc": "2026-10-04T02:12:18.201961+00:00",
+  "registry_data_path": "experiments/2026-10-04_client_profile_shift/novelty_registry.npz",
+  "registry_data_sha256": "b04e95a26d355211ab060e38eec2b8c506927a4f4a93759c5b1fe5d514e41266",
+  "unique_raw500": 1168954,
+  "unique_normalized": 1168954,
+  "unique_namespaced_ids": 1091465,
+  "prior_capture_ids": 282,
+  "prior_pcap_hashes": 282,
+  "fingerprint_contract": {
+    "raw500": "little-endian int32 contiguous bytes of one (3,30) input",
+    "normalized": "official frozen runner.clip on raw500; little-endian float32 contiguous bytes",
+    "identity": "namespace|literal ID; never compare numeric IDs across dataset namespaces"
+  },
+  "admission_order": [
+    "technical_checks",
+    "prior_capture_ID_or_PCAP",
+    "prior_raw500",
+    "prior_normalized",
+    "within_batch_capture_ID_or_PCAP",
+    "within_batch_raw500",
+    "within_batch_normalized"
+  ],
+  "within_batch_rule": "Retain the first technically and externally admissible occurrence in registered chronological order; excluded attempts never reserve a fingerprint.",
+  "inherited_registry_path": "experiments/2026-10-04_fresh_session_replication/novelty_registry.json",
+  "inherited_registry_sha256": "55eba95f548508fb959a86d000b33f57ae60b102083d9e675533dca7a83f3c59",
+  "observed_input_scope": [
+    {
+      "scope": "AB frozen novelty registry",
+      "historical_inputs_reopened": false
+    },
+    {
+      "scope": "AB observed development",
+      "registered_attempts": 48,
+      "admitted_inputs": 45,
+      "all_attempt_ids_and_available_pcaps": true,
+      "raw_and_official_clipped_hashes_verified": true
+    }
+  ],
+  "id_only_scope": [
+    {
+      "path": "experiments/2026-10-01_autoloop/data/domain_pretrain_validation.npz",
+      "key": "id",
+      "namespace": "CESNET-QUICEXT-25",
+      "role": "validation",
+      "rows": 12800,
+      "members_accessed": [
+        "id"
+      ],
+      "reserved_metadata_only": false,
+      "input_or_label_member_opened": false,
+      "source_sha256": "6451e7009fe59f949d576d377575b4b386548525eb332cf4c514102f016327c3"
+    },
+    {
+      "path": "experiments/2026-10-01_autoloop/data/validation.npz",
+      "key": "id",
+      "namespace": "CESNET-QUICEXT-25",
+      "role": "February known validation",
+      "rows": 4000,
+      "members_accessed": [
+        "id"
+      ],
+      "reserved_metadata_only": false,
+      "input_or_label_member_opened": false,
+      "source_sha256": "4b271a7d9f62b0439094f1a1fd889bf37d0aef93a735054fd7a24b31f1c2e844"
+    },
+    {
+      "path": "experiments/2026-10-01_autoloop/evaluation/open_set_202503.npz",
+      "key": "id",
+      "namespace": "CESNET-QUICEXT-25",
+      "role": "observed March reference/development",
+      "rows": 200000,
+      "members_accessed": [
+        "id"
+      ],
+      "reserved_metadata_only": false,
+      "input_or_label_member_opened": false,
+      "source_sha256": "69029b5d76ae117997e84a22fd20763802be5f7bd5f30421d301f8cc09545203"
+    },
+    {
+      "path": "experiments/2026-10-01_autoloop/evaluation/open_set_202504.npz",
+      "key": "id",
+      "namespace": "CESNET-QUICEXT-25",
+      "role": "observed April reference/development",
+      "rows": 200000,
+      "members_accessed": [
+        "id"
+      ],
+      "reserved_metadata_only": false,
+      "input_or_label_member_opened": false,
+      "source_sha256": "7bd5d913edf14d36706c0d97e8c72ea911ee6aa4913613a03dc6dd198b93f448"
+    },
+    {
+      "path": "experiments/2026-10-01_autoloop/evaluation/open_set_202505.npz",
+      "key": "id",
+      "namespace": "CESNET-QUICEXT-25",
+      "role": "observed May reference/development",
+      "rows": 200000,
+      "members_accessed": [
+        "id"
+      ],
+      "reserved_metadata_only": false,
+      "input_or_label_member_opened": false,
+      "source_sha256": "9f7001ca5308429def7c4663c3ac59b594154f0c27d0fb9ad1fff1c7b73160ae"
+    },
+    {
+      "path": "experiments/2026-10-01_autoloop/february_holdout/february_reserved.npz",
+      "key": "id",
+      "namespace": "CESNET-QUICEXT-25",
+      "role": "reserved February set; metadata IDs only",
+      "rows": 20000,
+      "members_accessed": [
+        "id"
+      ],
+      "reserved_metadata_only": true,
+      "input_or_label_member_opened": false,
+      "source_sha256": "b87dc56c89be538d1a9bc79c0cc3239a2360f35e677488eafac1f1d246734298"
+    },
+    {
+      "path": "pilot/data/split_seed42.npz",
+      "key": "id_val",
+      "namespace": "CESNET-QUICEXT-25",
+      "role": "pilot validation",
+      "rows": 240,
+      "members_accessed": [
+        "id_val"
+      ],
+      "reserved_metadata_only": false,
+      "input_or_label_member_opened": false,
+      "source_sha256": "c7b1347333e96827d5b6fe1771bbf0baf62a384d2562dba2482360a26321b9fd"
+    },
+    {
+      "path": "experiments/2026-10-01_autoloop/ensemble_historical_exclusions.json",
+      "key": "matched_ids",
+      "namespace": "CESNET-QUICEXT-25",
+      "role": "Previously observed historical exact-input development exclusion list",
+      "rows": 13551,
+      "members_accessed": [
+        "matched_ids"
+      ],
+      "reserved_metadata_only": false,
+      "input_or_label_member_opened": false,
+      "source_sha256": "7d766a0a5f0c466a17ecfc952d9fbca59ffb762aec283f65723f0053b01689cc"
+    },
+    {
+      "path": "experiments/2026-10-01_autoloop/historical_open_set/cohort.npz",
+      "key": "id",
+      "namespace": "CESNET-QUICEXT-25",
+      "role": "observed_historical_reference",
+      "rows": 200000,
+      "members_accessed": [
+        "id"
+      ],
+      "reserved_metadata_only": false,
+      "input_or_label_member_opened": false,
+      "source_sha256": "8985f76ecefb1df47c998fe2c949af9134f4d1971cfb824b1de9efcc02d22c16"
+    }
+  ],
+  "prior_native_metadata": [
+    {
+      "path": "experiments/2026-10-04_fresh_session_replication/admission.json",
+      "rows": 45
+    }
+  ],
+  "extension_counts": {
+    "raw500": {
+      "before": 1168909,
+      "added_unique": 45,
+      "after": 1168954
+    },
+    "normalized": {
+      "before": 1168909,
+      "added_unique": 45,
+      "after": 1168954
+    },
+    "identities": {
+      "before": 1091372,
+      "added_unique": 93,
+      "after": 1091465
+    },
+    "capture_ids": {
+      "before": 234,
+      "added_unique": 48,
+      "after": 282
+    },
+    "pcap_sha256": {
+      "before": 234,
+      "added_unique": 48,
+      "after": 282
+    }
+  },
+  "sources_sha256": {
+    "experiments/2026-10-04_fresh_session_replication/novelty_registry.json": "55eba95f548508fb959a86d000b33f57ae60b102083d9e675533dca7a83f3c59",
+    "experiments/2026-10-04_fresh_session_replication/novelty_registry.npz": "3c241cfd86deabb0444a05c5cbcdbf916368ae95ef5fa0a48fcbf458b8386020",
+    "experiments/2026-10-04_fresh_session_replication/admission.json": "a0bd83e74a871abca1c64a968a7b33dda1d81e7678265bb30a27bfa2cda714cc",
+    "experiments/2026-10-04_fresh_session_replication/admitted_data/input_manifest.json": "a0bd83e74a871abca1c64a968a7b33dda1d81e7678265bb30a27bfa2cda714cc",
+    "experiments/2026-10-04_fresh_session_replication/admitted_data/inputs.npz": "33826bb44f230ae6865c165b98b96860a5b4ac84d5dd3d2fefedd5a171882b3c",
+    "experiments/2026-10-04_fresh_session_replication/cloud_receipts/AB_development/development_capture/capture_manifest.json": "e6a7fe47169e1c53fa04638deb66eb59f52c4bbe8b06d5a3e75fe3e0ee5997e5",
+    "experiments/2026-10-04_client_profile_shift/prepare_novelty_registry.py": "e302580794733a72e77e0d78bf84f0daefee7317ef78f484795a6daf8278bed3",
+    "experiments/2026-10-03_input_contract/replay.py": "8bf9b302a539c55118976124d61cd99c0e644a3d29acd791590f0c187bba2e19",
+    "experiments/2026-10-01_autoloop/runner.py": "1628dce4089efd67b3f6fa9bf6b749e90dc04183d8388b7ede8549a39448f9b6"
+  },
+  "reserved_inputs_opened": false,
+  "reserved_labels_opened": false,
+  "new_model_forwards": 0,
+  "limitations": [
+    "Inherited AB frozen scope plus its actually observed 48 attempts and 45 admitted development inputs only.",
+    "Exact equality excludes reuse conservatively; it does not establish global novelty or unseen pretraining.",
+    "No historical broad audit, near-duplicate search, reserved input/label access, or prior admission change."
+  ]
+}

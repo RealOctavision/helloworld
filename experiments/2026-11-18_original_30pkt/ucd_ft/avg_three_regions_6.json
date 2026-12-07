@@ -1,0 +1,11 @@
+{
+  "kind": "avg_three_regions",
+  "seed": 6,
+  "split": 3,
+  "best_val_accuracy": 0.9930124223602484,
+  "test": {
+    "human": 0.8192771084337349,
+    "script": 0.9866666666666667
+  },
+  "source": "5a8aa0fc022668a991148ce0576354eaa2a775f7"
+}

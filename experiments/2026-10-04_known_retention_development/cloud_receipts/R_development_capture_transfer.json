@@ -1,0 +1,19 @@
+{
+  "status": "collection_finished_admission_pending",
+  "sessions_recorded": 24,
+  "capture_quality_pass": 24,
+  "admitted_sessions": null,
+  "new_model_forwards": 0,
+  "all_N_Q_preflight_excluded_from": [
+    "train",
+    "development",
+    "finaltest"
+  ],
+  "excluded_from": [
+    "train",
+    "finaltest"
+  ],
+  "zip": "/content/quic_independent_probe_20261004/R_development_capture.zip",
+  "zip_sha256": "d68e80c7bc21416299db245ec5c3166639cf30db6cf701683fce2a187419a12a",
+  "zip_bytes": 39528370
+}

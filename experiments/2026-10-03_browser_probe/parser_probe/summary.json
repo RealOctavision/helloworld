@@ -1,0 +1,268 @@
+{
+  "status": "verified",
+  "diagnostic_only": true,
+  "production_fix": false,
+  "total_flow_variant_runs": 18,
+  "total_packet_evaluations": 36,
+  "image_id": "sha256:a012230fb6d6eea2fb75dd80884bcacc5a451ccbe7b57ea2676a3b76a89931fe",
+  "results_sha256": "5b615100fee4fa039f5433fcc13099d45fb340ecaea05ca043d9162316d8577a",
+  "manifest_sha256": "5d493d445f459c782da17c7befd37d4e72d0120f00d63c7a7f0f326a485ad8d7",
+  "summarizer_sha256": "072e6731d9ec0cf003e31d1f3a95dded5d0f430647d0a67e7aaf5d75b2f72c0c",
+  "attribution_sources": {
+    "experiments/2026-10-03_browser_probe/readout.json": "81846e13343ac00c42a943d88009204e100e421909d4d00da487c7f226f3a5d0",
+    "experiments/2026-10-03_browser_probe/initials_readout.json": "16c657da437e232cc36a4f59e7bf07430d46d61ca0e44b0f8cb34e90f5f68a92"
+  },
+  "source_line_evidence": {
+    "packet_local_parser": "quic.cpp:356",
+    "extension_admission": "quic.cpp:537-542",
+    "buffer_size_1500": "quic_parser.hpp:45",
+    "frame_offset_and_length_clipping": "quic_parser.cpp:990-991",
+    "input_cursor_uses_clipped_length": "quic_parser.cpp:1000",
+    "unsupported_frame_rejection": "quic_parser.cpp:1034-1036",
+    "reassembly_counters_reset": "quic_parser.cpp:1006-1007",
+    "buffer_reset": "quic_parser.cpp:1048-1053",
+    "tls_header_optional_before_full_parse": "tls_parser.cpp:138-153",
+    "admission_requires_header_optional": "quic_parser.cpp:1380-1382"
+  },
+  "conclusions": [
+    "For these three browser first Initial datagrams, AEAD decryption succeeds in the pinned parser; failure is within CRYPTO frame reassembly.",
+    "Advancing the input cursor by clipped destination-copy length misreads remaining CRYPTO content as frame types when stream offsets exceed the 1499-byte copy boundary.",
+    "Either buffer enlargement alone or cursor correction alone restores QUIC detection for all three browser first datagrams; this isolates the observed missing-extension mechanism.",
+    "All three curl first datagrams already yield detection despite incomplete ClientHello. Detection is not proof of complete TLS ClientHello parsing.",
+    "None of the three diagnostic variants restores parsed_ch or SNI for any of six flows; packet-local partial CRYPTO reassembly remains insufficient.",
+    "No production exporter, vendor file, model, thresholds, or recorded model inputs were changed. Variants are diagnostic only."
+  ],
+  "limitations": [
+    "Only first two attributed client Initial datagrams per flow were replayed, not the entire exporter lifecycle.",
+    "The harness recreates public QUICParser calls and conditional DCID persistence; it does not exercise flow cache or extension serialization.",
+    "DEBUG tracing was added identically to source copies. The cursor-only variant is not a validated safe fix for malformed or adversarial inputs.",
+    "A complete bounded flow-level reassembler and regression evaluation remain future work."
+  ],
+  "rows": [
+    {
+      "case": "youtube_curl",
+      "variant": "baseline1500",
+      "packet1_detected": true,
+      "packet2_detected": false,
+      "initial_decryption_succeeded": true,
+      "packet1_frame_reassembly_succeeded": true,
+      "first_invalid_frame": null,
+      "parsed_clienthello": false,
+      "sni": "",
+      "trace_sha256": "bce2a08ea3e5a313a7b4ba8e38c253d84ef85bd4f770e65f8e4e3020526e9c5a"
+    },
+    {
+      "case": "instagram_chromium_fullpage",
+      "variant": "baseline1500",
+      "packet1_detected": false,
+      "packet2_detected": false,
+      "initial_decryption_succeeded": true,
+      "packet1_frame_reassembly_succeeded": false,
+      "first_invalid_frame": {
+        "byte": 128,
+        "payload_cursor": 518
+      },
+      "parsed_clienthello": false,
+      "sni": "",
+      "trace_sha256": "d4e659d537d72987cad20cbbd407ee879afac89b6a2e89f7d2d23462870d3a1e"
+    },
+    {
+      "case": "instagram_curl",
+      "variant": "baseline1500",
+      "packet1_detected": true,
+      "packet2_detected": false,
+      "initial_decryption_succeeded": true,
+      "packet1_frame_reassembly_succeeded": true,
+      "first_invalid_frame": null,
+      "parsed_clienthello": false,
+      "sni": "",
+      "trace_sha256": "e05b07963173a373c5fb59e1f552a8a4268dc31edaf78bf93e080d31e99070eb"
+    },
+    {
+      "case": "spotify_curl",
+      "variant": "baseline1500",
+      "packet1_detected": true,
+      "packet2_detected": false,
+      "initial_decryption_succeeded": true,
+      "packet1_frame_reassembly_succeeded": true,
+      "first_invalid_frame": null,
+      "parsed_clienthello": false,
+      "sni": "",
+      "trace_sha256": "7036c793cf89d1fda80eebe105f59276e0066a9f41a9147ee7604c5f78bc3dba"
+    },
+    {
+      "case": "spotify_chromium_fullpage",
+      "variant": "baseline1500",
+      "packet1_detected": false,
+      "packet2_detected": false,
+      "initial_decryption_succeeded": true,
+      "packet1_frame_reassembly_succeeded": false,
+      "first_invalid_frame": {
+        "byte": 9,
+        "payload_cursor": 637
+      },
+      "parsed_clienthello": false,
+      "sni": "",
+      "trace_sha256": "34506f633b6188c9e38d9c9547de7304fcabe4420b8acf630040c88c9360e7f9"
+    },
+    {
+      "case": "youtube_chromium_fullpage_retry64",
+      "variant": "baseline1500",
+      "packet1_detected": false,
+      "packet2_detected": false,
+      "initial_decryption_succeeded": true,
+      "packet1_frame_reassembly_succeeded": false,
+      "first_invalid_frame": {
+        "byte": 13,
+        "payload_cursor": 32
+      },
+      "parsed_clienthello": false,
+      "sni": "",
+      "trace_sha256": "f6415318f6d2e46ad676104e509a8428fa06313d6237284c3e85a9fa94fc3359"
+    },
+    {
+      "case": "youtube_curl",
+      "variant": "buffer4096",
+      "packet1_detected": true,
+      "packet2_detected": false,
+      "initial_decryption_succeeded": true,
+      "packet1_frame_reassembly_succeeded": true,
+      "first_invalid_frame": null,
+      "parsed_clienthello": false,
+      "sni": "",
+      "trace_sha256": "a2c7057b5de0b0c0c99c213af55f20718471c5ba69b8736ef5f0ced572c5c9cc"
+    },
+    {
+      "case": "instagram_chromium_fullpage",
+      "variant": "buffer4096",
+      "packet1_detected": true,
+      "packet2_detected": false,
+      "initial_decryption_succeeded": true,
+      "packet1_frame_reassembly_succeeded": true,
+      "first_invalid_frame": null,
+      "parsed_clienthello": false,
+      "sni": "",
+      "trace_sha256": "b7adcb4dbbda156dc9f2f73ab2f946d58406c7fa3cc4662d8c76ab7969a5a698"
+    },
+    {
+      "case": "instagram_curl",
+      "variant": "buffer4096",
+      "packet1_detected": true,
+      "packet2_detected": false,
+      "initial_decryption_succeeded": true,
+      "packet1_frame_reassembly_succeeded": true,
+      "first_invalid_frame": null,
+      "parsed_clienthello": false,
+      "sni": "",
+      "trace_sha256": "02080fff30b7b6d9d78b32ab9de574bf9bc991e3446243d8ba0b0cab1831abbe"
+    },
+    {
+      "case": "spotify_curl",
+      "variant": "buffer4096",
+      "packet1_detected": true,
+      "packet2_detected": false,
+      "initial_decryption_succeeded": true,
+      "packet1_frame_reassembly_succeeded": true,
+      "first_invalid_frame": null,
+      "parsed_clienthello": false,
+      "sni": "",
+      "trace_sha256": "2bf85293311aed04ac7abda83c80cac68a8a3890db35ff903b851a281546d48d"
+    },
+    {
+      "case": "spotify_chromium_fullpage",
+      "variant": "buffer4096",
+      "packet1_detected": true,
+      "packet2_detected": false,
+      "initial_decryption_succeeded": true,
+      "packet1_frame_reassembly_succeeded": true,
+      "first_invalid_frame": null,
+      "parsed_clienthello": false,
+      "sni": "",
+      "trace_sha256": "67dce580c9faa8894b089d8b1d13e449806774561d6c0082ed0ba2c6d4162081"
+    },
+    {
+      "case": "youtube_chromium_fullpage_retry64",
+      "variant": "buffer4096",
+      "packet1_detected": true,
+      "packet2_detected": false,
+      "initial_decryption_succeeded": true,
+      "packet1_frame_reassembly_succeeded": true,
+      "first_invalid_frame": null,
+      "parsed_clienthello": false,
+      "sni": "",
+      "trace_sha256": "161cf0480c9ae97a5450dbc8efc0dd5feb2dbbeb3a6cf2c3c26e34c650dab861"
+    },
+    {
+      "case": "youtube_curl",
+      "variant": "cursor_only1500",
+      "packet1_detected": true,
+      "packet2_detected": false,
+      "initial_decryption_succeeded": true,
+      "packet1_frame_reassembly_succeeded": true,
+      "first_invalid_frame": null,
+      "parsed_clienthello": false,
+      "sni": "",
+      "trace_sha256": "06e05fa2ecf89ec6e660acee29bb3418bbf1d9e3998fbf94596a042743965fee"
+    },
+    {
+      "case": "instagram_chromium_fullpage",
+      "variant": "cursor_only1500",
+      "packet1_detected": true,
+      "packet2_detected": false,
+      "initial_decryption_succeeded": true,
+      "packet1_frame_reassembly_succeeded": true,
+      "first_invalid_frame": null,
+      "parsed_clienthello": false,
+      "sni": "",
+      "trace_sha256": "68d63d74898c2762ec218364812cc948c325e38cec64425618c491698e102c37"
+    },
+    {
+      "case": "instagram_curl",
+      "variant": "cursor_only1500",
+      "packet1_detected": true,
+      "packet2_detected": false,
+      "initial_decryption_succeeded": true,
+      "packet1_frame_reassembly_succeeded": true,
+      "first_invalid_frame": null,
+      "parsed_clienthello": false,
+      "sni": "",
+      "trace_sha256": "34f3faf15029d04dcad27cca7bf0b761659df9e0cdfe7d6d38aa4cdff41feadc"
+    },
+    {
+      "case": "spotify_curl",
+      "variant": "cursor_only1500",
+      "packet1_detected": true,
+      "packet2_detected": false,
+      "initial_decryption_succeeded": true,
+      "packet1_frame_reassembly_succeeded": true,
+      "first_invalid_frame": null,
+      "parsed_clienthello": false,
+      "sni": "",
+      "trace_sha256": "a5de0b4ed5ff37e10a49d6a892d5de9964159dde3c6f8675ac08b9700489b446"
+    },
+    {
+      "case": "spotify_chromium_fullpage",
+      "variant": "cursor_only1500",
+      "packet1_detected": true,
+      "packet2_detected": false,
+      "initial_decryption_succeeded": true,
+      "packet1_frame_reassembly_succeeded": true,
+      "first_invalid_frame": null,
+      "parsed_clienthello": false,
+      "sni": "",
+      "trace_sha256": "b52495d9f0ef3076251ee3c431ca49091bfaeeeef15b5e297a604d53efc64c6e"
+    },
+    {
+      "case": "youtube_chromium_fullpage_retry64",
+      "variant": "cursor_only1500",
+      "packet1_detected": true,
+      "packet2_detected": false,
+      "initial_decryption_succeeded": true,
+      "packet1_frame_reassembly_succeeded": true,
+      "first_invalid_frame": null,
+      "parsed_clienthello": false,
+      "sni": "",
+      "trace_sha256": "6ccf1d26401fc82c4c80914f7ba2f27a445d4daae4b5527c62d900ea7eded522"
+    }
+  ]
+}

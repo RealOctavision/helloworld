@@ -1,0 +1,21 @@
+{
+  "status": "R_collection_admission_and_readout_complete",
+  "updated_utc": "2026-10-03T21:42:16.402737+00:00",
+  "registered_sessions": 24,
+  "design_sha256": "c0b9eaae8549b5ceaf4f4a3fe5e1dd8639bde087b01bea4aff9aade69d422493",
+  "runner_sha256": "5b6488afa0452b3d4998544165af2bbf947c3d8c41fc39edd7341fab9e683a28",
+  "colab_cell_id": "paz_1Mwttv1a",
+  "colab_execution_number": 31,
+  "new_fits": 0,
+  "new_calibrations": 0,
+  "new_model_forwards": 0,
+  "registered_before_capture_utc": "2026-10-03T21:41:05.305486+00:00",
+  "no_quality_result_claimed": false,
+  "completed_utc": "2026-10-03T21:56:04.531397+00:00",
+  "new_capture_sessions": 24,
+  "admitted_sessions": 24,
+  "new_model_forward_batches": 432,
+  "readout_sha256": "2be8453e20f45e378d150bb99ffd47add16602df5a42d12ca21797270c235dd2",
+  "decision_sha256": "a8c18463eb0aefd0a27ff96f6d4478f798a96d0d5ced061bd747dd5eb16b6e4c",
+  "zip_sha256": "d68e80c7bc21416299db245ec5c3166639cf30db6cf701683fce2a187419a12a"
+}

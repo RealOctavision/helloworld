@@ -1,0 +1,44 @@
+{
+  "status": "passed",
+  "scope": "direct timer boundary only; no browser/network/capture/model",
+  "node_version": "v24.19.0",
+  "controller_sha256": "38be3941bd933f457eac3e794e93c21e593e6c196791c7906ac69a50112eec5b",
+  "tested_exact_controller_block": "  while (performance.now() - navigationStart < duration) {\n    await delay(Math.max(1, duration - (performance.now() - navigationStart)));\n  }",
+  "injected_early_wakeups_ms": [
+    9999.929,
+    9999.999,
+    10000
+  ],
+  "injected_requested_delays_ms": [
+    10000,
+    1,
+    1
+  ],
+  "injected_final_elapsed_ms": 10000,
+  "exact_boundary_extra_waits": 0,
+  "real_timer_target_ms": 2.25,
+  "real_timer_repetitions": 20,
+  "real_timer_elapsed_ms": [
+    3.4385410000000007,
+    2.601332999999997,
+    3.836874999999999,
+    2.5887499999999974,
+    2.542915999999998,
+    2.536292000000003,
+    2.590833999999994,
+    2.5942909999999983,
+    2.552082999999996,
+    2.5452920000000034,
+    2.5691249999999997,
+    2.5558750000000003,
+    2.5357910000000032,
+    2.5371669999999966,
+    2.534165999999999,
+    2.525625000000005,
+    2.533791000000008,
+    2.531209000000004,
+    2.539334000000011,
+    2.5273750000000064
+  ],
+  "min_real_elapsed_ms": 2.525625000000005
+}

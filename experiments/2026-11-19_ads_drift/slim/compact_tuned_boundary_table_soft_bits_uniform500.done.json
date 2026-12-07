@@ -1,0 +1,15 @@
+{
+  "bytes": 539685,
+  "full_dev_accuracy": 0.9143875,
+  "full_dev_macro_f1": 0.846435602967253,
+  "parent": "compact_tuned_boundary_table_soft",
+  "pilot": {
+    "tag": "compact_tuned_boundary_table_soft_bits_uniform500",
+    "mode": "uniform",
+    "average": 5.0,
+    "bytes": 539685,
+    "acc": 0.9167142857142857,
+    "f1": 0.7943154298415686
+  },
+  "source": "2304 training flows; signed margin Jacobian probes; standalone reloaded FP32 CPU classification"
+}

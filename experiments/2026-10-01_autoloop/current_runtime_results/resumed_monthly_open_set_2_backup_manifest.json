@@ -1,0 +1,64 @@
+{
+  "part": "monthly_open_set_2",
+  "bytes": 6503934,
+  "sha256": "2321ec2df6d4c37c45363af036747989bc5209a3864f3d0c59cccc89ccaee2bc",
+  "files": {
+    "code/run_monthly_open_set.py": {
+      "bytes": 8089,
+      "sha256": "bbd863bdbb23a61fc71aa1572bcf6504bd218e8f64d1f0fbb443a7d4c75916fa"
+    },
+    "evaluation/open_set_202504.json": {
+      "bytes": 16030,
+      "sha256": "ea50395c2e72b19b0cec80cc769cbc9b7c6e16b6417e1c7708e00c96668cee72"
+    },
+    "monthly_open_set/202504/OE_composition_background5000/metrics.json": {
+      "bytes": 36338,
+      "sha256": "a54a49743f10b4a91e75556958d5975284bc2ef151a284dfddf7fd9ac016ee12"
+    },
+    "monthly_open_set/202504/OE_composition_background5000/predictions.npz": {
+      "bytes": 1614027,
+      "sha256": "c49d540df4a75f9b0b1b57e5133a4ff9d4f10abfb27fcf8c51c56c1ee56a5139"
+    },
+    "monthly_open_set/202504/OE_composition_balanced5000/metrics.json": {
+      "bytes": 36461,
+      "sha256": "5cfc2f02e406d4b5391d3a789fc25f98586b0683ba7a4e79a3f7358bf22e7a1d"
+    },
+    "monthly_open_set/202504/OE_composition_balanced5000/predictions.npz": {
+      "bytes": 1611798,
+      "sha256": "0dedd4ce4c55ebc07e55a266b1443719fb9900621096f73ffc6ae5c4112b1233"
+    },
+    "monthly_open_set/202504/OE_width4_control/metrics.json": {
+      "bytes": 36409,
+      "sha256": "07b5cdf69091a58231ccda989cd985d3f1b5748357c4edf0d8ed8788a5ef9558"
+    },
+    "monthly_open_set/202504/OE_width4_control/predictions.npz": {
+      "bytes": 1599539,
+      "sha256": "3622e01086da571998d8eff1f84e894fdec3a1b18e0e3f212af13051bc953208"
+    },
+    "monthly_open_set/202504/OE_width4_uniform01/metrics.json": {
+      "bytes": 36381,
+      "sha256": "064bb4e33180c091318177c981c7042d75f84d9e0aa4b0798acbb745be531969"
+    },
+    "monthly_open_set/202504/OE_width4_uniform01/predictions.npz": {
+      "bytes": 1613851,
+      "sha256": "426c526b57ab0e0776016eb14c859a54f1e72c7773454b689b6c78d590f21f30"
+    },
+    "monthly_open_set/plan.json": {
+      "bytes": 19136,
+      "sha256": "5b7404c1aad062e75f5a244ac35eff17bc6c2663319ae1e28e8f7330e20be489"
+    },
+    "monthly_open_set/progress.json": {
+      "bytes": 52,
+      "sha256": "78bea585c20acb98e976236d1a859425d20ae5080a0ebe4235ef098ce9ffba31"
+    },
+    "monthly_open_set/summary.json": {
+      "bytes": 706030,
+      "sha256": "15d4c3991e0cf41229e1507ca3c5ea58c127cfc836feeabc577ffbfb679ef6c7"
+    }
+  },
+  "local_verification": {
+    "all_member_hashes": true,
+    "files": 13,
+    "verified_utc": "2026-10-01T08:34:03.267975+00:00"
+  }
+}

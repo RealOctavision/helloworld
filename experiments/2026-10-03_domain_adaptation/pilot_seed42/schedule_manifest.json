@@ -1,0 +1,162 @@
+{
+  "steps": 100,
+  "shapes": {
+    "common_source": [
+      100,
+      48
+    ],
+    "common_labels": [
+      100,
+      48
+    ],
+    "native": [
+      100,
+      16
+    ],
+    "substitute_source": [
+      100,
+      16
+    ],
+    "native_labels": [
+      100,
+      16
+    ],
+    "outside": [
+      100,
+      64
+    ]
+  },
+  "schedule_sha256": "50ee8ac9a23bd3a9f703b5fc54886f5fbd34f16d4d5695033467ff624b044774",
+  "arrays_sha256": {
+    "common_source": "2598393bbcfa6d0caf5e0fc0e5f216f6ffd1aee463a75162ce96be286b5b80c2",
+    "common_labels": "a142d90e247baae33aaed26bbafa920f0bfa3da377309ba215486e337a44cf32",
+    "native": "5ce3a271d8620df457dbe96ffa44be334107a416f3d3aa2c2756a05d3d9cf868",
+    "substitute_source": "21791bce4c96efca1eb0d5db140f6a2cd926fc423fc3f73d7fd822e35aa09ce0",
+    "native_labels": "6b0ac69077130c67e9f4210602eb075339207892560a61c88540f14a894eb543",
+    "outside": "61adc55389dbed3354f5c0ffe0d600cd5dbd91d15e107f5eab9b069f66aab30f"
+  },
+  "common_source_class_counts": [
+    240,
+    240,
+    240,
+    240,
+    240,
+    240,
+    240,
+    240,
+    240,
+    240,
+    240,
+    240,
+    240,
+    240,
+    240,
+    240,
+    240,
+    240,
+    240,
+    240
+  ],
+  "native_class_counts": [
+    0,
+    400,
+    0,
+    400,
+    0,
+    0,
+    0,
+    400,
+    0,
+    0,
+    0,
+    0,
+    0,
+    400,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "native_row_draw_counts": {
+    "0": 58,
+    "1": 41,
+    "3": 100,
+    "4": 98,
+    "6": 104,
+    "7": 88,
+    "9": 90,
+    "12": 109,
+    "13": 114,
+    "14": 50,
+    "15": 46,
+    "18": 106,
+    "22": 97,
+    "23": 99,
+    "24": 89,
+    "30": 88,
+    "31": 127,
+    "32": 96
+  },
+  "native_session_draw_counts": {
+    "train_instagram_1": 109,
+    "train_instagram_2": 98,
+    "train_instagram_3": 89,
+    "train_instagram_4": 104,
+    "train_snapchat_1": 114,
+    "train_snapchat_2_prefix_replacement": 96,
+    "train_snapchat_3": 90,
+    "train_snapchat_4": 100,
+    "train_spotify_1": 88,
+    "train_spotify_2": 127,
+    "train_spotify_3": 97,
+    "train_spotify_4": 88,
+    "train_youtube_1": 99,
+    "train_youtube_2": 99,
+    "train_youtube_3": 106,
+    "train_youtube_4": 96
+  },
+  "train_sessions_by_class": {
+    "1": [
+      "train_youtube_1",
+      "train_youtube_2",
+      "train_youtube_3",
+      "train_youtube_4"
+    ],
+    "3": [
+      "train_snapchat_1",
+      "train_snapchat_2_prefix_replacement",
+      "train_snapchat_3",
+      "train_snapchat_4"
+    ],
+    "7": [
+      "train_instagram_1",
+      "train_instagram_2",
+      "train_instagram_3",
+      "train_instagram_4"
+    ],
+    "13": [
+      "train_spotify_1",
+      "train_spotify_2",
+      "train_spotify_3",
+      "train_spotify_4"
+    ]
+  },
+  "native_unique_sampled_sessions": 16,
+  "labels_match_in_every_paired_slot": true,
+  "unchanged_common_source": true,
+  "identical_outside_schedule": true,
+  "native_replacement_changes_every_slot": true,
+  "only_registered_training_sessions": true,
+  "sampling": "Uniform training session then eligible connection within session, per class; with replacement",
+  "seeds": {
+    "schedule": 2026100301,
+    "common_source": 2026100302,
+    "native": 2026100303,
+    "substitute": 2026100304,
+    "outside": 2026100305,
+    "known_dropout": 2026100306,
+    "outside_dropout_base": 2026100307
+  }
+}

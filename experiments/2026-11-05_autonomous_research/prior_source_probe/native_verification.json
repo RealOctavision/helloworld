@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "prior_counts_sha256": "62e0f51dcce9e40a10ce6222c36ccede1c9c479fe79d552132ba48f32f7442e6",
+  "source_meta_sha256": "3495d0d25973926b7ed1161fc168f82521d5dbabe692ba2eb264b3eed52730e1",
+  "native_boundary_day_checks": [
+    {
+      "day": 20250101,
+      "all_audited_valid_target_rows": 4409,
+      "included_past_valid_rows": 4409,
+      "complete_native_cutoff_join_match": true
+    },
+    {
+      "day": 20250325,
+      "all_audited_valid_target_rows": 9788,
+      "included_past_valid_rows": 262,
+      "complete_native_cutoff_join_match": true
+    }
+  ],
+  "code_sha256": "9b2483b37e72f1f468b106b34d11c5e7f9cda7468cc25fa3022595f924344006"
+}

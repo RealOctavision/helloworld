@@ -1,0 +1,90 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "job": "google_q1matched5000_teacher_e500_s301",
+      "month": "202504",
+      "rows": 251967,
+      "replay_rows": 32,
+      "max_logit_error": 0.0
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s301",
+      "month": "202504",
+      "rows": 251967,
+      "replay_rows": 32,
+      "max_logit_error": 0.0
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s301",
+      "month": "202504",
+      "rows": 251967,
+      "replay_rows": 32,
+      "max_logit_error": 0.0
+    },
+    {
+      "job": "google_q1matched5000_teacher_e500_s302",
+      "month": "202504",
+      "rows": 251967,
+      "replay_rows": 32,
+      "max_logit_error": 0.0
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s302",
+      "month": "202504",
+      "rows": 251967,
+      "replay_rows": 32,
+      "max_logit_error": 0.0
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s302",
+      "month": "202504",
+      "rows": 251967,
+      "replay_rows": 32,
+      "max_logit_error": 0.0
+    },
+    {
+      "job": "google_q1matched5000_teacher_e500_s301",
+      "month": "202505",
+      "rows": 224305,
+      "replay_rows": 32,
+      "max_logit_error": 0.0
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s301",
+      "month": "202505",
+      "rows": 224305,
+      "replay_rows": 32,
+      "max_logit_error": 0.0
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s301",
+      "month": "202505",
+      "rows": 224305,
+      "replay_rows": 32,
+      "max_logit_error": 0.0
+    },
+    {
+      "job": "google_q1matched5000_teacher_e500_s302",
+      "month": "202505",
+      "rows": 224305,
+      "replay_rows": 32,
+      "max_logit_error": 0.0
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s302",
+      "month": "202505",
+      "rows": 224305,
+      "replay_rows": 32,
+      "max_logit_error": 0.0
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s302",
+      "month": "202505",
+      "rows": 224305,
+      "replay_rows": 32,
+      "max_logit_error": 0.0
+    }
+  ],
+  "checkpoint_hashes_verified": true
+}

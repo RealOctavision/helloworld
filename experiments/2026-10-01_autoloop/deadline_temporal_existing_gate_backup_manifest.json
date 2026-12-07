@@ -1,0 +1,62 @@
+{
+  "bytes": 199268,
+  "sha256": "01a12c4ea191e863390a80000fe7e2877fbf47d4e200c443332d58be15e06314",
+  "files": {
+    "read_deadline_temporal_existing_gate.py": {
+      "bytes": 11854,
+      "sha256": "d085a33ba5b2f9db891ed316c276425e501dd53f1d204cd1bb6544a386009363"
+    },
+    "read_deadline_temporal_existing_gate_attempt1.py": {
+      "bytes": 10730,
+      "sha256": "a2e2c5f25ee899f5e84624ad6faf0a674c7e971cf106a3bc9ebf820f98124111"
+    },
+    "read_deadline_temporal_existing_gate_attempt2.py": {
+      "bytes": 11392,
+      "sha256": "a2129b9ff154fe661652f5326ce3f4d83d0e4d22a7c3ff189c389631a90337f9"
+    },
+    "deadline_temporal_existing_gate_readout.log": {
+      "bytes": 2408,
+      "sha256": "e5c08f8cad82d3d3d19a4a0216f9f33c75a3965166dfe6d4d646ccdb32b7d0d0"
+    },
+    "deadline_temporal_existing_gate_readout_attempt1.log": {
+      "bytes": 889,
+      "sha256": "2229e24b70ca478f2c130fbc826561a6addce8707852afbf83fee09bd15ce944"
+    },
+    "deadline_temporal_existing_gate_readout_attempt2.log": {
+      "bytes": 1706,
+      "sha256": "facf2c1e5d7d78f4570347b90d74cf37c22f77bb203ff5411275b9ea1647fb0c"
+    },
+    "deadline_temporal_gate_replay_differences.json": {
+      "bytes": 1306,
+      "sha256": "175c07049e6f5f6b2e2a22e77a0da8cf257a6b47b194cdeb8b26c19d0323b56f"
+    },
+    "current_runtime_results/deadline_temporal_existing_gate_readout/summary.json": {
+      "bytes": 1424739,
+      "sha256": "978f4cd1447b92a6deec6fa7d3e149a1208eb764867b11a5ad9890501c610d51"
+    },
+    "current_runtime_results/deadline_temporal_existing_gate_readout/paired.csv": {
+      "bytes": 744,
+      "sha256": "311b0c9dd51e8c443b4a4fccb5b81412c14c568e67bac30a5c8b08261ec7119a"
+    },
+    "current_runtime_results/deadline_temporal_existing_gate_readout/plan.json": {
+      "bytes": 3487,
+      "sha256": "00d1488bafcebe39085647ff699146c8587e48f47b218cdbc41d103423015bbe"
+    },
+    "current_runtime_results/deadline_temporal_existing_gate_readout/means.csv": {
+      "bytes": 1282,
+      "sha256": "045f08d55745d05b8ef91ab88821fce866009d343f024ce4676d9a46e07ed68c"
+    },
+    "current_runtime_results/deadline_temporal_existing_gate_readout/seed_means.csv": {
+      "bytes": 3271,
+      "sha256": "268b21ec34fa44abcba1b6cb2e8242f97b5fbbcf075628fe92371c9de2094a77"
+    },
+    "current_runtime_results/deadline_temporal_existing_gate_readout_attempt1/plan.json": {
+      "bytes": 3487,
+      "sha256": "5ad87786f536854edd47b08f29c23c61d72b90517379abe43b95384f67a588d0"
+    },
+    "current_runtime_results/deadline_temporal_existing_gate_readout_attempt2/plan.json": {
+      "bytes": 3487,
+      "sha256": "66199bda38941a73a17861608cc064cdc039a09d77369340dda699e54a3e8982"
+    }
+  }
+}

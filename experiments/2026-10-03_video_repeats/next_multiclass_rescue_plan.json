@@ -1,0 +1,52 @@
+{
+  "status": "registered_not_run",
+  "registered_utc": "2026-10-03T13:18:00.838907+00:00",
+  "question": "Do fixed-gate rescue rules recover known endpoints at the cost of wrong known predictions or unknown accepts across the already observed multiclass diagnostic inputs?",
+  "basis": "Pre-gate analysis found both correct-but-rejected media and wrong argmax. Independent temporal rescue adds two correct media but two wrong document accepts in seed42.",
+  "candidate_rules": {
+    "q30": "Unchanged frozen q30 baseline.",
+    "q30_temporal_rescue": "Keep q30 output unless rejected. If rejected, accept independent temporal prediction only if its own frozen gate passes.",
+    "q30_agreement_rescue": "Keep q30 output unless rejected. If rejected, require independent temporal gate AND original/temporal pre-gate argmax agreement to accept temporal prediction."
+  },
+  "data": {
+    "local": "18 video connections +12 document/repeat connections +5 prior fresh curl endpoints =35 planned inputs. Verify source provenance and exact numpy inputs before admission.",
+    "local_expected_composition": "YouTube21, Instagram3, Spotify9, Snapchat1, outside20-class Discord1. Endpoint-level labels; video playback and homepage labels remain separate.",
+    "source_reference": "May2025 and QUIC22 Week47 cached half pools, 512 rows each. Each has256known and256unknown. Keep cohorts separate; do not pool overlapping known pools.",
+    "unknown_scope": "Local unknown evidence is one controlled Discord endpoint; cached unknown label -1 may aggregate several types. Do not call it a deployment or named-only FAR."
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "new_fits": 0,
+  "new_calibration_fits": 0,
+  "threshold_search": false,
+  "seed_selection": false,
+  "model_protocol_sha256": "127d42aff765c0811c0e49ff65a637cfa31b227ef3194ed60273cdc1144521d2",
+  "admission": [
+    "Validate existing capture quality, protocol/domain/tuple evidence, stored PPI and source hashes.",
+    "Verify all frozen checkpoints, class order and inference transforms.",
+    "Reproduce saved baseline scores/predictions where available before interpreting alternatives.",
+    "Preserve ambiguous/unavailable cases as excluded with reasons; never infer unknown identity from a model output."
+  ],
+  "readout": [
+    "Per class, role, cohort and seed: correct known accepts, wrong known accepts, known rejections, unknown accepts/rejects.",
+    "Paired changes versus q30 and identities of added wrong/unknown accepts.",
+    "Exact pre-gate model scores/argmax for admitted local inputs; no fitted new normalization."
+  ],
+  "interpretation": [
+    "All sources already observed. This is a post-result candidate diagnostic, not independent validation or a reason to select a final policy.",
+    "If rescue adds wrong/unknown accepts, preserve the counterexample and prioritize multiclass new-domain labeled data/representation robustness.",
+    "If rescue appears beneficial, require newly held-out multiclass and outside-class sessions before considering adoption."
+  ],
+  "source_sha256": {
+    "experiments/2026-10-03_video_probe/readout.json": "56e5982a5553b4776eae64938c0a5dad9805f9012d438102ba50feb775dcfc58",
+    "experiments/2026-10-03_video_repeats/readout.json": "471e0f0f216a91a9e431bc9680c6bca334bfebe5e7bab072167f64e03bbd3f02",
+    "experiments/2026-10-03_video_diversity/readout.json": "0a43ade75d6616d82548f8575ae7799834dfd2e2b8e55d855852b6489f8c0106",
+    "experiments/2026-10-03_document_probe/seed_confirmation.json": "035d968c3d08b8b296bff7f434ae9ee5ca892613ab7d94be230c33f7b24353b0",
+    "experiments/2026-10-03_input_contract/new_date_capture/frozen_readout.json": "dcbc3f34b6a6f562b5692598e6e8561448bf49f7d7d878b53e5a3a86424776e4",
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_gate_cpu_cost/202505_half_pool.npz": "3e99b9102ddcbd91e550ef233d72f1afa230de384386367f6be0906ea98533cd",
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_gate_cpu_cost/QUIC22_Week47_half_pool.npz": "f7ec63916caf90d5bec22ec3c6b9db8f68dcf037de10ea63e0757c292f88ee33"
+  }
+}

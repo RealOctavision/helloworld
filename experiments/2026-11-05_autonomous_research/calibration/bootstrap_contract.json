@@ -1,0 +1,13 @@
+{
+  "seed": 20261105,
+  "replicates": 1000,
+  "unit": "original source local-day blocks",
+  "months": [
+    "202504",
+    "202505"
+  ],
+  "month_aggregation": "equal month weight, equal fixed trained seed weight",
+  "paired": "same resampled days across all models, seeds, policies",
+  "limits": "Conditional on two already-trained seeds and historical months. Does not include training resampling, unseen sites/networks, day-to-day dependence beyond a day, or tuning/selection uncertainty. Not a fresh confirmatory significance test.",
+  "day_manifest_sha256": "574afd028063949adc1abc1a6c8d7ac37816992bf74b0804cc04563f025afcaf"
+}

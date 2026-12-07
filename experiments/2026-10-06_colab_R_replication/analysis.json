@@ -1,0 +1,145 @@
+{
+  "R_S": [
+    {
+      "cohort": "diverse20",
+      "packets": 5,
+      "R_mean": 64.96915274356274,
+      "S_mean": 58.897028106547324,
+      "difference_mean_pp": 6.072124637015423,
+      "difference_sd_pp": 0.6585126215659117,
+      "by_seed_pp": [
+        6.532676520884614,
+        6.365831370805907,
+        5.317866019355748
+      ]
+    },
+    {
+      "cohort": "diverse20",
+      "packets": 30,
+      "R_mean": 73.7135523241914,
+      "S_mean": 66.80848946686955,
+      "difference_mean_pp": 6.905062857321852,
+      "difference_sd_pp": 1.91880848052803,
+      "by_seed_pp": [
+        9.097346348094646,
+        5.530989812852255,
+        6.086852411018654
+      ]
+    },
+    {
+      "cohort": "google20",
+      "packets": 5,
+      "R_mean": 35.671381049994515,
+      "S_mean": 32.72827483634467,
+      "difference_mean_pp": 2.9431062136498483,
+      "difference_sd_pp": 0.4899305700522358,
+      "by_seed_pp": [
+        2.623018467410482,
+        2.699182464920625,
+        3.5071177086184377
+      ]
+    },
+    {
+      "cohort": "google20",
+      "packets": 30,
+      "R_mean": 51.782364230046575,
+      "S_mean": 47.95371170818143,
+      "difference_mean_pp": 3.82865252186514,
+      "difference_sd_pp": 0.5624254193041089,
+      "by_seed_pp": [
+        3.2250039997620448,
+        3.9230431824526732,
+        4.337910383380702
+      ]
+    }
+  ],
+  "D_C_seed55": [
+    {
+      "cohort": "diverse20",
+      "packets": 5,
+      "seed": 55,
+      "difference_pp": 2.9545901858022177
+    },
+    {
+      "cohort": "diverse20",
+      "packets": 30,
+      "seed": 55,
+      "difference_pp": 7.550376003443546
+    },
+    {
+      "cohort": "google20",
+      "packets": 5,
+      "seed": 55,
+      "difference_pp": 4.304011572998604
+    },
+    {
+      "cohort": "google20",
+      "packets": 30,
+      "seed": 55,
+      "difference_pp": 9.675061456949784
+    }
+  ],
+  "KD_weight_probe": [
+    {
+      "name": "reference6_p30_seed55_KD0p1",
+      "alpha": 0.1,
+      "february_macro_f1": 92.08576998050683,
+      "march_macro_f1": 87.53532222139685,
+      "selected": true
+    },
+    {
+      "name": "reference6_p30_seed55_KD0p0",
+      "alpha": 0.0,
+      "february_macro_f1": 88.36902863218653,
+      "march_macro_f1": 92.32806102718246,
+      "selected": false
+    },
+    {
+      "name": "google20_p30_seed55_KD0p25",
+      "alpha": 0.25,
+      "february_macro_f1": 53.94296470755281,
+      "march_macro_f1": null,
+      "selected": false
+    },
+    {
+      "name": "reference6_p30_seed55_KD0p25",
+      "alpha": 0.25,
+      "february_macro_f1": 88.812781072843,
+      "march_macro_f1": null,
+      "selected": false
+    },
+    {
+      "name": "reference6_p30_seed55_KD0p5",
+      "alpha": 0.5,
+      "february_macro_f1": 88.812781072843,
+      "march_macro_f1": 87.38610545594199,
+      "selected": false
+    },
+    {
+      "name": "google20_p30_seed55_KD0p1",
+      "alpha": 0.1,
+      "february_macro_f1": 56.01389849400687,
+      "march_macro_f1": null,
+      "selected": false
+    },
+    {
+      "name": "google20_p30_seed55_D",
+      "alpha": 0.5,
+      "february_macro_f1": 57.826024087835904,
+      "march_macro_f1": 54.47639618996124,
+      "selected": true
+    },
+    {
+      "name": "google20_p30_seed55_C",
+      "alpha": 0,
+      "february_macro_f1": 48.221306948686134,
+      "march_macro_f1": 44.80133473301146,
+      "selected": false
+    }
+  ],
+  "limitations": [
+    "March is retrospective temporal evaluation, not an untouched final test",
+    "KD alpha was selected using February only, seed55 once",
+    "R-S uses 3 seeds; D-C in this T4 comparison uses seed55 only"
+  ]
+}

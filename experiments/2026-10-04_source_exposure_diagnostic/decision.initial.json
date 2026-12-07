@@ -1,0 +1,48 @@
+{
+  "status": "TRAIN_diagnostic_complete_no_candidate_or_loss_selected",
+  "completed_utc": "2026-10-03T23:29:32.256436+00:00",
+  "readout_sha256": "eeb65ee395c7f2e73115e05ea2edb03beb8c73dc900e83649c48da45643a8ea7",
+  "observations": {
+    "42": {
+      "U_accepts_less_full": true,
+      "U_accepts_less_head_unused": false,
+      "head_unused_background_delta": 3,
+      "head_unused_named_delta": 5
+    },
+    "43": {
+      "U_accepts_less_full": true,
+      "U_accepts_less_head_unused": false,
+      "head_unused_background_delta": 9,
+      "head_unused_named_delta": 4
+    },
+    "44": {
+      "U_accepts_less_full": true,
+      "U_accepts_less_head_unused": false,
+      "head_unused_background_delta": -5,
+      "head_unused_named_delta": 7
+    }
+  },
+  "interpretation": "Head-unused January TRAIN results vary by seed; final-stage exposure heterogeneity warrants a controlled comparison, without attributing causality or selecting a new loss.",
+  "prior_M_context": {
+    "M_all_source_guards_pass": false,
+    "M_all_native_preservation_guards_pass": true,
+    "M_recovered_G_source_seeds": [
+      "43"
+    ],
+    "meaning": "M already used all10000 uniform January outside rows and still failed overall source guards; simple pool expansion is not established as a remedy."
+  },
+  "justified": [
+    "All10000 canonical January TRAIN outside rows are covered once perseed, with fixed exposure and outside-kind strata.",
+    "Exact V U scores are reused; full B rescoring quantifies batch/cache numerical changes directly.",
+    "Exposure strata identify final-stage use only, not complete model training history."
+  ],
+  "not_justified": [
+    "No development source guard is repaired or retested, and no final test is opened.",
+    "Observational strata do not isolate a causal sample-coverage, period, environment, or composition effect.",
+    "No new suppression objective, threshold, policy, or model has been chosen or fitted."
+  ],
+  "new_fits": 0,
+  "next_objective_chosen": false,
+  "policy_adopted": false,
+  "final_test_opened": false
+}

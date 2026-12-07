@@ -1,0 +1,1297 @@
+{
+  "kind": "paired_cuda_replication_and_kd_weight_probe",
+  "max_training_minutes": 60,
+  "cohorts": {
+    "diverse20": {
+      "codes": [
+        14,
+        31,
+        35,
+        36,
+        48,
+        50,
+        33,
+        37,
+        38,
+        39,
+        40,
+        41,
+        43,
+        44,
+        49,
+        25,
+        26,
+        27,
+        32,
+        34
+      ],
+      "classes": [
+        "youtube",
+        "instagram",
+        "tiktok",
+        "snapchat",
+        "spotify",
+        "discord",
+        "microsoft-outlook",
+        "unitygames",
+        "jsdelivr",
+        "cloudflare-cdnjs",
+        "apple-privaterelay",
+        "dns-doh",
+        "openx",
+        "connectad",
+        "usercentrics",
+        "facebook-graph",
+        "facebook-media",
+        "facebook-web",
+        "whatsapp",
+        "microsoft-substrate"
+      ],
+      "services": [
+        {
+          "code": 14,
+          "tag": "youtube",
+          "name": "Youtube",
+          "provider": "google",
+          "january_raw": 82344,
+          "january": 23984,
+          "february_raw": 54731,
+          "february": 7520
+        },
+        {
+          "code": 31,
+          "tag": "instagram",
+          "name": "Instagram",
+          "provider": "facebook",
+          "january_raw": 34775,
+          "january": 8037,
+          "february_raw": 33191,
+          "february": 4269
+        },
+        {
+          "code": 35,
+          "tag": "tiktok",
+          "name": "TikTok",
+          "provider": "",
+          "january_raw": 11451,
+          "january": 4216,
+          "february_raw": 10114,
+          "february": 3357
+        },
+        {
+          "code": 36,
+          "tag": "snapchat",
+          "name": "Snapchat",
+          "provider": "",
+          "january_raw": 50007,
+          "january": 28517,
+          "february_raw": 49787,
+          "february": 21352
+        },
+        {
+          "code": 48,
+          "tag": "spotify",
+          "name": "Spotify",
+          "provider": "",
+          "january_raw": 16429,
+          "january": 5768,
+          "february_raw": 15311,
+          "february": 3688
+        },
+        {
+          "code": 50,
+          "tag": "discord",
+          "name": "Discord",
+          "provider": "",
+          "january_raw": 5034,
+          "january": 2531,
+          "february_raw": 4192,
+          "february": 1818
+        },
+        {
+          "code": 33,
+          "tag": "microsoft-outlook",
+          "name": "MS Outlook",
+          "provider": "microsoft",
+          "january_raw": 15433,
+          "january": 795,
+          "february_raw": 14259,
+          "february": 521
+        },
+        {
+          "code": 37,
+          "tag": "unitygames",
+          "name": "Unity Games",
+          "provider": "",
+          "january_raw": 3937,
+          "january": 580,
+          "february_raw": 4075,
+          "february": 158
+        },
+        {
+          "code": 38,
+          "tag": "jsdelivr",
+          "name": "JsDelivr",
+          "provider": "",
+          "january_raw": 985,
+          "january": 317,
+          "february_raw": 411,
+          "february": 85
+        },
+        {
+          "code": 39,
+          "tag": "cloudflare-cdnjs",
+          "name": "Cloudflare CDNjs",
+          "provider": "",
+          "january_raw": 462,
+          "january": 227,
+          "february_raw": 226,
+          "february": 64
+        },
+        {
+          "code": 40,
+          "tag": "apple-privaterelay",
+          "name": "Apple iCloud Private Relay",
+          "provider": "",
+          "january_raw": 42185,
+          "january": 16815,
+          "february_raw": 54422,
+          "february": 15063
+        },
+        {
+          "code": 41,
+          "tag": "dns-doh",
+          "name": "DoH (5 providers)",
+          "provider": "",
+          "january_raw": 5331,
+          "january": 3257,
+          "february_raw": 5129,
+          "february": 2119
+        },
+        {
+          "code": 43,
+          "tag": "openx",
+          "name": "Openx",
+          "provider": "",
+          "january_raw": 2419,
+          "january": 2004,
+          "february_raw": 902,
+          "february": 649
+        },
+        {
+          "code": 44,
+          "tag": "connectad",
+          "name": "ConnectAd",
+          "provider": "",
+          "january_raw": 735,
+          "january": 366,
+          "february_raw": 310,
+          "february": 118
+        },
+        {
+          "code": 49,
+          "tag": "usercentrics",
+          "name": "Usercentrics",
+          "provider": "",
+          "january_raw": 349,
+          "january": 227,
+          "february_raw": 178,
+          "february": 50
+        },
+        {
+          "code": 25,
+          "tag": "facebook-graph",
+          "name": "Facebook Graph API",
+          "provider": "facebook",
+          "january_raw": 36206,
+          "january": 5581,
+          "february_raw": 33535,
+          "february": 2087
+        },
+        {
+          "code": 26,
+          "tag": "facebook-media",
+          "name": "Facebook Media",
+          "provider": "facebook",
+          "january_raw": 12685,
+          "january": 6233,
+          "february_raw": 10224,
+          "february": 3469
+        },
+        {
+          "code": 27,
+          "tag": "facebook-web",
+          "name": "Facebook Web",
+          "provider": "facebook",
+          "january_raw": 12305,
+          "january": 1900,
+          "february_raw": 10948,
+          "february": 602
+        },
+        {
+          "code": 32,
+          "tag": "whatsapp",
+          "name": "WhatsApp",
+          "provider": "facebook",
+          "january_raw": 4133,
+          "january": 291,
+          "february_raw": 8518,
+          "february": 234
+        },
+        {
+          "code": 34,
+          "tag": "microsoft-substrate",
+          "name": "MS Substrate Services",
+          "provider": "microsoft",
+          "january_raw": 533,
+          "january": 395,
+          "february_raw": 442,
+          "february": 243
+        }
+      ]
+    },
+    "google20": {
+      "codes": [
+        14,
+        31,
+        35,
+        36,
+        48,
+        50,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        13,
+        16,
+        17,
+        20,
+        21
+      ],
+      "classes": [
+        "youtube",
+        "instagram",
+        "tiktok",
+        "snapchat",
+        "spotify",
+        "discord",
+        "google-www",
+        "google-play",
+        "google-services",
+        "google-gstatic",
+        "google-usercontent",
+        "google-authentication",
+        "google-fonts",
+        "google-drive",
+        "google-docs",
+        "google-translate",
+        "google-ads",
+        "google-safebrowsing",
+        "google-imasdk",
+        "google-calendar"
+      ],
+      "services": [
+        {
+          "code": 14,
+          "tag": "youtube",
+          "name": "Youtube",
+          "provider": "google",
+          "january_raw": 82344,
+          "january": 23984,
+          "february_raw": 54731,
+          "february": 7520
+        },
+        {
+          "code": 31,
+          "tag": "instagram",
+          "name": "Instagram",
+          "provider": "facebook",
+          "january_raw": 34775,
+          "january": 8037,
+          "february_raw": 33191,
+          "february": 4269
+        },
+        {
+          "code": 35,
+          "tag": "tiktok",
+          "name": "TikTok",
+          "provider": "",
+          "january_raw": 11451,
+          "january": 4216,
+          "february_raw": 10114,
+          "february": 3357
+        },
+        {
+          "code": 36,
+          "tag": "snapchat",
+          "name": "Snapchat",
+          "provider": "",
+          "january_raw": 50007,
+          "january": 28517,
+          "february_raw": 49787,
+          "february": 21352
+        },
+        {
+          "code": 48,
+          "tag": "spotify",
+          "name": "Spotify",
+          "provider": "",
+          "january_raw": 16429,
+          "january": 5768,
+          "february_raw": 15311,
+          "february": 3688
+        },
+        {
+          "code": 50,
+          "tag": "discord",
+          "name": "Discord",
+          "provider": "",
+          "january_raw": 5034,
+          "january": 2531,
+          "february_raw": 4192,
+          "february": 1818
+        },
+        {
+          "code": 1,
+          "tag": "google-www",
+          "name": "Google Search & Maps",
+          "provider": "google",
+          "january_raw": 32849,
+          "january": 13126,
+          "february_raw": 23463,
+          "february": 4549
+        },
+        {
+          "code": 2,
+          "tag": "google-play",
+          "name": "Google Play",
+          "provider": "google",
+          "january_raw": 72703,
+          "january": 22441,
+          "february_raw": 16038,
+          "february": 3538
+        },
+        {
+          "code": 3,
+          "tag": "google-services",
+          "name": "Google Backend Services",
+          "provider": "google",
+          "january_raw": 29999,
+          "january": 12643,
+          "february_raw": 20482,
+          "february": 5979
+        },
+        {
+          "code": 4,
+          "tag": "google-gstatic",
+          "name": "Google Gstatic",
+          "provider": "google",
+          "january_raw": 36884,
+          "january": 17331,
+          "february_raw": 21492,
+          "february": 8197
+        },
+        {
+          "code": 5,
+          "tag": "google-usercontent",
+          "name": "Google User Content",
+          "provider": "google",
+          "january_raw": 22056,
+          "january": 5949,
+          "february_raw": 17036,
+          "february": 1352
+        },
+        {
+          "code": 6,
+          "tag": "google-authentication",
+          "name": "Google Authentication",
+          "provider": "google",
+          "january_raw": 12046,
+          "january": 5031,
+          "february_raw": 8072,
+          "february": 1365
+        },
+        {
+          "code": 8,
+          "tag": "google-fonts",
+          "name": "Google Fonts",
+          "provider": "google",
+          "january_raw": 17358,
+          "january": 6843,
+          "february_raw": 10520,
+          "february": 1924
+        },
+        {
+          "code": 9,
+          "tag": "google-drive",
+          "name": "Google Drive",
+          "provider": "google",
+          "january_raw": 1238,
+          "january": 838,
+          "february_raw": 598,
+          "february": 126
+        },
+        {
+          "code": 10,
+          "tag": "google-docs",
+          "name": "Google Docs",
+          "provider": "google",
+          "january_raw": 1310,
+          "january": 829,
+          "february_raw": 974,
+          "february": 305
+        },
+        {
+          "code": 13,
+          "tag": "google-translate",
+          "name": "Google Translate",
+          "provider": "google",
+          "january_raw": 1373,
+          "january": 1091,
+          "february_raw": 774,
+          "february": 299
+        },
+        {
+          "code": 16,
+          "tag": "google-ads",
+          "name": "Google Analytics & Ads",
+          "provider": "google",
+          "january_raw": 112841,
+          "january": 42026,
+          "february_raw": 53786,
+          "february": 11470
+        },
+        {
+          "code": 17,
+          "tag": "google-safebrowsing",
+          "name": "Google Safe Browsing API",
+          "provider": "google",
+          "january_raw": 5953,
+          "january": 4518,
+          "february_raw": 1712,
+          "february": 1060
+        },
+        {
+          "code": 20,
+          "tag": "google-imasdk",
+          "name": "Google IMA SDK",
+          "provider": "google",
+          "january_raw": 1310,
+          "january": 823,
+          "february_raw": 858,
+          "february": 122
+        },
+        {
+          "code": 21,
+          "tag": "google-calendar",
+          "name": "Google Calendar",
+          "provider": "google",
+          "january_raw": 19846,
+          "january": 2898,
+          "february_raw": 19849,
+          "february": 494
+        }
+      ]
+    },
+    "reference6": {
+      "codes": [
+        14,
+        31,
+        35,
+        36,
+        48,
+        50
+      ],
+      "classes": [
+        "youtube",
+        "instagram",
+        "tiktok",
+        "snapchat",
+        "spotify",
+        "discord"
+      ],
+      "services": [
+        {
+          "code": 14,
+          "tag": "youtube",
+          "name": "Youtube",
+          "provider": "google",
+          "january_raw": 82344,
+          "january": 23984,
+          "february_raw": 54731,
+          "february": 7520
+        },
+        {
+          "code": 31,
+          "tag": "instagram",
+          "name": "Instagram",
+          "provider": "facebook",
+          "january_raw": 34775,
+          "january": 8037,
+          "february_raw": 33191,
+          "february": 4269
+        },
+        {
+          "code": 35,
+          "tag": "tiktok",
+          "name": "TikTok",
+          "provider": "",
+          "january_raw": 11451,
+          "january": 4216,
+          "february_raw": 10114,
+          "february": 3357
+        },
+        {
+          "code": 36,
+          "tag": "snapchat",
+          "name": "Snapchat",
+          "provider": "",
+          "january_raw": 50007,
+          "january": 28517,
+          "february_raw": 49787,
+          "february": 21352
+        },
+        {
+          "code": 48,
+          "tag": "spotify",
+          "name": "Spotify",
+          "provider": "",
+          "january_raw": 16429,
+          "january": 5768,
+          "february_raw": 15311,
+          "february": 3688
+        },
+        {
+          "code": 50,
+          "tag": "discord",
+          "name": "Discord",
+          "provider": "",
+          "january_raw": 5034,
+          "january": 2531,
+          "february_raw": 4192,
+          "february": 1818
+        }
+      ]
+    }
+  },
+  "groups": {
+    "diverse20_p5_seed56": {
+      "cohort": "diverse20",
+      "packets": 5,
+      "seed": 56,
+      "train_source_sha256": "dee901e9e2cee4a60739b575f1f71a9621a924623f3c99ce96957d99729bd966",
+      "validation_source_sha256": "986b4deb6ee3937cee94916b47cb1e371363168b0ce91de0a96c1805b0a8e897",
+      "teacher": {
+        "binding": {
+          "checkpoint_sha256": "c1bde6c79208503824ef24a99f88a423f166a9cc43f86258b0b51cf31917fe1f",
+          "train_sha256": "dee901e9e2cee4a60739b575f1f71a9621a924623f3c99ce96957d99729bd966",
+          "packets": 5,
+          "classes": [
+            "youtube",
+            "instagram",
+            "tiktok",
+            "snapchat",
+            "spotify",
+            "discord",
+            "microsoft-outlook",
+            "unitygames",
+            "jsdelivr",
+            "cloudflare-cdnjs",
+            "apple-privaterelay",
+            "dns-doh",
+            "openx",
+            "connectad",
+            "usercentrics",
+            "facebook-graph",
+            "facebook-media",
+            "facebook-web",
+            "whatsapp",
+            "microsoft-substrate"
+          ]
+        },
+        "sha256": "69f4d31ad00e704800b7716b7b993b3cc283d00715415d562705a6687a217aa2"
+      },
+      "initial": "initial/diverse20_random_seed56.pt"
+    },
+    "diverse20_p30_seed56": {
+      "cohort": "diverse20",
+      "packets": 30,
+      "seed": 56,
+      "train_source_sha256": "dee901e9e2cee4a60739b575f1f71a9621a924623f3c99ce96957d99729bd966",
+      "validation_source_sha256": "986b4deb6ee3937cee94916b47cb1e371363168b0ce91de0a96c1805b0a8e897",
+      "teacher": {
+        "binding": {
+          "checkpoint_sha256": "ed8c80f7b4be572df8d276091561d28f65449a83d0eb15454ac4854ba7f55afb",
+          "train_sha256": "dee901e9e2cee4a60739b575f1f71a9621a924623f3c99ce96957d99729bd966",
+          "packets": 30,
+          "classes": [
+            "youtube",
+            "instagram",
+            "tiktok",
+            "snapchat",
+            "spotify",
+            "discord",
+            "microsoft-outlook",
+            "unitygames",
+            "jsdelivr",
+            "cloudflare-cdnjs",
+            "apple-privaterelay",
+            "dns-doh",
+            "openx",
+            "connectad",
+            "usercentrics",
+            "facebook-graph",
+            "facebook-media",
+            "facebook-web",
+            "whatsapp",
+            "microsoft-substrate"
+          ]
+        },
+        "sha256": "f328ca9196b1542dc2d68cc20aed7af9c3accba69bee60625d6557022d389873"
+      },
+      "initial": "initial/diverse20_random_seed56.pt"
+    },
+    "google20_p5_seed56": {
+      "cohort": "google20",
+      "packets": 5,
+      "seed": 56,
+      "train_source_sha256": "a2ee17df360601c60ba6599f39ea2edfc4cda2db20a47620a02b57cd98fdef18",
+      "validation_source_sha256": "279498fe391e946e94a3bf2ad07d088185507d41b50684736b392ec184d4dba9",
+      "teacher": {
+        "binding": {
+          "checkpoint_sha256": "82b307eb2ea3c233a0e01b0bc6f8fb6b126a85a48548461bb7387d64c9245709",
+          "train_sha256": "a2ee17df360601c60ba6599f39ea2edfc4cda2db20a47620a02b57cd98fdef18",
+          "packets": 5,
+          "classes": [
+            "youtube",
+            "instagram",
+            "tiktok",
+            "snapchat",
+            "spotify",
+            "discord",
+            "google-www",
+            "google-play",
+            "google-services",
+            "google-gstatic",
+            "google-usercontent",
+            "google-authentication",
+            "google-fonts",
+            "google-drive",
+            "google-docs",
+            "google-translate",
+            "google-ads",
+            "google-safebrowsing",
+            "google-imasdk",
+            "google-calendar"
+          ]
+        },
+        "sha256": "4a6c342ef4ec74a5e6c915401b75b539d92322dc711a9c2518a5a830dd26e774"
+      },
+      "initial": "initial/google20_random_seed56.pt"
+    },
+    "google20_p30_seed56": {
+      "cohort": "google20",
+      "packets": 30,
+      "seed": 56,
+      "train_source_sha256": "a2ee17df360601c60ba6599f39ea2edfc4cda2db20a47620a02b57cd98fdef18",
+      "validation_source_sha256": "279498fe391e946e94a3bf2ad07d088185507d41b50684736b392ec184d4dba9",
+      "teacher": {
+        "binding": {
+          "checkpoint_sha256": "6a9fc1c6d8d6f5455fbea51b848beb553e386ff64df686ba1d8866a5209e7f25",
+          "train_sha256": "a2ee17df360601c60ba6599f39ea2edfc4cda2db20a47620a02b57cd98fdef18",
+          "packets": 30,
+          "classes": [
+            "youtube",
+            "instagram",
+            "tiktok",
+            "snapchat",
+            "spotify",
+            "discord",
+            "google-www",
+            "google-play",
+            "google-services",
+            "google-gstatic",
+            "google-usercontent",
+            "google-authentication",
+            "google-fonts",
+            "google-drive",
+            "google-docs",
+            "google-translate",
+            "google-ads",
+            "google-safebrowsing",
+            "google-imasdk",
+            "google-calendar"
+          ]
+        },
+        "sha256": "1b79188aad866a55809877ee39a4d420244b3399f7804bae54e0521d40991e59"
+      },
+      "initial": "initial/google20_random_seed56.pt"
+    },
+    "diverse20_p5_seed57": {
+      "cohort": "diverse20",
+      "packets": 5,
+      "seed": 57,
+      "train_source_sha256": "fcfc6d4191e095d11034058e8c23289dbff9bfec9d03f374be8a24a2545cb232",
+      "validation_source_sha256": "1dd32d078dac1bdef2eabcb731f259cdef20173a9da7fd2d70cc1f0e9a017812",
+      "teacher": {
+        "binding": {
+          "checkpoint_sha256": "83482ad47f606db30094c06f1cbc97206d953fbfe5c99270de2b4cc5d1194ae5",
+          "train_sha256": "fcfc6d4191e095d11034058e8c23289dbff9bfec9d03f374be8a24a2545cb232",
+          "packets": 5,
+          "classes": [
+            "youtube",
+            "instagram",
+            "tiktok",
+            "snapchat",
+            "spotify",
+            "discord",
+            "microsoft-outlook",
+            "unitygames",
+            "jsdelivr",
+            "cloudflare-cdnjs",
+            "apple-privaterelay",
+            "dns-doh",
+            "openx",
+            "connectad",
+            "usercentrics",
+            "facebook-graph",
+            "facebook-media",
+            "facebook-web",
+            "whatsapp",
+            "microsoft-substrate"
+          ]
+        },
+        "sha256": "70816612cd36c745e7a6f2294907a29588f4df97377688db3b935cc430cdb649"
+      },
+      "initial": "initial/diverse20_random_seed57.pt"
+    },
+    "diverse20_p30_seed57": {
+      "cohort": "diverse20",
+      "packets": 30,
+      "seed": 57,
+      "train_source_sha256": "fcfc6d4191e095d11034058e8c23289dbff9bfec9d03f374be8a24a2545cb232",
+      "validation_source_sha256": "1dd32d078dac1bdef2eabcb731f259cdef20173a9da7fd2d70cc1f0e9a017812",
+      "teacher": {
+        "binding": {
+          "checkpoint_sha256": "ddcde06eabf2617478c51f20371d49620c526020cc52da389db379d2dc82308c",
+          "train_sha256": "fcfc6d4191e095d11034058e8c23289dbff9bfec9d03f374be8a24a2545cb232",
+          "packets": 30,
+          "classes": [
+            "youtube",
+            "instagram",
+            "tiktok",
+            "snapchat",
+            "spotify",
+            "discord",
+            "microsoft-outlook",
+            "unitygames",
+            "jsdelivr",
+            "cloudflare-cdnjs",
+            "apple-privaterelay",
+            "dns-doh",
+            "openx",
+            "connectad",
+            "usercentrics",
+            "facebook-graph",
+            "facebook-media",
+            "facebook-web",
+            "whatsapp",
+            "microsoft-substrate"
+          ]
+        },
+        "sha256": "250f69b46423d4ba4fdbb9c19ac4e237d854842fd841ef1e4b1407016ebf0e99"
+      },
+      "initial": "initial/diverse20_random_seed57.pt"
+    },
+    "google20_p5_seed57": {
+      "cohort": "google20",
+      "packets": 5,
+      "seed": 57,
+      "train_source_sha256": "9d4727fd76168e6680e6645df8a977c6f7e84a0d65cc18efa882ea6ebca5032c",
+      "validation_source_sha256": "f77278769598cf74a472a042b953e6e991a98a6785f58a20e787b1da41e2dfd9",
+      "teacher": {
+        "binding": {
+          "checkpoint_sha256": "cf1f5c5616efc4b663a3713dbe8fcd74586ca826673ff570fa8d765df35f1bcb",
+          "train_sha256": "9d4727fd76168e6680e6645df8a977c6f7e84a0d65cc18efa882ea6ebca5032c",
+          "packets": 5,
+          "classes": [
+            "youtube",
+            "instagram",
+            "tiktok",
+            "snapchat",
+            "spotify",
+            "discord",
+            "google-www",
+            "google-play",
+            "google-services",
+            "google-gstatic",
+            "google-usercontent",
+            "google-authentication",
+            "google-fonts",
+            "google-drive",
+            "google-docs",
+            "google-translate",
+            "google-ads",
+            "google-safebrowsing",
+            "google-imasdk",
+            "google-calendar"
+          ]
+        },
+        "sha256": "a5fcccda4f317b31510ca36f6cdd80ff69be4cb9de4395302d53b3696de46f85"
+      },
+      "initial": "initial/google20_random_seed57.pt"
+    },
+    "google20_p30_seed57": {
+      "cohort": "google20",
+      "packets": 30,
+      "seed": 57,
+      "train_source_sha256": "9d4727fd76168e6680e6645df8a977c6f7e84a0d65cc18efa882ea6ebca5032c",
+      "validation_source_sha256": "f77278769598cf74a472a042b953e6e991a98a6785f58a20e787b1da41e2dfd9",
+      "teacher": {
+        "binding": {
+          "checkpoint_sha256": "ea917d9ea4575ce0b2d1d02622784501f35e0c36855c23bc747f15cfc5385dba",
+          "train_sha256": "9d4727fd76168e6680e6645df8a977c6f7e84a0d65cc18efa882ea6ebca5032c",
+          "packets": 30,
+          "classes": [
+            "youtube",
+            "instagram",
+            "tiktok",
+            "snapchat",
+            "spotify",
+            "discord",
+            "google-www",
+            "google-play",
+            "google-services",
+            "google-gstatic",
+            "google-usercontent",
+            "google-authentication",
+            "google-fonts",
+            "google-drive",
+            "google-docs",
+            "google-translate",
+            "google-ads",
+            "google-safebrowsing",
+            "google-imasdk",
+            "google-calendar"
+          ]
+        },
+        "sha256": "77c4d4ac954d237e3f7d122c079634e422fac5c3e965aee8535322ab22201526"
+      },
+      "initial": "initial/google20_random_seed57.pt"
+    },
+    "reference6_p30_seed55": {
+      "cohort": "reference6",
+      "packets": 30,
+      "seed": 55,
+      "train_source_sha256": "4f2dd7b8b938ec89cf3cb76c4eb6b53709a78b67db42b30c6903be659d7857f1",
+      "validation_source_sha256": "07547343a101521916530c76a129d46603320336817426d77edb94b57c565d7f",
+      "teacher": {
+        "binding": {
+          "checkpoint_sha256": "d80474ac1c0f0f360afc46fd784786161ca47a15a53ac9f4b9ef3a4b142aafe0",
+          "train_sha256": "4f2dd7b8b938ec89cf3cb76c4eb6b53709a78b67db42b30c6903be659d7857f1",
+          "packets": 30,
+          "classes": [
+            "youtube",
+            "instagram",
+            "tiktok",
+            "snapchat",
+            "spotify",
+            "discord"
+          ]
+        },
+        "sha256": "b44ad64c6cc077b0672b5c4ea4d7f372f49c2064964d5b4bfa6f0385d9e0fa48"
+      },
+      "initial": "initial/reference6_public_seed55.pt"
+    },
+    "google20_p30_seed55": {
+      "cohort": "google20",
+      "packets": 30,
+      "seed": 55,
+      "train_source_sha256": "97a6a20786a9f8bc9f7841f2dde4c6b71ea1fbf0ee6efd2556d4382657bf1fb7",
+      "validation_source_sha256": "2828ebbe29b8608bb4328afa4343087cc11cc351e5f869ca419b5899c926cb44",
+      "teacher": {
+        "binding": {
+          "checkpoint_sha256": "a0eb7da8ab02d329eb0a399c003bd865029f3d8ec4d9baf768fc3124118392b1",
+          "train_sha256": "97a6a20786a9f8bc9f7841f2dde4c6b71ea1fbf0ee6efd2556d4382657bf1fb7",
+          "packets": 30,
+          "classes": [
+            "youtube",
+            "instagram",
+            "tiktok",
+            "snapchat",
+            "spotify",
+            "discord",
+            "google-www",
+            "google-play",
+            "google-services",
+            "google-gstatic",
+            "google-usercontent",
+            "google-authentication",
+            "google-fonts",
+            "google-drive",
+            "google-docs",
+            "google-translate",
+            "google-ads",
+            "google-safebrowsing",
+            "google-imasdk",
+            "google-calendar"
+          ]
+        },
+        "sha256": "92db6ed60ef90d4af0d0c920dd6359a7064fed5652e1867566268901b6741ec2"
+      },
+      "initial": "initial/google20_public_seed55.pt"
+    }
+  },
+  "jobs": [
+    {
+      "name": "diverse20_p5_seed56_R",
+      "group": "diverse20_p5_seed56",
+      "arm": "R",
+      "mode": "random",
+      "alpha": 0.5,
+      "phase": "replication"
+    },
+    {
+      "name": "diverse20_p5_seed56_S",
+      "group": "diverse20_p5_seed56",
+      "arm": "S",
+      "mode": "random",
+      "alpha": 0.0,
+      "phase": "replication"
+    },
+    {
+      "name": "diverse20_p30_seed56_R",
+      "group": "diverse20_p30_seed56",
+      "arm": "R",
+      "mode": "random",
+      "alpha": 0.5,
+      "phase": "replication"
+    },
+    {
+      "name": "diverse20_p30_seed56_S",
+      "group": "diverse20_p30_seed56",
+      "arm": "S",
+      "mode": "random",
+      "alpha": 0.0,
+      "phase": "replication"
+    },
+    {
+      "name": "google20_p5_seed56_R",
+      "group": "google20_p5_seed56",
+      "arm": "R",
+      "mode": "random",
+      "alpha": 0.5,
+      "phase": "replication"
+    },
+    {
+      "name": "google20_p5_seed56_S",
+      "group": "google20_p5_seed56",
+      "arm": "S",
+      "mode": "random",
+      "alpha": 0.0,
+      "phase": "replication"
+    },
+    {
+      "name": "google20_p30_seed56_R",
+      "group": "google20_p30_seed56",
+      "arm": "R",
+      "mode": "random",
+      "alpha": 0.5,
+      "phase": "replication"
+    },
+    {
+      "name": "google20_p30_seed56_S",
+      "group": "google20_p30_seed56",
+      "arm": "S",
+      "mode": "random",
+      "alpha": 0.0,
+      "phase": "replication"
+    },
+    {
+      "name": "diverse20_p5_seed57_R",
+      "group": "diverse20_p5_seed57",
+      "arm": "R",
+      "mode": "random",
+      "alpha": 0.5,
+      "phase": "replication"
+    },
+    {
+      "name": "diverse20_p5_seed57_S",
+      "group": "diverse20_p5_seed57",
+      "arm": "S",
+      "mode": "random",
+      "alpha": 0.0,
+      "phase": "replication"
+    },
+    {
+      "name": "diverse20_p30_seed57_R",
+      "group": "diverse20_p30_seed57",
+      "arm": "R",
+      "mode": "random",
+      "alpha": 0.5,
+      "phase": "replication"
+    },
+    {
+      "name": "diverse20_p30_seed57_S",
+      "group": "diverse20_p30_seed57",
+      "arm": "S",
+      "mode": "random",
+      "alpha": 0.0,
+      "phase": "replication"
+    },
+    {
+      "name": "google20_p5_seed57_R",
+      "group": "google20_p5_seed57",
+      "arm": "R",
+      "mode": "random",
+      "alpha": 0.5,
+      "phase": "replication"
+    },
+    {
+      "name": "google20_p5_seed57_S",
+      "group": "google20_p5_seed57",
+      "arm": "S",
+      "mode": "random",
+      "alpha": 0.0,
+      "phase": "replication"
+    },
+    {
+      "name": "google20_p30_seed57_R",
+      "group": "google20_p30_seed57",
+      "arm": "R",
+      "mode": "random",
+      "alpha": 0.5,
+      "phase": "replication"
+    },
+    {
+      "name": "google20_p30_seed57_S",
+      "group": "google20_p30_seed57",
+      "arm": "S",
+      "mode": "random",
+      "alpha": 0.0,
+      "phase": "replication"
+    },
+    {
+      "name": "reference6_p30_seed55_KD0p0",
+      "group": "reference6_p30_seed55",
+      "arm": "C",
+      "mode": "public",
+      "alpha": 0.0,
+      "phase": "weight_probe"
+    },
+    {
+      "name": "reference6_p30_seed55_KD0p1",
+      "group": "reference6_p30_seed55",
+      "arm": "D",
+      "mode": "public",
+      "alpha": 0.1,
+      "phase": "weight_probe"
+    },
+    {
+      "name": "reference6_p30_seed55_KD0p25",
+      "group": "reference6_p30_seed55",
+      "arm": "D",
+      "mode": "public",
+      "alpha": 0.25,
+      "phase": "weight_probe"
+    },
+    {
+      "name": "reference6_p30_seed55_KD0p5",
+      "group": "reference6_p30_seed55",
+      "arm": "D",
+      "mode": "public",
+      "alpha": 0.5,
+      "phase": "weight_probe"
+    },
+    {
+      "name": "google20_p30_seed55_KD0p1",
+      "group": "google20_p30_seed55",
+      "arm": "D",
+      "mode": "public",
+      "alpha": 0.1,
+      "phase": "weight_probe"
+    },
+    {
+      "name": "google20_p30_seed55_KD0p25",
+      "group": "google20_p30_seed55",
+      "arm": "D",
+      "mode": "public",
+      "alpha": 0.25,
+      "phase": "weight_probe"
+    }
+  ],
+  "prior": {
+    "diverse20_p5_seed55_R": {
+      "checkpoint_sha256": "c7f0aabfdc0ab29618e32ba1cbe64d25c15fe4e2c76301b22fabd0ed7e6d1c48",
+      "origin": "2026-10-05 T4 seed55 pilot"
+    },
+    "diverse20_p5_seed55_S": {
+      "checkpoint_sha256": "73da30c77eea635ffd95b4c1ad5013cd578de161f164da56ff31226de0169293",
+      "origin": "2026-10-05 T4 seed55 pilot"
+    },
+    "diverse20_p5_seed55_D": {
+      "checkpoint_sha256": "22d7128e499d3dd386cb7883894cd51da7d1b2956a3dd68f007c9804c843378e",
+      "origin": "2026-10-05 T4 seed55 pilot"
+    },
+    "diverse20_p5_seed55_C": {
+      "checkpoint_sha256": "9ee6d77c86488498a7a5c201b2676785ac6644a1322be08a436a68912345dd74",
+      "origin": "2026-10-05 T4 seed55 pilot"
+    },
+    "diverse20_p30_seed55_R": {
+      "checkpoint_sha256": "5a11697ae3b8595bc0b2088db3d54e32776d50824da6a05d0a231f50f299d837",
+      "origin": "2026-10-05 T4 seed55 pilot"
+    },
+    "diverse20_p30_seed55_S": {
+      "checkpoint_sha256": "8ff8f46a7aeeaa424ac04c8bf6bd2a9496dd784492af52f8f88f1b31ce9d70d0",
+      "origin": "2026-10-05 T4 seed55 pilot"
+    },
+    "diverse20_p30_seed55_D": {
+      "checkpoint_sha256": "a44de95c8866702faab75f6dc58d7079dde08e88a3f4a72196ed587293caa602",
+      "origin": "2026-10-05 T4 seed55 pilot"
+    },
+    "diverse20_p30_seed55_C": {
+      "checkpoint_sha256": "657ca236e3710a275c356de81c253dd234e6079a68fad8182c2de4d428ed53a8",
+      "origin": "2026-10-05 T4 seed55 pilot"
+    },
+    "google20_p5_seed55_R": {
+      "checkpoint_sha256": "487776a022ce999a79fe18a426b8dbd4eaa5d2b7b22830e0caac01307f72c2d8",
+      "origin": "2026-10-05 T4 seed55 pilot"
+    },
+    "google20_p5_seed55_S": {
+      "checkpoint_sha256": "bbe77772da3c0ab22cfe41ed9a42b1f54ee4c15d17cec9c518efeeb35982f33e",
+      "origin": "2026-10-05 T4 seed55 pilot"
+    },
+    "google20_p5_seed55_D": {
+      "checkpoint_sha256": "0883d24a2134f38056bd243a0f5d534ddab6f7348096942836004e526da776b8",
+      "origin": "2026-10-05 T4 seed55 pilot"
+    },
+    "google20_p5_seed55_C": {
+      "checkpoint_sha256": "5f98a5a0d3be13ad48104c84b3e1bf02d55c775fdeffcc4b694a3a77237e189e",
+      "origin": "2026-10-05 T4 seed55 pilot"
+    },
+    "google20_p30_seed55_R": {
+      "checkpoint_sha256": "9367672c7288e4ed9a755340dc6384cdd58b631775cec08a638beb01e2af9663",
+      "origin": "2026-10-05 T4 seed55 pilot"
+    },
+    "google20_p30_seed55_S": {
+      "checkpoint_sha256": "9aa0d9b1c742b33489a6fe55bff2f58d751a102c8d75f267cc1f674dbe406810",
+      "origin": "2026-10-05 T4 seed55 pilot"
+    },
+    "google20_p30_seed55_D": {
+      "checkpoint_sha256": "4fd3115706d6ad04f6d4a1f025465937ff9b6a43333c0ddb11b9da8deb99c83a",
+      "origin": "2026-10-05 T4 seed55 pilot"
+    },
+    "google20_p30_seed55_C": {
+      "checkpoint_sha256": "dede8e3480d9c1de2f7e667cd8f5d022bd2c361c61ac88273a687db6523b83b3",
+      "origin": "2026-10-05 T4 seed55 pilot"
+    }
+  },
+  "files": {
+    "data/diverse20_p30_march.npz": "9c38da715f1bd196aaa464713ba31e269731762f07a9109533f1f2e524664273",
+    "data/diverse20_p30_seed56_targets.npz": "f328ca9196b1542dc2d68cc20aed7af9c3accba69bee60625d6557022d389873",
+    "data/diverse20_p30_seed56_train.npz": "0e6ab0afc57fd73e9c0889789dba353a0cf3483df4a1b7828518b024edcf60ca",
+    "data/diverse20_p30_seed56_validation.npz": "2cbefc7beea1adcce836cd14fddbdadf6023554196b641653076d51f533fe0ea",
+    "data/diverse20_p30_seed57_targets.npz": "250f69b46423d4ba4fdbb9c19ac4e237d854842fd841ef1e4b1407016ebf0e99",
+    "data/diverse20_p30_seed57_train.npz": "e63e51c6fc1064b96eabaa2b72aa005f352ce0d538fd1d2ea84f5606b8f66237",
+    "data/diverse20_p30_seed57_validation.npz": "c525c93f6e8e71241c6be51048398837c5a6db0987254db0e6729996c5d4ed90",
+    "data/diverse20_p5_march.npz": "170190e5d74e918ec0e49d41196fdb72c59e0e4d194a0a5a364c985be2966cef",
+    "data/diverse20_p5_seed56_targets.npz": "69f4d31ad00e704800b7716b7b993b3cc283d00715415d562705a6687a217aa2",
+    "data/diverse20_p5_seed56_train.npz": "708f0510ea967bea208d9e279a7435ae1a26bfa8d622009e0242bc6fdbfe3477",
+    "data/diverse20_p5_seed56_validation.npz": "cf81b7605806e558f1c2afe320e28a7c124f3bf6ae1a678ba24464679b0974dd",
+    "data/diverse20_p5_seed57_targets.npz": "70816612cd36c745e7a6f2294907a29588f4df97377688db3b935cc430cdb649",
+    "data/diverse20_p5_seed57_train.npz": "d037b7ecf708abec1821f0d3f9e4e2b101dd52cb1afe93c5c4ec7447a68121e2",
+    "data/diverse20_p5_seed57_validation.npz": "407ef1425eb950b54f3ee7d53b01a8046cf42685a8af5871bf5680d6ced4a161",
+    "data/google20_p30_march.npz": "36d0c64e51d5ce3d776ed20faf3e144c927eb5b87a4f32305ef5a93dcbe68a0e",
+    "data/google20_p30_seed55_targets.npz": "92db6ed60ef90d4af0d0c920dd6359a7064fed5652e1867566268901b6741ec2",
+    "data/google20_p30_seed55_train.npz": "a69d73fe1c65775fc10ce5c9b9d0eae2a60067c6aa9d1e5a5e3ef79c64e97eb3",
+    "data/google20_p30_seed55_validation.npz": "74c336bdc76494dd9308530d53666a99d2c0adce666228d97514dad0a9de2055",
+    "data/google20_p30_seed56_targets.npz": "1b79188aad866a55809877ee39a4d420244b3399f7804bae54e0521d40991e59",
+    "data/google20_p30_seed56_train.npz": "72a02b2665500e3c70bbde0ef55fbe4b9d4e8846b9d7b31eadd3750eb96ef127",
+    "data/google20_p30_seed56_validation.npz": "3da4a9a594936ad7368907bcea78a8650029ddc3946f006374a5069df015af84",
+    "data/google20_p30_seed57_targets.npz": "77c4d4ac954d237e3f7d122c079634e422fac5c3e965aee8535322ab22201526",
+    "data/google20_p30_seed57_train.npz": "c687bf109398d2912bcc41c8926d87f9ef9187b32e5d4632ab927040b995018c",
+    "data/google20_p30_seed57_validation.npz": "450323d3b742d5f6567c345ed48de829cb50ca9b3c23bc9920474dc7ea91bdac",
+    "data/google20_p5_march.npz": "0140ae7aea2b0f5a8e8a34d8f679d9096ffeec9aa8014ec3ceeb3fb2453db215",
+    "data/google20_p5_seed56_targets.npz": "4a6c342ef4ec74a5e6c915401b75b539d92322dc711a9c2518a5a830dd26e774",
+    "data/google20_p5_seed56_train.npz": "a70864bdd2e753d0dd3ed8f02dc2c6e6510eba04544a61818951aa35aa38f01f",
+    "data/google20_p5_seed56_validation.npz": "d9c2edcc7c5c2ac59c0c350cc8a216966372d0105195ee53604850424e000b7b",
+    "data/google20_p5_seed57_targets.npz": "a5fcccda4f317b31510ca36f6cdd80ff69be4cb9de4395302d53b3696de46f85",
+    "data/google20_p5_seed57_train.npz": "1ca177c47d3d4d500f97ac0701c1543873d4f9aa9cae6559a8b8e3b228029ac1",
+    "data/google20_p5_seed57_validation.npz": "d9af0af86a47e941a4d2b26a236010f5a16da3c0da0a477b7f20b00b8d09d2cc",
+    "data/reference6_p30_march.npz": "a7f5b226d41fc13102402124aa33183076eed84635aa5298e430bc5acae32406",
+    "data/reference6_p30_seed55_targets.npz": "b44ad64c6cc077b0672b5c4ea4d7f372f49c2064964d5b4bfa6f0385d9e0fa48",
+    "data/reference6_p30_seed55_train.npz": "076954dbe6dbf4e7346c85d5c0ae7468f6e056142b77ed637942a7b9e7c9d1d7",
+    "data/reference6_p30_seed55_validation.npz": "cf713086d3a0ca72ac7a60aba2bf56beb93b632ad3d9943d3aacadba122bcbe1",
+    "initial/diverse20_random_seed56.pt": "07db57b81045f75f0c100e62efe29410f3baf33cf767a2c8270d637827144789",
+    "initial/diverse20_random_seed57.pt": "45841cbbe03c52c9371d5d83e5139aa16492bc9df72fdb4ccec4182e8e4682c5",
+    "initial/google20_public_seed55.pt": "7e52e1572e23a7b5b2c5f438f1ebd2b5ab55dbe5b3f314fc0918c8f310ae6dad",
+    "initial/google20_random_seed56.pt": "07db57b81045f75f0c100e62efe29410f3baf33cf767a2c8270d637827144789",
+    "initial/google20_random_seed57.pt": "45841cbbe03c52c9371d5d83e5139aa16492bc9df72fdb4ccec4182e8e4682c5",
+    "initial/reference6_public_seed55.pt": "eed6d3903d594414ebeb065ab27382280f873e30ca06210f5ee1c05bd0ba150f",
+    "prior/diverse20_p30_seed55_C/best.pt": "657ca236e3710a275c356de81c253dd234e6079a68fad8182c2de4d428ed53a8",
+    "prior/diverse20_p30_seed55_C/config.json": "47fd829e056ec35f90387d861ea1b48f45bcca186633a0151fe24d127356e5ce",
+    "prior/diverse20_p30_seed55_C/metrics.json": "437819a10c5ab17a2d6be6eb2a484a54d10941224a35641ad917c00f7980d4d4",
+    "prior/diverse20_p30_seed55_D/best.pt": "a44de95c8866702faab75f6dc58d7079dde08e88a3f4a72196ed587293caa602",
+    "prior/diverse20_p30_seed55_D/config.json": "aa8587bca676af207dd89f05dd59be03c05c2c64d5c3900daa1cb8e6daa04336",
+    "prior/diverse20_p30_seed55_D/metrics.json": "96fa9525800d0af887ee6f75b83a6ea8ba83e40b2a4b4408bc4af321792306d7",
+    "prior/diverse20_p30_seed55_R/best.pt": "5a11697ae3b8595bc0b2088db3d54e32776d50824da6a05d0a231f50f299d837",
+    "prior/diverse20_p30_seed55_R/config.json": "c9b9b69d25471100f3d6e2066f17277d4f95a2cc2f752ba328b6b7ecf508bcf2",
+    "prior/diverse20_p30_seed55_R/metrics.json": "e4d81743ff4236f44efbc4648e5df292d88d6b21b95a69a578ae379f28caaed4",
+    "prior/diverse20_p30_seed55_S/best.pt": "8ff8f46a7aeeaa424ac04c8bf6bd2a9496dd784492af52f8f88f1b31ce9d70d0",
+    "prior/diverse20_p30_seed55_S/config.json": "2311333a97696470970c3022a5084257beda82c0366faced0edd2bbfbefe51dc",
+    "prior/diverse20_p30_seed55_S/metrics.json": "4d1c1c45e72b3b23e3c9e1bbc0cfb96e59962df9b18eda9b4fa44838d354db1b",
+    "prior/diverse20_p5_seed55_C/best.pt": "9ee6d77c86488498a7a5c201b2676785ac6644a1322be08a436a68912345dd74",
+    "prior/diverse20_p5_seed55_C/config.json": "422def9490268f22a3e2662d8a1007f9a2a2c74d400e5afdc9b2ca9e7667f53d",
+    "prior/diverse20_p5_seed55_C/metrics.json": "621c34c524652ec81d4703b1927ebbdb98aae1bb2585410746069161457157bf",
+    "prior/diverse20_p5_seed55_D/best.pt": "22d7128e499d3dd386cb7883894cd51da7d1b2956a3dd68f007c9804c843378e",
+    "prior/diverse20_p5_seed55_D/config.json": "4eb2ceb94fa8bbe80bbc42875997393b121e31e1fa5ebcea8587ac00f8040e26",
+    "prior/diverse20_p5_seed55_D/metrics.json": "a24a989909e8cbb4ecad29678fa37d77aecf68ecf602cc5ec3b06a6f83f0adc7",
+    "prior/diverse20_p5_seed55_R/best.pt": "c7f0aabfdc0ab29618e32ba1cbe64d25c15fe4e2c76301b22fabd0ed7e6d1c48",
+    "prior/diverse20_p5_seed55_R/config.json": "c22a9cbb43cbf254847c208a558fc80a2794340fe5107be0157386061ed2fb21",
+    "prior/diverse20_p5_seed55_R/metrics.json": "6c0731f88b407dfdcf67e111ad499b43053be45f90d8e4492da4403d86dca9e0",
+    "prior/diverse20_p5_seed55_S/best.pt": "73da30c77eea635ffd95b4c1ad5013cd578de161f164da56ff31226de0169293",
+    "prior/diverse20_p5_seed55_S/config.json": "e45f6cf857aef4ce5c64ace094f1f629ee642be315fb12ff705a696dd176b3a1",
+    "prior/diverse20_p5_seed55_S/metrics.json": "9e1bacdcbf4f95606d8563c8f494f2569ee494b3194e0c9dd6fdccf691163fc7",
+    "prior/google20_p30_seed55_C/best.pt": "dede8e3480d9c1de2f7e667cd8f5d022bd2c361c61ac88273a687db6523b83b3",
+    "prior/google20_p30_seed55_C/config.json": "ec64b8a39522bb49ef285f620116739ab8b9b1bbfc8f3962ca29459eef9774ef",
+    "prior/google20_p30_seed55_C/metrics.json": "74c45a457b1c4c62c2314f9dad98cb222b8ac6d1beabc6bca046c040e2013beb",
+    "prior/google20_p30_seed55_D/best.pt": "4fd3115706d6ad04f6d4a1f025465937ff9b6a43333c0ddb11b9da8deb99c83a",
+    "prior/google20_p30_seed55_D/config.json": "0b2d09a13b056f2e92a0e97bb32b9bd89421cc9a66d5e03fa1fba040ec668205",
+    "prior/google20_p30_seed55_D/metrics.json": "99ce155efda1fb1179ead1c6f7620d13f885899f4fe660adb5e9186c2298a3e8",
+    "prior/google20_p30_seed55_R/best.pt": "9367672c7288e4ed9a755340dc6384cdd58b631775cec08a638beb01e2af9663",
+    "prior/google20_p30_seed55_R/config.json": "eb1179f19054d176f26922b7fc13f8df1f3b55ba60ba95272cee0cf9b4dedbbd",
+    "prior/google20_p30_seed55_R/metrics.json": "1c241fec947c8184c0e9152b3da341ac58dba99236760e4704941477a18f0a6a",
+    "prior/google20_p30_seed55_S/best.pt": "9aa0d9b1c742b33489a6fe55bff2f58d751a102c8d75f267cc1f674dbe406810",
+    "prior/google20_p30_seed55_S/config.json": "37dddd73f8f45ef68f5138a6b37fa3dbad9bad64558e4f1ce25fe25d9ee5f333",
+    "prior/google20_p30_seed55_S/metrics.json": "9293907fdffbc7a2cbbf615e5345195d203ecf38aff8e4744e0e395725fa58ef",
+    "prior/google20_p5_seed55_C/best.pt": "5f98a5a0d3be13ad48104c84b3e1bf02d55c775fdeffcc4b694a3a77237e189e",
+    "prior/google20_p5_seed55_C/config.json": "1487141c9f1833183ad57b42efe294c225c49117e44ca0b51dd0231fabbdf4dd",
+    "prior/google20_p5_seed55_C/metrics.json": "f22f3dc12dfba80b352f7ae30ef4c10cbd59aa1e446df6528c883ff13f8c597f",
+    "prior/google20_p5_seed55_D/best.pt": "0883d24a2134f38056bd243a0f5d534ddab6f7348096942836004e526da776b8",
+    "prior/google20_p5_seed55_D/config.json": "22c3186ee48721e67e59532dcafd9d177123092ba542c9491ac15d33dc1da44a",
+    "prior/google20_p5_seed55_D/metrics.json": "c970a61502d9a6b3ad23061ee0d50e6f6751226ad47f9cb7b99eced3d7570aa6",
+    "prior/google20_p5_seed55_R/best.pt": "487776a022ce999a79fe18a426b8dbd4eaa5d2b7b22830e0caac01307f72c2d8",
+    "prior/google20_p5_seed55_R/config.json": "6de580ca857e654f0122132617b0a2525d4892393a6ba2d5822a553b0dc38eba",
+    "prior/google20_p5_seed55_R/metrics.json": "88532c3dc3f69c62e32c326279bd3212a1cfb191997353d90a3b24f84cf77d9e",
+    "prior/google20_p5_seed55_S/best.pt": "bbe77772da3c0ab22cfe41ed9a42b1f54ee4c15d17cec9c518efeeb35982f33e",
+    "prior/google20_p5_seed55_S/config.json": "1d8f8fcd552c95ede1a80f03016bd2a9ae345321137802ca2f51e16f7d6edabf",
+    "prior/google20_p5_seed55_S/metrics.json": "e988945d9c0d41bdee548a7a309b7653add5a7e139726acfe0e843a0c697b3d4",
+    "study_model.py": "b90e39e3f7ae3e1962ad54a308c555ed8cb993167c779e82b2f90324a6e25119",
+    "trainer.py": "291fac82a12bebf85c2949fbadf4a7b13e0a47c33856c39eec4e5185fcbb749c",
+    "models.py": "1ae6d4e92a7f558d45ce2566cc51a06a533a2df0de09ba0b2434c4d0b9d3f62b",
+    "run_followup.py": "d0a3448d538a6d0f4cb5bb860d95b5e20482e6eb9fa86cd35e4037bedcbe4a9b"
+  },
+  "selection": "February macro-F1 then negative CE; epochs 26-50",
+  "limitations": [
+    "March has already been studied; retrospective temporal evaluation only",
+    "KD weight search is exploratory seed55 only; no selection on March",
+    "Fixed MPS teacher logits; paired student comparisons use CUDA",
+    "diverse20 is not 20 independent providers",
+    "One fixed test set; seed changes training/validation rows and initialization"
+  ]
+}

@@ -1,0 +1,1254 @@
+{
+  "status": "domain_coverage_original_weights_cached_decision_complete",
+  "source_strict_passed": false,
+  "source_historical_passed": false,
+  "existing_native_passed": false,
+  "prospective_partial_retention_passed": true,
+  "prospective_full_cohort_complete": false,
+  "all_admitted_checks_passed": false,
+  "all_declared_full_cohort_checks_passed": false,
+  "seeds": {
+    "42": {
+      "source_B_protection": {
+        "202505": {
+          "before": {
+            "n": 512,
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 207,
+            "correct_accepts": 182,
+            "wrong_accepts": 26,
+            "known_rejections": 48,
+            "unknown_accepts": 30,
+            "unknown_rejections": 226,
+            "argmax_incorrect": 49,
+            "correct_argmax_rejected": 25
+          },
+          "after": {
+            "n": 512,
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 207,
+            "correct_accepts": 182,
+            "wrong_accepts": 26,
+            "known_rejections": 48,
+            "unknown_accepts": 30,
+            "unknown_rejections": 226,
+            "argmax_incorrect": 49,
+            "correct_argmax_rejected": 25
+          },
+          "AD": {
+            "n": 512,
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 207,
+            "correct_accepts": 182,
+            "wrong_accepts": 26,
+            "known_rejections": 48,
+            "unknown_accepts": 30,
+            "unknown_rejections": 226,
+            "argmax_incorrect": 49,
+            "correct_argmax_rejected": 25
+          },
+          "checks": {
+            "known_CA_strict_no_loss": true,
+            "outside_no_increase": true,
+            "known_CA_historical_loss_le2": true
+          },
+          "strict_passed": true,
+          "historical_passed": true,
+          "wrong_accept_delta_vs_B": 0,
+          "wrong_accept_delta_vs_AD": 0,
+          "wrong_accepts_descriptive_not_hidden_by_CA_OA": true
+        },
+        "QUIC22_Week47": {
+          "before": {
+            "n": 512,
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 155,
+            "correct_accepts": 132,
+            "wrong_accepts": 65,
+            "known_rejections": 59,
+            "unknown_accepts": 69,
+            "unknown_rejections": 187,
+            "argmax_incorrect": 101,
+            "correct_argmax_rejected": 23
+          },
+          "after": {
+            "n": 512,
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 155,
+            "correct_accepts": 132,
+            "wrong_accepts": 65,
+            "known_rejections": 59,
+            "unknown_accepts": 70,
+            "unknown_rejections": 186,
+            "argmax_incorrect": 101,
+            "correct_argmax_rejected": 23
+          },
+          "AD": {
+            "n": 512,
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 155,
+            "correct_accepts": 132,
+            "wrong_accepts": 65,
+            "known_rejections": 59,
+            "unknown_accepts": 69,
+            "unknown_rejections": 187,
+            "argmax_incorrect": 101,
+            "correct_argmax_rejected": 23
+          },
+          "checks": {
+            "known_CA_strict_no_loss": true,
+            "outside_no_increase": false,
+            "known_CA_historical_loss_le2": true
+          },
+          "strict_passed": false,
+          "historical_passed": false,
+          "wrong_accept_delta_vs_B": 0,
+          "wrong_accept_delta_vs_AD": 0,
+          "wrong_accepts_descriptive_not_hidden_by_CA_OA": true
+        }
+      },
+      "native_U_retention": {
+        "native": {
+          "before": {
+            "n": 15,
+            "known": 9,
+            "unknown": 6,
+            "argmax_correct": 9,
+            "correct_accepts": 9,
+            "wrong_accepts": 0,
+            "known_rejections": 0,
+            "unknown_accepts": 0,
+            "unknown_rejections": 6,
+            "argmax_incorrect": 0,
+            "correct_argmax_rejected": 0
+          },
+          "after": {
+            "n": 15,
+            "known": 9,
+            "unknown": 6,
+            "argmax_correct": 9,
+            "correct_accepts": 9,
+            "wrong_accepts": 0,
+            "known_rejections": 0,
+            "unknown_accepts": 0,
+            "unknown_rejections": 6,
+            "argmax_incorrect": 0,
+            "correct_argmax_rejected": 0
+          },
+          "checks": {
+            "raw_no_loss": true,
+            "correct_accept_no_loss": true,
+            "wrong_accept_no_increase": true,
+            "outside_accept_no_increase": true
+          },
+          "passed": true,
+          "partial": false,
+          "has_admitted_rows": true
+        },
+        "new_native": {
+          "before": {
+            "n": 17,
+            "known": 9,
+            "unknown": 8,
+            "argmax_correct": 9,
+            "correct_accepts": 9,
+            "wrong_accepts": 0,
+            "known_rejections": 0,
+            "unknown_accepts": 0,
+            "unknown_rejections": 8,
+            "argmax_incorrect": 0,
+            "correct_argmax_rejected": 0
+          },
+          "after": {
+            "n": 17,
+            "known": 9,
+            "unknown": 8,
+            "argmax_correct": 9,
+            "correct_accepts": 9,
+            "wrong_accepts": 0,
+            "known_rejections": 0,
+            "unknown_accepts": 0,
+            "unknown_rejections": 8,
+            "argmax_incorrect": 0,
+            "correct_argmax_rejected": 0
+          },
+          "checks": {
+            "raw_no_loss": true,
+            "correct_accept_no_loss": true,
+            "wrong_accept_no_increase": true,
+            "outside_accept_no_increase": true
+          },
+          "passed": true,
+          "partial": false,
+          "has_admitted_rows": true
+        },
+        "fresh_native": {
+          "before": {
+            "n": 48,
+            "known": 24,
+            "unknown": 24,
+            "argmax_correct": 22,
+            "correct_accepts": 22,
+            "wrong_accepts": 0,
+            "known_rejections": 2,
+            "unknown_accepts": 0,
+            "unknown_rejections": 24,
+            "argmax_incorrect": 2,
+            "correct_argmax_rejected": 0
+          },
+          "after": {
+            "n": 48,
+            "known": 24,
+            "unknown": 24,
+            "argmax_correct": 22,
+            "correct_accepts": 22,
+            "wrong_accepts": 0,
+            "known_rejections": 2,
+            "unknown_accepts": 0,
+            "unknown_rejections": 24,
+            "argmax_incorrect": 2,
+            "correct_argmax_rejected": 0
+          },
+          "checks": {
+            "raw_no_loss": true,
+            "correct_accept_no_loss": true,
+            "wrong_accept_no_increase": true,
+            "outside_accept_no_increase": true
+          },
+          "passed": true,
+          "partial": false,
+          "has_admitted_rows": true
+        },
+        "O_cloud": {
+          "before": {
+            "n": 46,
+            "known": 24,
+            "unknown": 22,
+            "argmax_correct": 24,
+            "correct_accepts": 24,
+            "wrong_accepts": 0,
+            "known_rejections": 0,
+            "unknown_accepts": 0,
+            "unknown_rejections": 22,
+            "argmax_incorrect": 0,
+            "correct_argmax_rejected": 0
+          },
+          "after": {
+            "n": 46,
+            "known": 24,
+            "unknown": 22,
+            "argmax_correct": 24,
+            "correct_accepts": 24,
+            "wrong_accepts": 0,
+            "known_rejections": 0,
+            "unknown_accepts": 0,
+            "unknown_rejections": 22,
+            "argmax_incorrect": 0,
+            "correct_argmax_rejected": 0
+          },
+          "checks": {
+            "raw_no_loss": true,
+            "correct_accept_no_loss": true,
+            "wrong_accept_no_increase": true,
+            "outside_accept_no_increase": true
+          },
+          "passed": true,
+          "partial": false,
+          "has_admitted_rows": true
+        },
+        "R_known": {
+          "before": {
+            "n": 24,
+            "known": 24,
+            "unknown": 0,
+            "argmax_correct": 21,
+            "correct_accepts": 20,
+            "wrong_accepts": 3,
+            "known_rejections": 1,
+            "unknown_accepts": 0,
+            "unknown_rejections": 0,
+            "argmax_incorrect": 3,
+            "correct_argmax_rejected": 1
+          },
+          "after": {
+            "n": 24,
+            "known": 24,
+            "unknown": 0,
+            "argmax_correct": 21,
+            "correct_accepts": 20,
+            "wrong_accepts": 3,
+            "known_rejections": 1,
+            "unknown_accepts": 0,
+            "unknown_rejections": 0,
+            "argmax_incorrect": 3,
+            "correct_argmax_rejected": 1
+          },
+          "checks": {
+            "raw_no_loss": true,
+            "correct_accept_no_loss": true,
+            "wrong_accept_no_increase": true,
+            "outside_accept_no_increase": true
+          },
+          "passed": true,
+          "partial": false,
+          "has_admitted_rows": true
+        },
+        "AB_fresh": {
+          "before": {
+            "n": 45,
+            "known": 24,
+            "unknown": 21,
+            "argmax_correct": 23,
+            "correct_accepts": 23,
+            "wrong_accepts": 1,
+            "known_rejections": 0,
+            "unknown_accepts": 1,
+            "unknown_rejections": 20,
+            "argmax_incorrect": 1,
+            "correct_argmax_rejected": 0
+          },
+          "after": {
+            "n": 45,
+            "known": 24,
+            "unknown": 21,
+            "argmax_correct": 23,
+            "correct_accepts": 23,
+            "wrong_accepts": 1,
+            "known_rejections": 0,
+            "unknown_accepts": 1,
+            "unknown_rejections": 20,
+            "argmax_incorrect": 1,
+            "correct_argmax_rejected": 0
+          },
+          "checks": {
+            "raw_no_loss": true,
+            "correct_accept_no_loss": true,
+            "wrong_accept_no_increase": true,
+            "outside_accept_no_increase": true
+          },
+          "passed": true,
+          "partial": false,
+          "has_admitted_rows": true
+        },
+        "AC_profile": {
+          "before": {
+            "n": 21,
+            "known": 9,
+            "unknown": 12,
+            "argmax_correct": 9,
+            "correct_accepts": 9,
+            "wrong_accepts": 0,
+            "known_rejections": 0,
+            "unknown_accepts": 0,
+            "unknown_rejections": 12,
+            "argmax_incorrect": 0,
+            "correct_argmax_rejected": 0
+          },
+          "after": {
+            "n": 21,
+            "known": 9,
+            "unknown": 12,
+            "argmax_correct": 9,
+            "correct_accepts": 9,
+            "wrong_accepts": 0,
+            "known_rejections": 0,
+            "unknown_accepts": 0,
+            "unknown_rejections": 12,
+            "argmax_incorrect": 0,
+            "correct_argmax_rejected": 0
+          },
+          "checks": {
+            "raw_no_loss": true,
+            "correct_accept_no_loss": true,
+            "wrong_accept_no_increase": true,
+            "outside_accept_no_increase": true
+          },
+          "passed": true,
+          "partial": true,
+          "has_admitted_rows": true
+        },
+        "AE_prospective": {
+          "before": {
+            "n": 23,
+            "known": 12,
+            "unknown": 11,
+            "argmax_correct": 11,
+            "correct_accepts": 11,
+            "wrong_accepts": 1,
+            "known_rejections": 0,
+            "unknown_accepts": 1,
+            "unknown_rejections": 10,
+            "argmax_incorrect": 1,
+            "correct_argmax_rejected": 0
+          },
+          "after": {
+            "n": 23,
+            "known": 12,
+            "unknown": 11,
+            "argmax_correct": 11,
+            "correct_accepts": 11,
+            "wrong_accepts": 1,
+            "known_rejections": 0,
+            "unknown_accepts": 1,
+            "unknown_rejections": 10,
+            "argmax_incorrect": 1,
+            "correct_argmax_rejected": 0
+          },
+          "checks": {
+            "raw_no_loss": true,
+            "correct_accept_no_loss": true,
+            "wrong_accept_no_increase": true,
+            "outside_accept_no_increase": true
+          },
+          "passed": true,
+          "partial": true,
+          "has_admitted_rows": true
+        }
+      },
+      "source_strict_passed": false,
+      "source_historical_passed": false,
+      "existing_native_passed": true,
+      "prospective_partial_retention_passed": true,
+      "prospective_full_cohort_complete": false,
+      "all_admitted_checks_passed": false,
+      "all_declared_full_cohort_checks_passed": false,
+      "interpretation": "Adaptive development diagnostic, including prior partial AC. No independent final-test pass, seed/model selection, new gate threshold or adoption.",
+      "evaluated_arm": "AG"
+    },
+    "43": {
+      "source_B_protection": {
+        "202505": {
+          "before": {
+            "n": 512,
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 200,
+            "correct_accepts": 185,
+            "wrong_accepts": 26,
+            "known_rejections": 45,
+            "unknown_accepts": 36,
+            "unknown_rejections": 220,
+            "argmax_incorrect": 56,
+            "correct_argmax_rejected": 15
+          },
+          "after": {
+            "n": 512,
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 200,
+            "correct_accepts": 185,
+            "wrong_accepts": 26,
+            "known_rejections": 45,
+            "unknown_accepts": 36,
+            "unknown_rejections": 220,
+            "argmax_incorrect": 56,
+            "correct_argmax_rejected": 15
+          },
+          "AD": {
+            "n": 512,
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 200,
+            "correct_accepts": 185,
+            "wrong_accepts": 26,
+            "known_rejections": 45,
+            "unknown_accepts": 36,
+            "unknown_rejections": 220,
+            "argmax_incorrect": 56,
+            "correct_argmax_rejected": 15
+          },
+          "checks": {
+            "known_CA_strict_no_loss": true,
+            "outside_no_increase": true,
+            "known_CA_historical_loss_le2": true
+          },
+          "strict_passed": true,
+          "historical_passed": true,
+          "wrong_accept_delta_vs_B": 0,
+          "wrong_accept_delta_vs_AD": 0,
+          "wrong_accepts_descriptive_not_hidden_by_CA_OA": true
+        },
+        "QUIC22_Week47": {
+          "before": {
+            "n": 512,
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 162,
+            "correct_accepts": 122,
+            "wrong_accepts": 56,
+            "known_rejections": 78,
+            "unknown_accepts": 74,
+            "unknown_rejections": 182,
+            "argmax_incorrect": 94,
+            "correct_argmax_rejected": 40
+          },
+          "after": {
+            "n": 512,
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 162,
+            "correct_accepts": 122,
+            "wrong_accepts": 57,
+            "known_rejections": 77,
+            "unknown_accepts": 74,
+            "unknown_rejections": 182,
+            "argmax_incorrect": 94,
+            "correct_argmax_rejected": 40
+          },
+          "AD": {
+            "n": 512,
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 162,
+            "correct_accepts": 122,
+            "wrong_accepts": 57,
+            "known_rejections": 77,
+            "unknown_accepts": 74,
+            "unknown_rejections": 182,
+            "argmax_incorrect": 94,
+            "correct_argmax_rejected": 40
+          },
+          "checks": {
+            "known_CA_strict_no_loss": true,
+            "outside_no_increase": true,
+            "known_CA_historical_loss_le2": true
+          },
+          "strict_passed": true,
+          "historical_passed": true,
+          "wrong_accept_delta_vs_B": 1,
+          "wrong_accept_delta_vs_AD": 0,
+          "wrong_accepts_descriptive_not_hidden_by_CA_OA": true
+        }
+      },
+      "native_U_retention": {
+        "native": {
+          "before": {
+            "n": 15,
+            "known": 9,
+            "unknown": 6,
+            "argmax_correct": 9,
+            "correct_accepts": 9,
+            "wrong_accepts": 0,
+            "known_rejections": 0,
+            "unknown_accepts": 0,
+            "unknown_rejections": 6,
+            "argmax_incorrect": 0,
+            "correct_argmax_rejected": 0
+          },
+          "after": {
+            "n": 15,
+            "known": 9,
+            "unknown": 6,
+            "argmax_correct": 9,
+            "correct_accepts": 9,
+            "wrong_accepts": 0,
+            "known_rejections": 0,
+            "unknown_accepts": 0,
+            "unknown_rejections": 6,
+            "argmax_incorrect": 0,
+            "correct_argmax_rejected": 0
+          },
+          "checks": {
+            "raw_no_loss": true,
+            "correct_accept_no_loss": true,
+            "wrong_accept_no_increase": true,
+            "outside_accept_no_increase": true
+          },
+          "passed": true,
+          "partial": false,
+          "has_admitted_rows": true
+        },
+        "new_native": {
+          "before": {
+            "n": 17,
+            "known": 9,
+            "unknown": 8,
+            "argmax_correct": 9,
+            "correct_accepts": 9,
+            "wrong_accepts": 0,
+            "known_rejections": 0,
+            "unknown_accepts": 0,
+            "unknown_rejections": 8,
+            "argmax_incorrect": 0,
+            "correct_argmax_rejected": 0
+          },
+          "after": {
+            "n": 17,
+            "known": 9,
+            "unknown": 8,
+            "argmax_correct": 9,
+            "correct_accepts": 9,
+            "wrong_accepts": 0,
+            "known_rejections": 0,
+            "unknown_accepts": 0,
+            "unknown_rejections": 8,
+            "argmax_incorrect": 0,
+            "correct_argmax_rejected": 0
+          },
+          "checks": {
+            "raw_no_loss": true,
+            "correct_accept_no_loss": true,
+            "wrong_accept_no_increase": true,
+            "outside_accept_no_increase": true
+          },
+          "passed": true,
+          "partial": false,
+          "has_admitted_rows": true
+        },
+        "fresh_native": {
+          "before": {
+            "n": 48,
+            "known": 24,
+            "unknown": 24,
+            "argmax_correct": 22,
+            "correct_accepts": 22,
+            "wrong_accepts": 1,
+            "known_rejections": 1,
+            "unknown_accepts": 0,
+            "unknown_rejections": 24,
+            "argmax_incorrect": 2,
+            "correct_argmax_rejected": 0
+          },
+          "after": {
+            "n": 48,
+            "known": 24,
+            "unknown": 24,
+            "argmax_correct": 22,
+            "correct_accepts": 22,
+            "wrong_accepts": 1,
+            "known_rejections": 1,
+            "unknown_accepts": 0,
+            "unknown_rejections": 24,
+            "argmax_incorrect": 2,
+            "correct_argmax_rejected": 0
+          },
+          "checks": {
+            "raw_no_loss": true,
+            "correct_accept_no_loss": true,
+            "wrong_accept_no_increase": true,
+            "outside_accept_no_increase": true
+          },
+          "passed": true,
+          "partial": false,
+          "has_admitted_rows": true
+        },
+        "O_cloud": {
+          "before": {
+            "n": 46,
+            "known": 24,
+            "unknown": 22,
+            "argmax_correct": 22,
+            "correct_accepts": 22,
+            "wrong_accepts": 2,
+            "known_rejections": 0,
+            "unknown_accepts": 1,
+            "unknown_rejections": 21,
+            "argmax_incorrect": 2,
+            "correct_argmax_rejected": 0
+          },
+          "after": {
+            "n": 46,
+            "known": 24,
+            "unknown": 22,
+            "argmax_correct": 22,
+            "correct_accepts": 22,
+            "wrong_accepts": 2,
+            "known_rejections": 0,
+            "unknown_accepts": 1,
+            "unknown_rejections": 21,
+            "argmax_incorrect": 2,
+            "correct_argmax_rejected": 0
+          },
+          "checks": {
+            "raw_no_loss": true,
+            "correct_accept_no_loss": true,
+            "wrong_accept_no_increase": true,
+            "outside_accept_no_increase": true
+          },
+          "passed": true,
+          "partial": false,
+          "has_admitted_rows": true
+        },
+        "R_known": {
+          "before": {
+            "n": 24,
+            "known": 24,
+            "unknown": 0,
+            "argmax_correct": 24,
+            "correct_accepts": 23,
+            "wrong_accepts": 0,
+            "known_rejections": 1,
+            "unknown_accepts": 0,
+            "unknown_rejections": 0,
+            "argmax_incorrect": 0,
+            "correct_argmax_rejected": 1
+          },
+          "after": {
+            "n": 24,
+            "known": 24,
+            "unknown": 0,
+            "argmax_correct": 23,
+            "correct_accepts": 22,
+            "wrong_accepts": 0,
+            "known_rejections": 2,
+            "unknown_accepts": 0,
+            "unknown_rejections": 0,
+            "argmax_incorrect": 1,
+            "correct_argmax_rejected": 1
+          },
+          "checks": {
+            "raw_no_loss": false,
+            "correct_accept_no_loss": false,
+            "wrong_accept_no_increase": true,
+            "outside_accept_no_increase": true
+          },
+          "passed": false,
+          "partial": false,
+          "has_admitted_rows": true
+        },
+        "AB_fresh": {
+          "before": {
+            "n": 45,
+            "known": 24,
+            "unknown": 21,
+            "argmax_correct": 23,
+            "correct_accepts": 23,
+            "wrong_accepts": 1,
+            "known_rejections": 0,
+            "unknown_accepts": 4,
+            "unknown_rejections": 17,
+            "argmax_incorrect": 1,
+            "correct_argmax_rejected": 0
+          },
+          "after": {
+            "n": 45,
+            "known": 24,
+            "unknown": 21,
+            "argmax_correct": 23,
+            "correct_accepts": 23,
+            "wrong_accepts": 1,
+            "known_rejections": 0,
+            "unknown_accepts": 4,
+            "unknown_rejections": 17,
+            "argmax_incorrect": 1,
+            "correct_argmax_rejected": 0
+          },
+          "checks": {
+            "raw_no_loss": true,
+            "correct_accept_no_loss": true,
+            "wrong_accept_no_increase": true,
+            "outside_accept_no_increase": true
+          },
+          "passed": true,
+          "partial": false,
+          "has_admitted_rows": true
+        },
+        "AC_profile": {
+          "before": {
+            "n": 21,
+            "known": 9,
+            "unknown": 12,
+            "argmax_correct": 9,
+            "correct_accepts": 8,
+            "wrong_accepts": 0,
+            "known_rejections": 1,
+            "unknown_accepts": 1,
+            "unknown_rejections": 11,
+            "argmax_incorrect": 0,
+            "correct_argmax_rejected": 1
+          },
+          "after": {
+            "n": 21,
+            "known": 9,
+            "unknown": 12,
+            "argmax_correct": 9,
+            "correct_accepts": 8,
+            "wrong_accepts": 0,
+            "known_rejections": 1,
+            "unknown_accepts": 1,
+            "unknown_rejections": 11,
+            "argmax_incorrect": 0,
+            "correct_argmax_rejected": 1
+          },
+          "checks": {
+            "raw_no_loss": true,
+            "correct_accept_no_loss": true,
+            "wrong_accept_no_increase": true,
+            "outside_accept_no_increase": true
+          },
+          "passed": true,
+          "partial": true,
+          "has_admitted_rows": true
+        },
+        "AE_prospective": {
+          "before": {
+            "n": 23,
+            "known": 12,
+            "unknown": 11,
+            "argmax_correct": 11,
+            "correct_accepts": 10,
+            "wrong_accepts": 1,
+            "known_rejections": 1,
+            "unknown_accepts": 1,
+            "unknown_rejections": 10,
+            "argmax_incorrect": 1,
+            "correct_argmax_rejected": 1
+          },
+          "after": {
+            "n": 23,
+            "known": 12,
+            "unknown": 11,
+            "argmax_correct": 11,
+            "correct_accepts": 10,
+            "wrong_accepts": 1,
+            "known_rejections": 1,
+            "unknown_accepts": 1,
+            "unknown_rejections": 10,
+            "argmax_incorrect": 1,
+            "correct_argmax_rejected": 1
+          },
+          "checks": {
+            "raw_no_loss": true,
+            "correct_accept_no_loss": true,
+            "wrong_accept_no_increase": true,
+            "outside_accept_no_increase": true
+          },
+          "passed": true,
+          "partial": true,
+          "has_admitted_rows": true
+        }
+      },
+      "source_strict_passed": true,
+      "source_historical_passed": true,
+      "existing_native_passed": false,
+      "prospective_partial_retention_passed": true,
+      "prospective_full_cohort_complete": false,
+      "all_admitted_checks_passed": false,
+      "all_declared_full_cohort_checks_passed": false,
+      "interpretation": "Adaptive development diagnostic, including prior partial AC. No independent final-test pass, seed/model selection, new gate threshold or adoption.",
+      "evaluated_arm": "AG"
+    },
+    "44": {
+      "source_B_protection": {
+        "202505": {
+          "before": {
+            "n": 512,
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 202,
+            "correct_accepts": 184,
+            "wrong_accepts": 27,
+            "known_rejections": 45,
+            "unknown_accepts": 37,
+            "unknown_rejections": 219,
+            "argmax_incorrect": 54,
+            "correct_argmax_rejected": 18
+          },
+          "after": {
+            "n": 512,
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 202,
+            "correct_accepts": 184,
+            "wrong_accepts": 27,
+            "known_rejections": 45,
+            "unknown_accepts": 37,
+            "unknown_rejections": 219,
+            "argmax_incorrect": 54,
+            "correct_argmax_rejected": 18
+          },
+          "AD": {
+            "n": 512,
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 202,
+            "correct_accepts": 184,
+            "wrong_accepts": 27,
+            "known_rejections": 45,
+            "unknown_accepts": 37,
+            "unknown_rejections": 219,
+            "argmax_incorrect": 54,
+            "correct_argmax_rejected": 18
+          },
+          "checks": {
+            "known_CA_strict_no_loss": true,
+            "outside_no_increase": true,
+            "known_CA_historical_loss_le2": true
+          },
+          "strict_passed": true,
+          "historical_passed": true,
+          "wrong_accept_delta_vs_B": 0,
+          "wrong_accept_delta_vs_AD": 0,
+          "wrong_accepts_descriptive_not_hidden_by_CA_OA": true
+        },
+        "QUIC22_Week47": {
+          "before": {
+            "n": 512,
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 158,
+            "correct_accepts": 130,
+            "wrong_accepts": 58,
+            "known_rejections": 68,
+            "unknown_accepts": 83,
+            "unknown_rejections": 173,
+            "argmax_incorrect": 98,
+            "correct_argmax_rejected": 28
+          },
+          "after": {
+            "n": 512,
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 158,
+            "correct_accepts": 130,
+            "wrong_accepts": 59,
+            "known_rejections": 67,
+            "unknown_accepts": 83,
+            "unknown_rejections": 173,
+            "argmax_incorrect": 98,
+            "correct_argmax_rejected": 28
+          },
+          "AD": {
+            "n": 512,
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 158,
+            "correct_accepts": 130,
+            "wrong_accepts": 59,
+            "known_rejections": 67,
+            "unknown_accepts": 83,
+            "unknown_rejections": 173,
+            "argmax_incorrect": 98,
+            "correct_argmax_rejected": 28
+          },
+          "checks": {
+            "known_CA_strict_no_loss": true,
+            "outside_no_increase": true,
+            "known_CA_historical_loss_le2": true
+          },
+          "strict_passed": true,
+          "historical_passed": true,
+          "wrong_accept_delta_vs_B": 1,
+          "wrong_accept_delta_vs_AD": 0,
+          "wrong_accepts_descriptive_not_hidden_by_CA_OA": true
+        }
+      },
+      "native_U_retention": {
+        "native": {
+          "before": {
+            "n": 15,
+            "known": 9,
+            "unknown": 6,
+            "argmax_correct": 9,
+            "correct_accepts": 9,
+            "wrong_accepts": 0,
+            "known_rejections": 0,
+            "unknown_accepts": 0,
+            "unknown_rejections": 6,
+            "argmax_incorrect": 0,
+            "correct_argmax_rejected": 0
+          },
+          "after": {
+            "n": 15,
+            "known": 9,
+            "unknown": 6,
+            "argmax_correct": 9,
+            "correct_accepts": 9,
+            "wrong_accepts": 0,
+            "known_rejections": 0,
+            "unknown_accepts": 0,
+            "unknown_rejections": 6,
+            "argmax_incorrect": 0,
+            "correct_argmax_rejected": 0
+          },
+          "checks": {
+            "raw_no_loss": true,
+            "correct_accept_no_loss": true,
+            "wrong_accept_no_increase": true,
+            "outside_accept_no_increase": true
+          },
+          "passed": true,
+          "partial": false,
+          "has_admitted_rows": true
+        },
+        "new_native": {
+          "before": {
+            "n": 17,
+            "known": 9,
+            "unknown": 8,
+            "argmax_correct": 9,
+            "correct_accepts": 9,
+            "wrong_accepts": 0,
+            "known_rejections": 0,
+            "unknown_accepts": 0,
+            "unknown_rejections": 8,
+            "argmax_incorrect": 0,
+            "correct_argmax_rejected": 0
+          },
+          "after": {
+            "n": 17,
+            "known": 9,
+            "unknown": 8,
+            "argmax_correct": 9,
+            "correct_accepts": 9,
+            "wrong_accepts": 0,
+            "known_rejections": 0,
+            "unknown_accepts": 0,
+            "unknown_rejections": 8,
+            "argmax_incorrect": 0,
+            "correct_argmax_rejected": 0
+          },
+          "checks": {
+            "raw_no_loss": true,
+            "correct_accept_no_loss": true,
+            "wrong_accept_no_increase": true,
+            "outside_accept_no_increase": true
+          },
+          "passed": true,
+          "partial": false,
+          "has_admitted_rows": true
+        },
+        "fresh_native": {
+          "before": {
+            "n": 48,
+            "known": 24,
+            "unknown": 24,
+            "argmax_correct": 22,
+            "correct_accepts": 22,
+            "wrong_accepts": 0,
+            "known_rejections": 2,
+            "unknown_accepts": 1,
+            "unknown_rejections": 23,
+            "argmax_incorrect": 2,
+            "correct_argmax_rejected": 0
+          },
+          "after": {
+            "n": 48,
+            "known": 24,
+            "unknown": 24,
+            "argmax_correct": 22,
+            "correct_accepts": 22,
+            "wrong_accepts": 0,
+            "known_rejections": 2,
+            "unknown_accepts": 1,
+            "unknown_rejections": 23,
+            "argmax_incorrect": 2,
+            "correct_argmax_rejected": 0
+          },
+          "checks": {
+            "raw_no_loss": true,
+            "correct_accept_no_loss": true,
+            "wrong_accept_no_increase": true,
+            "outside_accept_no_increase": true
+          },
+          "passed": true,
+          "partial": false,
+          "has_admitted_rows": true
+        },
+        "O_cloud": {
+          "before": {
+            "n": 46,
+            "known": 24,
+            "unknown": 22,
+            "argmax_correct": 23,
+            "correct_accepts": 21,
+            "wrong_accepts": 1,
+            "known_rejections": 2,
+            "unknown_accepts": 0,
+            "unknown_rejections": 22,
+            "argmax_incorrect": 1,
+            "correct_argmax_rejected": 2
+          },
+          "after": {
+            "n": 46,
+            "known": 24,
+            "unknown": 22,
+            "argmax_correct": 23,
+            "correct_accepts": 21,
+            "wrong_accepts": 1,
+            "known_rejections": 2,
+            "unknown_accepts": 0,
+            "unknown_rejections": 22,
+            "argmax_incorrect": 1,
+            "correct_argmax_rejected": 2
+          },
+          "checks": {
+            "raw_no_loss": true,
+            "correct_accept_no_loss": true,
+            "wrong_accept_no_increase": true,
+            "outside_accept_no_increase": true
+          },
+          "passed": true,
+          "partial": false,
+          "has_admitted_rows": true
+        },
+        "R_known": {
+          "before": {
+            "n": 24,
+            "known": 24,
+            "unknown": 0,
+            "argmax_correct": 23,
+            "correct_accepts": 21,
+            "wrong_accepts": 0,
+            "known_rejections": 3,
+            "unknown_accepts": 0,
+            "unknown_rejections": 0,
+            "argmax_incorrect": 1,
+            "correct_argmax_rejected": 2
+          },
+          "after": {
+            "n": 24,
+            "known": 24,
+            "unknown": 0,
+            "argmax_correct": 22,
+            "correct_accepts": 20,
+            "wrong_accepts": 0,
+            "known_rejections": 4,
+            "unknown_accepts": 0,
+            "unknown_rejections": 0,
+            "argmax_incorrect": 2,
+            "correct_argmax_rejected": 2
+          },
+          "checks": {
+            "raw_no_loss": false,
+            "correct_accept_no_loss": false,
+            "wrong_accept_no_increase": true,
+            "outside_accept_no_increase": true
+          },
+          "passed": false,
+          "partial": false,
+          "has_admitted_rows": true
+        },
+        "AB_fresh": {
+          "before": {
+            "n": 45,
+            "known": 24,
+            "unknown": 21,
+            "argmax_correct": 23,
+            "correct_accepts": 20,
+            "wrong_accepts": 1,
+            "known_rejections": 3,
+            "unknown_accepts": 0,
+            "unknown_rejections": 21,
+            "argmax_incorrect": 1,
+            "correct_argmax_rejected": 3
+          },
+          "after": {
+            "n": 45,
+            "known": 24,
+            "unknown": 21,
+            "argmax_correct": 23,
+            "correct_accepts": 20,
+            "wrong_accepts": 1,
+            "known_rejections": 3,
+            "unknown_accepts": 0,
+            "unknown_rejections": 21,
+            "argmax_incorrect": 1,
+            "correct_argmax_rejected": 3
+          },
+          "checks": {
+            "raw_no_loss": true,
+            "correct_accept_no_loss": true,
+            "wrong_accept_no_increase": true,
+            "outside_accept_no_increase": true
+          },
+          "passed": true,
+          "partial": false,
+          "has_admitted_rows": true
+        },
+        "AC_profile": {
+          "before": {
+            "n": 21,
+            "known": 9,
+            "unknown": 12,
+            "argmax_correct": 2,
+            "correct_accepts": 1,
+            "wrong_accepts": 5,
+            "known_rejections": 3,
+            "unknown_accepts": 0,
+            "unknown_rejections": 12,
+            "argmax_incorrect": 7,
+            "correct_argmax_rejected": 1
+          },
+          "after": {
+            "n": 21,
+            "known": 9,
+            "unknown": 12,
+            "argmax_correct": 2,
+            "correct_accepts": 1,
+            "wrong_accepts": 5,
+            "known_rejections": 3,
+            "unknown_accepts": 0,
+            "unknown_rejections": 12,
+            "argmax_incorrect": 7,
+            "correct_argmax_rejected": 1
+          },
+          "checks": {
+            "raw_no_loss": true,
+            "correct_accept_no_loss": true,
+            "wrong_accept_no_increase": true,
+            "outside_accept_no_increase": true
+          },
+          "passed": true,
+          "partial": true,
+          "has_admitted_rows": true
+        },
+        "AE_prospective": {
+          "before": {
+            "n": 23,
+            "known": 12,
+            "unknown": 11,
+            "argmax_correct": 9,
+            "correct_accepts": 8,
+            "wrong_accepts": 3,
+            "known_rejections": 1,
+            "unknown_accepts": 0,
+            "unknown_rejections": 11,
+            "argmax_incorrect": 3,
+            "correct_argmax_rejected": 1
+          },
+          "after": {
+            "n": 23,
+            "known": 12,
+            "unknown": 11,
+            "argmax_correct": 9,
+            "correct_accepts": 8,
+            "wrong_accepts": 3,
+            "known_rejections": 1,
+            "unknown_accepts": 0,
+            "unknown_rejections": 11,
+            "argmax_incorrect": 3,
+            "correct_argmax_rejected": 1
+          },
+          "checks": {
+            "raw_no_loss": true,
+            "correct_accept_no_loss": true,
+            "wrong_accept_no_increase": true,
+            "outside_accept_no_increase": true
+          },
+          "passed": true,
+          "partial": true,
+          "has_admitted_rows": true
+        }
+      },
+      "source_strict_passed": true,
+      "source_historical_passed": true,
+      "existing_native_passed": false,
+      "prospective_partial_retention_passed": true,
+      "prospective_full_cohort_complete": false,
+      "all_admitted_checks_passed": false,
+      "all_declared_full_cohort_checks_passed": false,
+      "interpretation": "Adaptive development diagnostic, including prior partial AC. No independent final-test pass, seed/model selection, new gate threshold or adoption.",
+      "evaluated_arm": "AG"
+    }
+  },
+  "readout_sha256": "5cd48735a73f5dc8a21da8edb4dbe2b8c108b7ad6139276f240c7d3897f2b630",
+  "policy_adopted": false,
+  "final_test_opened": false
+}

@@ -1,0 +1,23 @@
+{
+  "verified_date": "2026-11-05 Asia/Seoul",
+  "source": "https://zenodo.org/records/17249078",
+  "official_missing_dates": [
+    "2024-10-31",
+    "2024-12-11",
+    "2024-12-12",
+    "2024-12-13",
+    "2024-12-14"
+  ],
+  "official_reduced_adjacent_dates": [
+    "2024-10-30",
+    "2024-11-01",
+    "2024-12-10",
+    "2024-12-15"
+  ],
+  "official_smaller_outage": [
+    "2025-03-15",
+    "2025-03-16"
+  ],
+  "time_semantics": "Flow start times clipped to hour; end times adjusted accordingly. Stored ordering is not raw-PCAP timing recovery.",
+  "run_effect": "Interpretation note only; all frozen inputs/readouts unchanged. December query describes available sampled coverage, not a complete-month population."
+}

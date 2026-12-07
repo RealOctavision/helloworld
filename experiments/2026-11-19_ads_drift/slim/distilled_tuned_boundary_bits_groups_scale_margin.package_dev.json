@@ -1,0 +1,8 @@
+{
+  "model": "slim_distilled_tuned_boundary_bits_groups_scale_margin",
+  "rows": 240000,
+  "sha256": "895b96fe80f8299b0e774a0935b8c9ddba0a59e34ee6a21c2eb412c8855cadf8",
+  "bytes": 837493,
+  "acc": 0.9320458333333334,
+  "f1": 0.8807483301805256
+}

@@ -1,0 +1,87 @@
+{
+ "pooled_p99": 0.4341,
+ "operators": {
+  "Google": {
+   "calib_days": 168,
+   "calib_max": 0.136,
+   "p99": 0.1315,
+   "alarms_per_op_threshold": [
+    [
+     20250204,
+     0.141
+    ],
+    [
+     20250305,
+     0.277
+    ]
+   ],
+   "alarms_pooled_threshold": []
+  },
+  "Meta": {
+   "calib_days": 174,
+   "calib_max": 0.257,
+   "p99": 0.2458,
+   "alarms_per_op_threshold": [],
+   "alarms_pooled_threshold": []
+  },
+  "Google Cloud": {
+   "calib_days": 168,
+   "calib_max": 0.315,
+   "p99": 0.3048,
+   "alarms_per_op_threshold": [],
+   "alarms_pooled_threshold": []
+  },
+  "Cloudflare": {
+   "calib_days": 174,
+   "calib_max": 0.126,
+   "p99": 0.1246,
+   "alarms_per_op_threshold": [
+    [
+     20250330,
+     0.131
+    ]
+   ],
+   "alarms_pooled_threshold": []
+  },
+  "Fastly": {
+   "calib_days": 174,
+   "calib_max": 0.139,
+   "p99": 0.1333,
+   "alarms_per_op_threshold": [
+    [
+     20250408,
+     0.341
+    ]
+   ],
+   "alarms_pooled_threshold": [
+    [
+     20250410,
+     0.564
+    ]
+   ]
+  },
+  "Microsoft": {
+   "calib_days": 174,
+   "calib_max": 0.06,
+   "p99": 0.0584,
+   "alarms_per_op_threshold": [
+    [
+     20250508,
+     0.06
+    ]
+   ],
+   "alarms_pooled_threshold": []
+  },
+  "Akamai": {
+   "calib_days": 174,
+   "calib_max": 0.502,
+   "p99": 0.4856,
+   "alarms_per_op_threshold": [],
+   "alarms_pooled_threshold": []
+  }
+ },
+ "n_alarms": {
+  "per_op": 5,
+  "pooled": 1
+ }
+}

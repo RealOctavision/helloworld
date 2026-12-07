@@ -1,0 +1,19 @@
+{
+  "status": "stopped_by_user",
+  "stopped_utc": "2026-10-05T12:41:29.283278+00:00",
+  "pid": 53671,
+  "current_stage": "reference6_p5_seed55_L",
+  "completed_stages": 34,
+  "planned_stages": 216,
+  "last_progress": {
+    "status": "training",
+    "epoch": 42,
+    "completed_epoch": 41,
+    "batch": 50,
+    "total_batches": 150,
+    "updated_utc": "2026-10-05T12:41:29.081751+00:00"
+  },
+  "checkpoint": "~/Dev/캡스톤디자인/experiments/2026-10-05_service20_label_ablation/results/reference6_p5_seed55_L/last.pt",
+  "checkpoint_exists": true,
+  "automatic_restart_authorized": false
+}

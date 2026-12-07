@@ -1,0 +1,34 @@
+{
+  "packet_count": 5,
+  "scope": "January and February cached pools only; no test opened",
+  "rows": [
+    {
+      "role": "train",
+      "original_rows": 198213,
+      "unique_unambiguous_nonoverlap_rows": 71193,
+      "class_counts": [
+        23560,
+        8033,
+        4212,
+        27611,
+        5256,
+        2521
+      ],
+      "ambiguous_hashes": 918
+    },
+    {
+      "role": "validation",
+      "original_rows": 165435,
+      "unique_unambiguous_nonoverlap_rows": 43922,
+      "class_counts": [
+        8773,
+        4771,
+        3357,
+        21497,
+        3695,
+        1829
+      ],
+      "ambiguous_hashes": 743
+    }
+  ]
+}

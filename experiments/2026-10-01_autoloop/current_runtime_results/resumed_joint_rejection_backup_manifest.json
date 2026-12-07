@@ -1,0 +1,64 @@
+{
+  "part": "joint_rejection",
+  "bytes": 7272333,
+  "sha256": "871a763e161e70ad070d1f3e8f39d34e8b04570d570dade760df1568d017b66f",
+  "files": {
+    "code/run_joint_rejection.py": {
+      "bytes": 7676,
+      "sha256": "603d4fe27fed977f83b3aa09664164bbdd3ca2ef4292c2e6542fbb34ab039232"
+    },
+    "joint_rejection/plan.json": {
+      "bytes": 2160,
+      "sha256": "f3e7f35f87f1621c2cc0d8d7304f66454d63ec47c712d91023a8e5e0dd9362cb"
+    },
+    "joint_rejection/student_width2_kd_mix25/calibration_predictions.npz": {
+      "bytes": 88038,
+      "sha256": "b084c554b7d39131c6d23fae8e330932ee6501a74e1f9bd333d8144731a34e11"
+    },
+    "joint_rejection/student_width2_kd_mix25/predictions.npz": {
+      "bytes": 2343157,
+      "sha256": "93ae264fd97fd892c52dfc50118ec7fff76ba6660f0e9941ec54078f842229b3"
+    },
+    "joint_rejection/student_width2_kd_mix25/result.json": {
+      "bytes": 17329,
+      "sha256": "aa415571068c4a40e1f9709210f0c4145d02ab6ddb7c82f08cf8858e3ff447c3"
+    },
+    "joint_rejection/student_width4_kd_mix25/calibration_predictions.npz": {
+      "bytes": 87904,
+      "sha256": "d61b5a866f594b26f8fa25c5f1c123604d102a491e43344f867406997b981778"
+    },
+    "joint_rejection/student_width4_kd_mix25/predictions.npz": {
+      "bytes": 2343494,
+      "sha256": "164050e3279e7c0f7b5dbfc1ce199b490e108d781de9c5b6f32fdbce0b1fb913"
+    },
+    "joint_rejection/student_width4_kd_mix25/result.json": {
+      "bytes": 17394,
+      "sha256": "81a9c304d59ad301a0ccc58a0d62db61c7c3374787ad2c5ff7d59cd8654c0fb1"
+    },
+    "joint_rejection/summary.json": {
+      "bytes": 62720,
+      "sha256": "b03dc063a1b4cd8f0c35abe8f3a335bf75f06fa48a49725f6c9bd011937d2d55"
+    },
+    "joint_rejection/teacher_mix25/calibration_predictions.npz": {
+      "bytes": 85495,
+      "sha256": "2f7fb82bb28c7633bc4a0c08bf1579b0556d966d5c2593e2fce425c64303a65d"
+    },
+    "joint_rejection/teacher_mix25/predictions.npz": {
+      "bytes": 2325773,
+      "sha256": "25fdb604880bc6ebdb23cd7d4ce071ee4a45710b7d483a680ebf106b9aa051a1"
+    },
+    "joint_rejection/teacher_mix25/result.json": {
+      "bytes": 17388,
+      "sha256": "641e8f62593477ac8ca83b10a8488b2e797f282c45dd37af6dbca5eae563ee9b"
+    },
+    "rejector_data/data_manifest.json": {
+      "bytes": 17548,
+      "sha256": "69517085353270e71b526f4298873a78b7f0705001ade08502971fd7b04c83b0"
+    }
+  },
+  "local_verification": {
+    "all_member_hashes": true,
+    "files": 13,
+    "verified_utc": "2026-10-01T07:40:02.149129+00:00"
+  }
+}

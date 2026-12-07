@@ -1,0 +1,9 @@
+{
+  "completed": "2026-11-06T21:34:49Z",
+  "audit_sha256": "4e1157e40151101450abd76cd26917a3c76c0ceaf2607bf818e1b585f17034b5",
+  "policy": "keep_mixed excludes either original ID or exact int32 canonical 3x30 PPI shared with the mixed20 301+302 fit, selection, parent 201+202 school 4k, school development and validation. keep_union also excludes any school main seed up to 1000/class and all locally fitted rolling-origin train labels 701+702 (nested 1/4k covered by 16k). Same-cohort repeated PPI retained to preserve its frequency. This local cross-fit check does not audit the upstream 2022 public pretraining data or prove client/session disjointness.",
+  "crossed_receipt": "5cddff6f0137422fdb45f777d14ef95a3afab0b2cbfe7eab6f277c1c3a841c8c",
+  "representation_receipt": "cedafb7fb837cd56244db5d04dcb6242682e35b61a4e68e500ad03a304b2f4f7",
+  "table_sha256": "42cf1a70b2595700ab69caf86b724f73345bcde72bdcabf1f2e3877ad2a156c3",
+  "rows": 372
+}

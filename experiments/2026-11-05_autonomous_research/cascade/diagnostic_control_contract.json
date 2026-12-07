@@ -1,0 +1,8 @@
+{
+  "created_utc": "2026-11-04T16:05:54.142446+00:00",
+  "protocol_sha256": "8c12bc3139d6438215ca9873503db55f62b4a4ac6a3b273ea8c37ad90e768fd7",
+  "code_sha256": "674efb931f066e3fb66cd06fc66b822ab628560697d712e7410b6c44f4810a1a",
+  "random": "Exact expected accuracy over uniform random subsets with the SAME actual deferred count; no label-based selection; no random Monte Carlo error",
+  "daily": "Observed deference count/rate per day, not independently benchmarked daily latency",
+  "thresholds_unchanged": true
+}

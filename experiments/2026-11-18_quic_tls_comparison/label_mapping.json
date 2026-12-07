@@ -1,0 +1,286 @@
+[
+  {
+    "tag": "chrome-remotedesktop",
+    "quic_name": "Chrome Remote Desktop API",
+    "tls_name": "Chrome Remote Desktop API",
+    "identical_domains": true,
+    "intersecting_patterns": [
+      "remotedesktop-pa.googleapis.com"
+    ]
+  },
+  {
+    "tag": "discord",
+    "quic_name": "Discord",
+    "tls_name": "Discord",
+    "identical_domains": true,
+    "intersecting_patterns": [
+      "*.discord.com",
+      "*.discord.gg",
+      "*.discord.media",
+      "*.discordapp.com",
+      "*.discordapp.net",
+      "*.discordstatus.com"
+    ]
+  },
+  {
+    "tag": "facebook-graph",
+    "quic_name": "Facebook Graph API",
+    "tls_name": "Facebook Graph API",
+    "identical_domains": true,
+    "intersecting_patterns": [
+      "b-graph.facebook.com",
+      "graph.facebook.com"
+    ]
+  },
+  {
+    "tag": "facebook-media",
+    "quic_name": "Facebook Media",
+    "tls_name": "Facebook Media",
+    "identical_domains": false,
+    "intersecting_patterns": [
+      "*.xx.fbcdn.net"
+    ]
+  },
+  {
+    "tag": "facebook-messenger",
+    "quic_name": "Facebook Messenger",
+    "tls_name": "Facebook Messenger",
+    "identical_domains": false,
+    "intersecting_patterns": []
+  },
+  {
+    "tag": "facebook-web",
+    "quic_name": "Facebook Web",
+    "tls_name": "Facebook Web",
+    "identical_domains": true,
+    "intersecting_patterns": [
+      "m.facebook.com",
+      "web.facebook.com",
+      "www.facebook.com"
+    ]
+  },
+  {
+    "tag": "google-ads",
+    "quic_name": "Google Analytics & Ads",
+    "tls_name": "Google Analytics & Ads",
+    "identical_domains": false,
+    "intersecting_patterns": [
+      "*.2mdn.net",
+      "*.adsense.google.com",
+      "*.adservice.google.ca",
+      "*.adservice.google.co.in",
+      "*.adservice.google.co.kr",
+      "*.adservice.google.co.uk",
+      "*.adservice.google.co.za",
+      "*.adservice.google.com",
+      "*.adservice.google.com.ar",
+      "*.adservice.google.com.au",
+      "*.adservice.google.com.br",
+      "*.adservice.google.com.co",
+      "*.adservice.google.com.gt",
+      "*.adservice.google.com.mx",
+      "*.adservice.google.com.pe",
+      "*.adservice.google.com.ph",
+      "*.adservice.google.com.pk",
+      "*.adservice.google.com.tr",
+      "*.adservice.google.com.tw",
+      "*.adservice.google.com.vn",
+      "*.adservice.google.de",
+      "*.adservice.google.dk",
+      "*.adservice.google.es",
+      "*.adservice.google.fr",
+      "*.adservice.google.nl",
+      "*.adservice.google.no",
+      "*.adservice.google.ru",
+      "*.adservice.google.vg",
+      "*.app-measurement.com",
+      "*.doubleclick.com",
+      "*.doubleclick.net",
+      "*.doubleclickbygoogle.com",
+      "*.google-analytics.com",
+      "*.googleadservices.com",
+      "*.googlesyndication.com",
+      "*.googletagmanager.com",
+      "*.googletagservices.com",
+      "*.gstaticadssl.l.google.com",
+      "*.mail-ads.google.com",
+      "*.ssl-google-analytics.l.google.com",
+      "*.www-googletagmanager.l.google.com"
+    ]
+  },
+  {
+    "tag": "google-authentication",
+    "quic_name": "Google Authentication",
+    "tls_name": "Google Authentication",
+    "identical_domains": false,
+    "intersecting_patterns": [
+      "accounts.google.com",
+      "accounts.youtube.com",
+      "myaccount.google.com",
+      "oauth2.googleapis.com",
+      "ogs.google.com"
+    ]
+  },
+  {
+    "tag": "google-conncheck",
+    "quic_name": "Google Connectivity Check",
+    "tls_name": "Google Connectivity Check",
+    "identical_domains": true,
+    "intersecting_patterns": [
+      "connectivitycheck.gstatic.com"
+    ]
+  },
+  {
+    "tag": "google-drive",
+    "quic_name": "Google Drive",
+    "tls_name": "Google Drive",
+    "identical_domains": false,
+    "intersecting_patterns": [
+      "*.drive.google.com"
+    ]
+  },
+  {
+    "tag": "google-fonts",
+    "quic_name": "Google Fonts",
+    "tls_name": "Google Fonts",
+    "identical_domains": true,
+    "intersecting_patterns": [
+      "fonts.googleapis.com",
+      "fonts.gstatic.com"
+    ]
+  },
+  {
+    "tag": "google-hangouts",
+    "quic_name": "Google Hangouts & Meets",
+    "tls_name": "Google Hangouts/Meets",
+    "identical_domains": false,
+    "intersecting_patterns": [
+      "*.meet.google.com"
+    ]
+  },
+  {
+    "tag": "google-play",
+    "quic_name": "Google Play",
+    "tls_name": "Google Play",
+    "identical_domains": false,
+    "intersecting_patterns": [
+      "*.gvt1.com",
+      "*.gvt2.com",
+      "*.gvt3.com",
+      "android.clients.google.com"
+    ]
+  },
+  {
+    "tag": "google-safebrowsing",
+    "quic_name": "Google Safe Browsing API",
+    "tls_name": "Google Safe Browsing API",
+    "identical_domains": true,
+    "intersecting_patterns": [
+      "safebrowsing.googleapis.com"
+    ]
+  },
+  {
+    "tag": "google-services",
+    "quic_name": "Google Backend Services",
+    "tls_name": "Google Backend Services",
+    "identical_domains": false,
+    "intersecting_patterns": [
+      "clients2.google.com",
+      "clients3.google.com",
+      "clients4.google.com",
+      "clients5.google.com"
+    ]
+  },
+  {
+    "tag": "google-translate",
+    "quic_name": "Google Translate",
+    "tls_name": "Google Translate",
+    "identical_domains": false,
+    "intersecting_patterns": [
+      "translate.google.com",
+      "translate.googleapis.com"
+    ]
+  },
+  {
+    "tag": "google-www",
+    "quic_name": "Google Search & Maps",
+    "tls_name": "Google Search & Maps",
+    "identical_domains": false,
+    "intersecting_patterns": [
+      "maps.googleapis.com",
+      "mobilemaps.googleapis.com",
+      "www.google.at",
+      "www.google.com",
+      "www.google.cz",
+      "www.google.sk"
+    ]
+  },
+  {
+    "tag": "instagram",
+    "quic_name": "Instagram",
+    "tls_name": "Instagram",
+    "identical_domains": false,
+    "intersecting_patterns": [
+      "*.cdninstagram.com",
+      "*.instagram.com"
+    ]
+  },
+  {
+    "tag": "snapchat",
+    "quic_name": "Snapchat",
+    "tls_name": "Snapchat",
+    "identical_domains": false,
+    "intersecting_patterns": [
+      "*.addlive.io",
+      "*.sc-cdn.net",
+      "*.snapchat.com"
+    ]
+  },
+  {
+    "tag": "spotify",
+    "quic_name": "Spotify",
+    "tls_name": "Spotify",
+    "identical_domains": false,
+    "intersecting_patterns": [
+      "*.spotify.com"
+    ]
+  },
+  {
+    "tag": "tiktok",
+    "quic_name": "TikTok",
+    "tls_name": "TikTok",
+    "identical_domains": false,
+    "intersecting_patterns": [
+      "*.tiktokv.com"
+    ]
+  },
+  {
+    "tag": "whatsapp",
+    "quic_name": "WhatsApp",
+    "tls_name": "WhatsApp",
+    "identical_domains": false,
+    "intersecting_patterns": [
+      "*.whatsapp.com",
+      "*.whatsapp.net"
+    ]
+  },
+  {
+    "tag": "youtube",
+    "quic_name": "Youtube",
+    "tls_name": "Youtube",
+    "identical_domains": true,
+    "intersecting_patterns": [
+      "*.googlevideo.com",
+      "*.video.google.com",
+      "*.youtu.be",
+      "*.youtube-nocookie.com",
+      "*.youtube-ui.l.google.com",
+      "*.youtube.com",
+      "*.youtube.googleapis.com",
+      "*.youtubeeducation.com",
+      "*.youtubei.googleapis.com",
+      "*.yt3.ggpht.com",
+      "*.ytimg.com"
+    ]
+  }
+]

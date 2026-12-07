@@ -1,0 +1,14 @@
+{
+  "data_archive_bytes": 11473907,
+  "data_archive_sha256": "a0c7764784609221aae334ab578b62a51a929876db5e72662d8ad3a2cff90d3f",
+  "code_archive_bytes": 118886,
+  "code_archive_sha256": "d134f70170436a1d36497b961712e1f53d9a068ebbf0a7728d5f3039297d34a1",
+  "scope": "Same previously approved public training/validation archive, plus code/settings/hashes only; subsets recovered from existing row order; no task-trained checkpoints or test data uploaded",
+  "status": "complete_downloaded_session_terminated",
+  "session": "capstone-cnn-labels-20261114",
+  "new_samples_uploaded": false,
+  "task_trained_checkpoints_uploaded": false,
+  "result_archive_sha256": "b7ad97404d869d40aff3633aa93d970760dd705f8e3e0584ee65b1926fad0f68",
+  "result_archive_bytes": 11752677,
+  "session_terminated": true
+}

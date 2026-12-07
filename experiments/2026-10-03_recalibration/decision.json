@@ -1,0 +1,89 @@
+{
+  "status": "separate_calibration_diagnostic_complete",
+  "completed_utc": "2026-10-03T14:38:02.772203+00:00",
+  "decisions": {
+    "B_to_C": {
+      "before": "B",
+      "after": "C",
+      "original_criteria": {
+        "purpose": "Decide whether to repeatseeds before opening anytest; not deployment adoption.",
+        "native_development": "C gains at least2 fixed-gate correctknown accepts over B and ungatedcorrect count is not lower; netfixed-gate gains occur in at least2knownendpointclasses.",
+        "unknown": "C has no more unknownaccepts thanB separately on local6,May256 andQUIC22_256.",
+        "source_forgetting": "C correctknownaccepts not morethan2belowB separatelyonMay256andQUIC22_256.",
+        "if_pass": "Repeatcommon recipe seeds43/44, then freeze candidate andcollectnewheldouttest.",
+        "if_fail": "Preservefailedtradeoffs and inspect class/role errors before defining one changedtrainingvariable. Nohyperparametergrid onthese development sessions."
+      },
+      "checks": {
+        "native_correct_accept_gain_at_least_two": true,
+        "native_argmax_not_lower": true,
+        "native_net_correct_accept_gains_in_at_least_two_classes": true,
+        "unknown_no_increase_in_each_cohort": false,
+        "source_correct_accept_loss_at_most_two_in_each_cohort": true
+      },
+      "passed": false,
+      "native_correct_accept_delta": 4,
+      "native_argmax_delta": 6,
+      "native_per_class_correct_accept_deltas": {
+        "instagram": 1,
+        "snapchat": 1,
+        "spotify": 0,
+        "youtube": 2
+      },
+      "unknown_accept_deltas": {
+        "native_development": 0,
+        "202505": -1,
+        "QUIC22_Week47": 3
+      },
+      "source_correct_accept_deltas": {
+        "202505": -1,
+        "QUIC22_Week47": 3
+      },
+      "interpretation": "Progression to seed confirmation only; never deployment adoption or final test validation."
+    },
+    "B_cal_to_C_cal": {
+      "before": "B_cal",
+      "after": "C_cal",
+      "original_criteria": {
+        "purpose": "Decide whether to repeatseeds before opening anytest; not deployment adoption.",
+        "native_development": "C gains at least2 fixed-gate correctknown accepts over B and ungatedcorrect count is not lower; netfixed-gate gains occur in at least2knownendpointclasses.",
+        "unknown": "C has no more unknownaccepts thanB separately on local6,May256 andQUIC22_256.",
+        "source_forgetting": "C correctknownaccepts not morethan2belowB separatelyonMay256andQUIC22_256.",
+        "if_pass": "Repeatcommon recipe seeds43/44, then freeze candidate andcollectnewheldouttest.",
+        "if_fail": "Preservefailedtradeoffs and inspect class/role errors before defining one changedtrainingvariable. Nohyperparametergrid onthese development sessions."
+      },
+      "checks": {
+        "native_correct_accept_gain_at_least_two": true,
+        "native_argmax_not_lower": true,
+        "native_net_correct_accept_gains_in_at_least_two_classes": true,
+        "unknown_no_increase_in_each_cohort": false,
+        "source_correct_accept_loss_at_most_two_in_each_cohort": true
+      },
+      "passed": false,
+      "native_correct_accept_delta": 5,
+      "native_argmax_delta": 6,
+      "native_per_class_correct_accept_deltas": {
+        "instagram": 1,
+        "snapchat": 2,
+        "spotify": 0,
+        "youtube": 2
+      },
+      "unknown_accept_deltas": {
+        "native_development": 0,
+        "202505": 3,
+        "QUIC22_Week47": 5
+      },
+      "source_correct_accept_deltas": {
+        "202505": 0,
+        "QUIC22_Week47": 4
+      },
+      "interpretation": "Progression to seed confirmation only; never deployment adoption or final test validation."
+    }
+  },
+  "original_fixed_gate_failure_unchanged": true,
+  "policy_adopted": false,
+  "seed_confirmation_started": false,
+  "test_readout_performed": false,
+  "interpretation": "New comparison changes both B and C calibration fairly using the original February-only recipe. Numeric guards are diagnostic, not adoption.",
+  "readout_sha256": "b60f422a7d35dff2a20fca355acc448fe3685968123dfef12d1736a232c9572b",
+  "calibration_sha256": "2dfbf86bc412d2ebc3196469efbdf48b3fe9154bf844af2b5adbe06e14bd9049"
+}

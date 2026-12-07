@@ -1,0 +1,156 @@
+{
+  "status": "designed_before_new_feature_extraction_or_fitting",
+  "registered_utc": "2026-10-03T18:20:19.990076+00:00",
+  "stage": "M_full_source_OE_frozen_head",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "question": "After expanding known-source support inL, does full existingJanuary outside-source rehearsal reduce remaining falseaccepts withoutlosing known/native gains?",
+  "trigger": {
+    "L_source_guards_passed_seeds": [
+      43
+    ],
+    "L_source_known_accepts_vs_K": "May improves+5/+6/+3; QUIC22+12/0/-4",
+    "L_source_unknown_accepts_vs_K": "Increases4of6seed/cohortcells, unchanged2; no decrease",
+    "L_native_fresh_unknown_accepts": [
+      0,
+      0,
+      1
+    ],
+    "K_native_fresh_unknown_accepts": [
+      0,
+      0,
+      0
+    ]
+  },
+  "changed_factor": "Onlysource-OE support and empirical weighting: from4800Gdraws/3832,3801,3818uniqueoutsideindices toall10000Januarynegative rows uniform1. Allsource-known100000rows stayexactLuniform; nativeknown/outside rowsandmultiplicitiesstayexactL.",
+  "data": {
+    "source_outside": {
+      "path": "experiments/2026-10-01_autoloop/rejector_data/january_rejector_train.npz",
+      "sha256": "34afcb804469b51fff4a37eb0ccc7db31cea218873b6ad4eb3223e89aca74e37",
+      "file_rows": 20000,
+      "training_mask": "y < 0",
+      "training_rows": 10000,
+      "dates": "January2025 only",
+      "raw500_X_sha256": "81b27076564d7053afe286041ae45bb19561cae26766ca226b512ac843e54a7c",
+      "training_ids_little_endian_uint32_sha256": "1ad8f1f55b71965a04d7c7a1d1365bfedfe057336da480d57d4ffa3232b82952",
+      "source_known_id_intersection_verified": 0,
+      "augmentation": "none; preserve original OE corpus",
+      "new_native_outside_training": false
+    },
+    "eligibility": "Onlyy<0 rowsfromjanuary_rejector_train.npz(20000totalfile rows). Exactly10000Jan2025 negatives, noSIZEaugmentation; same500mscrop/clipandraw500/id hashes asI/G. Thefileknownhalf is excluded.",
+    "new_feature_rows_per_seed": {
+      "42": 6168,
+      "43": 6199,
+      "44": 6182
+    },
+    "feature_policy": "ReuseLcachedknown100000,nativeknown34/nativeoutside24 andexistingsourceOE features joinedbyeligibleindex/rawfilerow/ID/normalizedinput. ExtractonlymissingOE indices withsamefrozenA CPU1FP32evalbatch64NNPackoff. Preserveuniqueindices eveniffeaturepatternmatches.",
+    "final_unique_role_counts": [
+      100000,
+      34,
+      10000,
+      24
+    ],
+    "final_role_weight_sums": [
+      100000,
+      1600,
+      10000,
+      1600
+    ],
+    "new_collection": false,
+    "validation_or_reference_training": false
+  },
+  "objective": {
+    "role_weights": [
+      0.75,
+      0.25,
+      0.075,
+      0.025
+    ],
+    "definition": "SamegenericLfourroleweightedmeanCE/uniformOE; onlysourceOEempiricalpopulationchanges.",
+    "anchor": "Same.5*T2^2 full100000knownsourceKL(A||M), targetsdetached; reuseexactLknownsourcefeatures/A-targets. Nooutsideanchor.",
+    "regularization": "No parameterL2/weightdecay; no coefficient/temperature grid",
+    "implementation_check": "Beforefits verifynewgenericobjective equalsL objective onoldLcache atA/Lheads. Ifsameimportedobjectiveisreusedunchanged, verifyfunctionsourcehash andexactinput-role means; no redundantrefits."
+  },
+  "fit": {
+    "start": "OriginalperseedA classifier, notLwarmstart",
+    "dtype": "Float64headonFP32frozencachedfeaturescastFloat64",
+    "optimizer": {
+      "lr": 1.0,
+      "max_iter": 500,
+      "max_eval": 1000,
+      "tolerance_grad": 1e-06,
+      "tolerance_change": 1e-10,
+      "history_size": 20,
+      "line_search_fn": "strong_wolfe"
+    },
+    "planned_head_fits": 3,
+    "selection": "All3seeds soleterminaliterate; same500iterationcap andno developmentearlystopping/checkpoint/seedselection",
+    "record": "Trainingrolelosses, knowncorrect, actualstop/gradient/time/memory; no convergenceclaimfromcap."
+  },
+  "evaluation": {
+    "cohorts": "ExactobservedLnative80 +May512+QUIC22512 perseed, weights/t/gate fixed; no native trainrows orfinaltest",
+    "baseline": "ReusesavedB/D/G/H/I/K/L predictions with exactinputIDorder/rawhashchecks",
+    "inherited_guards": {
+      "when": "After all3soleterminalfits; register separate evaluator plan with actual hashes before scoring",
+      "cohorts": "ExactJdevelopment80 andMay512+QUIC22512 perseed; no native trainrows, no newcapture, no finaltest",
+      "runtime": "SameCPU1FP32 with headcast error recorded; originalT/gate unchanged",
+      "source_native_guards": {
+        "source_preservation": "All3seeds pass originalB sourceguard separatelyMay/QUIC22: knowncorrectaccept loss<=2 and unknownaccepts no increase. Record whetherfailedG43/44recover.",
+        "native_preservation_vs_G": "Eachseed knowncorrectaccept and rawcorrect loss<=1 separatelyfreshknown24,oldnative9,newnative9. Unknownaccepts noincrease separatelyfreshtraining-services18,Bing6,fullpage12,document_only12,old6,newOE6,Bing2.",
+        "success": "All source and native preservation guards pass; this answers the restricted mask contrast only.",
+        "if_fail": "Preserve result and diagnose optimization/representation separately; same-budget failure does not prove frozen representations intrinsically insufficient. No LR/step/temperature grid on these development rows."
+      },
+      "additional_I_retention": "Knownrawcorrect andknowncorrectaccept loss<=1 vsI separatelyfresh24,old9,new9 foreachseed",
+      "success": "All existing Bsource/Gnative guards AND addedIknownretention across3seeds. Partialimprovement is notsuccess."
+    },
+    "extra_native_outside_retention_vs_K": "For eachseed, unknownaccepts mustnotexceedK separatelynative6,newnative8,freshnative24 (Kallzero). This protects theKoutside improvement lost inL44; reportinaddition to originalG guards.",
+    "success": "AllinheritedBsource/Gnative/Iknownretention and extraKoutside guards across3seeds. Diagnostic development result only, notpolicyadoption.",
+    "accounting": "15modelcohortforwardjobs/3312scoredrows total; same1104inputs acrossseeds, not3312independentobservations."
+  },
+  "limitations": [
+    "Uniform10000outsidepool replaces sampled-multiplicity distribution; support and weighting change together.",
+    "Januaryavailabletrainingpool only; noindependentnewenvironment/datevalidation yet.",
+    "Sourceoutside y=-1 isaggregate; no globallyunseenservice claim.",
+    "IfMstillfails, do notcoefficient-gridtheobservedcohorts. Preserve allresults and move tofixedcandidate diagnostics onindependentdevelopmentenvironment/data domains beforefurtheroptimization."
+  ],
+  "sources_sha256": {
+    "experiments/2026-10-04_full_source_head/design.json": "f001c01dd3019548be12421785a321dcb7c6f7ba26ce05e7e13a9f993f024d31",
+    "experiments/2026-10-04_full_source_head/execution_plan.json": "70fa579217e3edc6d5203a5297171d62e4203b55b073d252fd83613c803a83d2",
+    "experiments/2026-10-04_full_source_head/fit_full_source_head.py": "e62e5c2a5bec01273a86f572c17fb945212ff818a45cd1488271dbf03eee719a",
+    "experiments/2026-10-04_full_source_head/prepare_full_features.py": "d90bf8f257d6594e4ac7f14b1541045a42fd8ceac5aa51d85330ae4fd8c30841",
+    "experiments/2026-10-04_full_source_head/runs/summary.json": "2ffd374dee3e84359b6833c6ca269a20595ae828942301a754ef79a3be60ad7e",
+    "experiments/2026-10-04_full_source_head/readout.json": "699def1e45478f5e6201bbfa713fe850ccfaf9c019a23975b305c4437b4d56f6",
+    "experiments/2026-10-04_full_source_head/decision.json": "7c5860792a207371834b1dd3ddcd283a094dba3ac2114bd71b143db1e2a54f02",
+    "experiments/2026-10-04_frozen_feature_fit/execution_plan.json": "c2af0e2730cc3149f6f72fb7ee9a189a95aae240e42f97972b6b59ae4ed38486",
+    "experiments/2026-10-03_domain_adaptation/training_design.json": "47b3b4362c4b842f8cfcf25be8cbfd992141425d40ce04ac7bc55d2cce95e50a",
+    "experiments/2026-10-01_autoloop/rejector_data/january_rejector_train.npz": "34afcb804469b51fff4a37eb0ccc7db31cea218873b6ad4eb3223e89aca74e37",
+    "experiments/2026-10-04_full_source_head/runs/seed42/features.npz": "605e838ad1b503a3314a5853d4a75a4aa97f01c2145ecca6b521129df7742194",
+    "experiments/2026-10-04_full_source_head/runs/seed42/input_manifest.json": "90f10a795327b145d8a0a8bdd14f2a09496e357f9a1872dda6fc19f46dccdb7c",
+    "experiments/2026-10-04_full_source_head/runs/seed42/feature_receipt.json": "d17c760ec9439a39fc2aee2ed222a74ac5a8b60f01fc437a461ff8038355defd",
+    "experiments/2026-10-04_full_source_head/runs/seed42/source_targets.npz": "56aec7d10d55f06ba0f2820831da6b7034aea29abe94ea053f9f31d966eee5c3",
+    "experiments/2026-10-04_full_source_head/runs/seed42/summary.json": "4c4cc8ad12639abf85b35c1dbe9e6784aac0f86c74fa0d2f6c3c1c3f5961f7e7",
+    "experiments/2026-10-04_full_source_head/runs/seed42/result.json": "28b41c5e511e292b5977b3d88f481a2772beda342d54fe6397f5cf1e98c57305",
+    "experiments/2026-10-04_full_source_head/runs/seed43/features.npz": "60ca172762290da4d16c817eaf9bc63c388916144280d70dc15fe879c3fbf30d",
+    "experiments/2026-10-04_full_source_head/runs/seed43/input_manifest.json": "73c2e965760aa3e9ce5b186f66785c88a29da235c5483370c0563a1818046e7c",
+    "experiments/2026-10-04_full_source_head/runs/seed43/feature_receipt.json": "efc530f89dd6c1c8546d4c7f1b2c182615d0d53055eb9169df35393536556a4e",
+    "experiments/2026-10-04_full_source_head/runs/seed43/source_targets.npz": "9d08c2f2ca1e8f6f607bc7e7f7d08bde076a6f40f992abeb865f24f4c9f9f134",
+    "experiments/2026-10-04_full_source_head/runs/seed43/summary.json": "d309845fb1d7704c1620a77a4c14c1beac406ae2180cb58a3be5cf59ef31ff7c",
+    "experiments/2026-10-04_full_source_head/runs/seed43/result.json": "5993b19f85d4f4fc9f23bfcfe95dbb05ba4f0ad2e18e5c21d3893fbb3aec4b69",
+    "experiments/2026-10-04_full_source_head/runs/seed44/features.npz": "5c13cbbf2480e262cbc46f5b4fa7d53231bf15a5d34c1292ff1a8e3aeeeac032",
+    "experiments/2026-10-04_full_source_head/runs/seed44/input_manifest.json": "335510a4e896f1c12615ff6016dde1ee84b42c0524c8a2b7327b3f237a2e7111",
+    "experiments/2026-10-04_full_source_head/runs/seed44/feature_receipt.json": "fdf8ca2870f092e3a622704ed997d26a07c45d35c4f2db37cc346838c455930c",
+    "experiments/2026-10-04_full_source_head/runs/seed44/source_targets.npz": "e378633d4ac180b1f1cf143b6d35b0a9d94526377910832cfea56041c63a4f0a",
+    "experiments/2026-10-04_full_source_head/runs/seed44/summary.json": "ce79d40dcbc3746c33324946d6271b775314d63bbc596d41ecb6d38f6634cd77",
+    "experiments/2026-10-04_full_source_head/runs/seed44/result.json": "7dd762adfead3ccf99b9a40ed3573d58088bbf81dbf34335a735a8e8bfdcabab"
+  },
+  "feature_extraction_executed": false,
+  "training_executed": false,
+  "new_neural_fits": 0,
+  "new_calibrations": 0,
+  "new_capture_sessions": 0,
+  "final_test_opened": false,
+  "policy_adopted": false
+}

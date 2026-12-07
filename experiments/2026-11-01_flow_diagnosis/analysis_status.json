@@ -1,0 +1,19 @@
+{
+  "completed": true,
+  "elapsed_seconds": 53.44222183400416,
+  "service_count": 33,
+  "census_rows": 26532,
+  "case_count": 197,
+  "prediction_confusion_matches": 270,
+  "source_results": {
+    "experiments/2026-10-31_same_month_evaluation/google_included20/results.json": "b3ec97221a61efa0e07e7e35f159713f242d5ba9176cc7ab2d5fbd4b7bc77f00",
+    "experiments/2026-10-31_same_month_evaluation/non_google13/results.json": "8bbc0246859645cb764376e93c9705c88e5503521e62b5a328021c99ed33d3b0",
+    "experiments/2026-10-31_same_month_evaluation/results.json": "397bb7d658489df6a7d4e5724da235eae8689d9d6fc936d74dd34ee108101f12"
+  },
+  "caveats": [
+    "Post-hoc descriptive analysis; no held-out model improvement claim.",
+    "Raw census includes repeated patterns; nonoverlap evaluation is separate.",
+    "Feature AUC selects a single rank feature on January at most2000/class; correlations, multiplicity and cohort context remain.",
+    "Per-flow input perturbations/architecture evidence do not prove causality; controlled retraining is still needed."
+  ]
+}

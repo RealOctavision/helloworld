@@ -1,0 +1,5 @@
+[
+  ["--name","base_no_ipt_s815","--arm","no_ipt"],
+  ["--name","mlp_with_ipt_s815","--arm","with_ipt","--readout","mlp"],
+  ["--name","mlp_no_ipt_s815","--arm","no_ipt","--readout","mlp"]
+]

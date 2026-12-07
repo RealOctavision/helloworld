@@ -1,0 +1,193 @@
+{
+  "rerank_minus_interpolation_accuracy": {
+    "accuracy": 0.9377599677496619,
+    "macro_f1": 0.8998581796508354,
+    "acc_delta_pp": 0.09099925446394153,
+    "f1_delta_pp": 0.019001423271691742,
+    "acc_delta_day95_pp": [
+      0.08050561677909324,
+      0.10186086583802907
+    ],
+    "f1_delta_day95_pp": [
+      -0.07725905446397174,
+      0.12172992410127445
+    ],
+    "corrected": 7652,
+    "broken": 5494
+  },
+  "rerank_minus_disagreement_gate_accuracy": {
+    "accuracy": 0.9377599677496619,
+    "macro_f1": 0.8998581796508354,
+    "acc_delta_pp": 0.028210612250412215,
+    "f1_delta_pp": 0.07578004797207383,
+    "acc_delta_day95_pp": [
+      0.014988334424533012,
+      0.041310636436455155
+    ],
+    "f1_delta_day95_pp": [
+      -0.037709218593070526,
+      0.1884364731291618
+    ],
+    "corrected": 9657,
+    "broken": 8988
+  },
+  "rerank_minus_original": {
+    "accuracy": 0.9377599677496619,
+    "macro_f1": 0.8998581796508354,
+    "acc_delta_pp": 0.15779388795369442,
+    "f1_delta_pp": 0.1802091530452632,
+    "acc_delta_day95_pp": [
+      0.14514188962568203,
+      0.1700923372869073
+    ],
+    "f1_delta_day95_pp": [
+      0.07227870662493141,
+      0.28972406087086394
+    ],
+    "corrected": 12668,
+    "broken": 8926
+  },
+  "distilled_minus_accurate": {
+    "accuracy": 0.9346061984070492,
+    "macro_f1": 0.8925798591116104,
+    "acc_delta_pp": 0.02551183918011457,
+    "f1_delta_pp": -0.12741551952265562,
+    "acc_delta_day95_pp": [
+      0.013741966791527283,
+      0.036656819810035594
+    ],
+    "f1_delta_day95_pp": [
+      -0.214855590376814,
+      -0.04031251771140171
+    ],
+    "corrected": 10051,
+    "broken": 9446
+  },
+  "most_frequent_remaining_errors": [
+    [
+      "google-ads",
+      "default-background",
+      10902
+    ],
+    [
+      "google-background",
+      "google-ads",
+      9248
+    ],
+    [
+      "default-background",
+      "google-ads",
+      6524
+    ],
+    [
+      "google-background",
+      "google-gstatic",
+      5086
+    ],
+    [
+      "google-background",
+      "youtube",
+      4793
+    ],
+    [
+      "youtube",
+      "google-background",
+      4530
+    ],
+    [
+      "google-gstatic",
+      "google-fonts",
+      4461
+    ],
+    [
+      "google-background",
+      "google-www",
+      3630
+    ]
+  ],
+  "unchanged_2022_domain_sets": [
+    "google-www",
+    "google-gstatic",
+    "google-usercontent",
+    "google-authentication",
+    "google-conncheck",
+    "google-fonts",
+    "google-drive",
+    "google-docs",
+    "google-colab",
+    "google-translate",
+    "youtube",
+    "google-ads",
+    "google-safebrowsing",
+    "google-recaptcha",
+    "google-pay",
+    "google-imasdk",
+    "google-calendar",
+    "google-autofill",
+    "firebase-crashlytics",
+    "chrome-remotedesktop",
+    "facebook-graph",
+    "facebook-media",
+    "facebook-web",
+    "facebook-connect",
+    "facebook-rupload",
+    "facebook-messenger",
+    "instagram",
+    "whatsapp",
+    "microsoft-outlook",
+    "microsoft-substrate",
+    "tiktok",
+    "snapchat",
+    "unitygames",
+    "jsdelivr",
+    "cloudflare-cdnjs",
+    "apple-privaterelay",
+    "uber",
+    "openx",
+    "connectad",
+    "joinhoney",
+    "dm-de",
+    "revolut",
+    "spotify",
+    "usercentrics",
+    "discord"
+  ],
+  "same_domains_2022": {
+    "rows": 100278,
+    "classes": 45,
+    "models": {
+      "distilled": {
+        "accuracy": 0.50392907716548,
+        "macro_f1": 0.40959360876875434
+      },
+      "public": {
+        "accuracy": 0.5789305730070404,
+        "macro_f1": 0.5541393163583551
+      },
+      "interpolation": {
+        "accuracy": 0.5307046410977483,
+        "macro_f1": 0.4453777276113623
+      },
+      "scores_only": {
+        "accuracy": 0.5324298450308144,
+        "macro_f1": 0.44680587589612136
+      },
+      "original": {
+        "accuracy": 0.5008077544426495,
+        "macro_f1": 0.40858915509368904
+      },
+      "rerank": {
+        "accuracy": 0.5389018528490795,
+        "macro_f1": 0.462979008595771
+      },
+      "accurate": {
+        "accuracy": 0.49756676439498193,
+        "macro_f1": 0.40546634075188887
+      },
+      "compact": {
+        "accuracy": 0.45813638086120584,
+        "macro_f1": 0.342828596344946
+      }
+    }
+  }
+}

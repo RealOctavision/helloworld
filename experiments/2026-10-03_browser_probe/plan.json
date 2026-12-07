@@ -1,0 +1,57 @@
+{
+  "status": "preregistered",
+  "created_at": "2026-10-03T11:33:01.394070+00:00",
+  "purpose": "Headless browser versus curl paired development probe after all10curlhomepageinputs were rejected.",
+  "services": [
+    "youtube",
+    "instagram",
+    "spotify"
+  ],
+  "urls": {
+    "youtube": "https://www.youtube.com/",
+    "instagram": "https://www.instagram.com/",
+    "spotify": "https://open.spotify.com/"
+  },
+  "clients": [
+    "curl",
+    "chromium_fullpage"
+  ],
+  "order": [
+    [
+      "youtube",
+      "curl"
+    ],
+    [
+      "youtube",
+      "chromium_fullpage"
+    ],
+    [
+      "instagram",
+      "chromium_fullpage"
+    ],
+    [
+      "instagram",
+      "curl"
+    ],
+    [
+      "spotify",
+      "curl"
+    ],
+    [
+      "spotify",
+      "chromium_fullpage"
+    ]
+  ],
+  "attempts_per_condition": 1,
+  "request_timeout_seconds": 12,
+  "max_capture_packets": 12000,
+  "fresh_container_and_profile": true,
+  "personal_accounts_or_browser": false,
+  "new_fits": 0,
+  "accuracy_evaluated": false,
+  "server_control": "Resolve oneIPv4 perhost and pin both clients to it. Reportendpoint/protocol/cert/migration evidence.",
+  "label_policy": "Only exact main-documentURL -> QUIC session -> unambiguous local/peer tuple; no service ground truth from arbitrary browser flows. Retain unsupported/failed attempts.",
+  "interpretation": "Compare client+page loading package; full-page Chromium may coalesce subresources. This is not a pure transport implementation effect. A document-only paired followup is warranted if useful signal emerges.",
+  "inference": "Original, temporal, cascade and q30 frozen seed42; no gate or quantization tuning.",
+  "frozen_protocol_sha256": "127d42aff765c0811c0e49ff65a637cfa31b227ef3194ed60273cdc1144521d2"
+}

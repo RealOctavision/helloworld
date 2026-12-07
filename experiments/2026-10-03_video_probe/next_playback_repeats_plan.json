@@ -1,0 +1,28 @@
+{
+  "status": "registered_not_run",
+  "registered_utc": "2026-10-03T12:54:16.944530+00:00",
+  "question": "Does the verified ready-button playback workflow reproduce, and do frozen endpoint decisions persist across two further independent sessions?",
+  "basis": "One verified playback session: q30 rejected the media connection in all three seeds; seed43 accepted its main connection as google-usercontent. The earlier buffering-only media connection was accepted as YouTube by all three seeds. These attempts were not a matched causal comparison.",
+  "sessions": 2,
+  "video_id": "M7lc1UVf-VE",
+  "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
+  "observation_ms": 20000,
+  "max_capture_packets": 40000,
+  "controller_path": "experiments/2026-10-03_video_ready_probe/controller.cjs",
+  "controller_sha256": "f2fab4e30f051c6d7e4512270f2f97e82f02f2ce6a5f7f95705661f386be7342",
+  "procedure": [
+    "Use the exact verified controller with a fresh profile and isolated network for each session.",
+    "Resolve one main-host IPv4 for the two repeats and pin it in both. Do not pin dynamic media hosts or force their protocol.",
+    "Capture both sessions before any new model inference. Preserve all failures. Allow at most one quality retry per session, only for measured loss or capture saturation.",
+    "Validate playback independently of HTTP3. Record and label each admitted main or media connection separately.",
+    "Reuse frozen first30-or500ms preprocessing and all three seeds / four policies. No fit or selection."
+  ],
+  "decision_rules": [
+    "Preserve a failed playback as a workload failure, separate from classifier failure.",
+    "If media q30 rejections repeat, collect different public videos and later dates for development. Do not lower the current gate.",
+    "If predictions vary, report the variation with request composition. Same-video repetitions do not establish generalization.",
+    "Reserve later independent final sessions before any new fit. Do not estimate deployment error rates from these repeats."
+  ],
+  "model_protocol_sha256": "127d42aff765c0811c0e49ff65a637cfa31b227ef3194ed60273cdc1144521d2",
+  "new_fits": 0
+}

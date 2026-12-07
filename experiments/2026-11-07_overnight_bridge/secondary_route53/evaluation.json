@@ -1,0 +1,57 @@
+{
+  "cutoffs_sha256": "be7d01ef4502814d52a555e89cec9895f1306a1f4ba92008ddf1d379464f6fa0",
+  "script": "98f1479f751d522e597d49e230ad686296b70e1e253c01204c0e5e65f7794731",
+  "populations": {
+    "xs_202504": {
+      "data": "587ae7fcbaebafc58b296261fd42c4f30067ea8807c6238c444bf415aa9906d8",
+      "n": 86331,
+      "days": 30,
+      "scores": {
+        "501": {
+          "prob": "9932030f82d4d99964f9552aa5457bba2dc44223d2dcdc4236171fa38468722f",
+          "archived_labels": "d8a666a1718ce7ac0e8727ca4209019331de13dcac743a2436117d8d57907500"
+        },
+        "502": {
+          "prob": "65f0aec740c9bd901d06b9a834467ad7eee7f4faf6528b2b1c7cd767e8969e05",
+          "archived_labels": "3668a1b391d73e467f4c458670b9f288f6f0440fe19b42e36e7e29439c3cd25c"
+        }
+      }
+    },
+    "xs_202505": {
+      "data": "6c1705fd13043a0339b1ef4a78e93668481ac480a765bceb0b7828492d7e816f",
+      "n": 84818,
+      "days": 31,
+      "scores": {
+        "501": {
+          "prob": "062984377c80aeb913bb926b794efe08a2cb3ce3fb3e83c8ca49185927dd9352",
+          "archived_labels": "def0b226174eebf926314426b50675a73092eda638ad84051e3c6994e0adbe31"
+        },
+        "502": {
+          "prob": "3a370fe1a3dcf21cbcdf8159208e3a678ec60f5359949c5d3ea1a7e23dbd253b",
+          "archived_labels": "a2ffc2ca265a0dc8fd8d6fb16b6563b074cb71326a918d2463c9dedb07e27d95"
+        }
+      }
+    },
+    "fresh_s_may": {
+      "data": "51708f21f848344d1fa24f7bd71f340d03c0aa6d8110216e6e18ca383a83d405",
+      "n": 129327,
+      "days": 31,
+      "scores": {
+        "501": {
+          "prob": "5d0a9e6fab464eace55dc30cb4fbbd3ebe3d13f64b9bdba6806ca2509e50a266",
+          "archived_labels": "4e053edfb61144a22bb2380cac2869924ff85bf3f203ad3f583b2089277eff15"
+        },
+        "502": {
+          "prob": "73c7682437746037bc88339044d3e98073b2cc5dfbb5f7b80d6c47f38d141b52",
+          "archived_labels": "5a77537f847ee5713804888504c509ab10609dcdf4070d33a17d52ff7097a4a4"
+        }
+      }
+    }
+  },
+  "outputs": {
+    "scores.csv": "587bffe48c482a27044aa19ea94d40a3a914841c48d8caec61332d2b496f8c25",
+    "sources.csv": "fbfaaebabe00d5d06d8654c97aa0ff58fe1d931d87233f49950e0c1adc39effe",
+    "services.csv": "3110c422c1421d8834bcef5286d86c2f2315553168c922775f0ba0fe74ab23dc",
+    "paired_dates.csv": "0905c2a2c46ce746a7bb5e7d4c908c542f3edc87784218fcdb7e593f42decd3b"
+  }
+}

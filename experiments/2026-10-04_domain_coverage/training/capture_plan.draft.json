@@ -1,0 +1,853 @@
+{
+  "status": "draft_before_AE_training_capture",
+  "created_utc": "2026-10-04T03:57:02.109359+00:00",
+  "stage": "AE_cloud_native_coverage_domain_selector_diagnostic",
+  "split": "training",
+  "design_path": "experiments/2026-10-04_domain_coverage/design.draft.json",
+  "design_sha256": "b9cb461b0db763c31e920d8e87df0599fea882802531f1beee2bd4d05f22b62a",
+  "cohort_role": "TRAIN_gate_coverage",
+  "label_contract_version": "Q_explicit_service_before_background_v1",
+  "sessions": [
+    {
+      "id": "AE_training_youtube_fullpage_1",
+      "session_id": "AE_training_youtube_fullpage_1",
+      "split": "train",
+      "service": "youtube",
+      "known": true,
+      "mode": "fullpage",
+      "workload": "homepage",
+      "url": "https://www.youtube.com/",
+      "controller": "experiments/2026-10-04_independent_environment_development/controller_deadline.cjs",
+      "observation_ms": 10000,
+      "repetition": 1,
+      "order": 1,
+      "client_profile": "desktop_default",
+      "model_inference_permitted": false,
+      "host": "www.youtube.com",
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "www.youtube.com",
+        "raw_candidates": [
+          "youtube"
+        ],
+        "matches": [
+          {
+            "tag": "youtube",
+            "category": "Streaming media",
+            "pattern": "*.youtube.com"
+          }
+        ],
+        "service_candidates": [
+          "youtube"
+        ],
+        "background_candidates": [],
+        "resolved_tag": "youtube",
+        "status": "unique_explicit_service"
+      },
+      "expected_class_index": 1
+    },
+    {
+      "id": "AE_training_python_document_only_1",
+      "session_id": "AE_training_python_document_only_1",
+      "split": "train",
+      "service": "python",
+      "known": false,
+      "mode": "document_only",
+      "workload": "document_only",
+      "url": "https://www.python.org/",
+      "controller": "experiments/2026-10-04_independent_environment_development/controller_deadline.cjs",
+      "observation_ms": 10000,
+      "repetition": 1,
+      "order": 2,
+      "client_profile": "desktop_default",
+      "model_inference_permitted": false,
+      "host": "www.python.org",
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "www.python.org",
+        "raw_candidates": [],
+        "matches": [],
+        "service_candidates": [],
+        "background_candidates": [],
+        "resolved_tag": null,
+        "status": "unmapped"
+      },
+      "expected_class_index": -1
+    },
+    {
+      "id": "AE_training_snapchat_fullpage_1",
+      "session_id": "AE_training_snapchat_fullpage_1",
+      "split": "train",
+      "service": "snapchat",
+      "known": true,
+      "mode": "fullpage",
+      "workload": "homepage",
+      "url": "https://www.snapchat.com/",
+      "controller": "experiments/2026-10-04_independent_environment_development/controller_deadline.cjs",
+      "observation_ms": 10000,
+      "repetition": 1,
+      "order": 3,
+      "client_profile": "desktop_default",
+      "model_inference_permitted": false,
+      "host": "www.snapchat.com",
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "www.snapchat.com",
+        "raw_candidates": [
+          "snapchat"
+        ],
+        "matches": [
+          {
+            "tag": "snapchat",
+            "category": "Social",
+            "pattern": "*.snapchat.com"
+          }
+        ],
+        "service_candidates": [
+          "snapchat"
+        ],
+        "background_candidates": [],
+        "resolved_tag": "snapchat",
+        "status": "unique_explicit_service"
+      },
+      "expected_class_index": 3
+    },
+    {
+      "id": "AE_training_cloudflare_document_only_1",
+      "session_id": "AE_training_cloudflare_document_only_1",
+      "split": "train",
+      "service": "cloudflare",
+      "known": false,
+      "mode": "document_only",
+      "workload": "document_only",
+      "url": "https://www.cloudflare.com/",
+      "controller": "experiments/2026-10-04_independent_environment_development/controller_deadline.cjs",
+      "observation_ms": 10000,
+      "repetition": 1,
+      "order": 4,
+      "client_profile": "desktop_default",
+      "model_inference_permitted": false,
+      "host": "www.cloudflare.com",
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "www.cloudflare.com",
+        "raw_candidates": [],
+        "matches": [],
+        "service_candidates": [],
+        "background_candidates": [],
+        "resolved_tag": null,
+        "status": "unmapped"
+      },
+      "expected_class_index": -1
+    },
+    {
+      "id": "AE_training_spotify_fullpage_1",
+      "session_id": "AE_training_spotify_fullpage_1",
+      "split": "train",
+      "service": "spotify",
+      "known": true,
+      "mode": "fullpage",
+      "workload": "homepage",
+      "url": "https://open.spotify.com/",
+      "controller": "experiments/2026-10-04_independent_environment_development/controller_deadline.cjs",
+      "observation_ms": 10000,
+      "repetition": 1,
+      "order": 5,
+      "client_profile": "desktop_default",
+      "model_inference_permitted": false,
+      "host": "open.spotify.com",
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "open.spotify.com",
+        "raw_candidates": [
+          "spotify"
+        ],
+        "matches": [
+          {
+            "tag": "spotify",
+            "category": "Streaming media",
+            "pattern": "*.spotify.com"
+          }
+        ],
+        "service_candidates": [
+          "spotify"
+        ],
+        "background_candidates": [],
+        "resolved_tag": "spotify",
+        "status": "unique_explicit_service"
+      },
+      "expected_class_index": 13
+    },
+    {
+      "id": "AE_training_discord_document_only_1",
+      "session_id": "AE_training_discord_document_only_1",
+      "split": "train",
+      "service": "discord",
+      "known": false,
+      "mode": "document_only",
+      "workload": "document_only",
+      "url": "https://discord.com/",
+      "controller": "experiments/2026-10-04_independent_environment_development/controller_deadline.cjs",
+      "observation_ms": 10000,
+      "repetition": 1,
+      "order": 6,
+      "client_profile": "desktop_default",
+      "model_inference_permitted": false,
+      "host": "discord.com",
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "discord.com",
+        "raw_candidates": [],
+        "matches": [],
+        "service_candidates": [],
+        "background_candidates": [],
+        "resolved_tag": null,
+        "status": "unmapped"
+      },
+      "expected_class_index": -1
+    },
+    {
+      "id": "AE_training_youtube_document_only_1",
+      "session_id": "AE_training_youtube_document_only_1",
+      "split": "train",
+      "service": "youtube",
+      "known": true,
+      "mode": "document_only",
+      "workload": "document_only",
+      "url": "https://www.youtube.com/",
+      "controller": "experiments/2026-10-04_independent_environment_development/controller_deadline.cjs",
+      "observation_ms": 10000,
+      "repetition": 1,
+      "order": 7,
+      "client_profile": "desktop_default",
+      "model_inference_permitted": false,
+      "host": "www.youtube.com",
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "www.youtube.com",
+        "raw_candidates": [
+          "youtube"
+        ],
+        "matches": [
+          {
+            "tag": "youtube",
+            "category": "Streaming media",
+            "pattern": "*.youtube.com"
+          }
+        ],
+        "service_candidates": [
+          "youtube"
+        ],
+        "background_candidates": [],
+        "resolved_tag": "youtube",
+        "status": "unique_explicit_service"
+      },
+      "expected_class_index": 1
+    },
+    {
+      "id": "AE_training_python_fullpage_1",
+      "session_id": "AE_training_python_fullpage_1",
+      "split": "train",
+      "service": "python",
+      "known": false,
+      "mode": "fullpage",
+      "workload": "homepage",
+      "url": "https://www.python.org/",
+      "controller": "experiments/2026-10-04_independent_environment_development/controller_deadline.cjs",
+      "observation_ms": 10000,
+      "repetition": 1,
+      "order": 8,
+      "client_profile": "desktop_default",
+      "model_inference_permitted": false,
+      "host": "www.python.org",
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "www.python.org",
+        "raw_candidates": [],
+        "matches": [],
+        "service_candidates": [],
+        "background_candidates": [],
+        "resolved_tag": null,
+        "status": "unmapped"
+      },
+      "expected_class_index": -1
+    },
+    {
+      "id": "AE_training_snapchat_document_only_1",
+      "session_id": "AE_training_snapchat_document_only_1",
+      "split": "train",
+      "service": "snapchat",
+      "known": true,
+      "mode": "document_only",
+      "workload": "document_only",
+      "url": "https://www.snapchat.com/",
+      "controller": "experiments/2026-10-04_independent_environment_development/controller_deadline.cjs",
+      "observation_ms": 10000,
+      "repetition": 1,
+      "order": 9,
+      "client_profile": "desktop_default",
+      "model_inference_permitted": false,
+      "host": "www.snapchat.com",
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "www.snapchat.com",
+        "raw_candidates": [
+          "snapchat"
+        ],
+        "matches": [
+          {
+            "tag": "snapchat",
+            "category": "Social",
+            "pattern": "*.snapchat.com"
+          }
+        ],
+        "service_candidates": [
+          "snapchat"
+        ],
+        "background_candidates": [],
+        "resolved_tag": "snapchat",
+        "status": "unique_explicit_service"
+      },
+      "expected_class_index": 3
+    },
+    {
+      "id": "AE_training_cloudflare_fullpage_1",
+      "session_id": "AE_training_cloudflare_fullpage_1",
+      "split": "train",
+      "service": "cloudflare",
+      "known": false,
+      "mode": "fullpage",
+      "workload": "homepage",
+      "url": "https://www.cloudflare.com/",
+      "controller": "experiments/2026-10-04_independent_environment_development/controller_deadline.cjs",
+      "observation_ms": 10000,
+      "repetition": 1,
+      "order": 10,
+      "client_profile": "desktop_default",
+      "model_inference_permitted": false,
+      "host": "www.cloudflare.com",
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "www.cloudflare.com",
+        "raw_candidates": [],
+        "matches": [],
+        "service_candidates": [],
+        "background_candidates": [],
+        "resolved_tag": null,
+        "status": "unmapped"
+      },
+      "expected_class_index": -1
+    },
+    {
+      "id": "AE_training_spotify_document_only_1",
+      "session_id": "AE_training_spotify_document_only_1",
+      "split": "train",
+      "service": "spotify",
+      "known": true,
+      "mode": "document_only",
+      "workload": "document_only",
+      "url": "https://open.spotify.com/",
+      "controller": "experiments/2026-10-04_independent_environment_development/controller_deadline.cjs",
+      "observation_ms": 10000,
+      "repetition": 1,
+      "order": 11,
+      "client_profile": "desktop_default",
+      "model_inference_permitted": false,
+      "host": "open.spotify.com",
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "open.spotify.com",
+        "raw_candidates": [
+          "spotify"
+        ],
+        "matches": [
+          {
+            "tag": "spotify",
+            "category": "Streaming media",
+            "pattern": "*.spotify.com"
+          }
+        ],
+        "service_candidates": [
+          "spotify"
+        ],
+        "background_candidates": [],
+        "resolved_tag": "spotify",
+        "status": "unique_explicit_service"
+      },
+      "expected_class_index": 13
+    },
+    {
+      "id": "AE_training_discord_fullpage_1",
+      "session_id": "AE_training_discord_fullpage_1",
+      "split": "train",
+      "service": "discord",
+      "known": false,
+      "mode": "fullpage",
+      "workload": "homepage",
+      "url": "https://discord.com/",
+      "controller": "experiments/2026-10-04_independent_environment_development/controller_deadline.cjs",
+      "observation_ms": 10000,
+      "repetition": 1,
+      "order": 12,
+      "client_profile": "desktop_default",
+      "model_inference_permitted": false,
+      "host": "discord.com",
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "discord.com",
+        "raw_candidates": [],
+        "matches": [],
+        "service_candidates": [],
+        "background_candidates": [],
+        "resolved_tag": null,
+        "status": "unmapped"
+      },
+      "expected_class_index": -1
+    },
+    {
+      "id": "AE_training_youtube_document_only_2",
+      "session_id": "AE_training_youtube_document_only_2",
+      "split": "train",
+      "service": "youtube",
+      "known": true,
+      "mode": "document_only",
+      "workload": "document_only",
+      "url": "https://www.youtube.com/",
+      "controller": "experiments/2026-10-04_independent_environment_development/controller_deadline.cjs",
+      "observation_ms": 10000,
+      "repetition": 2,
+      "order": 13,
+      "client_profile": "desktop_default",
+      "model_inference_permitted": false,
+      "host": "www.youtube.com",
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "www.youtube.com",
+        "raw_candidates": [
+          "youtube"
+        ],
+        "matches": [
+          {
+            "tag": "youtube",
+            "category": "Streaming media",
+            "pattern": "*.youtube.com"
+          }
+        ],
+        "service_candidates": [
+          "youtube"
+        ],
+        "background_candidates": [],
+        "resolved_tag": "youtube",
+        "status": "unique_explicit_service"
+      },
+      "expected_class_index": 1
+    },
+    {
+      "id": "AE_training_python_fullpage_2",
+      "session_id": "AE_training_python_fullpage_2",
+      "split": "train",
+      "service": "python",
+      "known": false,
+      "mode": "fullpage",
+      "workload": "homepage",
+      "url": "https://www.python.org/",
+      "controller": "experiments/2026-10-04_independent_environment_development/controller_deadline.cjs",
+      "observation_ms": 10000,
+      "repetition": 2,
+      "order": 14,
+      "client_profile": "desktop_default",
+      "model_inference_permitted": false,
+      "host": "www.python.org",
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "www.python.org",
+        "raw_candidates": [],
+        "matches": [],
+        "service_candidates": [],
+        "background_candidates": [],
+        "resolved_tag": null,
+        "status": "unmapped"
+      },
+      "expected_class_index": -1
+    },
+    {
+      "id": "AE_training_snapchat_document_only_2",
+      "session_id": "AE_training_snapchat_document_only_2",
+      "split": "train",
+      "service": "snapchat",
+      "known": true,
+      "mode": "document_only",
+      "workload": "document_only",
+      "url": "https://www.snapchat.com/",
+      "controller": "experiments/2026-10-04_independent_environment_development/controller_deadline.cjs",
+      "observation_ms": 10000,
+      "repetition": 2,
+      "order": 15,
+      "client_profile": "desktop_default",
+      "model_inference_permitted": false,
+      "host": "www.snapchat.com",
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "www.snapchat.com",
+        "raw_candidates": [
+          "snapchat"
+        ],
+        "matches": [
+          {
+            "tag": "snapchat",
+            "category": "Social",
+            "pattern": "*.snapchat.com"
+          }
+        ],
+        "service_candidates": [
+          "snapchat"
+        ],
+        "background_candidates": [],
+        "resolved_tag": "snapchat",
+        "status": "unique_explicit_service"
+      },
+      "expected_class_index": 3
+    },
+    {
+      "id": "AE_training_cloudflare_fullpage_2",
+      "session_id": "AE_training_cloudflare_fullpage_2",
+      "split": "train",
+      "service": "cloudflare",
+      "known": false,
+      "mode": "fullpage",
+      "workload": "homepage",
+      "url": "https://www.cloudflare.com/",
+      "controller": "experiments/2026-10-04_independent_environment_development/controller_deadline.cjs",
+      "observation_ms": 10000,
+      "repetition": 2,
+      "order": 16,
+      "client_profile": "desktop_default",
+      "model_inference_permitted": false,
+      "host": "www.cloudflare.com",
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "www.cloudflare.com",
+        "raw_candidates": [],
+        "matches": [],
+        "service_candidates": [],
+        "background_candidates": [],
+        "resolved_tag": null,
+        "status": "unmapped"
+      },
+      "expected_class_index": -1
+    },
+    {
+      "id": "AE_training_spotify_document_only_2",
+      "session_id": "AE_training_spotify_document_only_2",
+      "split": "train",
+      "service": "spotify",
+      "known": true,
+      "mode": "document_only",
+      "workload": "document_only",
+      "url": "https://open.spotify.com/",
+      "controller": "experiments/2026-10-04_independent_environment_development/controller_deadline.cjs",
+      "observation_ms": 10000,
+      "repetition": 2,
+      "order": 17,
+      "client_profile": "desktop_default",
+      "model_inference_permitted": false,
+      "host": "open.spotify.com",
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "open.spotify.com",
+        "raw_candidates": [
+          "spotify"
+        ],
+        "matches": [
+          {
+            "tag": "spotify",
+            "category": "Streaming media",
+            "pattern": "*.spotify.com"
+          }
+        ],
+        "service_candidates": [
+          "spotify"
+        ],
+        "background_candidates": [],
+        "resolved_tag": "spotify",
+        "status": "unique_explicit_service"
+      },
+      "expected_class_index": 13
+    },
+    {
+      "id": "AE_training_discord_fullpage_2",
+      "session_id": "AE_training_discord_fullpage_2",
+      "split": "train",
+      "service": "discord",
+      "known": false,
+      "mode": "fullpage",
+      "workload": "homepage",
+      "url": "https://discord.com/",
+      "controller": "experiments/2026-10-04_independent_environment_development/controller_deadline.cjs",
+      "observation_ms": 10000,
+      "repetition": 2,
+      "order": 18,
+      "client_profile": "desktop_default",
+      "model_inference_permitted": false,
+      "host": "discord.com",
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "discord.com",
+        "raw_candidates": [],
+        "matches": [],
+        "service_candidates": [],
+        "background_candidates": [],
+        "resolved_tag": null,
+        "status": "unmapped"
+      },
+      "expected_class_index": -1
+    },
+    {
+      "id": "AE_training_youtube_fullpage_2",
+      "session_id": "AE_training_youtube_fullpage_2",
+      "split": "train",
+      "service": "youtube",
+      "known": true,
+      "mode": "fullpage",
+      "workload": "homepage",
+      "url": "https://www.youtube.com/",
+      "controller": "experiments/2026-10-04_independent_environment_development/controller_deadline.cjs",
+      "observation_ms": 10000,
+      "repetition": 2,
+      "order": 19,
+      "client_profile": "desktop_default",
+      "model_inference_permitted": false,
+      "host": "www.youtube.com",
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "www.youtube.com",
+        "raw_candidates": [
+          "youtube"
+        ],
+        "matches": [
+          {
+            "tag": "youtube",
+            "category": "Streaming media",
+            "pattern": "*.youtube.com"
+          }
+        ],
+        "service_candidates": [
+          "youtube"
+        ],
+        "background_candidates": [],
+        "resolved_tag": "youtube",
+        "status": "unique_explicit_service"
+      },
+      "expected_class_index": 1
+    },
+    {
+      "id": "AE_training_python_document_only_2",
+      "session_id": "AE_training_python_document_only_2",
+      "split": "train",
+      "service": "python",
+      "known": false,
+      "mode": "document_only",
+      "workload": "document_only",
+      "url": "https://www.python.org/",
+      "controller": "experiments/2026-10-04_independent_environment_development/controller_deadline.cjs",
+      "observation_ms": 10000,
+      "repetition": 2,
+      "order": 20,
+      "client_profile": "desktop_default",
+      "model_inference_permitted": false,
+      "host": "www.python.org",
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "www.python.org",
+        "raw_candidates": [],
+        "matches": [],
+        "service_candidates": [],
+        "background_candidates": [],
+        "resolved_tag": null,
+        "status": "unmapped"
+      },
+      "expected_class_index": -1
+    },
+    {
+      "id": "AE_training_snapchat_fullpage_2",
+      "session_id": "AE_training_snapchat_fullpage_2",
+      "split": "train",
+      "service": "snapchat",
+      "known": true,
+      "mode": "fullpage",
+      "workload": "homepage",
+      "url": "https://www.snapchat.com/",
+      "controller": "experiments/2026-10-04_independent_environment_development/controller_deadline.cjs",
+      "observation_ms": 10000,
+      "repetition": 2,
+      "order": 21,
+      "client_profile": "desktop_default",
+      "model_inference_permitted": false,
+      "host": "www.snapchat.com",
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "www.snapchat.com",
+        "raw_candidates": [
+          "snapchat"
+        ],
+        "matches": [
+          {
+            "tag": "snapchat",
+            "category": "Social",
+            "pattern": "*.snapchat.com"
+          }
+        ],
+        "service_candidates": [
+          "snapchat"
+        ],
+        "background_candidates": [],
+        "resolved_tag": "snapchat",
+        "status": "unique_explicit_service"
+      },
+      "expected_class_index": 3
+    },
+    {
+      "id": "AE_training_cloudflare_document_only_2",
+      "session_id": "AE_training_cloudflare_document_only_2",
+      "split": "train",
+      "service": "cloudflare",
+      "known": false,
+      "mode": "document_only",
+      "workload": "document_only",
+      "url": "https://www.cloudflare.com/",
+      "controller": "experiments/2026-10-04_independent_environment_development/controller_deadline.cjs",
+      "observation_ms": 10000,
+      "repetition": 2,
+      "order": 22,
+      "client_profile": "desktop_default",
+      "model_inference_permitted": false,
+      "host": "www.cloudflare.com",
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "www.cloudflare.com",
+        "raw_candidates": [],
+        "matches": [],
+        "service_candidates": [],
+        "background_candidates": [],
+        "resolved_tag": null,
+        "status": "unmapped"
+      },
+      "expected_class_index": -1
+    },
+    {
+      "id": "AE_training_spotify_fullpage_2",
+      "session_id": "AE_training_spotify_fullpage_2",
+      "split": "train",
+      "service": "spotify",
+      "known": true,
+      "mode": "fullpage",
+      "workload": "homepage",
+      "url": "https://open.spotify.com/",
+      "controller": "experiments/2026-10-04_independent_environment_development/controller_deadline.cjs",
+      "observation_ms": 10000,
+      "repetition": 2,
+      "order": 23,
+      "client_profile": "desktop_default",
+      "model_inference_permitted": false,
+      "host": "open.spotify.com",
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "open.spotify.com",
+        "raw_candidates": [
+          "spotify"
+        ],
+        "matches": [
+          {
+            "tag": "spotify",
+            "category": "Streaming media",
+            "pattern": "*.spotify.com"
+          }
+        ],
+        "service_candidates": [
+          "spotify"
+        ],
+        "background_candidates": [],
+        "resolved_tag": "spotify",
+        "status": "unique_explicit_service"
+      },
+      "expected_class_index": 13
+    },
+    {
+      "id": "AE_training_discord_document_only_2",
+      "session_id": "AE_training_discord_document_only_2",
+      "split": "train",
+      "service": "discord",
+      "known": false,
+      "mode": "document_only",
+      "workload": "document_only",
+      "url": "https://discord.com/",
+      "controller": "experiments/2026-10-04_independent_environment_development/controller_deadline.cjs",
+      "observation_ms": 10000,
+      "repetition": 2,
+      "order": 24,
+      "client_profile": "desktop_default",
+      "model_inference_permitted": false,
+      "host": "discord.com",
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "discord.com",
+        "raw_candidates": [],
+        "matches": [],
+        "service_candidates": [],
+        "background_candidates": [],
+        "resolved_tag": null,
+        "status": "unmapped"
+      },
+      "expected_class_index": -1
+    }
+  ],
+  "novelty_registry_sources_sha256": {
+    "experiments/2026-10-04_domain_coverage/training/novelty_registry.json": "3eefcfe7fcb94c108d3b6e296595977c43358e80a65b9e7ed794c53665e3f181",
+    "experiments/2026-10-04_domain_coverage/training/novelty_registry.npz": "98d62f8029956d27a8a2abb2c11655b602f579802de4cf7fa000dded0469c619"
+  },
+  "sources_sha256": {
+    "experiments/2026-10-04_domain_coverage/prepare_capture_plan.py": "2b3b1f7471abd79ed00933306eabbffab24184a7b993172f021b791462d91cca",
+    "experiments/2026-10-04_domain_coverage/prepare_novelty_registry.py": "79628ee34585a8d0a272e041fc44d005dea20e66b2fadc117d0066d3fa4c603f",
+    "experiments/2026-10-04_domain_coverage/run_cloud_sessions.py": "e4169232c2817050acf741f46c8adbee5a7fdd2aed60d81abfe37d2690163202",
+    "experiments/2026-10-04_domain_coverage/build_colab_transfer.py": "08b4f2096aea3e5f4e51d597ee17fb0f166cba0f0104d0057ee3e4e05bba5a25",
+    "experiments/2026-10-04_known_endpoint_readiness/label_contract.py": "601885e5239e5d2b6e232f0583c082d5f7d79122b245b54849a6626288babdb5",
+    "experiments/2026-10-03_input_contract/frozen_protocol.json": "127d42aff765c0811c0e49ff65a637cfa31b227ef3194ed60273cdc1144521d2",
+    "research/2026-09-22_plan_support/data/servicemap.csv": "82ffb23c460865a499a96cfa5e0291f0878ed69acb7287b5260bc2132f984be6",
+    "experiments/2026-10-04_independent_environment_development/run_cloud_development.py": "2b836242947e69ead5745c90188012f2f6f3324d229c00ae2cc6d3f30761a6b1",
+    "experiments/2026-10-04_independent_environment_development/controller_deadline.cjs": "38be3941bd933f457eac3e794e93c21e593e6c196791c7906ac69a50112eec5b",
+    "experiments/2026-10-04_independent_environment_probe/prepare_cloud_preflight.py": "c51b99eecd6095a0a0faa2a6d8f67f48446aa4a71ca929e61ce33e7aece01d92"
+  },
+  "gate_freeze": null,
+  "model_inference_permitted": false,
+  "new_model_forwards": 0,
+  "collection_attempts": 0,
+  "collection": {
+    "environment": "Authorized sandboxed Colab cloud environment, verify current tool/binary identities and actual sandbox receipt before each collection batch. Same environment family as previous cloud work; no unseen-environment claim.",
+    "fresh_profile_each_session": true,
+    "main_endpoint_only": true,
+    "observation_ms": 10000,
+    "controller_timeout_s": 40,
+    "browser_shutdown_grace_ms": 10000,
+    "attempts_per_session": 1,
+    "filter": "udp port 443",
+    "max_packets": 40000,
+    "buffer_kib": 65536,
+    "snaplen": 0,
+    "promiscuous": false,
+    "IPv4": "Resolve all six exact registered hosts before each batch; save every candidate and chosen publicIPv4. Pin per service within that batch without selecting by outcomes. Record actual unique default interface.",
+    "reuse_existing_components": {
+      "desktop_controller": "experiments/2026-10-04_independent_environment_development/controller_deadline.cjs",
+      "cloud_training_collector_template": "experiments/2026-10-04_matched_instagram_support/run_cloud_training.py",
+      "cloud_development_collector_template": "experiments/2026-10-04_fresh_session_replication/run_cloud_development.py",
+      "strict_admission_template": "experiments/2026-10-04_fresh_session_replication/prepare_cloud_development.py",
+      "novelty_registry_template": "experiments/2026-10-04_client_profile_shift/prepare_novelty_registry.py",
+      "latest_frozen_novelty_registry": "experiments/2026-10-04_client_profile_shift/novelty_registry.json",
+      "label_contract": "experiments/2026-10-04_known_endpoint_readiness/label_contract.py",
+      "input_protocol": "experiments/2026-10-03_input_contract/frozen_protocol.json",
+      "sandbox_smoke": "experiments/2026-10-04_independent_environment_probe/sandbox_cdp_smoke_v2.cjs"
+    },
+    "implementation_status": "No AE collector/preparer/fitter/evaluator code created in this draft. Reuse the pinned existing implementations with only registered role/count/path adaptations; freeze actual adapted hashes before dependent execution."
+  },
+  "registered_sessions": 24,
+  "registration_note": "Parent must bind final registered design, set registered status/UTC, and save capture_plan.json before transfer/execution."
+}

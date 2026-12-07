@@ -1,0 +1,323 @@
+{
+  "classes": [
+    "youtube",
+    "instagram",
+    "tiktok",
+    "snapchat",
+    "spotify",
+    "discord",
+    "google-www",
+    "google-play",
+    "google-services",
+    "google-gstatic",
+    "google-usercontent",
+    "google-authentication",
+    "google-fonts",
+    "google-drive",
+    "google-docs",
+    "google-translate",
+    "google-ads",
+    "google-safebrowsing",
+    "google-imasdk",
+    "google-calendar"
+  ],
+  "seeds": [
+    701,
+    702
+  ],
+  "arms": [
+    "no_ipt",
+    "with_ipt"
+  ],
+  "train_per_class": 1000,
+  "validation_per_class": 200,
+  "months": {
+    "train": "202501",
+    "validation": "202502",
+    "test": [
+      "202504",
+      "202505"
+    ]
+  },
+  "parameters": 695593,
+  "updates": 15650,
+  "examples_seen": 2000000,
+  "warmup_updates": 1565,
+  "validation_interval_updates": 313,
+  "validation_checks": 50,
+  "data_passes": 100,
+  "optimizer": "AdamW",
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "batch_schedule": "Two independently shuffled full 20000-row passes per 40000-row block; 312x128 + 64 per block; 50 blocks",
+  "schedules": {
+    "701": {
+      "batch_order_sha256": "239f7ed936cb1799193b946dcbde6be772bbaf3ca1b690717e19f158a8753380",
+      "batch_sizes_sha256": "c3c2b659e36dcd9d135cfa5245a5a5638c78f8aae648b8f18b08feb1b59be5c8",
+      "lr_multipliers_sha256": "618ffd57dd27a8c174cc122f63d904bdb2b36967bb142da2582169ec0c0fde14",
+      "updates": 15650,
+      "examples_seen": 2000000,
+      "passes_per_example": 100,
+      "validation_checks": 50
+    },
+    "702": {
+      "batch_order_sha256": "51bab3ed1b1954650deef4b3a5adb51514e9bd20d0e62d4321acc0e115c8a781",
+      "batch_sizes_sha256": "c3c2b659e36dcd9d135cfa5245a5a5638c78f8aae648b8f18b08feb1b59be5c8",
+      "lr_multipliers_sha256": "618ffd57dd27a8c174cc122f63d904bdb2b36967bb142da2582169ec0c0fde14",
+      "updates": 15650,
+      "examples_seen": 2000000,
+      "passes_per_example": 100,
+      "validation_checks": 50
+    }
+  },
+  "initial_hashes": {
+    "701": "e4a7091756cdf2cb70301beb1a4b5069224a27e48c7cb949fc200dd676dc7bdd",
+    "702": "d8f62bc7c8c77d3fb5710883392f3ce214972f636a05242f456c160ddc093626"
+  },
+  "environment": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "numpy": "2.4.6",
+    "cesnet_models": "0.4.1",
+    "device": "NVIDIA L4"
+  },
+  "precision": "FP32; TF32 disabled; deterministic algorithms",
+  "bn": "pretrained running mean/variance frozen; affine parameters trainable",
+  "pooling": "same stable log-space GeM in both arms",
+  "selection": "February validation Macro-F1, lower CE, earlier update; no early termination",
+  "primary_test": "All April/May rows with original class frequencies, duplicates/conflicts retained; monthly and pooled metrics",
+  "secondary_test": "Common subset whose SIZE/DIR representation occurs in neither January training seed nor February validation; same mask for both arms",
+  "test_gate": "Test archives remain local until all four models are selected and their SHA256 hashes frozen",
+  "curation": "January-only existing verified exact3 curation; February-only fresh exact3 curation and 200/class sample seed20261115; no future-label training curation",
+  "january_curation": {
+    "input_rows": 567806,
+    "exact_groups": 561679,
+    "conflicting_groups": 934,
+    "conflicting_rows": 6528,
+    "same_label_duplicate_excess": 533,
+    "retained_unique_inputs": 560745,
+    "retained_per_class": {
+      "youtube": 80741,
+      "instagram": 34769,
+      "tiktok": 11392,
+      "snapchat": 49865,
+      "spotify": 16183,
+      "discord": 5032,
+      "google-www": 32362,
+      "google-play": 72542,
+      "google-services": 29682,
+      "google-gstatic": 36134,
+      "google-usercontent": 21883,
+      "google-authentication": 11918,
+      "google-fonts": 16559,
+      "google-drive": 1190,
+      "google-docs": 1302,
+      "google-translate": 1365,
+      "google-ads": 110983,
+      "google-safebrowsing": 5948,
+      "google-imasdk": 1173,
+      "google-calendar": 19722
+    },
+    "label_access_rows": 567806
+  },
+  "february_curation": {
+    "input_rows": 362980,
+    "exact_groups": 359302,
+    "conflicting_groups": 343,
+    "conflicting_rows": 3792,
+    "same_label_duplicate_excess": 229,
+    "retained_unique_inputs": 358959
+  },
+  "training": {
+    "701": {
+      "rows": 20000,
+      "per_class": [
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000
+      ],
+      "month": "202501",
+      "validation_exact3_overlap": 1,
+      "validation_size_dir_overlap": 70
+    },
+    "702": {
+      "rows": 20000,
+      "per_class": [
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000
+      ],
+      "month": "202501",
+      "validation_exact3_overlap": 0,
+      "validation_size_dir_overlap": 66
+    }
+  },
+  "tests": {
+    "202504": {
+      "rows": 379194,
+      "per_class": [
+        60171,
+        53247,
+        11933,
+        57813,
+        17181,
+        5770,
+        22292,
+        12556,
+        16790,
+        16310,
+        19125,
+        7616,
+        7884,
+        511,
+        973,
+        518,
+        41712,
+        1657,
+        551,
+        24584
+      ],
+      "source_sha256": "bf5400036b15ac7975cf21f536e53bfdfe94ae84c23f64c1715abaff426bda46",
+      "common_size_dir_unseen_rows": 371831,
+      "common_size_dir_unseen_per_class": [
+        58438,
+        52749,
+        11824,
+        56478,
+        16665,
+        5720,
+        21840,
+        12462,
+        16579,
+        15787,
+        18819,
+        7443,
+        7595,
+        491,
+        964,
+        507,
+        40842,
+        1651,
+        508,
+        24469
+      ],
+      "validation_exact3_overlap": 3,
+      "train_exact3_overlap": {
+        "701": 9,
+        "702": 16
+      }
+    },
+    "202505": {
+      "rows": 365258,
+      "per_class": [
+        61631,
+        45256,
+        13193,
+        53748,
+        16916,
+        6035,
+        22661,
+        12307,
+        16838,
+        15724,
+        18222,
+        6976,
+        7762,
+        504,
+        879,
+        466,
+        39760,
+        1587,
+        640,
+        24153
+      ],
+      "source_sha256": "47b64f3964d374b6c6ba97fbcd150696990249b92d4dd5a7ec1ed6bb5a044bcf",
+      "common_size_dir_unseen_rows": 357908,
+      "common_size_dir_unseen_per_class": [
+        59821,
+        44889,
+        12715,
+        52394,
+        16427,
+        5982,
+        22255,
+        12223,
+        16674,
+        15340,
+        17936,
+        6816,
+        7489,
+        486,
+        869,
+        455,
+        38919,
+        1584,
+        602,
+        24032
+      ],
+      "validation_exact3_overlap": 5,
+      "train_exact3_overlap": {
+        "701": 15,
+        "702": 21
+      }
+    }
+  },
+  "source_hashes": {
+    "ppi.npy": "7c034b37c2d4f4add4012d4cf73fbd6f2b4a0d82bf485bc0bf3ac32faf058349",
+    "meta.npy": "3495d0d25973926b7ed1161fc168f82521d5dbabe692ba2eb264b3eed52730e1"
+  },
+  "january_curation_sha256": "4bb33ea88016f927846d252130fefc84bfebff013915c45908e6b44ab33060a1",
+  "train_artifacts": {
+    "public_checkpoint.pth": "dc4b3333388239ac25b8c028c922965e2333cc151dd5fad951950099e86fabc4",
+    "train_s701.npz": "74049c233698497ceba3cefe08dbbb6ccf0c3c860be1af0fd4801cd9365f3028",
+    "train_s702.npz": "fb9ba967c6c75bc71e312103be459aa5481a8f9ac6d57aa5567dcfd119c08966",
+    "validation.npz": "4a5f6d165e50a345e270e3ef6870daa9c9958c69cd99ce23837838ba3e263db2"
+  },
+  "test_artifacts": {
+    "test_202504.npz": "e7769f589cacf3e1c7592f7bf8d105a6a0f31042d55368fc9c283ac2e58bf811",
+    "test_202505.npz": "a3c42a5824895cd73c79b419be251e384e80699f0c18d87b666f1e494cf89222"
+  },
+  "prior_exposure": "Same historical corpus previously used in preliminary and random-split development; future months are held out from these temporal fits, not previously unseen to the whole study",
+  "code_hashes": {
+    "run.py": "f070f338bf138d8ba345d2292acba522a951b0c2800b8eb879a7cfe95f8abb2e",
+    "evaluate.py": "244f4bd77404d2689c713eb28d988b096638fb6bf739adece388a6000f0b7738",
+    "fixed_schedule.py": "31ce101ad0fb044e7776d97bad63ce84e87c5e308e44a123e56d11e5db9fd3ee",
+    "sources/cnn_comparison.py": "49442957d24fd3d6f44969e85e54869d1dd52f1cc5dc74afb98a3ae182676ec6",
+    "colab_lr_multipliers.npy": "9874887f819eacaa141eb2d55d2d8f412f7a9cc13207066d85ff9640215b1bab"
+  }
+}

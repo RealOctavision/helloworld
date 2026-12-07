@@ -1,0 +1,35 @@
+{
+  "stage": "AB_runtime_restore_inventory",
+  "timestamp_utc": "2026-10-04T01:21:56.573366+00:00",
+  "source": "Colab codecell tterVQK3gInz fresh executed39; read via browser output",
+  "platform": "Linux-6.6.122+-x86_64-with-glibc2.39",
+  "python": "3.13.15 (main, Aug 6 2026, 11:06:22) [GCC 13.3.0]",
+  "uid": 0,
+  "tools": {
+    "node": {
+      "path": "/tools/node/bin/node",
+      "version": "v20.19.0"
+    },
+    "tcpdump": {
+      "path": "/usr/bin/tcpdump",
+      "version": "4.99.4; libpcap1.10.4 TPACKET_V3; OpenSSL3.0.13"
+    },
+    "unshare": {
+      "path": "/usr/bin/unshare",
+      "version": "util-linux2.39.3"
+    }
+  },
+  "retained_task_files": {
+    "tool_setup/chrome-linux64/chrome": "439f367a9a24dde467dca9c4e4c2feedd3266899c5a8e3eb17b68b05d4da9f5f",
+    "tool_setup/receipt.json": "d17ba87933352a9299b9b7931664f8b6d0d38b7871764b4791d501aba0c60fcf",
+    "tool_setup_resume1/receipt.json": "477db025568e68e678af1687a579fff36631c2a551f0e5287d384c5bb6b06796"
+  },
+  "retained_directories": [
+    "O_development",
+    "R_development",
+    "U_training"
+  ],
+  "new_captures": 0,
+  "model_forwards": 0,
+  "limitations": "Retained files and same platform do not establish an independent environment; actual collection runtime recorded separately."
+}

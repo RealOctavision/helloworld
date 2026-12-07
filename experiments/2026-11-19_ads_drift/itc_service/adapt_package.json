@@ -1,0 +1,12 @@
+{
+  "rows": 565,
+  "verification_rows": 565,
+  "verification_cli_rows": 16,
+  "prediction_mismatches": 0,
+  "cli_checked": 16,
+  "bytes": 8613609,
+  "reference_bytes": 281911,
+  "sha256": "d35902a152e763ac8367234456290e9dde0e9028b9f9497bef6002c49fca7711",
+  "source_labels": 296,
+  "model": "capture"
+}

@@ -1,0 +1,357 @@
+{
+  "bytes": 34360965,
+  "sha256": "c1f830ea7872e804ce39474b50e2c87129405155d7fcf712c12ae0e2c096f994",
+  "files": {
+    "code/run_deadline_selective_encoding.py": {
+      "bytes": 14219,
+      "sha256": "646819363d6db6efb26828d7fc73dd7344d28df68ca1f6ec03de77cfdeee0c72"
+    },
+    "code/student_selective_encoding.py": {
+      "bytes": 4718,
+      "sha256": "b4259570243d078df245ab083b1e29d383b2b56f82e6fc7d869c77cd7c152ba5"
+    },
+    "deadline_selective_encoding/initial_agreement.json": {
+      "bytes": 382,
+      "sha256": "62be35fcceacc4c36cc0607d87d61474144f383744702abf1475303e9147eecd"
+    },
+    "deadline_selective_encoding/plan.json": {
+      "bytes": 12225,
+      "sha256": "a2cb9039ce6fd6bac69a6d4e7156e81350d17554e07eaad057022d380e5d16ed"
+    },
+    "deadline_selective_encoding/progress.json": {
+      "bytes": 77,
+      "sha256": "152d003eb774880fafd89a676032cce62040ea1ac5a98db68e24159fe2765999"
+    },
+    "deadline_selective_encoding/summary.json": {
+      "bytes": 1664311,
+      "sha256": "3f3643fdb58816d6275e49832e5236a7b139e994fe68d81c4ebc6434b6dbedaa"
+    },
+    "deadline_selective_encoding/targets.json": {
+      "bytes": 2660,
+      "sha256": "2eb7223118894e59ee4dc20ac179f8b960af39926390df57c3735b116b570b25"
+    },
+    "deadline_selective_encoding/work/ipt/data_manifest.json": {
+      "bytes": 1395,
+      "sha256": "83fca2308f21855a0ab0b881c1b8dbf6250616bc95a582e78587f4da4235683c"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/best.pt": {
+      "bytes": 1425865,
+      "sha256": "6144fabdf65773ec462485dfcaa7443d9bf011e53242d7d3b7db14c02b2b9dba"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/config.json": {
+      "bytes": 1021,
+      "sha256": "00adb480dd33000914134c32e9029bacd4ddf28a41748d8b531c8b47099750c4"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/embedding_changes.json": {
+      "bytes": 192,
+      "sha256": "c728f69d679175d04c02086093d8ea97cd65899bab76154698e665a1d6d12c58"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/generalization/open_set_202410_1000ms/baseline.json": {
+      "bytes": 12099,
+      "sha256": "e72574b0d90bf1836635bac9ef32d979e139443eb9e07acb0c7d51bf72372580"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/generalization/open_set_202410_1000ms/baseline_predictions.npz": {
+      "bytes": 1613513,
+      "sha256": "180da2b9144c0a9e7c13f7090a09ebed04f1a5ee812806df1c8f7e3d167609be"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/generalization/open_set_202410_1000ms/calibration.json": {
+      "bytes": 413,
+      "sha256": "234d0e02a109c52797d4ba6b4d7876e1345e28e9e181e8de8b72a6d3d1eb368a"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/generalization/open_set_202410_1000ms/plan.json": {
+      "bytes": 2370,
+      "sha256": "9884e3d927cefafa2bb2ebe7151e542185071dd5cec34098776f3da912e1e0d8"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/generalization/open_set_202410_1000ms/summary.json": {
+      "bytes": 17802,
+      "sha256": "f3a9cd5c474528c02fe98d918e54f39dbc3a02964ee99f5e6cc65f2d5d10c54c"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/generalization/open_set_202503_1000ms/baseline.json": {
+      "bytes": 12007,
+      "sha256": "da1255c662295632d532afd2e12c93842ff730715173b3bd36181504c983bfac"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/generalization/open_set_202503_1000ms/baseline_predictions.npz": {
+      "bytes": 1550986,
+      "sha256": "65604213a7e62f22e1135996e686c8ac503a2d54de858f0374002a6dd84c2fd3"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/generalization/open_set_202503_1000ms/calibration.json": {
+      "bytes": 413,
+      "sha256": "234d0e02a109c52797d4ba6b4d7876e1345e28e9e181e8de8b72a6d3d1eb368a"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/generalization/open_set_202503_1000ms/plan.json": {
+      "bytes": 2402,
+      "sha256": "98517dda4d6f6f22153e28c0c5174045a021505a8acb6b51224d16fff793926d"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/generalization/open_set_202503_1000ms/size0.95.json": {
+      "bytes": 12094,
+      "sha256": "b4a3809706795fb130d4d3eba1b568f645f86465872af49513a7f0f7a81459e6"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/generalization/open_set_202503_1000ms/size0.95_predictions.npz": {
+      "bytes": 1560022,
+      "sha256": "e8a80f6a86e8a5a0f9a630d5d3b7f6fff2c5c54dbc63cb3e1857910fea58cc8f"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/generalization/open_set_202503_1000ms/size1.05.json": {
+      "bytes": 12054,
+      "sha256": "8437e1d2a35bfc084c230534776cab7bf102587c86ab360ecab415f94750f78e"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/generalization/open_set_202503_1000ms/size1.05_predictions.npz": {
+      "bytes": 1559158,
+      "sha256": "a1e314451746da4d4aceb128493cf3f070faef59c344686ee1b99d25c568cc1e"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/generalization/open_set_202503_1000ms/summary.json": {
+      "bytes": 47376,
+      "sha256": "acc7657d1aa486ad1a7ccb4b0ae723a2ae2ddd9d739423c34e8b64b852082e15"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/generalization/open_set_202504_1000ms/baseline.json": {
+      "bytes": 12031,
+      "sha256": "01839f62fa8a9bd1b069200e2cd5ba0f41bc31b56d5550d96f34b9f4cc0eb301"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/generalization/open_set_202504_1000ms/baseline_predictions.npz": {
+      "bytes": 1564996,
+      "sha256": "db36b4280c7be97eb4e3709c2ef1713d666dff568a339562e98bc2c5821e24d3"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/generalization/open_set_202504_1000ms/calibration.json": {
+      "bytes": 413,
+      "sha256": "234d0e02a109c52797d4ba6b4d7876e1345e28e9e181e8de8b72a6d3d1eb368a"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/generalization/open_set_202504_1000ms/plan.json": {
+      "bytes": 2402,
+      "sha256": "4f215ad9b100830e04a2d63074d3a8ffdd1210971df404585d9a185d10cfc89f"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/generalization/open_set_202504_1000ms/size0.95.json": {
+      "bytes": 12120,
+      "sha256": "064741d4929201f60d8735f97d9129695e3ef0494b11015754fdd024a54c37c8"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/generalization/open_set_202504_1000ms/size0.95_predictions.npz": {
+      "bytes": 1574221,
+      "sha256": "66228f2a5c5b52cc4f74a5dc3ee1b69b2342ce08eedac70e29f6f1b2a88d4c45"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/generalization/open_set_202504_1000ms/size1.05.json": {
+      "bytes": 12087,
+      "sha256": "4937b080e52a7e441de4686e7b19aee15e6f1aa75415fe68ada1f39f038d0b11"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/generalization/open_set_202504_1000ms/size1.05_predictions.npz": {
+      "bytes": 1573371,
+      "sha256": "75ca33be71f611f9232a2746758240ae0febfc161e6255747a663304212ee0e3"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/generalization/open_set_202504_1000ms/summary.json": {
+      "bytes": 47459,
+      "sha256": "dac86ed0e25b96c148c6a19cd2faf4430ac124d966f19a19f4d2a31e973c7f97"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/generalization/open_set_202505_1000ms/baseline.json": {
+      "bytes": 12017,
+      "sha256": "823fa527ef027c868734ce2f481899d4476f55aad121f75ddaaed67db2617f8e"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/generalization/open_set_202505_1000ms/baseline_predictions.npz": {
+      "bytes": 1568870,
+      "sha256": "76f9771f9022ebd46382801af88c036a20fe8f966a614d882d75cc9dbb139893"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/generalization/open_set_202505_1000ms/calibration.json": {
+      "bytes": 413,
+      "sha256": "234d0e02a109c52797d4ba6b4d7876e1345e28e9e181e8de8b72a6d3d1eb368a"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/generalization/open_set_202505_1000ms/plan.json": {
+      "bytes": 2402,
+      "sha256": "8ca34ed9a1c2a3fca22d995323ee70e05932e404d07b4963c126038049ff8d7e"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/generalization/open_set_202505_1000ms/size0.95.json": {
+      "bytes": 12105,
+      "sha256": "6ea2acda9d1184d5faa98a14ab799a898dafaf82b452948d867a22c148737a11"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/generalization/open_set_202505_1000ms/size0.95_predictions.npz": {
+      "bytes": 1577603,
+      "sha256": "2da1ad34f58068a5078b378484aa25370202f4cd559295cbcc7fe984db2f925d"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/generalization/open_set_202505_1000ms/size1.05.json": {
+      "bytes": 12049,
+      "sha256": "0dd315173d19e05c2cce4cbe47ad3720ac0b29f90c279a30923ba93bc9263faf"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/generalization/open_set_202505_1000ms/size1.05_predictions.npz": {
+      "bytes": 1576894,
+      "sha256": "b4e5f6848f832b213ce9dfc9191da0d706b210a8a6ad75d358de064b8c4c6e00"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/generalization/open_set_202505_1000ms/summary.json": {
+      "bytes": 47392,
+      "sha256": "0fd9f77bf949dc2814d783e2d28822f6c862175523a4411c18a63511a61b8263"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/history.csv": {
+      "bytes": 1630,
+      "sha256": "d2e173dd935c21c552129a82b036cd2748b30310ea6ae4d3484a344109d91879"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/metrics.json": {
+      "bytes": 12464,
+      "sha256": "ec3b14d9b93ab24fde07c4eff69f663ba8129d893d9c4e65a160e4cbf32d285a"
+    },
+    "deadline_selective_encoding/work/ipt/runs/seed42_n5000/Deadline_selective_encoding_ipt/validation_predictions.npz": {
+      "bytes": 2094,
+      "sha256": "3fa0ce90cf82cbb338bfac3cf8a70f5e41d76b371656e106e173b9ec8caa2a47"
+    },
+    "deadline_selective_encoding/work/size/data_manifest.json": {
+      "bytes": 1395,
+      "sha256": "83fca2308f21855a0ab0b881c1b8dbf6250616bc95a582e78587f4da4235683c"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/best.pt": {
+      "bytes": 1425865,
+      "sha256": "39aeee80309e5ae3048c7db2cabc60dd401716e837e9e002635720b48d38eac6"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/config.json": {
+      "bytes": 1023,
+      "sha256": "205dd3641a318422f890bd100d91da5f641e3dad71d2273fe7a4adbfb307316d"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/embedding_changes.json": {
+      "bytes": 193,
+      "sha256": "a8433133a9907e0286ec254e4193f630e31bdb86c694009b1eb2096b34d9f773"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/generalization/open_set_202410_1000ms/baseline.json": {
+      "bytes": 12114,
+      "sha256": "54d060dbf04a9fd51162b8eb118fbb146f8ee22c4832160801116070a81d383d"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/generalization/open_set_202410_1000ms/baseline_predictions.npz": {
+      "bytes": 1612223,
+      "sha256": "24f3c611fa80eb72c8f6f89c7f875c8f327a77cd6714965082b3118ced5d8349"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/generalization/open_set_202410_1000ms/calibration.json": {
+      "bytes": 414,
+      "sha256": "03e2bbacecb2d33bef23533e9d26addb2fa31cdd8820d52a1dbfe38ffd6d87b3"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/generalization/open_set_202410_1000ms/plan.json": {
+      "bytes": 2372,
+      "sha256": "c094d0a02eb9aa420f5c42391d09d109f3233027f950b9e2abe77e77b9eff1eb"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/generalization/open_set_202410_1000ms/summary.json": {
+      "bytes": 17820,
+      "sha256": "4fdb03815d735b973a466add560ca384d0b7e100e2c5d40a625d9a2f2543b3c2"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/generalization/open_set_202503_1000ms/baseline.json": {
+      "bytes": 12012,
+      "sha256": "8a8e26390df3fb7f81e1aa3db9d595d6a589477815e3462b5a55d75748be2058"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/generalization/open_set_202503_1000ms/baseline_predictions.npz": {
+      "bytes": 1547695,
+      "sha256": "3ee4327046d3bc385cdf5edbd46921b33bdb17082dc2f12765010ea0c55eb4f0"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/generalization/open_set_202503_1000ms/calibration.json": {
+      "bytes": 414,
+      "sha256": "03e2bbacecb2d33bef23533e9d26addb2fa31cdd8820d52a1dbfe38ffd6d87b3"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/generalization/open_set_202503_1000ms/plan.json": {
+      "bytes": 2404,
+      "sha256": "327fb268b25b0fd2a93d929d508727b475c33e708e41d88c8420aba9238e3aee"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/generalization/open_set_202503_1000ms/size0.95.json": {
+      "bytes": 12116,
+      "sha256": "d63c70d0064c53392970875af489f7d28d984f77b08a316d1f2eb51f9efc38fc"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/generalization/open_set_202503_1000ms/size0.95_predictions.npz": {
+      "bytes": 1565118,
+      "sha256": "41c9b7dd621e4978838fa63cd8e6df94d4595f1ffb36e8a137fb0394dc1dc394"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/generalization/open_set_202503_1000ms/size1.05.json": {
+      "bytes": 12079,
+      "sha256": "9a2a48ddd295a9e816b00b510baa59ab10ac3450edd2c5a1b65e454d5ec1ee8f"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/generalization/open_set_202503_1000ms/size1.05_predictions.npz": {
+      "bytes": 1561912,
+      "sha256": "44d5f3590019f8b955c23e3e3972730f0fc147fb83372628c56c0cdf0034d24c"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/generalization/open_set_202503_1000ms/summary.json": {
+      "bytes": 47431,
+      "sha256": "6e647eab4dad82d710d3d09504da5f815919c752566f041eaba77ffc07da030d"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/generalization/open_set_202504_1000ms/baseline.json": {
+      "bytes": 12031,
+      "sha256": "df018fbb2b45163570b938cced27289ceb819c72031700352aec4e965da12f86"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/generalization/open_set_202504_1000ms/baseline_predictions.npz": {
+      "bytes": 1561918,
+      "sha256": "7e2e072f376ece2c0ab29fd626bd5bbc39f0d264fa39888477c0f95288521f2c"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/generalization/open_set_202504_1000ms/calibration.json": {
+      "bytes": 414,
+      "sha256": "03e2bbacecb2d33bef23533e9d26addb2fa31cdd8820d52a1dbfe38ffd6d87b3"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/generalization/open_set_202504_1000ms/plan.json": {
+      "bytes": 2404,
+      "sha256": "79ad3fa8a689f36d3d5c2a40a9709b059bd541047858704c48a112f4ee8885e8"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/generalization/open_set_202504_1000ms/size0.95.json": {
+      "bytes": 12172,
+      "sha256": "38feb27739db4517ce493c9eb772d0d42ee00747f24dbc72fbdc1a230efd37a9"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/generalization/open_set_202504_1000ms/size0.95_predictions.npz": {
+      "bytes": 1578572,
+      "sha256": "dbabce7b89ff1ef90bb323ff30c6e566acdf46e24b30f6e73f10fc52eb79d30c"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/generalization/open_set_202504_1000ms/size1.05.json": {
+      "bytes": 12109,
+      "sha256": "d476a5a029f8f7845802c756431715aa4354d51acbae04b3dc97128818f1a057"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/generalization/open_set_202504_1000ms/size1.05_predictions.npz": {
+      "bytes": 1576068,
+      "sha256": "24fbd419bdb098e3f22c4221cf5cba9f1f3a5ab49fa26a87eebdc243dae7887d"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/generalization/open_set_202504_1000ms/summary.json": {
+      "bytes": 47536,
+      "sha256": "c4067bf408e1e54fe8e3964230a324f7385f20e5c026101fcd512fd6c65ee01c"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/generalization/open_set_202505_1000ms/baseline.json": {
+      "bytes": 11998,
+      "sha256": "68d075d34b6214407daf89a746dce54092d3cd85b6512a995721a0ab5a462c07"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/generalization/open_set_202505_1000ms/baseline_predictions.npz": {
+      "bytes": 1566107,
+      "sha256": "589e7fd6a41bee74a64d8438f3c96d1e42a5c00acb14ce5e3588f83b0d3409d3"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/generalization/open_set_202505_1000ms/calibration.json": {
+      "bytes": 414,
+      "sha256": "03e2bbacecb2d33bef23533e9d26addb2fa31cdd8820d52a1dbfe38ffd6d87b3"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/generalization/open_set_202505_1000ms/plan.json": {
+      "bytes": 2404,
+      "sha256": "d4a4ebaec93fe89914210e6131d33ef64f28193082374ba5e81b9e6fff02e175"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/generalization/open_set_202505_1000ms/size0.95.json": {
+      "bytes": 12128,
+      "sha256": "8bafdc2f9292d903492610edd18eb31b3269cc62ad614b89815a5891d489f524"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/generalization/open_set_202505_1000ms/size0.95_predictions.npz": {
+      "bytes": 1582071,
+      "sha256": "205f391632fc5ea01e80d823e2cf1ab25291cf2658b63e43b762e338a5e17b65"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/generalization/open_set_202505_1000ms/size1.05.json": {
+      "bytes": 12082,
+      "sha256": "bde10cfcfdd56e33dbf16af3a4545f34d120a3b4fa02b9447bbaf6901b3e7136"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/generalization/open_set_202505_1000ms/size1.05_predictions.npz": {
+      "bytes": 1579105,
+      "sha256": "69fa301317ab43ffb0ae7c02bee125a4d5b9338bb8bce9e9d89650f47588ffd8"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/generalization/open_set_202505_1000ms/summary.json": {
+      "bytes": 47432,
+      "sha256": "b2682ae8a376ad2d750586f383d81e918021e1aee77cf58ce5c3413123c9630d"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/history.csv": {
+      "bytes": 1634,
+      "sha256": "d6c50639c7fd3c1e0c84d912c79c10754fc655535deea77a2ea4c9ab5e03b6d2"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/metrics.json": {
+      "bytes": 12460,
+      "sha256": "3e684e38d0c988a692949c2e616116b48d0a514e918e0ba642dcc811b3385ff8"
+    },
+    "deadline_selective_encoding/work/size/runs/seed42_n5000/Deadline_selective_encoding_size/validation_predictions.npz": {
+      "bytes": 2016,
+      "sha256": "d9af4d8a884da0659d68fdfcd9caf012193f19dbb570a66af1f309c750e2b3ea"
+    },
+    "trainable_runtime_environment.json": {
+      "bytes": 207,
+      "sha256": "f0c8c933bbe62840b5eca9fcf3f6f12499e7039ab8884bf0dea8a807406de16c"
+    }
+  },
+  "local_verification": {
+    "archive_sha256": true,
+    "all_member_hashes": true,
+    "files": 86,
+    "checkpoints": 2,
+    "evaluation_prediction_records_checked": 20
+  }
+}

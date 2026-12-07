@@ -1,0 +1,21 @@
+{
+  "session": "capstone-cnn-mixed-20261115",
+  "status": "complete_verified_session_terminated",
+  "scope": "Public CESNET first30 SIZE/DIR/IPT, labels and source row IDs; test month codes for reporting; public weights, two prior no-IPT task models and code. No packet payload, IP, domain or credentials.",
+  "test_gate": "Upload test only after four selections downloaded and verified",
+  "train_upload.zip": {
+    "bytes": 15167405,
+    "sha256": "3ae06ef734ad385c3366a0728837d91c74c1714ab7c057403cf212f1cfe17243"
+  },
+  "test_upload.zip": {
+    "bytes": 18681526,
+    "sha256": "39520d27cbc0241fd84874a897309af3e5c5c7003b69a1b5ae6ec1fe35d8b863"
+  },
+  "training_uploaded": true,
+  "execution_note": "First CLI call lost its connection before the job was executed; remote work directory absent and runtime idle confirmed. Reconnected and launched unchanged job. Stale failed local CLI process terminated.",
+  "training_result_archive_sha256": "af87062f2faf3e6a6d000d3d8d87ef371427e7c2edbe1dd8a354e5e29518f6b5",
+  "selection_sha256": "0881357c893b806e4061f0bd337f2a159fee9f3835b0ee96b966494989e90b5d",
+  "test_uploaded": true,
+  "evaluation_result_archive_sha256": "ea2c47180f8c74384c13aba932ccbbe2a9fd0b5b5926d50ef323b10ae804b211",
+  "session_terminated": true
+}

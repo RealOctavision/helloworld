@@ -1,0 +1,99 @@
+{
+  "protocol": "d87027a61aece957cbeed296e006018c1acd04ec3103eb0f8ce558c808754e55",
+  "cache": "726f48f28a376a168ceb6b5c89eaa96ffa366dca88eb1c5c2b294e59c36a8e0d",
+  "routing": "106df1274a4afc39b8c72954571dc92de8fccf1ffaa0ee7097027fec1ac40913",
+  "panels": {
+    "val202409_501": {
+      "source": "6619056f321fe8a77ef00a89c39b654b6f970545a8d299ac384d578fd4af968d",
+      "raw": "773539dfec6500ce703e27173a73d67260605b6da097babfc264af3850f6c03f",
+      "experts": {
+        "teacher_google": {
+          "expert_sha": "a4fe3cfa423dd1c444eeb652ab5c5d125de72af759ff9fc009c5f2dfe72bc7fa",
+          "prior_check": null
+        },
+        "teacher_nongoogle": {
+          "expert_sha": "f1d436ccbd83f9223aedd61875c52019935159a1ec8e7c1d394a90376c741013",
+          "prior_check": null
+        },
+        "student_google": {
+          "expert_sha": "a4fe3cfa423dd1c444eeb652ab5c5d125de72af759ff9fc009c5f2dfe72bc7fa",
+          "prior_check": null
+        },
+        "student_nongoogle": {
+          "expert_sha": "f1d436ccbd83f9223aedd61875c52019935159a1ec8e7c1d394a90376c741013",
+          "prior_check": null
+        }
+      },
+      "output": "d201345c845ba8c68a3f8ad2228f646505a4c5866778eb7d83eecd5b2b7c8298"
+    },
+    "val202409_502": {
+      "source": "6619056f321fe8a77ef00a89c39b654b6f970545a8d299ac384d578fd4af968d",
+      "raw": "a13e8a5ae2f4b7c20354dcdf325002ca9f07459ddbc1ba5bc3eb2a0cc671a50b",
+      "experts": {
+        "teacher_google": {
+          "expert_sha": "74c333817c0d138598c263c81b32c563f57e69bea2488a48f2c53a506c83b3b9",
+          "prior_check": null
+        },
+        "teacher_nongoogle": {
+          "expert_sha": "68791ce12244aa5ff7891df425f233b5b94280bb8a61e8553919f4c6febae948",
+          "prior_check": null
+        },
+        "student_google": {
+          "expert_sha": "74c333817c0d138598c263c81b32c563f57e69bea2488a48f2c53a506c83b3b9",
+          "prior_check": null
+        },
+        "student_nongoogle": {
+          "expert_sha": "68791ce12244aa5ff7891df425f233b5b94280bb8a61e8553919f4c6febae948",
+          "prior_check": null
+        }
+      },
+      "output": "3caeaef6653e6e2410335b566374765c216e845191b21a116b18cf2587ace69b"
+    },
+    "val202411_501": {
+      "source": "f1fe70544a5da02570e1cab8cc4ada0aa0ced240900311ed87200abd06e08675",
+      "raw": "d6edf1bcde7ef4422817ca6a3ab26eb604d2ec725ed70d1903f0385cfc510506",
+      "experts": {
+        "teacher_google": {
+          "expert_sha": "1e37ab875165f890bf796d77f5683cf1939efa7054aa1bf17f3491239f300287",
+          "prior_check": null
+        },
+        "teacher_nongoogle": {
+          "expert_sha": "0a0660bfb4751059f707042dd3104f39665157bd90dc082b5f28eae3c8b076be",
+          "prior_check": null
+        },
+        "student_google": {
+          "expert_sha": "1e37ab875165f890bf796d77f5683cf1939efa7054aa1bf17f3491239f300287",
+          "prior_check": null
+        },
+        "student_nongoogle": {
+          "expert_sha": "0a0660bfb4751059f707042dd3104f39665157bd90dc082b5f28eae3c8b076be",
+          "prior_check": null
+        }
+      },
+      "output": "4ef4b69dc8b8ec72649f87d2f1de14415f0d6473eee2b2c0f5b1385bd2b1fdac"
+    },
+    "val202411_502": {
+      "source": "f1fe70544a5da02570e1cab8cc4ada0aa0ced240900311ed87200abd06e08675",
+      "raw": "a8572ac16352cb9350ae8a3a3993ee0c15f7cadcf55615d9a1053c677719faf4",
+      "experts": {
+        "teacher_google": {
+          "expert_sha": "3eeba05493924c1c411503aaec96bbba35557c9f7148da9dc155974a2a94ecb4",
+          "prior_check": null
+        },
+        "teacher_nongoogle": {
+          "expert_sha": "087980cd380500fc5f77b866542e70596cc9d03a14ab396cc9ff55da739dd443",
+          "prior_check": null
+        },
+        "student_google": {
+          "expert_sha": "3eeba05493924c1c411503aaec96bbba35557c9f7148da9dc155974a2a94ecb4",
+          "prior_check": null
+        },
+        "student_nongoogle": {
+          "expert_sha": "087980cd380500fc5f77b866542e70596cc9d03a14ab396cc9ff55da739dd443",
+          "prior_check": null
+        }
+      },
+      "output": "e90f9dc11987e9ed1fd7d0ba9ecc7228b198a9d57652fd9b883311b24d52cb71"
+    }
+  }
+}

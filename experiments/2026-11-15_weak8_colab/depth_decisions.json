@@ -1,0 +1,18 @@
+[
+  {
+    "arm": "with_ipt",
+    "scope": "stats",
+    "cnn": "context_stats",
+    "depth7_control": "combo_context_stats_stats_with_ipt_d7_r400_augmented",
+    "control_probe": 0.892234695426283,
+    "rule": "highest development probe among depth7 augmented trees; fixed400 rounds/seed/data/weights, change max_depth only"
+  },
+  {
+    "arm": "no_ipt",
+    "scope": "visible",
+    "cnn": "context_visible",
+    "depth7_control": "combo_context_visible_visible_no_ipt_d7_r400_augmented",
+    "control_probe": 0.881252607888414,
+    "rule": "highest development probe among depth7 augmented trees; fixed400 rounds/seed/data/weights, change max_depth only"
+  }
+]

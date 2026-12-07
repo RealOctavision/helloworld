@@ -1,0 +1,558 @@
+{
+  "202504": {
+    "incoming": 51935,
+    "rows": 45681,
+    "days": 30,
+    "classes": 51,
+    "metrics": {
+      "plain": {
+        "accuracy": 0.8550527936487088,
+        "macro_f1": 0.6897617311413394,
+        "vs_plain": {
+          "delta_pp": [
+            0.0,
+            0.0
+          ],
+          "day95_pp": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "vs_balanced": {
+          "delta_pp": [
+            0.6450530125581055,
+            0.8792788963695064
+          ],
+          "day95_pp": [
+            [
+              0.542702287887965,
+              0.7485288564101656
+            ],
+            [
+              0.09631267449063452,
+              1.396156437396374
+            ]
+          ]
+        },
+        "vs_geometry_only": {
+          "delta_pp": [
+            -0.3860102303656521,
+            -2.9681052967616917
+          ],
+          "day95_pp": [
+            [
+              -0.5088299824055839,
+              -0.25536237590335853
+            ],
+            [
+              -3.9646314471041104,
+              -1.1563379725234808
+            ]
+          ]
+        }
+      },
+      "balanced": {
+        "accuracy": 0.8486022635231277,
+        "macro_f1": 0.6809689421776444,
+        "vs_plain": {
+          "delta_pp": [
+            -0.6450530125581055,
+            -0.8792788963695064
+          ],
+          "day95_pp": [
+            [
+              -0.7485288564101658,
+              -0.5427022878879652
+            ],
+            [
+              -1.3961564373963744,
+              -0.09631267449063502
+            ]
+          ]
+        },
+        "vs_balanced": {
+          "delta_pp": [
+            0.0,
+            0.0
+          ],
+          "day95_pp": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "vs_geometry_only": {
+          "delta_pp": [
+            -1.0310632429237576,
+            -3.847384193131198
+          ],
+          "day95_pp": [
+            [
+              -1.1559928258805794,
+              -0.9042743007969053
+            ],
+            [
+              -4.900376298975421,
+              -1.5691050262976092
+            ]
+          ]
+        }
+      },
+      "matched": {
+        "accuracy": 0.8588545201141248,
+        "macro_f1": 0.7190108018268271,
+        "vs_plain": {
+          "delta_pp": [
+            0.3801726465415989,
+            2.9249070685487655
+          ],
+          "day95_pp": [
+            [
+              0.2586309323862637,
+              0.49711512251051027
+            ],
+            [
+              0.9977471732039356,
+              3.998319788171957
+            ]
+          ]
+        },
+        "vs_balanced": {
+          "delta_pp": [
+            1.0252256590997044,
+            3.804185964918272
+          ],
+          "day95_pp": [
+            [
+              0.9182545313357241,
+              1.136096514623507
+            ],
+            [
+              1.4016038789248062,
+              5.0010842134421365
+            ]
+          ]
+        },
+        "vs_geometry_only": {
+          "delta_pp": [
+            -0.005837583824053194,
+            -0.04319822821292618
+          ],
+          "day95_pp": [
+            [
+              -0.05422600053241855,
+              0.04387409503178672
+            ],
+            [
+              -0.542364403125172,
+              0.3413711713866318
+            ]
+          ]
+        }
+      },
+      "geometry_only": {
+        "accuracy": 0.8589128959523653,
+        "macro_f1": 0.7194427841089563,
+        "vs_plain": {
+          "delta_pp": [
+            0.3860102303656521,
+            2.9681052967616917
+          ],
+          "day95_pp": [
+            [
+              0.25536237590335853,
+              0.5088299824055837
+            ],
+            [
+              1.1563379725234808,
+              3.9646314471041086
+            ]
+          ]
+        },
+        "vs_balanced": {
+          "delta_pp": [
+            1.0310632429237576,
+            3.847384193131198
+          ],
+          "day95_pp": [
+            [
+              0.9042743007969051,
+              1.1559928258805794
+            ],
+            [
+              1.5691050262976092,
+              4.900376298975419
+            ]
+          ]
+        },
+        "vs_geometry_only": {
+          "delta_pp": [
+            0.0,
+            0.0
+          ],
+          "day95_pp": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      }
+    },
+    "runtime_checks": {
+      "results_plain": {
+        "checked_raw": 1500,
+        "mismatches": 0,
+        "original_reference_logits": 384
+      },
+      "results_balanced": {
+        "checked_raw": 1500,
+        "mismatches": 0,
+        "original_reference_logits": 384
+      },
+      "results_matched": {
+        "checked_raw": 1500,
+        "mismatches": 0,
+        "original_reference_logits": 384
+      },
+      "results_geometry_only": {
+        "checked_raw": 1500,
+        "mismatches": 0,
+        "original_reference_logits": 384
+      },
+      "results_s9512_plain": {
+        "checked_raw": 1500,
+        "mismatches": 0,
+        "original_reference_logits": 384
+      },
+      "results_s9512_balanced": {
+        "checked_raw": 1500,
+        "mismatches": 0,
+        "original_reference_logits": 384
+      },
+      "results_s9512_matched": {
+        "checked_raw": 1500,
+        "mismatches": 0,
+        "original_reference_logits": 384
+      },
+      "results_s9512_geometry_only": {
+        "checked_raw": 1500,
+        "mismatches": 0,
+        "original_reference_logits": 384
+      },
+      "results_s9513_plain": {
+        "checked_raw": 1500,
+        "mismatches": 0,
+        "original_reference_logits": 384
+      },
+      "results_s9513_balanced": {
+        "checked_raw": 1500,
+        "mismatches": 0,
+        "original_reference_logits": 384
+      },
+      "results_s9513_matched": {
+        "checked_raw": 1500,
+        "mismatches": 0,
+        "original_reference_logits": 384
+      },
+      "results_s9513_geometry_only": {
+        "checked_raw": 1500,
+        "mismatches": 0,
+        "original_reference_logits": 384
+      }
+    }
+  },
+  "202505": {
+    "incoming": 51109,
+    "rows": 47491,
+    "days": 31,
+    "classes": 53,
+    "metrics": {
+      "plain": {
+        "accuracy": 0.8427491524709945,
+        "macro_f1": 0.6901615450464184,
+        "vs_plain": {
+          "delta_pp": [
+            0.0,
+            0.0
+          ],
+          "day95_pp": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "vs_balanced": {
+          "delta_pp": [
+            0.7889214096706065,
+            0.3960135489860295
+          ],
+          "day95_pp": [
+            [
+              0.6562820780475243,
+              0.9218749230443096
+            ],
+            [
+              -0.38772438625823136,
+              1.0155144912485965
+            ]
+          ]
+        },
+        "vs_geometry_only": {
+          "delta_pp": [
+            -0.17406806903764727,
+            -1.2288943441096434
+          ],
+          "day95_pp": [
+            [
+              -0.26747384976399446,
+              -0.07319180449247069
+            ],
+            [
+              -2.3098638785063295,
+              1.3683779539010328
+            ]
+          ]
+        }
+      },
+      "balanced": {
+        "accuracy": 0.8348599383742884,
+        "macro_f1": 0.6862014095565581,
+        "vs_plain": {
+          "delta_pp": [
+            -0.7889214096706065,
+            -0.3960135489860295
+          ],
+          "day95_pp": [
+            [
+              -0.9218749230443096,
+              -0.6562820780475243
+            ],
+            [
+              -1.015514491248597,
+              0.3877243862582311
+            ]
+          ]
+        },
+        "vs_balanced": {
+          "delta_pp": [
+            0.0,
+            0.0
+          ],
+          "day95_pp": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "vs_geometry_only": {
+          "delta_pp": [
+            -0.9629894787082538,
+            -1.6249078930956729
+          ],
+          "day95_pp": [
+            [
+              -1.0929081890666639,
+              -0.8329117160384311
+            ],
+            [
+              -2.683675565436774,
+              1.041483712141206
+            ]
+          ]
+        }
+      },
+      "matched": {
+        "accuracy": 0.8456409284566199,
+        "macro_f1": 0.7032414218494548,
+        "vs_plain": {
+          "delta_pp": [
+            0.28917759856254,
+            1.307987680303646
+          ],
+          "day95_pp": [
+            [
+              0.18369526620867882,
+              0.39299018386574686
+            ],
+            [
+              -1.3806409735963787,
+              2.4949127198368632
+            ]
+          ]
+        },
+        "vs_balanced": {
+          "delta_pp": [
+            1.0780990082331465,
+            1.7040012292896756
+          ],
+          "day95_pp": [
+            [
+              0.9626083566188773,
+              1.2054705757175888
+            ],
+            [
+              -1.0598811850897452,
+              2.7941445964080427
+            ]
+          ]
+        },
+        "vs_geometry_only": {
+          "delta_pp": [
+            0.11510952952489273,
+            0.07909333619400272
+          ],
+          "day95_pp": [
+            [
+              0.061018090940767045,
+              0.1721639793044191
+            ],
+            [
+              -0.24205471169570586,
+              0.6169318695802641
+            ]
+          ]
+        }
+      },
+      "geometry_only": {
+        "accuracy": 0.8444898331613709,
+        "macro_f1": 0.7024504884875148,
+        "vs_plain": {
+          "delta_pp": [
+            0.17406806903764727,
+            1.2288943441096434
+          ],
+          "day95_pp": [
+            [
+              0.07319180449247065,
+              0.2674738497639944
+            ],
+            [
+              -1.3683779539010332,
+              2.3098638785063192
+            ]
+          ]
+        },
+        "vs_balanced": {
+          "delta_pp": [
+            0.9629894787082538,
+            1.6249078930956729
+          ],
+          "day95_pp": [
+            [
+              0.8329117160384308,
+              1.0929081890666636
+            ],
+            [
+              -1.0414837121412066,
+              2.683675565436773
+            ]
+          ]
+        },
+        "vs_geometry_only": {
+          "delta_pp": [
+            0.0,
+            0.0
+          ],
+          "day95_pp": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      }
+    },
+    "runtime_checks": {
+      "results_plain": {
+        "checked_raw": 1500,
+        "mismatches": 0,
+        "original_reference_logits": 384
+      },
+      "results_balanced": {
+        "checked_raw": 1500,
+        "mismatches": 0,
+        "original_reference_logits": 384
+      },
+      "results_matched": {
+        "checked_raw": 1500,
+        "mismatches": 0,
+        "original_reference_logits": 384
+      },
+      "results_geometry_only": {
+        "checked_raw": 1500,
+        "mismatches": 0,
+        "original_reference_logits": 384
+      },
+      "results_s9512_plain": {
+        "checked_raw": 1500,
+        "mismatches": 0,
+        "original_reference_logits": 384
+      },
+      "results_s9512_balanced": {
+        "checked_raw": 1500,
+        "mismatches": 0,
+        "original_reference_logits": 384
+      },
+      "results_s9512_matched": {
+        "checked_raw": 1500,
+        "mismatches": 0,
+        "original_reference_logits": 384
+      },
+      "results_s9512_geometry_only": {
+        "checked_raw": 1500,
+        "mismatches": 0,
+        "original_reference_logits": 384
+      },
+      "results_s9513_plain": {
+        "checked_raw": 1500,
+        "mismatches": 0,
+        "original_reference_logits": 384
+      },
+      "results_s9513_balanced": {
+        "checked_raw": 1500,
+        "mismatches": 0,
+        "original_reference_logits": 384
+      },
+      "results_s9513_matched": {
+        "checked_raw": 1500,
+        "mismatches": 0,
+        "original_reference_logits": 384
+      },
+      "results_s9513_geometry_only": {
+        "checked_raw": 1500,
+        "mismatches": 0,
+        "original_reference_logits": 384
+      }
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "type": "canonical_initial_state_portability",
+  "created_utc": "2026-11-01T16:20:03.201406+00:00",
+  "reason": "Torch2.14 arm64 versus Torch2.11 x86 CPU embedding-normal initialization differed at float32 rounding; load intended frozen canonical tensors explicitly before CUDA training.",
+  "original_identity": {
+    "protocol_sha256": "178d1f01da0ab1f417a17307719f6dd8cbe2dbef4476eb978b8fa4f35cae6a41",
+    "input_manifest_sha256": "9d82ff2c212612c287fe077272cde88c09dcc768d9a7c2d84d3f93a6049cfbf7",
+    "code_hashes": {
+      "campaign.py": "c47ea3f59db4a97e38a270d3f157f41ac43e7f6182751ae72169a2cdeb8d2c1c",
+      "followup_models.py": "5b26d7fb7fb2c64b46cdfc2c9f72aaade7f62269c8e25fb8b0e3c2f687a1d9e8"
+    }
+  },
+  "new_identity": {
+    "protocol_sha256": "178d1f01da0ab1f417a17307719f6dd8cbe2dbef4476eb978b8fa4f35cae6a41",
+    "input_manifest_sha256": "7d8e8748ec18a48969aa5786cfaf1ac91e94f068a740ff99d871a82db612ff07",
+    "code_hashes": {
+      "campaign.py": "85f46db86330c201d761536b856355d4f25aeaabf96975438eb711880ecc1bc4",
+      "followup_models.py": "5b26d7fb7fb2c64b46cdfc2c9f72aaade7f62269c8e25fb8b0e3c2f687a1d9e8"
+    }
+  },
+  "original_started_unix": 1793549625.1611056,
+  "original_deadline_unix": 1793555025.1611056,
+  "original_snapshots": {
+    "amendment_original/results/campaign_state.json": "e20f518dcb64e86a4fae68e07bc2fda81221d51a5ab41b5f0b9182b74a19739b",
+    "amendment_original/results/status.json": "38ce899d5dcf7eae9588167135948228fe7df91446532d48bdb8d7c5dd7d96a9",
+    "amendment_original/results/environment.json": "4fb2349ad2c1f58e25bb74661962ca94dc19995611b219ac6ec26390c5eb32d4"
+  },
+  "preserved_runs": [
+    {
+      "cohort": "google_only20",
+      "variant": "baseline",
+      "seed": 201,
+      "run": "baseline_s201",
+      "files": {
+        "last.pt": "ae65438d2eddef019c5f88ce29d824761aab15b79be2b7e81d91df71c7ec7948",
+        "training_predictions.npz": "1991bf78bd652d58f81b0472252064a6ac36b5633b2aad7a5ffab6e9c67cc8c7",
+        "best.pt": "0a6496f453e308aacbb9a04a5e33b5fb0753b62582537146ce859863c54b89f4",
+        "history.json": "b5f17870dd7075de343ebf8b9856ee7e429ddfe954776efe1eaa64ee6a031126",
+        "metrics.json": "1fcdcf12e1c79d9d2c0d8c3b828f7182ab47322384e6fc37b1db21c75d707118",
+        "validation_predictions.npz": "a6e44ef0f467ff7741c60bd24fba3c5a433ae044c1a3ab6099a099e89f9f6883"
+      },
+      "initial_state_sha256": "ab1cd7bb7420d398d4bc533528a94c2921ae79a1e404b3206f6dfc29744324b5"
+    },
+    {
+      "cohort": "google_only20",
+      "variant": "baseline",
+      "seed": 202,
+      "run": "baseline_s202",
+      "files": {
+        "last.pt": "eaf9d6a0e77152629e1237169761db32df485659a8f4bfa87b9deb2ab3a0b3d6",
+        "training_predictions.npz": "8415621ff6567aa686b3e447e661dd3138678d020b53c7e71e8e3c2cf5dfefc3",
+        "best.pt": "300194f550bbf18418403b7a2f639e41c10e233b313018a5b59aa619912484ef",
+        "history.json": "2f2428e54973990019b6e9beb3bf808f61c0d799aa9580dad32354987dfbe75c",
+        "metrics.json": "0454f35dfb991549cc2bb8dea3f98eb47c423c45f892ed827594e4484267b404",
+        "validation_predictions.npz": "10f78c3082ca57e43f7727e0446e16d05460b2abdbaa40dd39e5c11791bd4d10"
+      },
+      "initial_state_sha256": "19e15947ca9c627c8eee707c738d875b9e2b99d6193d126673f1d931a98441da"
+    },
+    {
+      "cohort": "google_only20",
+      "variant": "baseline",
+      "seed": 203,
+      "run": "baseline_s203",
+      "files": {
+        "last.pt": "6c833623848f2713ef30f2f9b1699e5903319085476ef1545b088402a21884dc",
+        "training_predictions.npz": "7c2e23451c98cda8107f0c66abbaad0f0e702eb1b757bc940d298d6dd4ebb90f",
+        "best.pt": "0007821beda97128e75892850fb8530f9beee9387576855e65535bac9fe2b7b1",
+        "history.json": "624ff76c5f10e0efa06d43298d4458ab4a12ef0fee5f5ee454b85a54abd59d21",
+        "metrics.json": "a4c8473a5e062a5bf7799fc68578a332663e8ae714e25d92fbfcc893bc413b50",
+        "validation_predictions.npz": "d47274ea546a069800ce72896c8d07404305b5169e29177a4a3005b430f09b23"
+      },
+      "initial_state_sha256": "feed8cf68e23863612789ca829b3a47d1b25cc3d07caa1751bcc851a9f1c1d45"
+    },
+    {
+      "cohort": "google_only20",
+      "variant": "baseline",
+      "seed": 204,
+      "run": "baseline_s204",
+      "files": {
+        "last.pt": "0088f68fc637407135544586a50af5c94bf88195d39f68de4f8588c8b3df4df2",
+        "training_predictions.npz": "e453d35a01c7e751cbaf1721d03c2d2edb7d79fdab3801ad2cb52f0b5c42daff",
+        "best.pt": "13643e6ce6bbcc47385a5a2a24fc5150962a2e632812e7a8585e5af095235589",
+        "history.json": "3dcb1228da324b55b6fe2b4bdc7080283f2b9029d99590864172d30a8e074737",
+        "metrics.json": "d2479dde4c5a5782b7734fd80743ca004dab95dae8bf8defc9287b02c82f1c06",
+        "validation_predictions.npz": "ce897c9f9efaf56a2b3a3a803ca5a7757368e71d90903ef4b8a350aa7e953982"
+      },
+      "initial_state_sha256": "104ccbdb5d7ecb6e4b80fa3047b7297c35d76d686edfb6f73074a2e3e6be6519"
+    },
+    {
+      "cohort": "google_only20",
+      "variant": "baseline",
+      "seed": 205,
+      "run": "baseline_s205",
+      "files": {
+        "last.pt": "7fb338b2b9a029284be460a7008336a835ec6d95848eb00e72cf7fd190056cc1",
+        "training_predictions.npz": "e652a53ace5c3ac27016df3dfa8b91481db0303973be6426a8a0a67532d5c6ec",
+        "best.pt": "4a346023a22a9c8bcbda2bfd37e65e442158592c8c9086bd65869937483d4c80",
+        "history.json": "c920f14e5d9dc68887257bab29042cdfe9c0936208f9ebcef575ee1c5112a699",
+        "metrics.json": "ec34b306bb59b947a66b1ac88c9e2469fac2e78257403df4d74c06dc016871c4",
+        "validation_predictions.npz": "1ee728948d3beb6cbf85d09c14c4b16ecee47de13d583434ca7fe18516b1aef4"
+      },
+      "initial_state_sha256": "235d9939ff86441091e2297d9587632e71c3f4ff10c9bc13f282f9235a5db9d5"
+    }
+  ],
+  "preserved_fits": 5,
+  "planned_fits": 200,
+  "canonical_index_sha256": "db624bc1c1b39a09ba0a3a71b924884e76c8b820088102a118a579bd88032294",
+  "unchanged": [
+    "protocol",
+    "input IDs/values/labels",
+    "models",
+    "optimizer/schedule",
+    "initial_refs",
+    "seeds",
+    "absolute deadline"
+  ],
+  "failed_run_before_any_gradient_step": "google_only20/embedding_s201"
+}

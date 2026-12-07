@@ -1,0 +1,65 @@
+{
+  "part": "deadline_ensemble_2",
+  "bytes": 5414283,
+  "sha256": "224e46b70afded1b237d9772ea2492b65270b7187f916e47221e9fe73343d8a5",
+  "files": {
+    "code/analyze_matched_coverage.py": {
+      "bytes": 7441,
+      "sha256": "9d304587fead3af73e72ecbe6fd5d059cd6ee72c437731cf2a4f08db030b23b0"
+    },
+    "code/run_deadline_teacher_ensemble.py": {
+      "bytes": 13550,
+      "sha256": "e806ad2dbe7b872c65e0ffbe66d87ea0561e00aeec3c7772fc140a44cb53ccfe"
+    },
+    "deadline_teacher_ensemble/202410/ensemble_predictions.npz": {
+      "bytes": 1817357,
+      "sha256": "802292dcf3e988e5d9ebe9230d8095f802379565a716c73aa3bcc799b3207865"
+    },
+    "deadline_teacher_ensemble/202410/member_seed42_predictions.npz": {
+      "bytes": 1595553,
+      "sha256": "1ab872f88c3341bf13475c9616ec20bba0a2e32c99d04581eda98a57ffbb3cc9"
+    },
+    "deadline_teacher_ensemble/202410/metrics.json": {
+      "bytes": 277909,
+      "sha256": "4ee19a2fbeb53378389e01d141bcaa0dff064e32877841e2102805e98f2d95d9"
+    },
+    "deadline_teacher_ensemble/202503/metrics.json": {
+      "bytes": 184222,
+      "sha256": "6b69d449d2f3de5b99855d2c11bf83f3fb03b93e2381dc4d95b93c97ea629782"
+    },
+    "deadline_teacher_ensemble/202504/metrics.json": {
+      "bytes": 184533,
+      "sha256": "6788d1cfc7ee242a582866edc950b021d8f7f1a556243de6fc1c0082dc21e681"
+    },
+    "deadline_teacher_ensemble/202505/ensemble_predictions.npz": {
+      "bytes": 1771184,
+      "sha256": "e19a3fe20f8e99e5d1772c557d1838c39f9acb0b2a77fafc34879404dc9cbbec"
+    },
+    "deadline_teacher_ensemble/202505/metrics.json": {
+      "bytes": 184436,
+      "sha256": "89ff253aa8123951288e2da16f3ff34e86575de3d5027704376eb8e16bf553bf"
+    },
+    "deadline_teacher_ensemble/historical_exclusions.json": {
+      "bytes": 122472,
+      "sha256": "7d766a0a5f0c466a17ecfc952d9fbca59ffb762aec283f65723f0053b01689cc"
+    },
+    "deadline_teacher_ensemble/plan.json": {
+      "bytes": 4299,
+      "sha256": "582e1806700d6d219f375bf7e50e4cf145962b46ac95a6d0e53dcd470b02bb19"
+    },
+    "deadline_teacher_ensemble/progress.json": {
+      "bytes": 58,
+      "sha256": "eff24da5e92c9f223147a6af400ccc227011206109509942f4340beaa2787ee4"
+    },
+    "deadline_teacher_ensemble/summary.json": {
+      "bytes": 960703,
+      "sha256": "170ec08d2847391f62c7627a0bb01c406cc34573ed9416fa8759c46b2c6da1f8"
+    }
+  },
+  "local_verification": {
+    "all_member_hashes": true,
+    "files": 13,
+    "checkpoint_count": 0,
+    "prediction_count": 3
+  }
+}

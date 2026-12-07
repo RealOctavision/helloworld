@@ -1,0 +1,153 @@
+{
+  "registered_utc": "2026-10-03T19:31:15.610208+00:00",
+  "status": "identity_amended_before_any_N_capture_or_model_score",
+  "original_design_sha256": "5dbe7675f79fa919ac3482b98d2464a46f39eb5d96917eabb19d5969077c7aac",
+  "reason": "N initial future comparison accidentally reused letter B for temporal teacher, while M guard baseline B means native-adaptation source-only100step continuation. Preserve original registration, use explicit semantic names and include both plus originalA so no baseline is silently substituted.",
+  "affected_scope": "future model comparison only; 8 unscored transport-preflight allocation/admission unchanged",
+  "candidates": {
+    "42": {
+      "A_original": {
+        "kind": "original_teacher",
+        "checkpoint_path": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_1000ms/best.pt",
+        "checkpoint_sha256": "150dfa7755058ae3fbaa80c6d429f61580c617ea290dbd3eaf77ffe2cb85075e"
+      },
+      "B_source_continuation": {
+        "kind": "source_only_100step_continuation",
+        "checkpoint_path": "experiments/2026-10-03_domain_adaptation/pilot_seed42/B/last.pt",
+        "checkpoint_sha256": "43c133c2281104543002862029a58e7db2e5497026edcf76265a57a1b06bbcd7"
+      },
+      "T_temporal": {
+        "kind": "temporal_teacher",
+        "checkpoint_path": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed42/runs/seed42_n5000/Deadline_temporal50_1000ms/best.pt",
+        "checkpoint_sha256": "7306a68f532cc3e7209035e169b85fa2e4d06117a2ba3dd1a7ded95ff929b47d"
+      },
+      "K": {
+        "kind": "frozen_A_encoder_with_terminal_head",
+        "head_path": "experiments/2026-10-04_frozen_head_consistency/runs/seed42/terminal_head.pt",
+        "head_sha256": "769b4c88a998621d620d66d7768d2ee82530334fb81946c5bbf88d32204e68a9"
+      },
+      "L": {
+        "kind": "frozen_A_encoder_with_terminal_head",
+        "head_path": "experiments/2026-10-04_full_source_head/runs/seed42/terminal_head.pt",
+        "head_sha256": "180ef8644ae023f46d8cd00edf15b590e420a25723093176a0905e971c963435"
+      },
+      "M": {
+        "kind": "frozen_A_encoder_with_terminal_head",
+        "head_path": "experiments/2026-10-04_full_source_oe_head/runs/seed42/terminal_head.pt",
+        "head_sha256": "6eff719c41ee03a70a69bc742542ec2a114680698ec5c441b02c03953e9e6c68"
+      },
+      "operating_point": {
+        "score": "one_minus_normalized_entropy",
+        "temperature": 1.058585204378138,
+        "accept_threshold": 0.450607270898978,
+        "handoff_threshold": 0.8731788589862569,
+        "accept_operator": ">=",
+        "handoff_operator": "<=",
+        "handoff_quantile": 0.3,
+        "handoff_quantile_population": "all 4000 February known validation rows, not accepted rows",
+        "validation_handoff_fraction_of_all_known": 0.20025,
+        "validation_known_retention": 0.90025,
+        "source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline500_entropy_control/seed42/summary.json",
+        "handoff_source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_selective_route_readout/summary.json"
+      }
+    },
+    "43": {
+      "A_original": {
+        "kind": "original_teacher",
+        "checkpoint_path": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed43/mix25/runs/seed43_n5000/Deadline_teacher_1000ms/best.pt",
+        "checkpoint_sha256": "75ccc8218b98adc9328ea2ca5a9610aed28f3c3a7b1c2d0bf49d7a5a500452ad"
+      },
+      "B_source_continuation": {
+        "kind": "source_only_100step_continuation",
+        "checkpoint_path": "experiments/2026-10-04_native_oe_confirmation/runs/seed43/B/last.pt",
+        "checkpoint_sha256": "efe15cb4f15724a354f20c5d46e36b0848dda68c7b90dbae526c49afa729b94a"
+      },
+      "T_temporal": {
+        "kind": "temporal_teacher",
+        "checkpoint_path": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed43/runs/seed43_n5000/Deadline_temporal50_1000ms/best.pt",
+        "checkpoint_sha256": "3922bd7d546350a2832beb0c1e03c9ab720e4ac092ac4e6d1c97bb785057569e"
+      },
+      "K": {
+        "kind": "frozen_A_encoder_with_terminal_head",
+        "head_path": "experiments/2026-10-04_frozen_head_consistency/runs/seed43/terminal_head.pt",
+        "head_sha256": "3b030b0363955ec83ce8468a458f3391630bdea06c63705957624a6e7c113f38"
+      },
+      "L": {
+        "kind": "frozen_A_encoder_with_terminal_head",
+        "head_path": "experiments/2026-10-04_full_source_head/runs/seed43/terminal_head.pt",
+        "head_sha256": "5d0d924d2663b504e5bcf8f344abbadd052bde55a6597a317a49cb97b3f46145"
+      },
+      "M": {
+        "kind": "frozen_A_encoder_with_terminal_head",
+        "head_path": "experiments/2026-10-04_full_source_oe_head/runs/seed43/terminal_head.pt",
+        "head_sha256": "049edab7804c0d7f8929b8ce3baa5c70790ce023f7f5c0451b137b9a47374bfb"
+      },
+      "operating_point": {
+        "score": "one_minus_normalized_entropy",
+        "temperature": 1.0775446553270271,
+        "accept_threshold": 0.46732825782566656,
+        "handoff_threshold": 0.8762751175111243,
+        "accept_operator": ">=",
+        "handoff_operator": "<=",
+        "handoff_quantile": 0.3,
+        "handoff_quantile_population": "all 4000 February known validation rows, not accepted rows",
+        "validation_handoff_fraction_of_all_known": 0.20025,
+        "validation_known_retention": 0.90025,
+        "source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline500_entropy_control/seed43/summary.json",
+        "handoff_source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_selective_route_readout/summary.json"
+      }
+    },
+    "44": {
+      "A_original": {
+        "kind": "original_teacher",
+        "checkpoint_path": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed44/mix25/runs/seed44_n5000/Deadline_teacher_1000ms/best.pt",
+        "checkpoint_sha256": "71fb4f177c29395cd1d9fea78842867bb0c36dceb0b23b2db878b95be74f5023"
+      },
+      "B_source_continuation": {
+        "kind": "source_only_100step_continuation",
+        "checkpoint_path": "experiments/2026-10-04_native_oe_confirmation/runs/seed44/B/last.pt",
+        "checkpoint_sha256": "b5c11dd54c11902f78eeceec38db09a6e6e5f01db7c61450a1235da1ba7c66d3"
+      },
+      "T_temporal": {
+        "kind": "temporal_teacher",
+        "checkpoint_path": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed44/runs/seed44_n5000/Deadline_temporal50_1000ms/best.pt",
+        "checkpoint_sha256": "37459e44d2b40af26b7faac1592742b59d0ffeb8413fffbc8d000ad7ba36e754"
+      },
+      "K": {
+        "kind": "frozen_A_encoder_with_terminal_head",
+        "head_path": "experiments/2026-10-04_frozen_head_consistency/runs/seed44/terminal_head.pt",
+        "head_sha256": "54470d903079404d3cdd1fd60f882056a90ac66c7fa924975b45d97443239a02"
+      },
+      "L": {
+        "kind": "frozen_A_encoder_with_terminal_head",
+        "head_path": "experiments/2026-10-04_full_source_head/runs/seed44/terminal_head.pt",
+        "head_sha256": "a6baf8f550a14529a09420656b75a80655b180d89502ce35c7930ec9a2e0aed1"
+      },
+      "M": {
+        "kind": "frozen_A_encoder_with_terminal_head",
+        "head_path": "experiments/2026-10-04_full_source_oe_head/runs/seed44/terminal_head.pt",
+        "head_sha256": "011430345d07bb5d93da39c06042e236c6a168e22b53d4e31cc092a76caf52ef"
+      },
+      "operating_point": {
+        "score": "one_minus_normalized_entropy",
+        "temperature": 1.0316904564561242,
+        "accept_threshold": 0.48220280357484846,
+        "handoff_threshold": 0.8816454409419531,
+        "accept_operator": ">=",
+        "handoff_operator": "<=",
+        "handoff_quantile": 0.3,
+        "handoff_quantile_population": "all 4000 February known validation rows, not accepted rows",
+        "validation_handoff_fraction_of_all_known": 0.20025,
+        "validation_known_retention": 0.90025,
+        "source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline500_entropy_control/seed44/summary.json",
+        "handoff_source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_selective_route_readout/summary.json"
+      }
+    }
+  },
+  "new_fits": 0,
+  "new_calibrations": 0,
+  "new_capture_sessions_before_amendment": 0,
+  "new_model_scores_before_amendment": 0,
+  "final_test_opened": false,
+  "selection": "All registered seeds and candidates; no best-seed/threshold/model selection based on N preflight"
+}

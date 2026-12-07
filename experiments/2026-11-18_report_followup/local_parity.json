@@ -1,0 +1,14 @@
+{
+  "initial": {
+    "differences": 291,
+    "retained_f1": 0.8669983175130087,
+    "rerun_f1": 0.8669443771021647,
+    "difference_pp": -0.005394041084405554
+  },
+  "final": {
+    "differences": 181,
+    "retained_f1": 0.894755430026016,
+    "rerun_f1": 0.8947647735634953,
+    "difference_pp": 0.0009343537479278297
+  }
+}

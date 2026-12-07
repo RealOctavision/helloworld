@@ -1,0 +1,28 @@
+{
+  "seed": 42,
+  "device": "cpu",
+  "torch_version": "2.14.0",
+  "platform": "macOS-27.0-arm64-arm-64bit",
+  "variants": [
+    "size0.95",
+    "size0.98",
+    "size0.99",
+    "size1",
+    "size1.01",
+    "size1.02",
+    "size1.05",
+    "flow_jitter5_new_rng"
+  ],
+  "jitter_seed": 20261003,
+  "checkpoint_sha256": {
+    "clean": "6b12f1b638d0308eb9a424a42725310ed5081ae49d50fb1c793dfd714fa3edac",
+    "mix25": "ab11a02ce53334ee4ac117d15fd400ab187c5abac33b65c27427203315e54154"
+  },
+  "source_sha256": {
+    "run_scaled_size_interpolation.py": "31541952949336107b6c2dec517758c41ad450bb0ab35c73cc34fb68757a398d",
+    "generalization_lab.py": "46d088e6cba4d48dc9e00446dd51e3c924f6d6ea75ef138ab057f2f7390d707f",
+    "run_size_augmentation.py": "77fc7bf9bf1886b653e74e9ff12a40503d7ab59ac0797ba7d33bdc6355987ed8"
+  },
+  "validation_sha256": "4b271a7d9f62b0439094f1a1fd889bf37d0aef93a735054fd7a24b31f1c2e844",
+  "limit": "Adaptive seed42 diagnostic on previously observed February validation; synthetic in-range SIZE shifts, not an independent deployment test."
+}

@@ -1,0 +1,57 @@
+{
+  "state": "failed_before_training",
+  "experiments_complete": false,
+  "recorded_utc": "2026-11-02T01:09:34.543770+00:00",
+  "user_start_utc": "2026-11-01T17:27:32Z",
+  "user_deadline_utc": "2026-11-02T00:27:32Z",
+  "train_stop_utc": "2026-11-01T23:40:00Z",
+  "planned_fits": 48,
+  "core_fits": 44,
+  "optional_fits": 4,
+  "started_fits": 0,
+  "completed_fits": 0,
+  "smoke_optimizer_updates": 0,
+  "monthly_evaluations": 0,
+  "cpu_benchmarks": 0,
+  "training_results_exist": false,
+  "preparation_complete": true,
+  "upload_success_verified": false,
+  "remote_bundle_hash_verified": false,
+  "failure": {
+    "step": "Colab session-storage file upload via CUA filechooser",
+    "tool_call_wall_seconds": 26722.7477,
+    "requested_tool_timeout_ms": 30000,
+    "clock_after_return_utc": "2026-11-02T01:05:34Z",
+    "description": "Upload tool did not return control until after the seven-hour deadline. No training/start cell was inserted or executed. Underlying browser/upload cause is not established.",
+    "workflow_error": "Independent deadline monitoring was not installed before the blocking upload; no new monitor was created.",
+    "retry_after_deadline": false
+  },
+  "remote_execution_only": {
+    "device": "NVIDIA A100-SXM4-40GB",
+    "torch": "2.11.0+cu130",
+    "python": "3.13.16",
+    "environment_check_utc": "2026-11-01T17:38:56.640074+00:00"
+  },
+  "bundle": {
+    "file": "overnight_scaling_input.zip",
+    "bytes": 88398609,
+    "sha256": "48267855db07e9ecfb8b594c27b4ba907eee3bce49973575e645a900c7361fbf",
+    "files": 30,
+    "manifest_files": 29,
+    "chunks_2MiB": 43,
+    "training_start_not_before_all_hashes_verified": true
+  },
+  "protocol_sha256": "500a82674cd3f045c963e3692246bce3094ddc6dd0fff7dccbc32708a0912a5c",
+  "runtime_release_file": "runtime_release.json",
+  "temporary_awake_process": {
+    "pid": 83246,
+    "expected_command": "/usr/bin/caffeinate -i -s -t 24700",
+    "ps_exit_code": 1,
+    "ps_output": "",
+    "observed_running": false,
+    "killed": false
+  },
+  "existing_experiment_results_unchanged": true,
+  "automation_created": false,
+  "future_execution_requires_new_user_request": true
+}

@@ -1,0 +1,159 @@
+{
+  "status": "registered_before_calibration",
+  "registered_utc": "2026-10-03T14:37:47.162567+00:00",
+  "proposal_path": "experiments/2026-10-03_restricted_adaptation/next_recalibration_plan.json",
+  "proposal_sha256": "fdd9d1eb76ff4e18652d51e98d611c2d48dfe24af9dfd4aba1cd33f6519069a8",
+  "executor_sha256": "0ea2363718f7448a4a91a19f75e619cd1e47b6cdb50d1f7896602d38a648b5f1",
+  "sources_sha256": {
+    "experiments/2026-10-01_autoloop/data/validation.npz": "4b271a7d9f62b0439094f1a1fd889bf37d0aef93a735054fd7a24b31f1c2e844",
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline500_entropy_control/seed42/validation_predictions.npz": "dc441420027458447d5dc4103177d5837e82f2430982b019b94ce0355bda00f0",
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline500_entropy_control/seed42/summary.json": "9f3d0a1c2cdcbc7cc6de37a0776d3bed68b27c3d6c7d87b37385d8b4597158ef",
+    "experiments/2026-10-03_domain_adaptation/pilot_seed42/B/last.pt": "43c133c2281104543002862029a58e7db2e5497026edcf76265a57a1b06bbcd7",
+    "experiments/2026-10-03_domain_adaptation/pilot_seed42/C/last.pt": "b102bf991cc2d59d4e800daf960aa5ac8e138ac1f4c5a7fb0b55e37137f53ba6",
+    "experiments/2026-10-03_domain_adaptation/pilot_seed42/summary.json": "554f7b602b6445b22b9fb1917f66047cd09790c66a27bd23818b21752f1e9cc4",
+    "experiments/2026-10-03_domain_adaptation/readout.json": "a6e0012418def980f96ff081e835af8756e9006fa21842bf8844f4cdf17b46d9",
+    "experiments/2026-10-03_domain_adaptation/admitted_data/inputs.npz": "c610d34ddec7374a7dc2848fa6088ddc44e78b8c5f8adeb645944a3d5929b278",
+    "experiments/2026-10-03_domain_adaptation/admitted_data/input_manifest.json": "329669378fcccf2f1023af906b78e79783763c9f149a288a3dcc7607f067db37",
+    "experiments/2026-10-01_autoloop/generalization_lab.py": "46d088e6cba4d48dc9e00446dd51e3c924f6d6ea75ef138ab057f2f7390d707f",
+    "experiments/2026-10-01_autoloop/run_deadline_score_probe.py": "faea6135a039e3cbbc74cf83b7ce1162d2bc665f905acff8179801b58c480dc4",
+    "experiments/2026-10-01_autoloop/run_deadline_latency_budget.py": "b87e3d3dd95a745b5ca5dd0ba02f4da954a0732b2b15a455320a5459bba50886",
+    "experiments/2026-10-01_autoloop/run_deadline500_entropy_control.py": "a45c11aaa4bdcfa6e4963705195d4fa0fcc7d6e1a1a7d430d760b797f4169a04",
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_gate_cpu_cost/202505_half_pool.npz": "3e99b9102ddcbd91e550ef233d72f1afa230de384386367f6be0906ea98533cd",
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_gate_cpu_cost/QUIC22_Week47_half_pool.npz": "f7ec63916caf90d5bec22ec3c6b9db8f68dcf037de10ea63e0757c292f88ee33",
+    "experiments/2026-10-03_restricted_adaptation/next_recalibration_plan.json": "fdd9d1eb76ff4e18652d51e98d611c2d48dfe24af9dfd4aba1cd33f6519069a8",
+    "experiments/2026-10-03_input_contract/frozen_protocol.json": "127d42aff765c0811c0e49ff65a637cfa31b227ef3194ed60273cdc1144521d2",
+    "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_1000ms/config.json": "0efb153d4fa461aaac1d16a28c1b73b6ab3bcc333d81e7a25981b6ea4744caea",
+    "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_1000ms/metrics.json": "5cfb386ec4b37e6a81a130b7e64a9f1d2e72cfe26365f242ed3b36f2435f86cf",
+    "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed42/mix25/data_manifest.json": "d9762b6bd6d501fa8c1eee376f28eebc4d24655c5bd436cb49872cd2d79ab2be",
+    "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_1000ms/best.pt": "150dfa7755058ae3fbaa80c6d429f61580c617ea290dbd3eaf77ffe2cb85075e",
+    "experiments/2026-10-03_domain_adaptation/training_plan.json": "fca8ab75669f0746efe1b116acb42b6f119d5b06c71c07b5c57cbc70003a3e5b",
+    "experiments/2026-10-03_recalibration/execute.py": "0ea2363718f7448a4a91a19f75e619cd1e47b6cdb50d1f7896602d38a648b5f1",
+    "pilot/exporter/pcap_to_predictions.py": "d1649882dcdc0c5f406c1a3e6f02a1dff925bfb6186d973f09576626341ab098",
+    "pilot/exporter/check_exporter.py": "020069ccbfac81b2fb652c0e2376379ad17780d8a825b6de47fa1ce4c65f52b4",
+    "experiments/2026-10-01_autoloop/check_teacher.py": "5e2385355dadace3391bb8cf32a28d61a84883b79b487e95e9f384a53fd28c4f",
+    "experiments/2026-10-01_autoloop/pilot_train.py": "57c140c8f494a54f8d029aab7b133c4f6306ceeee3b8e139c6e9b3e97110c6f6",
+    "experiments/2026-10-01_autoloop/runner.py": "1628dce4089efd67b3f6fa9bf6b749e90dc04183d8388b7ede8549a39448f9b6",
+    "experiments/2026-10-01_autoloop/teacher_lab.py": "7d4e140fb36c69dedc82f1fcacd0325a59844bc1a9559a93674952fec3c6be90",
+    "experiments/2026-10-01_autoloop/student_lab.py": "a3f3a86ab4d8938622cbcce9b57d79e13449565c2667ad6a6aec4ff70592d39f",
+    "experiments/2026-10-01_autoloop/student_width4.py": "04611bc2546d03ad0cfac66b856ff23bf9a818605353f2b0f4cf611b1ff5f7e7",
+    "experiments/2026-10-01_autoloop/student_teacher_encoding.py": "37dd829e4f112d4589f84713697128a90fbe7081c363e737239198ae451d5d9e",
+    "experiments/2026-10-01_autoloop/student_trainable_encoding.py": "6fc7608cb2268b8d35a87ed33626d7e930276249c295082b183c23c1deeb99fa",
+    "experiments/2026-10-01_autoloop/student_selective_encoding.py": "b4259570243d078df245ab083b1e29d383b2b56f82e6fc7d869c77cd7c152ba5",
+    "experiments/2026-10-01_autoloop/run_scaled_open_set.py": "9c7b8c8275cda6a2327b18125186cd68d6345cbff86e2fb7f10c2abd7a86d42a",
+    "experiments/2026-10-01_autoloop/run_frozen_rejector.py": "b2bc28b97fdbd213f87dc4a30914cdc249ca789c3ec811dab29c330c3ea27171",
+    "experiments/2026-10-01_autoloop/run_student_outlier_exposure.py": "a81284646cadc1aed39534f10e32cbe16a594d127e055c899be117c024dbe23f",
+    "experiments/2026-10-01_autoloop/run_monthly_open_set.py": "bbd863bdbb23a61fc71aa1572bcf6504bd218e8f64d1f0fbb443a7d4c75916fa",
+    "experiments/2026-10-01_autoloop/run_teacher_outlier_exposure.py": "56023334dddac10f9005ef282bf5105a8e42aa10bdbe707583ba74e2b51170cc",
+    "experiments/2026-10-01_autoloop/run_one_second_input.py": "933d8d9731d1463c95a05279c0b21c08d255a47aab0e623496da17c31760fe79",
+    "experiments/2026-10-01_autoloop/run_deadline_student_distillation.py": "767f68c891fa4474bdd6ca54e89ec7fe28ccc084812862623c1ae890f1b54b2b",
+    "experiments/2026-10-01_autoloop/analyze_matched_coverage.py": "9d304587fead3af73e72ecbe6fd5d059cd6ee72c437731cf2a4f08db030b23b0",
+    "experiments/2026-10-01_autoloop/run_deadline_teacher_ensemble.py": "e806ad2dbe7b872c65e0ffbe66d87ea0561e00aeec3c7772fc140a44cb53ccfe",
+    "experiments/2026-10-01_autoloop/run_deadline_encoding_order.py": "6850a4c53143c39ba39e3b3f78ecc877cf6c285583cdc8fc9acbf0b82f87aeb7",
+    "experiments/2026-10-01_autoloop/run_deadline_encoding_fusion.py": "76ff31fa040cb5b5701d034c9b7fb6aba9013b069cbd2fc4653d34d6b0a1f800",
+    "experiments/2026-10-01_autoloop/benchmark_encoding_fusion.py": "84f8acdb034a7bcfcc1eb997ef3a950916ae2193f86c095afef1e4e49f216c32",
+    "experiments/2026-10-01_autoloop/benchmark_deadline_current.py": "cd4cf140300857f4882424f6cb3609d64ebd52465583abfc69d09aae1f333f70",
+    "experiments/2026-10-01_autoloop/benchmark_deadline_temporal_gate.py": "6d4fdc35dfb9c201d5896d309e63c1430b4797ac95a5b1ea83921e9256325d8b",
+    "experiments/2026-10-03_input_contract/replay.py": "8bf9b302a539c55118976124d61cd99c0e644a3d29acd791590f0c187bba2e19",
+    "experiments/2026-10-03_domain_adaptation/evaluate_pilot.py": "81a3fe1dc3e1b2585b92b1b237d80da66937b9ec9930895d518011ac9488a918",
+    "experiments/2026-10-03_restricted_adaptation/evaluate.py": "3485e1304f6e3777e9b889629fe77797e178049da29ab351fc63ff211b22580d"
+  },
+  "recipe": {
+    "input": "inclusive500ms crop then original clip/model; native stored raw-us500 input must not be recropped",
+    "temperature": "Reuse generalization_lab.temperature_fit: float64 NLL, T[.05,20],61 log-grid points then30 ternary refinements",
+    "gate": "ranking_scores(logits,T)[entropy], np.quantile(q=.1,method=lower); accept score>=gate; fixed original90%knownretention target",
+    "calibration_population": "All original4000 Februaryknown rows,200/class; no dedup or new filtering, no unknown/native/evaluation data in fitting",
+    "comparison": "Each B/C evaluated at its own February-fitted T/gate; both calibrated fairly; retain old fixed-gate arms separately",
+    "checkpoints": "Same saved final100 updates; no epoch selection or parameter updates"
+  },
+  "provenance": {
+    "calibration_sha256": "4b271a7d9f62b0439094f1a1fd889bf37d0aef93a735054fd7a24b31f1c2e844",
+    "dates": [
+      "20250201",
+      "20250228"
+    ],
+    "unique_ids": 4000,
+    "raw_unique_inputs": 3814,
+    "raw500_unique_inputs": 3685,
+    "raw500_little_endian_int32_sha256": "cde606aa03e97a3f6f977409a66f95fae7396103884109385c5e1e7268582122",
+    "historical_A_replay": {
+      "temperature": 1.058585204378138,
+      "entropy_gate": 0.450607270898978,
+      "accepted": 3601,
+      "rows": 4000
+    },
+    "overlap_denominator": "Number of February4000 rows with an exact input match in the other pool; not count of unique common captures.",
+    "overlap": [
+      {
+        "other": "Januaryknown100000",
+        "id_overlap": 0,
+        "raw": 263,
+        "prefix500": 359
+      },
+      {
+        "other": "Januaryoutside10000",
+        "id_overlap": 0,
+        "raw": 24,
+        "prefix500": 157
+      },
+      {
+        "other": "Mayreference512",
+        "id_overlap": 0,
+        "raw": 45,
+        "prefix500": 174
+      },
+      {
+        "other": "QUIC22reference512",
+        "id_overlap": "Different namespace; do not coerce string IDs",
+        "raw": 9,
+        "prefix500": 9
+      },
+      {
+        "other": "native33",
+        "id_overlap": "No common source ID namespace",
+        "raw": 0,
+        "prefix500": 0
+      }
+    ],
+    "normalized_clip_overlap_checked": false,
+    "interpretation": "Separate dates/flowIDs where comparable, but repeated observed calibration and exact feature matches mean this is not independent-input or untouched validation. Equal features alone do not prove same capture/label leakage."
+  },
+  "advance_criterion": {
+    "purpose": "Decide whether to repeatseeds before opening anytest; not deployment adoption.",
+    "native_development": "C gains at least2 fixed-gate correctknown accepts over B and ungatedcorrect count is not lower; netfixed-gate gains occur in at least2knownendpointclasses.",
+    "unknown": "C has no more unknownaccepts thanB separately on local6,May256 andQUIC22_256.",
+    "source_forgetting": "C correctknownaccepts not morethan2belowB separatelyonMay256andQUIC22_256.",
+    "if_pass": "Repeatcommon recipe seeds43/44, then freeze candidate andcollectnewheldouttest.",
+    "if_fail": "Preservefailedtradeoffs and inspect class/role errors before defining one changedtrainingvariable. Nohyperparametergrid onthese development sessions."
+  },
+  "model_seed": 42,
+  "new_neural_fits": 0,
+  "new_scalar_temperature_fits": 2,
+  "historical_scalar_fit_reproduction": 1,
+  "inference_performed_before_registration": false,
+  "output_dir": "runs",
+  "fit_batch": 64,
+  "native_batch": 1,
+  "reference_batch": 64,
+  "tolerances": {
+    "A_temperature_atol": 2e-06,
+    "A_gate_atol": 1e-06,
+    "old_score_atol": 2e-06
+  },
+  "runtime": {
+    "python": "3.12.14",
+    "torch": "2.14.0",
+    "numpy": "2.5.3",
+    "device": "cpu",
+    "dtype": "float32",
+    "threads": 1,
+    "interop_threads": 1,
+    "nnpack": false
+  },
+  "limitations": [
+    "Separate dates/flowIDs where comparable, but repeated observed calibration and exact feature matches mean this is not independent-input or untouched validation. Equal features alone do not prove same capture/label leakage.",
+    "Adaptive diagnostic on previously observed development inputs; not independent validation.",
+    "Original fixed-gate failures remain failures; calibration changes define a separate comparison.",
+    "Positive scalar calibration cannot repair wrong raw argmax classes.",
+    "No final heldout test, deployment adoption, or threshold sweep."
+  ]
+}

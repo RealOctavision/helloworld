@@ -1,0 +1,36 @@
+{
+  "bytes": 759200161,
+  "sha256": "8aed0628a43922a4745db59dc9b15ed293fd4915153b517164a4c5070f621199",
+  "cohorts": {
+    "confirmation": {
+      "folder": "confirmation",
+      "manifest_sha256": "4a7a7eca072aa45f9aa399f0b5b7351fe3dce6784cb0e132723753e4229f1450",
+      "array_sha256": {
+        "X": "7a024f8664a065ceb47aa81489ac84bdd4078215e5ed76263ebe1c4293c12ce3",
+        "y": "d9b5b9aea75c86afea6ff2f23fd24202e3c03fe98cfd67fd9d846e6471b1144a",
+        "id": "174b3138f5952327d3cac6c910b81fff17aced4bdf49ccec46cd1f0e12400b3b",
+        "month": "348ba7f5cd9ded461b20864f55e689106fae7ac79ddcc7d950d929ef70ecb5b1",
+        "day": "82846a9389e02ca677bd242e98f18d870755f1f4de9539b9bd0717f19a5c2df4",
+        "group_hash": "5ad4355bff89940cd489f81f43cc0a66ef3a31c8959531e377565570c2b2682e",
+        "flowstats37": "f2d962d2164888e62f91ad412c3bc84bb5f1ec6eb82f0008f93a7acff0033be9"
+      },
+      "interpretation": "M fixed hash-test rows absent by ID from XS; same corpus, not external-site validation"
+    },
+    "xs_reference": {
+      "folder": "xs_reference",
+      "manifest_sha256": "beb685a8e26991823107ded8c564998097423427d8bf789f632f2da7b5e2cc73",
+      "array_sha256": {
+        "X": "dcac576894a1a762ee52adac9a3b69561eff5d05ce51d72b96605f1faadc1e50",
+        "y": "8cb6d55fb2f8eed38cf3630e8ee4b2994d58e9b0ff3950b9b9dc004f7b1ab748",
+        "id": "5706ee94059753c718d83c35c5fbb87f4002b0781cc34333278c6cafcdf418dd",
+        "month": "bf1935907fcc4fe0ee0fc65bdb7fdbde711e0702aca33b775a16f21d2d24192b",
+        "day": "c939c07a21930134112d9ab711a66ca644653d154bc79fa099da0a9b82da7cb0",
+        "group_hash": "f7b70166f2ff399fe3e09de755ca5ba934d4e496fc6ca7fe972685eb1a1aaec8",
+        "flowstats37": "ea96911707e6bf4fb7797b5f5ef7dfbb828e9e9fc90194c733191d859b175ae5"
+      },
+      "interpretation": "Unchanged previously reported XS test; repeated-use regression reference"
+    }
+  },
+  "test_scored": false,
+  "test_uploaded": false
+}

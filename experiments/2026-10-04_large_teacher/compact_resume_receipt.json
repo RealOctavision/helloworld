@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "completed_stages": [
+    "pretrain_base",
+    "teacher_base"
+  ],
+  "next_wide_epoch": 14,
+  "protocol_changes_rejected": true,
+  "software_changes_rejected": true,
+  "original_archive_sha256": "31ff7e0432af4a0eee92c11b3d488fb684ace9ea5cf29756379709812549fe16",
+  "bundle_bytes": 131109154,
+  "bundle_sha256": "d96e8dfb87df4a957a3fbc78abd80b7acb9f31cec7fa9b8c8821f3783a738969",
+  "checks": "Full archive and retained files verified by packer; actual archived-stage receipt admission and epoch13 checkpoint binding checked locally; CUDA resume not executed."
+}

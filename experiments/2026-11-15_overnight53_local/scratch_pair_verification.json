@@ -1,0 +1,19 @@
+{
+  "pair": "scratchcnn_medium10k",
+  "matching": [
+    "train_indices_sha256",
+    "train_manifest_sha256",
+    "initial_state_sha256",
+    "parameters",
+    "steps",
+    "batch",
+    "lr",
+    "seed",
+    "device",
+    "threads",
+    "complete_batch_order_sha256"
+  ],
+  "same_initial_state": true,
+  "same_training_samples_and_order": true,
+  "steps": 24000
+}

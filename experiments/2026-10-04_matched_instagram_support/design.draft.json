@@ -1,0 +1,104 @@
+{
+  "status": "draft_before_capture_or_fit",
+  "stage": "U_matched_instagram_support",
+  "created_utc": "2026-10-03T22:28:34.379223+00:00",
+  "question": "With the same six-class objective masses, do fresh same-cloud Instagram positives reduce the Instagram/Facebook confusion introduced in S while preserving S Google/Facebook gains?",
+  "trigger": "S repaired R Google/Facebook but five of seven O correct-accept losses crossed Instagram to Facebook; these five seed-row outcomes represent three independent sessions. All seven losses represent five sessions.",
+  "reference": "S",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "new_training_sessions": {
+    "service": "instagram",
+    "modes": [
+      "fullpage",
+      "document_only"
+    ],
+    "repetitions_per_mode": 2,
+    "total": 4,
+    "environment": "same Colab sandboxed Chromium setup as S",
+    "attempts_per_cell": 1,
+    "required_admitted": 4,
+    "partial_admission_action": "Stop condition without refill or outcome-dependent redistribution."
+  },
+  "training": {
+    "encoder": "same frozen A 448D per seed",
+    "initial_head": "same original A head per seed",
+    "objective": {
+      "base": ".75mean(all100000sourceknownCE)+.25drawweightedmean(nativeknownCE)+.075drawweightedmean(sourceOEuniformCE)+.025drawweightedmean(nativeOEuniformCE)",
+      "anchor": ".5*2^2*mean_all100000_sourceknown KL(pA,T2||pL,T2), detachedA targets fromsamecachedfixedfeatures",
+      "unchanged_role_weights": true,
+      "outside_anchor": false,
+      "implementation_check": "Beforefitting showgenericrolemeanobjective matchesKbase+anchor onoriginalKcaches atA/I/K heads; nofits/devscoringneeded. Noimplicitextraclassweightsor .75anchor."
+    },
+    "optimizer": {
+      "lr": 1.0,
+      "max_iter": 500,
+      "max_eval": 1000,
+      "tolerance_grad": 1e-06,
+      "tolerance_change": 1e-10,
+      "history_size": 20,
+      "line_search_fn": "strong_wolfe"
+    },
+    "precision": "float64 head",
+    "native_total_effective_weight": 1600,
+    "role_weights": [
+      0.75,
+      0.25,
+      0.075,
+      0.025
+    ],
+    "consistency": {
+      "temperature": 2.0,
+      "coefficient": 0.5,
+      "source_known_draw_denominator": 100000,
+      "outside_anchor": false
+    },
+    "only_changed_factor": "Instagram support composition within each native service-mode cell.",
+    "weight_rule": "Keep every S class-mode total fixed. Within each Instagram mode, scale all existing S Instagram weights by 0.5 and allocate the other 0.5 of that cell total equally to its two new sessions. All other S row weights unchanged.",
+    "expected_head_fits": 3,
+    "selection": "Single terminal LBFGS iterate per seed; no development-based early stopping or coefficient search. Iteration cap is not a convergence claim."
+  },
+  "evaluation": {
+    "policy": "Original A per-seed temperature and entropy gates unchanged; no calibration.",
+    "cohorts": "Same seven S cohorts, identical inputs and batches, paired S baseline.",
+    "hypothesis_criteria": "In each seed, O Instagram raw-correct and correct-accept gain at least one versus S, with fewer wrong accepts. No loss in R Google/Facebook raw-correct or correct-accept and no increase in wrong accepts versus S. No other O service or existing native cohort loses raw-correct/correct-accept or increases wrong accepts versus S.",
+    "outside_criteria": "No cohort outside-accept count increase versus S.",
+    "global_guards": {
+      "inherited_L": "Preserve all original B-source/G-native/I-retention conditions using S in place of L.",
+      "source": "For each seed and each May/QUIC22: correctaccept loss<=2/256 vsB and outsideaccept increase0.",
+      "local48_O46": "Each cohort and its preexisting registered groups: rawcorrect/correctaccept loss<=1 vsL and outsideaccept increase0.",
+      "R_new12": "Perseed rawcorrect gain>=1 and correctaccept gain>=1 vsL, knownwrongaccepts no increase.",
+      "R_control12": "Perseed rawcorrect/correctaccept loss<=1 vsL and knownwrongaccepts no increase.",
+      "success": "All declared conditions across all3seeds; diagnostic only, no adoption/final-test claim."
+    },
+    "global_guard_application": "Apply all original S/B/G/I/L guards to U, in addition to the paired S criteria. Report hypothesis improvement separately from global all-guard success; existing source outside failures remain failures.",
+    "new_calibrations": 0,
+    "adoption_permitted": false,
+    "final_test_opened": false
+  },
+  "isolation": "N/Q are forever unscored excluded preflight. O/R and all prior development sessions must never enter training/calibration. Check new capture IDs, PCAP and exact quantized-input overlap before admission; reuse only registered existing S TRAIN data.",
+  "limits": [
+    "Four new sessions give a narrow support diagnostic, not broad generalization.",
+    "Repeated O/R evaluation is development reuse and cannot be reported as a fresh final test.",
+    "This does not causally separate the original L-to-S coverage and weighting changes.",
+    "Do not adjust gates or select favorable seeds to remove failures."
+  ],
+  "execution_state": {
+    "new_captures": 0,
+    "new_fits": 0,
+    "new_model_forwards": 0,
+    "capture_runner_prepared": false,
+    "registered_execution_plan_required": true
+  },
+  "sources_sha256": {
+    "experiments/2026-10-04_native_known_coverage/design.json": "0ab0af9672636936871b6405a60dcf26c0a8614e91ae07264b0d0291176cc314",
+    "experiments/2026-10-04_native_known_coverage/readout.json": "42e8ffc2cb52e886f47be81a5ee696ca177609553fa3e6f05add848189ac0dd0",
+    "experiments/2026-10-04_native_known_coverage/decision.json": "dff021fcf55e81cc0fbecde5b9a251c788043a074de1fd7ea9e7bf5071663e03",
+    "experiments/2026-10-04_native_known_coverage/confusion_attribution.json": "d08e4203875b06a31c86b5f446605914b21717b4cb897cffa3fb98388a9e930e",
+    "experiments/2026-10-04_native_known_coverage/train_coverage_head.py": "0db4cf092610b08bf58d52c41b28f14633956cf3a5ceed6182e71f69ef31c30b",
+    "experiments/2026-10-04_native_known_coverage/evaluate_coverage_head.py": "86729ae24f22e2d1e6e0e28c36b3b964e5d1d3061d30005d3234eaaf397e52ff"
+  }
+}

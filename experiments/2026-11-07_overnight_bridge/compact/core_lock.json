@@ -1,0 +1,276 @@
+{
+  "utc": "2026-11-06T19:39:52.062955+00:00",
+  "representative": {
+    "family": "prefix2",
+    "setting": "kd_3000_w75",
+    "history_gate": true,
+    "history_min_delta": 3.0989519572557924,
+    "min_history": 80.4295845425626,
+    "min_march": 75.0207995145403,
+    "avg_march": 75.21337383898347,
+    "max_march_gap": 3.8898555687321448,
+    "max_params": 227592,
+    "meets_dev_target": false,
+    "seeds": {
+      "301": {
+        "path": "checkpoints/prefix2_s301_kd_3000_w75.pt",
+        "sha256": "d5266b5586cfd860672d69e2811b0cf60ce512b29d7c37a4ef6987675340fc41",
+        "stream": "7d7e5814dd57ac154d3fce4d04ee9c142fa5859064c052e5b47a4462ee9a1eb7",
+        "nparams": 227592
+      },
+      "302": {
+        "path": "checkpoints/prefix2_s302_kd_3000_w75.pt",
+        "sha256": "3261ba55924b133944cb9be3a449d74f1e676f8057f1f7f54b297ab06dbfc60d",
+        "stream": "9743a0d01a7f5ac406b189f2188dfdf855b641483d591f9a7385d83183ce3277",
+        "nparams": 227592
+      }
+    }
+  },
+  "escalate": true,
+  "policies": {
+    "PROTOCOL.md": "517e1ac794516d36350b99e2ad535fae6bb599514249212d58b386eb62d04491",
+    "ESCALATION.md": "6a4e23fcd7a2782482f10e97fe4f1f830834afc72d3693055537e45f26ef5855"
+  },
+  "code": {
+    "shared.py": "84a66a84814e7a57744ddf021ca2b6850d93859d0b44e98b2aa0d038c49c9577",
+    "train.py": "fcdd2b149af95688778f28c31d169d923a40edd81a55f881fcb954fe2017a92f",
+    "lowrank.py": "716854b316293a86b0932428ebbdcebaa25c8d901569cbc23ad81fb446d78a06",
+    "selection.py": "e8b2aaae9b96cae5293ffe814a2136ff5003f101f74de00de086f427b4c4b718"
+  },
+  "family_winners": {
+    "prefix2_winner": {
+      "family": "prefix2",
+      "setting": "kd_3000_w75",
+      "history_gate": true,
+      "history_min_delta": 3.0989519572557924,
+      "min_history": 80.4295845425626,
+      "min_march": 75.0207995145403,
+      "avg_march": 75.21337383898347,
+      "max_march_gap": 3.8898555687321448,
+      "max_params": 227592,
+      "meets_dev_target": false,
+      "seeds": {
+        "301": {
+          "path": "checkpoints/prefix2_s301_kd_3000_w75.pt",
+          "sha256": "d5266b5586cfd860672d69e2811b0cf60ce512b29d7c37a4ef6987675340fc41",
+          "stream": "7d7e5814dd57ac154d3fce4d04ee9c142fa5859064c052e5b47a4462ee9a1eb7",
+          "nparams": 227592
+        },
+        "302": {
+          "path": "checkpoints/prefix2_s302_kd_3000_w75.pt",
+          "sha256": "3261ba55924b133944cb9be3a449d74f1e676f8057f1f7f54b297ab06dbfc60d",
+          "stream": "9743a0d01a7f5ac406b189f2188dfdf855b641483d591f9a7385d83183ce3277",
+          "nparams": 227592
+        }
+      }
+    },
+    "prefix2_ce": {
+      "family": "prefix2",
+      "setting": "ce_3000_w75",
+      "history_gate": true,
+      "history_min_delta": 3.400514804348603,
+      "min_history": 80.7311473896554,
+      "min_march": 74.85117817861487,
+      "avg_march": 75.08186054574355,
+      "max_march_gap": 4.059476904657572,
+      "max_params": 227592,
+      "meets_dev_target": false,
+      "seeds": {
+        "301": {
+          "path": "checkpoints/prefix2_s301_ce_3000_w75.pt",
+          "sha256": "7a30475f2692ca7e5aa1055217c5959833a5d6dbd49d7e44620c655d4aec88ef",
+          "stream": "7d7e5814dd57ac154d3fce4d04ee9c142fa5859064c052e5b47a4462ee9a1eb7",
+          "nparams": 227592
+        },
+        "302": {
+          "path": "checkpoints/prefix2_s302_ce_3000_w75.pt",
+          "sha256": "dee58b0871c2d8da0de76920aab247d9bc516a3d2ce5a808b7767a6df6b3be1f",
+          "stream": "9743a0d01a7f5ac406b189f2188dfdf855b641483d591f9a7385d83183ce3277",
+          "nparams": 227592
+        }
+      }
+    },
+    "prefix2_kd": {
+      "family": "prefix2",
+      "setting": "kd_3000_w75",
+      "history_gate": true,
+      "history_min_delta": 3.0989519572557924,
+      "min_history": 80.4295845425626,
+      "min_march": 75.0207995145403,
+      "avg_march": 75.21337383898347,
+      "max_march_gap": 3.8898555687321448,
+      "max_params": 227592,
+      "meets_dev_target": false,
+      "seeds": {
+        "301": {
+          "path": "checkpoints/prefix2_s301_kd_3000_w75.pt",
+          "sha256": "d5266b5586cfd860672d69e2811b0cf60ce512b29d7c37a4ef6987675340fc41",
+          "stream": "7d7e5814dd57ac154d3fce4d04ee9c142fa5859064c052e5b47a4462ee9a1eb7",
+          "nparams": 227592
+        },
+        "302": {
+          "path": "checkpoints/prefix2_s302_kd_3000_w75.pt",
+          "sha256": "3261ba55924b133944cb9be3a449d74f1e676f8057f1f7f54b297ab06dbfc60d",
+          "stream": "9743a0d01a7f5ac406b189f2188dfdf855b641483d591f9a7385d83183ce3277",
+          "nparams": 227592
+        }
+      }
+    },
+    "rank139_winner": {
+      "family": "rank139",
+      "setting": "kd_3000_w100",
+      "history_gate": true,
+      "history_min_delta": 2.1637358870436145,
+      "min_history": 79.30212136623483,
+      "min_march": 72.76478043140808,
+      "avg_march": 73.141012062094,
+      "max_march_gap": 6.145874651864361,
+      "max_params": 139118,
+      "meets_dev_target": false,
+      "seeds": {
+        "301": {
+          "path": "checkpoints/rank139_s301_kd_3000_w100.pt",
+          "sha256": "bc0de13d8e6a9da0b16d61f60c98172d956ace483706bd97bf3abfea969184ef",
+          "stream": "7d7e5814dd57ac154d3fce4d04ee9c142fa5859064c052e5b47a4462ee9a1eb7",
+          "nparams": 139086
+        },
+        "302": {
+          "path": "checkpoints/rank139_s302_kd_3000_w100.pt",
+          "sha256": "c5b91ce97e89b389c2599a826d6382c5a5ef0dab4ee989599ac070aa05efac78",
+          "stream": "9743a0d01a7f5ac406b189f2188dfdf855b641483d591f9a7385d83183ce3277",
+          "nparams": 139118
+        }
+      }
+    },
+    "rank139_ce": {
+      "family": "rank139",
+      "setting": "ce_3000_w100",
+      "history_gate": true,
+      "history_min_delta": 2.2276750509543746,
+      "min_history": 79.36606053014559,
+      "min_march": 72.29055509900377,
+      "avg_march": 72.77757752818458,
+      "max_march_gap": 6.620099984268677,
+      "max_params": 139118,
+      "meets_dev_target": false,
+      "seeds": {
+        "301": {
+          "path": "checkpoints/rank139_s301_ce_3000_w100.pt",
+          "sha256": "d5e76d2c61bce10786e068f1a424e8c49aa0c1faca000a7512deaf9da4b356da",
+          "stream": "7d7e5814dd57ac154d3fce4d04ee9c142fa5859064c052e5b47a4462ee9a1eb7",
+          "nparams": 139086
+        },
+        "302": {
+          "path": "checkpoints/rank139_s302_ce_3000_w100.pt",
+          "sha256": "e4a42cc3134b57dc1c8f9283971889a0170ad2c71d8e1cebf084be4a804306c6",
+          "stream": "9743a0d01a7f5ac406b189f2188dfdf855b641483d591f9a7385d83183ce3277",
+          "nparams": 139118
+        }
+      }
+    },
+    "rank139_kd": {
+      "family": "rank139",
+      "setting": "kd_3000_w100",
+      "history_gate": true,
+      "history_min_delta": 2.1637358870436145,
+      "min_history": 79.30212136623483,
+      "min_march": 72.76478043140808,
+      "avg_march": 73.141012062094,
+      "max_march_gap": 6.145874651864361,
+      "max_params": 139118,
+      "meets_dev_target": false,
+      "seeds": {
+        "301": {
+          "path": "checkpoints/rank139_s301_kd_3000_w100.pt",
+          "sha256": "bc0de13d8e6a9da0b16d61f60c98172d956ace483706bd97bf3abfea969184ef",
+          "stream": "7d7e5814dd57ac154d3fce4d04ee9c142fa5859064c052e5b47a4462ee9a1eb7",
+          "nparams": 139086
+        },
+        "302": {
+          "path": "checkpoints/rank139_s302_kd_3000_w100.pt",
+          "sha256": "c5b91ce97e89b389c2599a826d6382c5a5ef0dab4ee989599ac070aa05efac78",
+          "stream": "9743a0d01a7f5ac406b189f2188dfdf855b641483d591f9a7385d83183ce3277",
+          "nparams": 139118
+        }
+      }
+    },
+    "rank227_winner": {
+      "family": "rank227",
+      "setting": "kd_3000_w100",
+      "history_gate": true,
+      "history_min_delta": 4.818505947421613,
+      "min_history": 81.97138347349247,
+      "min_march": 74.8615826227782,
+      "avg_march": 75.3220451293092,
+      "max_march_gap": 4.049072460494244,
+      "max_params": 227582,
+      "meets_dev_target": false,
+      "seeds": {
+        "301": {
+          "path": "checkpoints/rank227_s301_kd_3000_w100.pt",
+          "sha256": "35b42675d585d825d49c60f281c014bf2a0be91e2349ac268ed182994d2de796",
+          "stream": "7d7e5814dd57ac154d3fce4d04ee9c142fa5859064c052e5b47a4462ee9a1eb7",
+          "nparams": 227582
+        },
+        "302": {
+          "path": "checkpoints/rank227_s302_kd_3000_w100.pt",
+          "sha256": "bd441d6dcf9a9998b5939748b05dc198f07b13e0d00644d13c24ff0f56bfd55f",
+          "stream": "9743a0d01a7f5ac406b189f2188dfdf855b641483d591f9a7385d83183ce3277",
+          "nparams": 227534
+        }
+      }
+    },
+    "rank227_ce": {
+      "family": "rank227",
+      "setting": "ce_3000_w100",
+      "history_gate": true,
+      "history_min_delta": 5.033332699120223,
+      "min_history": 82.17171817831144,
+      "min_march": 74.55556919852857,
+      "avg_march": 75.06196742598183,
+      "max_march_gap": 4.355085884743872,
+      "max_params": 227582,
+      "meets_dev_target": false,
+      "seeds": {
+        "301": {
+          "path": "checkpoints/rank227_s301_ce_3000_w100.pt",
+          "sha256": "0cbf4a435fcd35e1c7262e93d4e046bfecad4f808c2e988771866b31711911c5",
+          "stream": "7d7e5814dd57ac154d3fce4d04ee9c142fa5859064c052e5b47a4462ee9a1eb7",
+          "nparams": 227582
+        },
+        "302": {
+          "path": "checkpoints/rank227_s302_ce_3000_w100.pt",
+          "sha256": "54a2fbb7cc47088dad61f9a0f9aad1ce511ff2b0526d36d39c28a79aae43cd10",
+          "stream": "9743a0d01a7f5ac406b189f2188dfdf855b641483d591f9a7385d83183ce3277",
+          "nparams": 227534
+        }
+      }
+    },
+    "rank227_kd": {
+      "family": "rank227",
+      "setting": "kd_3000_w100",
+      "history_gate": true,
+      "history_min_delta": 4.818505947421613,
+      "min_history": 81.97138347349247,
+      "min_march": 74.8615826227782,
+      "avg_march": 75.3220451293092,
+      "max_march_gap": 4.049072460494244,
+      "max_params": 227582,
+      "meets_dev_target": false,
+      "seeds": {
+        "301": {
+          "path": "checkpoints/rank227_s301_kd_3000_w100.pt",
+          "sha256": "35b42675d585d825d49c60f281c014bf2a0be91e2349ac268ed182994d2de796",
+          "stream": "7d7e5814dd57ac154d3fce4d04ee9c142fa5859064c052e5b47a4462ee9a1eb7",
+          "nparams": 227582
+        },
+        "302": {
+          "path": "checkpoints/rank227_s302_kd_3000_w100.pt",
+          "sha256": "bd441d6dcf9a9998b5939748b05dc198f07b13e0d00644d13c24ff0f56bfd55f",
+          "stream": "9743a0d01a7f5ac406b189f2188dfdf855b641483d591f9a7385d83183ce3277",
+          "nparams": 227534
+        }
+      }
+    }
+  }
+}

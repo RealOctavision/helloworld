@@ -1,0 +1,138 @@
+{
+ "table": [
+  {
+   "service": "usercentrics",
+   "support": 273,
+   "candidates": 3642,
+   "class_in_candidates_pct": 89.7,
+   "teacher": 45.1,
+   "scores": 42.5,
+   "first30": 40.9,
+   "+time": 44.2,
+   "+flow": 45.6,
+   "+time+flow": 48.0
+  },
+  {
+   "service": "google-imasdk",
+   "support": 1064,
+   "candidates": 3639,
+   "class_in_candidates_pct": 73.0,
+   "teacher": 51.1,
+   "scores": 50.3,
+   "first30": 51.5,
+   "+time": 52.0,
+   "+flow": 55.9,
+   "+time+flow": 55.9
+  },
+  {
+   "service": "google-translate",
+   "support": 1448,
+   "candidates": 4432,
+   "class_in_candidates_pct": 73.1,
+   "teacher": 62.6,
+   "scores": 63.6,
+   "first30": 63.4,
+   "+time": 64.2,
+   "+flow": 65.3,
+   "+time+flow": 65.4
+  },
+  {
+   "service": "facebook-messenger",
+   "support": 145,
+   "candidates": 409,
+   "class_in_candidates_pct": 81.4,
+   "teacher": 68.0,
+   "scores": 57.7,
+   "first30": 57.6,
+   "+time": 59.0,
+   "+flow": 63.1,
+   "+time+flow": 61.7
+  },
+  {
+   "service": "dm-de",
+   "support": 80,
+   "candidates": 424,
+   "class_in_candidates_pct": 86.2,
+   "teacher": 71.5,
+   "scores": 67.7,
+   "first30": 75.7,
+   "+time": 77.2,
+   "+flow": 78.9,
+   "+time+flow": 76.8
+  },
+  {
+   "service": "joinhoney",
+   "support": 79,
+   "candidates": 208,
+   "class_in_candidates_pct": 89.9,
+   "teacher": 75.3,
+   "scores": 78.9,
+   "first30": 77.8,
+   "+time": 79.7,
+   "+flow": 76.8,
+   "+time+flow": 75.4
+  },
+  {
+   "service": "connectad",
+   "support": 576,
+   "candidates": 2123,
+   "class_in_candidates_pct": 98.4,
+   "teacher": 76.6,
+   "scores": 78.0,
+   "first30": 79.0,
+   "+time": 79.5,
+   "+flow": 79.8,
+   "+time+flow": 79.7
+  },
+  {
+   "service": "google-drive",
+   "support": 820,
+   "candidates": 1560,
+   "class_in_candidates_pct": 54.1,
+   "teacher": 54.0,
+   "scores": 54.5,
+   "first30": 53.6,
+   "+time": 53.9,
+   "+flow": 59.7,
+   "+time+flow": 59.4
+  },
+  {
+   "service": "google-docs",
+   "support": 1068,
+   "candidates": 1402,
+   "class_in_candidates_pct": 60.9,
+   "teacher": 65.2,
+   "scores": 64.7,
+   "first30": 65.3,
+   "+time": 65.1,
+   "+flow": 68.8,
+   "+time+flow": 68.5
+  },
+  {
+   "service": "google-fonts",
+   "support": 15212,
+   "candidates": 28906,
+   "class_in_candidates_pct": 92.0,
+   "teacher": 73.8,
+   "scores": 74.8,
+   "first30": 74.7,
+   "+time": 74.9,
+   "+flow": 75.8,
+   "+time+flow": 75.9
+  }
+ ],
+ "macro_all_verifiers": {
+  "scores": 84.92,
+  "first30": 85.04,
+  "+time": 85.22,
+  "+flow": 85.56,
+  "+time+flow": 85.52
+ },
+ "teacher_macro": 85.15,
+ "fonts_gstatic_merged": {
+  "merged_class_f1": 88.0,
+  "macro_52": 85.41,
+  "gstatic_before": 85.5,
+  "fonts_before": 73.8
+ }
+}

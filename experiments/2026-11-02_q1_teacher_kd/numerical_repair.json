@@ -1,0 +1,78 @@
+{
+  "applied_utc": "2026-11-02T07:30:54.428513+00:00",
+  "repair": "GeM power/mean/power evaluated as mathematically equivalent logsumexp",
+  "authorization": "Approved minimal correction and resume within original Q1 limits",
+  "unchanged": [
+    "protocol",
+    "data",
+    "parameters",
+    "initial_states",
+    "learning_rates",
+    "optimizer_state",
+    "scheduler_state",
+    "cursor",
+    "saved_rng",
+    "absolute_deadlines"
+  ],
+  "original_identity": {
+    "protocol_sha256": "a9261dd0c9616803b4c8aced89aaf40fdf13a5f201be22a786fba73ec6089699",
+    "input_manifest_sha256": "8984cbe1c422a8534eba1292537be37adf100e580cb16e844808b165f140a75a",
+    "code_hashes": {
+      "campaign.py": "98ee28598ab9977dd131b730de5d1b111c1a6ccc2245b96bda2c0f58b0bee436",
+      "models.py": "213ebed36d9579da5e402c1cdc691604533ce141871406e54a4d0123525f231e",
+      "student_base.py": "5b26d7fb7fb2c64b46cdfc2c9f72aaade7f62269c8e25fb8b0e3c2f687a1d9e8"
+    }
+  },
+  "repaired_identity": {
+    "protocol_sha256": "a9261dd0c9616803b4c8aced89aaf40fdf13a5f201be22a786fba73ec6089699",
+    "input_manifest_sha256": "3b74cbd0864c17878f31756b6f90c6c5659dff9ecd8b0f20f4c32fd70a48aaea",
+    "code_hashes": {
+      "campaign.py": "350cfe8ca3e75e39051438f17941c26b5763ade1f698ce276fa172c694b7a956",
+      "models.py": "a656a95dd2ca08c39ba6921c40dd79874b2cd1ba5c78847a4a1e61cd5b993979",
+      "student_base.py": "5b26d7fb7fb2c64b46cdfc2c9f72aaade7f62269c8e25fb8b0e3c2f687a1d9e8"
+    }
+  },
+  "failed_checkpoint_sha256": "ffb9f3d5170a3b56316e5151074f6cb6bbb8302ee2a3dbdb8b8c4ca9ad72f13b",
+  "cursor": {
+    "epoch": 156,
+    "next_batch": 66,
+    "updates": 18942,
+    "examples_seen": 9696588,
+    "pass_examples": 33792,
+    "pass_loss_sum": 5182.622375488281
+  },
+  "original_archives": {
+    "google_q1matched5000_teacher_e500_s301.zip": "6e81573977ff614bcb6d1a9c00d03a3b15cba1e158137b428ffff18188b6442b",
+    "operations.zip": "6ddea52a883ad2ec68cb603cdb5ddf4a5189d38fb7bb7217db9a5dfd95c48fc4"
+  },
+  "checkpoint_metadata_migrations": [
+    {
+      "path": "results/google_q1matched5000_teacher_e500_s301/best.pt",
+      "before_sha256": "e2f2672a264460140fc0124d388d2083596d21c3b52eef58e23239a9563b3d7e",
+      "after_sha256": "6ffedde1cf8b8c0dbced7aec00874bef7237ae57d36521549d63000076cc15ec"
+    },
+    {
+      "path": "results/google_q1matched5000_teacher_e500_s301/epoch_0050.pt",
+      "before_sha256": "db638665f1f593a087ab39620a8ab8f3ee91ccfebff6175cfa42ffed0eb82e1d",
+      "after_sha256": "7454f04e81392408efb291cd9cda56100ace0b5952929f17c1db817428724784"
+    },
+    {
+      "path": "results/google_q1matched5000_teacher_e500_s301/epoch_0150.pt",
+      "before_sha256": "8b5d9c0a2689237440607e22fc5714f9e05e93d62a2b46a92e7b6959beb7bc88",
+      "after_sha256": "8638c41e61b362b39adfd743991a79b3f9d66a5b6a4115de0222466822cfdfce"
+    },
+    {
+      "path": "results/google_q1matched5000_teacher_e500_s301/last.pt",
+      "before_sha256": "8859b2ffb799ef92c04d43236dc70b303d20c6de63013eb409bc555e0a5ac7d1",
+      "after_sha256": "7aeeffcbbea689d46db316795a2f367b442b8a41ed04645ed800f48e3be9538d"
+    },
+    {
+      "path": "results/google_q1matched5000_teacher_e500_s301/resume.pt",
+      "before_sha256": "ffb9f3d5170a3b56316e5151074f6cb6bbb8302ee2a3dbdb8b8c4ca9ad72f13b",
+      "after_sha256": "6865d443135d604cf56993ea4048da488b670fcd305a3cacf11003f263aca565"
+    }
+  ],
+  "original_artifacts_preserved": "failures/pre_numerical_repair",
+  "optimizer_steps": 0,
+  "limitation": "Teacher301 epochs before repair used original finite-precision GeM. Resume retains the exception checkpoint RNG, which had advanced through one failed batch; do not claim bitwise uninterrupted teacher trajectory. CE/KD training paths and matching RNG policy are unchanged."
+}

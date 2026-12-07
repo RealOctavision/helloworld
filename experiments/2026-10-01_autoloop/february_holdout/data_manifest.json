@@ -1,0 +1,596 @@
+{
+  "status": "reserved_not_evaluated",
+  "classes": [
+    "google-ads",
+    "youtube",
+    "google-play",
+    "snapchat",
+    "apple-privaterelay",
+    "google-gstatic",
+    "facebook-graph",
+    "instagram",
+    "google-www",
+    "google-services",
+    "google-usercontent",
+    "google-calendar",
+    "google-fonts",
+    "spotify",
+    "microsoft-outlook",
+    "facebook-media",
+    "facebook-web",
+    "google-authentication",
+    "tiktok",
+    "google-safebrowsing"
+  ],
+  "codes": [
+    16,
+    14,
+    2,
+    36,
+    40,
+    4,
+    25,
+    31,
+    1,
+    3,
+    5,
+    21,
+    8,
+    48,
+    33,
+    26,
+    27,
+    6,
+    35,
+    17
+  ],
+  "summary": {
+    "rows": 20000,
+    "shape": [
+      20000,
+      3,
+      30
+    ],
+    "dates": [
+      "20250201",
+      "20250202",
+      "20250203",
+      "20250204",
+      "20250205",
+      "20250206",
+      "20250207",
+      "20250208",
+      "20250209",
+      "20250210",
+      "20250211",
+      "20250212",
+      "20250213",
+      "20250214",
+      "20250215",
+      "20250216",
+      "20250217",
+      "20250218",
+      "20250219",
+      "20250220",
+      "20250221",
+      "20250222",
+      "20250223",
+      "20250224",
+      "20250225",
+      "20250226",
+      "20250227",
+      "20250228"
+    ],
+    "source_ids_sha256": "9e12149d5769d3215b153457765e63f84fc7bdc1cb4cf27627f7e083dc2fb893",
+    "fields": {
+      "X": "int32",
+      "app": "int16",
+      "id": "uint32",
+      "date": "<U8",
+      "y": "int64",
+      "seen_development_raw_ppi": "bool"
+    }
+  },
+  "sampling": {
+    "seed": 20261007,
+    "cap_per_class": 1000,
+    "available_per_class": [
+      53586,
+      54531,
+      15838,
+      49587,
+      54222,
+      21292,
+      33335,
+      32991,
+      23263,
+      20282,
+      16836,
+      19649,
+      10320,
+      15111,
+      14059,
+      10024,
+      10748,
+      7872,
+      9914,
+      1512
+    ],
+    "selected_per_class": [
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000
+    ],
+    "method": "Fixed class-stratified random sampling after excluding all existing loop-data source IDs"
+  },
+  "excluded_artifact_rows": {
+    "domain_pretrain_train.npz": 115200,
+    "domain_pretrain_validation.npz": 12800,
+    "pretrain_2024.npz": 100000,
+    "train_seed42.npz": 100000,
+    "train_seed43.npz": 100000,
+    "train_seed44.npz": 100000,
+    "validation.npz": 4000
+  },
+  "source_id_overlap": 0,
+  "exact_raw_ppi_seen_in_january_or_validation": 1376,
+  "exact_raw_ppi_novel_rows": 18624,
+  "quality_counts": {
+    "20250201": {
+      "candidates": 7878,
+      "accepted": 7878,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250202": {
+      "candidates": 8413,
+      "accepted": 8413,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250203": {
+      "candidates": 22079,
+      "accepted": 22079,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250204": {
+      "candidates": 22521,
+      "accepted": 22521,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250205": {
+      "candidates": 21421,
+      "accepted": 21421,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250206": {
+      "candidates": 18626,
+      "accepted": 18626,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250207": {
+      "candidates": 14901,
+      "accepted": 14901,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250208": {
+      "candidates": 7155,
+      "accepted": 7155,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250209": {
+      "candidates": 7835,
+      "accepted": 7835,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250210": {
+      "candidates": 21544,
+      "accepted": 21544,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250211": {
+      "candidates": 21831,
+      "accepted": 21831,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250212": {
+      "candidates": 20827,
+      "accepted": 20827,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250213": {
+      "candidates": 19282,
+      "accepted": 19282,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250214": {
+      "candidates": 14411,
+      "accepted": 14411,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250215": {
+      "candidates": 6873,
+      "accepted": 6873,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250216": {
+      "candidates": 8569,
+      "accepted": 8569,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250217": {
+      "candidates": 23221,
+      "accepted": 23221,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250218": {
+      "candidates": 26649,
+      "accepted": 26649,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250219": {
+      "candidates": 25512,
+      "accepted": 25512,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250220": {
+      "candidates": 22674,
+      "accepted": 22674,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250221": {
+      "candidates": 14799,
+      "accepted": 14799,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250222": {
+      "candidates": 6865,
+      "accepted": 6865,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250223": {
+      "candidates": 8094,
+      "accepted": 8094,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250224": {
+      "candidates": 22105,
+      "accepted": 22105,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250225": {
+      "candidates": 23852,
+      "accepted": 23852,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250226": {
+      "candidates": 23170,
+      "accepted": 23170,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250227": {
+      "candidates": 23243,
+      "accepted": 23243,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250228": {
+      "candidates": 14622,
+      "accepted": 14622,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    }
+  },
+  "source_sha256": "6b323c4c53b7c9d0ec9011f895b3c5ba6b35247576e41ef19fe84ab8632810ab",
+  "source_bytes": 3544625537,
+  "source_integrity": "Source hash verified in original preparation; unchanged expected file size checked here",
+  "source_manifest_sha256": "12719f2b9935bd71fd64abd9435f3a7823c15f52e712fbb55d91e14cffccb732",
+  "prepare_sha256": "63bd18f3f5e06a3d9ab309df67b78c54c5e358e312242e0b623331852b7b16f6",
+  "reused_sources": {
+    "runner.py": "1628dce4089efd67b3f6fa9bf6b749e90dc04183d8388b7ede8549a39448f9b6",
+    "pilot_prepare.py": "8a1fd629672e041600f823c0fd138f5eb46c66d249f99e16a0621e36b98bc34c",
+    "prepare_loop_data.py": "07631dcb34a3cc15645b622a302abd772a33c7edc6d7480c0d57b5ad09693f15"
+  },
+  "npz_sha256": "b87dc56c89be538d1a9bc79c0cc3239a2360f35e677488eafac1f1d246734298",
+  "npz_bytes": 1083854,
+  "candidate_policy": {
+    "teacher_seeds": [
+      42,
+      43,
+      44
+    ],
+    "teacher_roles": [
+      "clean",
+      "mix25"
+    ],
+    "existing_student_seeds": [
+      42,
+      43,
+      44
+    ],
+    "existing_student_roles": [
+      "CE",
+      "KD"
+    ],
+    "fresh_student_seed": 42,
+    "fresh_student_roles": [
+      "CE",
+      "KD_clean_teacher",
+      "KD_mix25_teacher"
+    ],
+    "expected_candidates": 15,
+    "report_all": true
+  },
+  "rules": [
+    "Freeze all candidate recipes and February-selected checkpoints before computing predictions on this reserve.",
+    "Report all reserved candidates and both all-row and exact-raw-PPI-novel subsets; do not select using reserve scores.",
+    "New source IDs from the existing validation month, not a new month, capture site or population.",
+    "Raw PPI equality is only a diagnostic; near duplicates and public-pretraining overlap are not excluded.",
+    "After first evaluation this becomes observed data and cannot be presented as untouched for later adaptations."
+  ]
+}

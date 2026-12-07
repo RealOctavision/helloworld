@@ -1,0 +1,9 @@
+{
+  "fixed_script_sha256": "a0e882248c9db08465f22dada92ec68e54d48097888ba5e89733d8c06b1b1177",
+  "amendment_sha256": "2cc5c32bc977bb64f71b1234c669a864ef6a94286a96ebcaf9ee0c1c4814f4c2",
+  "original_technical_passed": 45,
+  "original_novelty_excluded": 0,
+  "regression": "Recorded prefix reproduces oldTypeError; single-source field preserves original PCAP hash.",
+  "new_captures": 0,
+  "new_model_forwards": 0
+}

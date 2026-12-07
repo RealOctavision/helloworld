@@ -1,0 +1,373 @@
+{
+  "status": "development_phase_complete",
+  "expected_rows": 50,
+  "seeds": [
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54
+  ],
+  "rows": [
+    {
+      "comparison": "packet5_seed45_n50",
+      "arm": "robust_teacher_pretrained",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed45_n50_teacher",
+      "macro_f1": 0.9176370878888042,
+      "seconds": 5.153649913117988
+    },
+    {
+      "comparison": "packet5_seed45_n50",
+      "arm": "robust_embedded_supervised_CE",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed45_n50_student_robust_embedded_supervised_CE",
+      "macro_f1": 0.8515406162464986,
+      "seconds": 19.5278067891486
+    },
+    {
+      "comparison": "packet5_seed45_n50",
+      "arm": "robust_embedded_supervised_KD",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed45_n50_student_robust_embedded_supervised_KD",
+      "macro_f1": 0.8685805422647528,
+      "seconds": 22.305249288969208
+    },
+    {
+      "comparison": "packet5_seed45_n50",
+      "arm": "robust_embedded_pseudo_CE",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed45_n50_student_robust_embedded_pseudo_CE",
+      "macro_f1": 0.8846092503987242,
+      "seconds": 19.7455725010077
+    },
+    {
+      "comparison": "packet5_seed45_n50",
+      "arm": "robust_embedded_pseudo_KD",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed45_n50_student_robust_embedded_pseudo_KD",
+      "macro_f1": 0.8993135011441648,
+      "seconds": 22.408380628097802
+    },
+    {
+      "comparison": "packet5_seed46_n50",
+      "arm": "robust_teacher_pretrained",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed46_n50_teacher",
+      "macro_f1": 0.9832915622389305,
+      "seconds": 5.151496251084609
+    },
+    {
+      "comparison": "packet5_seed46_n50",
+      "arm": "robust_embedded_supervised_CE",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed46_n50_student_robust_embedded_supervised_CE",
+      "macro_f1": 0.7633260711692085,
+      "seconds": 20.01008525004727
+    },
+    {
+      "comparison": "packet5_seed46_n50",
+      "arm": "robust_embedded_supervised_KD",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed46_n50_student_robust_embedded_supervised_KD",
+      "macro_f1": 0.8551057130004498,
+      "seconds": 22.423863375064684
+    },
+    {
+      "comparison": "packet5_seed46_n50",
+      "arm": "robust_embedded_pseudo_CE",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed46_n50_student_robust_embedded_pseudo_CE",
+      "macro_f1": 0.916926153768259,
+      "seconds": 19.937031166948145
+    },
+    {
+      "comparison": "packet5_seed46_n50",
+      "arm": "robust_embedded_pseudo_KD",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed46_n50_student_robust_embedded_pseudo_KD",
+      "macro_f1": 0.9507101086048454,
+      "seconds": 22.188609125034418
+    },
+    {
+      "comparison": "packet5_seed47_n50",
+      "arm": "robust_teacher_pretrained",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed47_n50_teacher",
+      "macro_f1": 0.9026057791537667,
+      "seconds": 5.009734339051647
+    },
+    {
+      "comparison": "packet5_seed47_n50",
+      "arm": "robust_embedded_supervised_CE",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed47_n50_student_robust_embedded_supervised_CE",
+      "macro_f1": 0.8234103357942367,
+      "seconds": 20.438100246945396
+    },
+    {
+      "comparison": "packet5_seed47_n50",
+      "arm": "robust_embedded_supervised_KD",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed47_n50_student_robust_embedded_supervised_KD",
+      "macro_f1": 0.7994402673350042,
+      "seconds": 22.170818167040125
+    },
+    {
+      "comparison": "packet5_seed47_n50",
+      "arm": "robust_embedded_pseudo_CE",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed47_n50_student_robust_embedded_pseudo_CE",
+      "macro_f1": 0.871173030615755,
+      "seconds": 20.644874002988217
+    },
+    {
+      "comparison": "packet5_seed47_n50",
+      "arm": "robust_embedded_pseudo_KD",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed47_n50_student_robust_embedded_pseudo_KD",
+      "macro_f1": 0.9027777777777778,
+      "seconds": 22.9219058790477
+    },
+    {
+      "comparison": "packet5_seed48_n50",
+      "arm": "robust_teacher_pretrained",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed48_n50_teacher",
+      "macro_f1": 0.8691826183817031,
+      "seconds": 4.924697420938173
+    },
+    {
+      "comparison": "packet5_seed48_n50",
+      "arm": "robust_embedded_supervised_CE",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed48_n50_student_robust_embedded_supervised_CE",
+      "macro_f1": 0.7679235968709652,
+      "seconds": 20.239763957913965
+    },
+    {
+      "comparison": "packet5_seed48_n50",
+      "arm": "robust_embedded_supervised_KD",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed48_n50_student_robust_embedded_supervised_KD",
+      "macro_f1": 0.8076023391812864,
+      "seconds": 22.904981708008563
+    },
+    {
+      "comparison": "packet5_seed48_n50",
+      "arm": "robust_embedded_pseudo_CE",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed48_n50_student_robust_embedded_pseudo_CE",
+      "macro_f1": 0.8394724184197869,
+      "seconds": 20.15473258504062
+    },
+    {
+      "comparison": "packet5_seed48_n50",
+      "arm": "robust_embedded_pseudo_KD",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed48_n50_student_robust_embedded_pseudo_KD",
+      "macro_f1": 0.8374218374218373,
+      "seconds": 21.96577887114836
+    },
+    {
+      "comparison": "packet5_seed49_n50",
+      "arm": "robust_teacher_pretrained",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed49_n50_teacher",
+      "macro_f1": 0.9329548619022304,
+      "seconds": 5.462874297867529
+    },
+    {
+      "comparison": "packet5_seed49_n50",
+      "arm": "robust_embedded_supervised_CE",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed49_n50_student_robust_embedded_supervised_CE",
+      "macro_f1": 0.7396416174125152,
+      "seconds": 20.172451210091822
+    },
+    {
+      "comparison": "packet5_seed49_n50",
+      "arm": "robust_embedded_supervised_KD",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed49_n50_student_robust_embedded_supervised_KD",
+      "macro_f1": 0.7885916677883968,
+      "seconds": 22.270409627002664
+    },
+    {
+      "comparison": "packet5_seed49_n50",
+      "arm": "robust_embedded_pseudo_CE",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed49_n50_student_robust_embedded_pseudo_CE",
+      "macro_f1": 0.9321406670982656,
+      "seconds": 21.147579001932172
+    },
+    {
+      "comparison": "packet5_seed49_n50",
+      "arm": "robust_embedded_pseudo_KD",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed49_n50_student_robust_embedded_pseudo_KD",
+      "macro_f1": 0.9157852360369523,
+      "seconds": 22.489481790922582
+    },
+    {
+      "comparison": "packet5_seed50_n50",
+      "arm": "robust_teacher_pretrained",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed50_n50_teacher",
+      "macro_f1": 0.8456790123456791,
+      "seconds": 4.973763582995161
+    },
+    {
+      "comparison": "packet5_seed50_n50",
+      "arm": "robust_embedded_supervised_CE",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed50_n50_student_robust_embedded_supervised_CE",
+      "macro_f1": 0.7502436647173489,
+      "seconds": 20.087993708933936
+    },
+    {
+      "comparison": "packet5_seed50_n50",
+      "arm": "robust_embedded_supervised_KD",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed50_n50_student_robust_embedded_supervised_KD",
+      "macro_f1": 0.7792270531400965,
+      "seconds": 22.3158530020155
+    },
+    {
+      "comparison": "packet5_seed50_n50",
+      "arm": "robust_embedded_pseudo_CE",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed50_n50_student_robust_embedded_pseudo_CE",
+      "macro_f1": 0.8771397447868038,
+      "seconds": 20.23423195895157
+    },
+    {
+      "comparison": "packet5_seed50_n50",
+      "arm": "robust_embedded_pseudo_KD",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed50_n50_student_robust_embedded_pseudo_KD",
+      "macro_f1": 0.8246706089843344,
+      "seconds": 22.806441252992954
+    },
+    {
+      "comparison": "packet5_seed51_n50",
+      "arm": "robust_teacher_pretrained",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed51_n50_teacher",
+      "macro_f1": 0.8701122591282774,
+      "seconds": 4.994072168075945
+    },
+    {
+      "comparison": "packet5_seed51_n50",
+      "arm": "robust_embedded_supervised_CE",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed51_n50_student_robust_embedded_supervised_CE",
+      "macro_f1": 0.7001506290979975,
+      "seconds": 20.15169507896644
+    },
+    {
+      "comparison": "packet5_seed51_n50",
+      "arm": "robust_embedded_supervised_KD",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed51_n50_student_robust_embedded_supervised_KD",
+      "macro_f1": 0.8173717121085541,
+      "seconds": 22.251187584886793
+    },
+    {
+      "comparison": "packet5_seed51_n50",
+      "arm": "robust_embedded_pseudo_CE",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed51_n50_student_robust_embedded_pseudo_CE",
+      "macro_f1": 0.8848130427077797,
+      "seconds": 20.253152916091494
+    },
+    {
+      "comparison": "packet5_seed51_n50",
+      "arm": "robust_embedded_pseudo_KD",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed51_n50_student_robust_embedded_pseudo_KD",
+      "macro_f1": 0.8527910685805423,
+      "seconds": 22.1950285420171
+    },
+    {
+      "comparison": "packet5_seed52_n50",
+      "arm": "robust_teacher_pretrained",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed52_n50_teacher",
+      "macro_f1": 0.9165413533834587,
+      "seconds": 5.248458707908867
+    },
+    {
+      "comparison": "packet5_seed52_n50",
+      "arm": "robust_embedded_supervised_CE",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed52_n50_student_robust_embedded_supervised_CE",
+      "macro_f1": 0.7266967924862661,
+      "seconds": 20.6286892069038
+    },
+    {
+      "comparison": "packet5_seed52_n50",
+      "arm": "robust_embedded_supervised_KD",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed52_n50_student_robust_embedded_supervised_KD",
+      "macro_f1": 0.7768440709617179,
+      "seconds": 22.306255451840116
+    },
+    {
+      "comparison": "packet5_seed52_n50",
+      "arm": "robust_embedded_pseudo_CE",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed52_n50_student_robust_embedded_pseudo_CE",
+      "macro_f1": 0.8709728867623605,
+      "seconds": 19.69073154302896
+    },
+    {
+      "comparison": "packet5_seed52_n50",
+      "arm": "robust_embedded_pseudo_KD",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed52_n50_student_robust_embedded_pseudo_KD",
+      "macro_f1": 0.9173350041771094,
+      "seconds": 21.98949261996313
+    },
+    {
+      "comparison": "packet5_seed53_n50",
+      "arm": "robust_teacher_pretrained",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed53_n50_teacher",
+      "macro_f1": 0.884644838592207,
+      "seconds": 5.063879584020469
+    },
+    {
+      "comparison": "packet5_seed53_n50",
+      "arm": "robust_embedded_supervised_CE",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed53_n50_student_robust_embedded_supervised_CE",
+      "macro_f1": 0.7688387635756057,
+      "seconds": 19.914959624235053
+    },
+    {
+      "comparison": "packet5_seed53_n50",
+      "arm": "robust_embedded_supervised_KD",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed53_n50_student_robust_embedded_supervised_KD",
+      "macro_f1": 0.764703425229741,
+      "seconds": 22.114657959056785
+    },
+    {
+      "comparison": "packet5_seed53_n50",
+      "arm": "robust_embedded_pseudo_CE",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed53_n50_student_robust_embedded_pseudo_CE",
+      "macro_f1": 0.8821670544648065,
+      "seconds": 19.986157750914572
+    },
+    {
+      "comparison": "packet5_seed53_n50",
+      "arm": "robust_embedded_pseudo_KD",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed53_n50_student_robust_embedded_pseudo_KD",
+      "macro_f1": 0.8981780042992858,
+      "seconds": 21.964231540099718
+    },
+    {
+      "comparison": "packet5_seed54_n50",
+      "arm": "robust_teacher_pretrained",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed54_n50_teacher",
+      "macro_f1": 0.8854030501089326,
+      "seconds": 4.949133333109785
+    },
+    {
+      "comparison": "packet5_seed54_n50",
+      "arm": "robust_embedded_supervised_CE",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed54_n50_student_robust_embedded_supervised_CE",
+      "macro_f1": 0.7982962456646666,
+      "seconds": 19.869348539912608
+    },
+    {
+      "comparison": "packet5_seed54_n50",
+      "arm": "robust_embedded_supervised_KD",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed54_n50_student_robust_embedded_supervised_KD",
+      "macro_f1": 0.8180033416875521,
+      "seconds": 22.62237654198543
+    },
+    {
+      "comparison": "packet5_seed54_n50",
+      "arm": "robust_embedded_pseudo_CE",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed54_n50_student_robust_embedded_pseudo_CE",
+      "macro_f1": 0.9330940988835725,
+      "seconds": 20.002074335963698
+    },
+    {
+      "comparison": "packet5_seed54_n50",
+      "arm": "robust_embedded_pseudo_KD",
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed54_n50_student_robust_embedded_pseudo_KD",
+      "macro_f1": 0.8923395445134576,
+      "seconds": 22.302580125047825
+    }
+  ],
+  "updated_utc": "2026-10-04T21:56:22.411709+00:00",
+  "limitations": [
+    "Fixed development-informed recipe; ten new sampling/initialization seeds, not independent traffic periods",
+    "Additional source and development supervision prevent strict global-label-budget claims"
+  ]
+}

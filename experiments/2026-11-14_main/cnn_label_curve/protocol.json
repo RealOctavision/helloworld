@@ -1,0 +1,203 @@
+{
+  "classes": [
+    "youtube",
+    "instagram",
+    "tiktok",
+    "snapchat",
+    "spotify",
+    "discord",
+    "google-www",
+    "google-play",
+    "google-services",
+    "google-gstatic",
+    "google-usercontent",
+    "google-authentication",
+    "google-fonts",
+    "google-drive",
+    "google-docs",
+    "google-translate",
+    "google-ads",
+    "google-safebrowsing",
+    "google-imasdk",
+    "google-calendar"
+  ],
+  "seeds": [
+    701,
+    702
+  ],
+  "batch_size": 128,
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "bn": "pretrained running mean/variance frozen; affine parameters trainable",
+  "precision": "FP32; TF32 disabled; deterministic algorithms",
+  "pooling": "same stable log-space GeM in both arms",
+  "model": "CESNET pretrained 30pktTCNET backbone + newly initialized 20-service head",
+  "arm": "no_ipt",
+  "budgets": [
+    200,
+    1000,
+    2000
+  ],
+  "new_budgets": [
+    200,
+    1000
+  ],
+  "selection": "same 50 validation checks every 313 updates; maximum Macro-F1, lower CE, earlier update",
+  "sampling": "Per-class ordinal rank < budget, verified against the existing budget_rank manifest; no new sample selection",
+  "schedule": "50 blocks of 40000 examples: concatenate full shuffled data passes, split into 312 batches of 128 + 1 batch of 64 per block",
+  "updates": 15650,
+  "examples_seen": 2000000,
+  "warmup_updates": 1565,
+  "validation_interval_updates": 313,
+  "optimizer": "AdamW",
+  "test_scored": false,
+  "reference": {
+    "701": {
+      "path": "../cnn_development/no_ipt_s701",
+      "initial_state_sha256": "e4a7091756cdf2cb70301beb1a4b5069224a27e48c7cb949fc200dd676dc7bdd",
+      "batch_order_sha256": "ffec20bc0f186b5e515ec089203b723cf2ff8694c69ddfdb2e55d933552b4a6e",
+      "artifact_hashes": {
+        "metrics.json": "0207cf1c1e654a437b69b37c1477efeaa652f7e7a7fff32456fe4a80ec1664a9",
+        "start.json": "76b92eca15bc914cac9cf50fe7c30654450dae9740a313488166784b667308b4",
+        "history.json": "965edb74475d2bd935eb5c08f14ddae8262c0d5f1512f3b8bf621d6f3dd78466",
+        "best.pt": "ecdedc7fd39becd7dbd55d09d2cb0d765b01da445d061e0c320bc13ecb1099e7",
+        "validation_predictions.npz": "1a76cc3af6809aa6d8c71989b58af9f45fd1ec8f58b86a5132816bea3bbea5a7"
+      }
+    },
+    "702": {
+      "path": "../cnn_development/no_ipt_s702",
+      "initial_state_sha256": "d8f62bc7c8c77d3fb5710883392f3ce214972f636a05242f456c160ddc093626",
+      "batch_order_sha256": "12cb1b58d376c91e6e5de9dd96bfd9a49ff5a583a73b9b3f3f9d3c66627ac1c7",
+      "artifact_hashes": {
+        "metrics.json": "f1ec5b9acefa433893fef7affb85cfb70cf356c1af75dbd034eea2f949c65364",
+        "start.json": "0f395307f1f2f9a80683830b4a960fb64a25a9d340b11bc39523fe9c0e8593aa",
+        "history.json": "5883aeadf93a83672765a8edaa07f2fbe738bf3754a35637e3276dfc366da065",
+        "best.pt": "c76a533d6b240f7697b235c065a7f42437ad4e47ae95c11ee712dcfc3ddcd04b",
+        "validation_predictions.npz": "493fd6ac5556c10c2bd2f21ac479f438f78cd8d2e4ef9d280ca83a20e3aada9c"
+      }
+    }
+  },
+  "subsets": {
+    "200_s701": {
+      "rows": 4000,
+      "id_sha256": "20c5ada08f9c0612af714e07b71c3573d35c4d6f87ebcddac2a4bb7f980b0494",
+      "x_sha256": "38e431091d14ba9213a6ea1b47a71ff259251cd7d6f334f831c5f995c9577de3",
+      "y_sha256": "582b0ec272a0680919af3f1c38047324c19ad91ef2a22b60ed15af5e07206f15",
+      "no_ipt_identical_validation_rows_present_in_train": 37
+    },
+    "1000_s701": {
+      "rows": 20000,
+      "id_sha256": "141318e1bab1f7bb9fe24e4e0c5540ef0b2fb74528944836d30aa28dcc86b330",
+      "x_sha256": "f00e7656aca7119e37818d7afa6004f72f4ff6711578d4b7bb069e1e628a8840",
+      "y_sha256": "98bd9e3027ef076631546ce78818907972731f9d59d4d42ca4d078e8a2689368",
+      "no_ipt_identical_validation_rows_present_in_train": 63
+    },
+    "2000_s701": {
+      "rows": 40000,
+      "id_sha256": "7d03c7fb818b978aa527763c278565bb7704ae2a580a6a4e6bdd29632cf7e902",
+      "x_sha256": "fe8e30c10f06c64d49b77595afad34fdb28be70edfc094c723ef00d333ac3ecc",
+      "y_sha256": "05b239de4443ae6c823e949c7db28cf13943fbd36ccb9d0bcf5af46aa6a9de18",
+      "no_ipt_identical_validation_rows_present_in_train": 73
+    },
+    "200_s702": {
+      "rows": 4000,
+      "id_sha256": "883fbc9545ea477e4c816daace156ed0b746f800054d4bad224115ef12861ac8",
+      "x_sha256": "936d293b2bbe0f33bfb269bcb69e0347f072727967aac8422986a788c3cc1b36",
+      "y_sha256": "582b0ec272a0680919af3f1c38047324c19ad91ef2a22b60ed15af5e07206f15",
+      "no_ipt_identical_validation_rows_present_in_train": 41
+    },
+    "1000_s702": {
+      "rows": 20000,
+      "id_sha256": "73a589f9838bdc38a214d4add36782579ace25ba6d9496f962eb0461ed416a87",
+      "x_sha256": "84b408d42d144ad78252f42b9b679eced90cf829cf6896baa933e263ede3efab",
+      "y_sha256": "98bd9e3027ef076631546ce78818907972731f9d59d4d42ca4d078e8a2689368",
+      "no_ipt_identical_validation_rows_present_in_train": 64
+    },
+    "2000_s702": {
+      "rows": 40000,
+      "id_sha256": "f661c087232f12008524843ea0dc93d539895666d542f3169948c15ec9c7c005",
+      "x_sha256": "9fdf718d2a3577794fec8900195b70ffbc722cb8020aea4f7bb8fd186e15dc94",
+      "y_sha256": "05b239de4443ae6c823e949c7db28cf13943fbd36ccb9d0bcf5af46aa6a9de18",
+      "no_ipt_identical_validation_rows_present_in_train": 75
+    }
+  },
+  "schedules": {
+    "200_s701": {
+      "batch_order_sha256": "369141fe53ec4f3ea26b20033d2efe476ad885e7756e682212886e10dbcc725b",
+      "batch_sizes_sha256": "c3c2b659e36dcd9d135cfa5245a5a5638c78f8aae648b8f18b08feb1b59be5c8",
+      "lr_multipliers_sha256": "618ffd57dd27a8c174cc122f63d904bdb2b36967bb142da2582169ec0c0fde14",
+      "updates": 15650,
+      "examples_seen": 2000000,
+      "passes_per_example": 500,
+      "validation_checks": 50
+    },
+    "1000_s701": {
+      "batch_order_sha256": "239f7ed936cb1799193b946dcbde6be772bbaf3ca1b690717e19f158a8753380",
+      "batch_sizes_sha256": "c3c2b659e36dcd9d135cfa5245a5a5638c78f8aae648b8f18b08feb1b59be5c8",
+      "lr_multipliers_sha256": "618ffd57dd27a8c174cc122f63d904bdb2b36967bb142da2582169ec0c0fde14",
+      "updates": 15650,
+      "examples_seen": 2000000,
+      "passes_per_example": 100,
+      "validation_checks": 50
+    },
+    "2000_s701": {
+      "batch_order_sha256": "ffec20bc0f186b5e515ec089203b723cf2ff8694c69ddfdb2e55d933552b4a6e",
+      "batch_sizes_sha256": "c3c2b659e36dcd9d135cfa5245a5a5638c78f8aae648b8f18b08feb1b59be5c8",
+      "lr_multipliers_sha256": "618ffd57dd27a8c174cc122f63d904bdb2b36967bb142da2582169ec0c0fde14",
+      "updates": 15650,
+      "examples_seen": 2000000,
+      "passes_per_example": 50,
+      "validation_checks": 50
+    },
+    "200_s702": {
+      "batch_order_sha256": "bb8bb4f1aefab67ffa590c2be08059148a4b0e6cf0046f6355d19cb0b6e5ea02",
+      "batch_sizes_sha256": "c3c2b659e36dcd9d135cfa5245a5a5638c78f8aae648b8f18b08feb1b59be5c8",
+      "lr_multipliers_sha256": "618ffd57dd27a8c174cc122f63d904bdb2b36967bb142da2582169ec0c0fde14",
+      "updates": 15650,
+      "examples_seen": 2000000,
+      "passes_per_example": 500,
+      "validation_checks": 50
+    },
+    "1000_s702": {
+      "batch_order_sha256": "51bab3ed1b1954650deef4b3a5adb51514e9bd20d0e62d4321acc0e115c8a781",
+      "batch_sizes_sha256": "c3c2b659e36dcd9d135cfa5245a5a5638c78f8aae648b8f18b08feb1b59be5c8",
+      "lr_multipliers_sha256": "618ffd57dd27a8c174cc122f63d904bdb2b36967bb142da2582169ec0c0fde14",
+      "updates": 15650,
+      "examples_seen": 2000000,
+      "passes_per_example": 100,
+      "validation_checks": 50
+    },
+    "2000_s702": {
+      "batch_order_sha256": "12cb1b58d376c91e6e5de9dd96bfd9a49ff5a583a73b9b3f3f9d3c66627ac1c7",
+      "batch_sizes_sha256": "c3c2b659e36dcd9d135cfa5245a5a5638c78f8aae648b8f18b08feb1b59be5c8",
+      "lr_multipliers_sha256": "618ffd57dd27a8c174cc122f63d904bdb2b36967bb142da2582169ec0c0fde14",
+      "updates": 15650,
+      "examples_seen": 2000000,
+      "passes_per_example": 50,
+      "validation_checks": 50
+    }
+  },
+  "reference_environment": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "numpy": "2.4.6",
+    "cesnet_models": "0.4.1",
+    "device": "NVIDIA L4"
+  },
+  "data_artifacts": {
+    "public_checkpoint.pth": "dc4b3333388239ac25b8c028c922965e2333cc151dd5fad951950099e86fabc4",
+    "train_s701.npz": "3d2adf77ef57b18c1e94fad6cd4fb2c1f6b077824276ce5108886904004aac57",
+    "train_s702.npz": "83e3999622ff49f6fcaffaee155bfac1e08ff7103b589105d45e910774915e9a",
+    "validation.npz": "ff5c814e435eb2541d614741d0faf5fc7e71653e53a7e5a9630ecd48bb914e73"
+  },
+  "split_manifest_sha256": "2d695bed454873614998a0c152e464ab196e88ca35fecd04fc1b49ef9dddb2fe",
+  "label_manifest_sha256": "e6faa7e2b0f03bcd29c8a55a7544be6cd0c4e478b7a3fa034baf9af3d0a19261",
+  "original_model_protocol_sha256": "aaa74ea9c87d47dcc791f0c3463c2877544c58b472f81c5567e4de9f4416495f",
+  "lr_reference": "Original schedule formula executed in the reference Colab environment; exact CUDA comparison, CPU-only preflight allows 2e-16 multiplier roundoff",
+  "code_hashes": {
+    "run.py": "31ce101ad0fb044e7776d97bad63ce84e87c5e308e44a123e56d11e5db9fd3ee",
+    "sources/cnn_comparison.py": "49442957d24fd3d6f44969e85e54869d1dd52f1cc5dc74afb98a3ae182676ec6",
+    "colab_lr_multipliers.npy": "9874887f819eacaa141eb2d55d2d8f412f7a9cc13207066d85ff9640215b1bab"
+  }
+}

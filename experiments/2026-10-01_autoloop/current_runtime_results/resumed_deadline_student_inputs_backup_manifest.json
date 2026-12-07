@@ -1,0 +1,41 @@
+{
+  "part": "deadline_student_inputs",
+  "bytes": 5127689,
+  "sha256": "8998d0050e2549efa87c99abd385889b6e71d9e507089d57f9599d6460b191d7",
+  "files": {
+    "code/run_deadline_student_distillation.py": {
+      "bytes": 12951,
+      "sha256": "767f68c891fa4474bdd6ca54e89ec7fe28ccc084812862623c1ae890f1b54b2b"
+    },
+    "deadline_student_distillation/plan.json": {
+      "bytes": 10275,
+      "sha256": "0675d5dea10bd2c722772c20fa92f8644220aba30aac849c2671b6025640a62c"
+    },
+    "deadline_student_distillation/progress.json": {
+      "bytes": 51,
+      "sha256": "cfe12fd7be5fbe901e93a3b7a12d1fe77ed38fd514416ad082ba334c2a51b929"
+    },
+    "deadline_student_distillation/summary.json": {
+      "bytes": 769354,
+      "sha256": "d52e859bbd3a29d491b4bd40424465be337dceff2ffdc43f8b917fad65055984"
+    },
+    "deadline_student_distillation/targets.json": {
+      "bytes": 671,
+      "sha256": "c2250da3f21b042d8249d32149351dc7f1acb1a36bbcf87dca9cf4896043a532"
+    },
+    "deadline_student_distillation/work/data_manifest.json": {
+      "bytes": 1395,
+      "sha256": "83fca2308f21855a0ab0b881c1b8dbf6250616bc95a582e78587f4da4235683c"
+    },
+    "deadline_student_distillation/work/train_seed42.npz": {
+      "bytes": 5099881,
+      "sha256": "ac16068a0aafe156e8970f744b05a494f2f6e74b32e5d90918b7d1be523d1c4c"
+    }
+  },
+  "local_verification": {
+    "status": "verified",
+    "files": 7,
+    "csv_newlines_restored": [],
+    "verified_at": "2026-10-01T10:14:30.931413+00:00"
+  }
+}

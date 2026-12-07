@@ -1,0 +1,193 @@
+{
+  "train_month": "202501",
+  "validation_month": "202502",
+  "new_test": "202503",
+  "already_seen_references": [
+    "202504",
+    "202505"
+  ],
+  "configs": [
+    {
+      "name": "M2",
+      "model": "M2",
+      "seed": 42,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M3_lr0.003",
+      "model": "M3",
+      "seed": 42,
+      "budget": 200,
+      "lr": 0.003,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M5_lr0.003",
+      "model": "M5",
+      "seed": 42,
+      "budget": 200,
+      "lr": 0.003,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M2",
+      "model": "M2",
+      "seed": 43,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M3_lr0.003",
+      "model": "M3",
+      "seed": 43,
+      "budget": 200,
+      "lr": 0.003,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M5_lr0.003",
+      "model": "M5",
+      "seed": 43,
+      "budget": 200,
+      "lr": 0.003,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M2",
+      "model": "M2",
+      "seed": 44,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M3_lr0.003",
+      "model": "M3",
+      "seed": 44,
+      "budget": 200,
+      "lr": 0.003,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M5_lr0.003",
+      "model": "M5",
+      "seed": 44,
+      "budget": 200,
+      "lr": 0.003,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "W2_direct",
+      "model": "M3",
+      "width": 2,
+      "seed": 42,
+      "budget": 200,
+      "lr": 0.003,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "W2_direct",
+      "model": "M3",
+      "width": 2,
+      "seed": 43,
+      "budget": 200,
+      "lr": 0.003,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "W2_direct",
+      "model": "M3",
+      "width": 2,
+      "seed": 44,
+      "budget": 200,
+      "lr": 0.003,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "W2_KD",
+      "model": "M5",
+      "width": 2,
+      "seed": 42,
+      "budget": 200,
+      "lr": 0.003,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "W2_KD",
+      "model": "M5",
+      "width": 2,
+      "seed": 43,
+      "budget": 200,
+      "lr": 0.003,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "W2_KD",
+      "model": "M5",
+      "width": 2,
+      "seed": 44,
+      "budget": 200,
+      "lr": 0.003,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    }
+  ],
+  "new_training_runs": 6,
+  "reused_checkpoints": 9,
+  "labels_per_class": 200,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "features": "first 30 packets: IPT, DIR, SIZE; same clipping and fixed encoding",
+  "lr": 0.003,
+  "alpha": 0.5,
+  "tau": 2.0,
+  "max_epochs": 120,
+  "patience": 20,
+  "batch_size": 128,
+  "selection": "mean February macro-F1 over 3 seeds; ties prefer smaller model",
+  "scope": "exploratory follow-up to April/May-informed hypothesis; March not used for selection",
+  "hardware": {
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "platform": "Linux-6.6.122+-x86_64-with-glibc2.39"
+  },
+  "source_hashes": {
+    "followup.py": "3b8965939f6efabf47124360270e56692073f6f3a4bfd892bd16cf00c738fd60",
+    "runner.py": "1628dce4089efd67b3f6fa9bf6b749e90dc04183d8388b7ede8549a39448f9b6",
+    "pilot_train.py": "57c140c8f494a54f8d029aab7b133c4f6306ceeee3b8e139c6e9b3e97110c6f6"
+  }
+}

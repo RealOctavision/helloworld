@@ -1,0 +1,148 @@
+{
+  "utc": "2026-11-06T20:38:52.564984+00:00",
+  "design": "e20f1f26041e54d45971d2b0119f080c7d346914d994799aeaf9e7d48318bcff",
+  "primary": "rank72_KD",
+  "runs": {
+    "301": {
+      "prefix2_CE": {
+        "model_sha": "37ba6013c9e7398330eb6d7055fd29612cc5d5874d1f6badf21ad8b9ddd1188e",
+        "receipt_sha": "50c5bd139c85327d5659880be68f52cec655a3619908a940e666da929a011ac5",
+        "parameters": 227592
+      },
+      "prefix2_KD": {
+        "model_sha": "43928e1e93de257b1e0c309610b3293455c7a2e1a9f3d9c1111a44a67bdf9417",
+        "receipt_sha": "433f752d84fb34a30dcdcad564a881b4ea10dddf7fc2a210607c29e646543bfa",
+        "parameters": 227592
+      },
+      "rank72_CE": {
+        "model_sha": "58d4f74902e2d03784b1ad4ef3a0b321684e83c7773c73052d1711e5cc2b22b7",
+        "receipt_sha": "5cd486a58b0c430cdbeed337adae288b69474477684131b76891ed9270ac4727",
+        "parameters": 391304
+      },
+      "rank72_KD": {
+        "model_sha": "0ef0d13870562142d308368f438e8e5f0ccfe15b72793bdbb498cd2dbd8535b5",
+        "receipt_sha": "9ad640ed6d7f5ac5807d651ad20fc7908e21b5941a129f7eebfd5101d94700a6",
+        "parameters": 391304
+      },
+      "rank72_direct": {
+        "model_sha": "4602246a50ead894be2860306c0e8f9b9d90b64a55665248ca852a8e60387a50",
+        "receipt_sha": "e6bd1180c03268c2684812b6996aaf9b02bdb5d06d83718115fbc5ad30382eb1",
+        "parameters": 391304
+      }
+    },
+    "302": {
+      "prefix2_CE": {
+        "model_sha": "1d8e7389249dad15e7e843764897dac5b363d8a3d520634e88c7ee29cd52f5c9",
+        "receipt_sha": "35608002a7c362ed87a1ef721fe9528b65567c8700424eeff0bc9c9d0967702c",
+        "parameters": 227592
+      },
+      "prefix2_KD": {
+        "model_sha": "9fd886c463da6ceba6492ac1bdc68f852095eb7bae05c0b49e7e4ca754dfd0eb",
+        "receipt_sha": "58f96ea5e70900d333d891bfad051ab5c7ff1114eb7a460f92c7cfea4c3aa83a",
+        "parameters": 227592
+      },
+      "rank72_CE": {
+        "model_sha": "ad7e068a8e54e88ecb5bf8c82444728ad273a76c703b2d234c0ab4f71ffd378b",
+        "receipt_sha": "bc8834da2bd544002de83c3ec2f8bc502a1adf66e4ee6744a2331ed34ae337b5",
+        "parameters": 391304
+      },
+      "rank72_KD": {
+        "model_sha": "5152d4c06aad372d26ce361d68f43fc73dd19054a3e166cd94c1fc3863449dd5",
+        "receipt_sha": "4bc98359a1c9a3130b4ce463fcbd568426ea13719cbf93f073e75bf8e1ac146f",
+        "parameters": 391304
+      },
+      "rank72_direct": {
+        "model_sha": "613f0c1300c128530e970fb61f09fed9e101229a62b76cdf8f6113ff2d58b7bc",
+        "receipt_sha": "0fd84c1163f026467fdfeb04a50e397dd0b9b858192128e6fad92f398c42c46c",
+        "parameters": 391304
+      }
+    },
+    "303": {
+      "prefix2_CE": {
+        "model_sha": "6fe4ce54b58a4440c75f61b215e9ce9037cfc76fa33f9cebb88275c640cc66f6",
+        "receipt_sha": "0f98187b0107222c4ad03e0cec526df9cc0c099fd11acd57936283596eaa04bf",
+        "parameters": 227592
+      },
+      "prefix2_KD": {
+        "model_sha": "9afdb4c3b91a66a8f966417db1a5ff6954c88dfdb958ef46fd900b04bba378bc",
+        "receipt_sha": "66fc217c849d2716b8fb16fec6a6325a0906ff1b4be9c5f32bca3a7d5b47ab1b",
+        "parameters": 227592
+      },
+      "rank72_CE": {
+        "model_sha": "c8e0503585882a1dd544c5dcf0eb5ba27b9d5d0f0cc5715c4bcf76577dba202d",
+        "receipt_sha": "fd3968b2a7ddf0f8605e5bf14202c4ecb062f95ef5a7cd0cf757ccfe07b26a11",
+        "parameters": 391304
+      },
+      "rank72_KD": {
+        "model_sha": "46d89e87968b3d39a2f3474c58ab17f421c9aeadd74bfe671e8c865a866f0c5c",
+        "receipt_sha": "adc7c9b2748d9b9b773c90a197bfd4c35f7e9266b848eae07896eef2f137dda7",
+        "parameters": 391304
+      },
+      "rank72_direct": {
+        "model_sha": "08b949fb640cdea11b438afdcd7636c38eb32746deac6f55bb928fa585557fce",
+        "receipt_sha": "4fd98e0f578634c965248ba77530424bca5c9e9b662673a08260b44f0f9e1d4b",
+        "parameters": 391304
+      }
+    },
+    "304": {
+      "prefix2_CE": {
+        "model_sha": "db23b34d246fa88757469e5caf56a33ab0f0f92b9c2d67056cf29019045c14e7",
+        "receipt_sha": "8ddedc2a417a6a944b3d327886f526a5ba8dbba66285e8e1e4385c702fc67066",
+        "parameters": 227592
+      },
+      "prefix2_KD": {
+        "model_sha": "5928bdd698b3de3dc81af86460f787d071de406ed8db3d1cb1a346a5f4364e9d",
+        "receipt_sha": "cedbae00107b3bfd7bb121537263d79182389abd1342e069801674179455fc77",
+        "parameters": 227592
+      },
+      "rank72_CE": {
+        "model_sha": "b9d6e6da7bfb821703becf208223b737d47145c74c9aa8af279ab84b563607e9",
+        "receipt_sha": "aed4a872d6224f097bbc4bd7811f754f8fb8730bddab637cefd58104d1488a36",
+        "parameters": 391304
+      },
+      "rank72_KD": {
+        "model_sha": "3af650ed552fcc8395ce466aca162ec89d207b632d0a8ae002ea669cdef47eb6",
+        "receipt_sha": "44b6c129bd2ba776bf7e0485379003cddb79e419cba998ba42df68916a674dfc",
+        "parameters": 391304
+      },
+      "rank72_direct": {
+        "model_sha": "f384d0175efdbe7181546e6fef7a342f938745b3030791dec60536bdee2184c1",
+        "receipt_sha": "45006063209bc45bc5461a976438edcdc5ac2cf52169d4305e518b8db69b2e78",
+        "parameters": 391304
+      }
+    },
+    "305": {
+      "prefix2_CE": {
+        "model_sha": "18426e215e838b549ae9830308d31e1b620225662ce8e0c29e1d0e7b10e8dddd",
+        "receipt_sha": "446920b0a4cfb8bd1d9aa6235764b1dc45aa5951b0eea03301cfc4d364ab2942",
+        "parameters": 227592
+      },
+      "prefix2_KD": {
+        "model_sha": "134b0d0d32a6b39b878dcc5d8f22340051fb105ef936d9bd9d8bb7c6916b91bb",
+        "receipt_sha": "3b776a8987d1a14d15d7d4e4f15121deb9e4d350afe284db375740f33e35f899",
+        "parameters": 227592
+      },
+      "rank72_CE": {
+        "model_sha": "6bbb6c4ac46fa88b9045542884874eade6f3400934f30a8ed4463d4480b24db3",
+        "receipt_sha": "b84a7d24af96e074bbb6ce73d6d06fd87977743cc9b2c4d868790ae6a464b8be",
+        "parameters": 391304
+      },
+      "rank72_KD": {
+        "model_sha": "aac6a58a9d70dc976f2160e866b0f401d5d1acaa6ccad0fb174c43ae46985406",
+        "receipt_sha": "8242288acc86c999bec51086bc048038b139444511d8a00b0c63d1052428357b",
+        "parameters": 391304
+      },
+      "rank72_direct": {
+        "model_sha": "8bd6bfef8206474d5bc16f4351f2394005ec7d4bfea9937f868048abd49d1e39",
+        "receipt_sha": "350ae61ede5157ed193e33c113da6b3db3435dafa15f7105c9688742174f5e79",
+        "parameters": 391304
+      }
+    }
+  },
+  "teacher_active": {
+    "adapted_neural": 695593,
+    "public_backbone": 686613,
+    "global_raw_temporal": 582804
+  },
+  "structure_selects_from_test": false
+}

@@ -1,0 +1,11 @@
+{
+  "rates": {
+    "ce": 0.023044129330000943,
+    "kd": 0.029494909119998736
+  },
+  "projected_seconds": 15502.786953830038,
+  "projected_hours": 4.306329709397233,
+  "conservative_hours": 6.459494564095849,
+  "measured_unix": 1793808490.6079824,
+  "note": "Conservative first100updates including CUDA startup and one validation. Initial estimate cell assumed two observations; actual preflight had one."
+}

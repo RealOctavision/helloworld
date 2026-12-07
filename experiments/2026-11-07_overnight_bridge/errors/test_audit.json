@@ -1,0 +1,30 @@
+{
+  "202504": {
+    "seen_id": 0,
+    "duplicate_id": 0,
+    "seen_key": 282,
+    "duplicate_key": 1004,
+    "n": 376282,
+    "kept": 375234,
+    "overlap_with_S_id": 0,
+    "overlap_with_S_key": 0
+  },
+  "202505": {
+    "seen_id": 0,
+    "duplicate_id": 0,
+    "seen_key": 346,
+    "duplicate_key": 1158,
+    "n": 362336,
+    "kept": 361145,
+    "overlap_with_S_id": 0,
+    "overlap_with_S_key": 0
+  },
+  "may_S": {
+    "seen_id": 0,
+    "duplicate_id": 0,
+    "seen_key": 0,
+    "duplicate_key": 11,
+    "n": 65270,
+    "kept": 65259
+  }
+}

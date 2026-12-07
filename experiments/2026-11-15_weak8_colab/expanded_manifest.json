@@ -1,0 +1,27 @@
+{
+  "archives": [
+    "expanded_control_with_ipt.tar.gz",
+    "expanded_control_no_ipt.tar.gz",
+    "expanded_data_with_ipt.tar.gz",
+    "expanded_data_no_ipt.tar.gz",
+    "stats_with_ipt_d7_r400_augmented.tar.gz",
+    "stats_no_ipt_d7_r400_augmented.tar.gz"
+  ],
+  "results": {
+    "runs/expanded_control_with_ipt": 0.8754220278488949,
+    "runs/expanded_control_no_ipt": 0.8643326337583885,
+    "runs/expanded_data_with_ipt": 0.8752476949348076,
+    "runs/expanded_data_no_ipt": 0.8643275160219164,
+    "runs/stats_with_ipt_d7_r400_augmented": 0.884152305460959,
+    "runs/stats_no_ipt_d7_r400_augmented": 0.8728547490761841,
+    "runs/combo_expanded_data_stats_with_ipt_d7_r400_cap100000": 0.8874276598381232,
+    "runs/combo_expanded_data_stats_with_ipt_d7_r400_augmented": 0.8881873433857722,
+    "runs/combo_expanded_data_stats_no_ipt_d7_r400_cap100000": 0.8767186789709502,
+    "runs/combo_expanded_control_stats_no_ipt_d7_r400_cap100000": 0.876147303460518,
+    "runs/combo_expanded_control_stats_no_ipt_d7_r400_augmented": 0.8756902218515105,
+    "runs/combo_expanded_control_stats_with_ipt_d7_r400_augmented": 0.8878560977770219,
+    "runs/combo_expanded_data_stats_no_ipt_d7_r400_augmented": 0.8758933141588455,
+    "runs/combo_expanded_control_stats_with_ipt_d7_r400_cap100000": 0.886693536973889
+  },
+  "confirmation_accessed": false
+}

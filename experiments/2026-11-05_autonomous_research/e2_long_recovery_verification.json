@@ -1,0 +1,50 @@
+[
+  {
+    "job": "e2_long_january_s401",
+    "selected": 9000,
+    "train_uniform": 0.9051889175828478,
+    "validation_uniform": 0.432953717013131,
+    "natural": 0.2800780951364252,
+    "files_verified": 14
+  },
+  {
+    "job": "e2_long_january_s402",
+    "selected": 5000,
+    "train_uniform": 0.8452754514595501,
+    "validation_uniform": 0.38810419053600825,
+    "natural": 0.2749936227441304,
+    "files_verified": 14
+  },
+  {
+    "job": "e2_long_march_s401",
+    "selected": 8000,
+    "train_uniform": 0.8943560324521599,
+    "validation_uniform": 0.634297640697865,
+    "natural": 0.42564632619915344,
+    "files_verified": 14
+  },
+  {
+    "job": "e2_long_march_s402",
+    "selected": 9000,
+    "train_uniform": 0.8892838522347262,
+    "validation_uniform": 0.6247515261232205,
+    "natural": 0.4256438105788324,
+    "files_verified": 14
+  },
+  {
+    "job": "e2_long_q1mix_s401",
+    "selected": 9000,
+    "train_uniform": 0.8905260754580129,
+    "validation_uniform": 0.5965732626772524,
+    "natural": 0.39666902366065104,
+    "files_verified": 14
+  },
+  {
+    "job": "e2_long_q1mix_s402",
+    "selected": 6000,
+    "train_uniform": 0.8068317123576977,
+    "validation_uniform": 0.5902232770541513,
+    "natural": 0.3844846192596831,
+    "files_verified": 14
+  }
+]

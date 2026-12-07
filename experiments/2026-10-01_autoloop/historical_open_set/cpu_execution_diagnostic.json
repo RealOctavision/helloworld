@@ -1,0 +1,26 @@
+{
+  "reason": "LargebatchCPUconvpathslow; interruptedownexecsession61293 beforeanyhistoricalpredictionssaved.",
+  "timings": [
+    {
+      "rows": 128,
+      "batch": 1,
+      "threads": 1,
+      "seconds": 0.07546104106586426
+    },
+    {
+      "rows": 128,
+      "batch": 8,
+      "threads": 1,
+      "seconds": 0.04268800001591444
+    },
+    {
+      "rows": 128,
+      "batch": 64,
+      "threads": 1,
+      "seconds": 1.4226648330222815
+    }
+  ],
+  "change": "batch1024/threads2 -> batch8/threads1; fixedmodel/data/calibration",
+  "check": "First128Februarylogits acrossbatch8/64 andall4000Februaryargmax againstoriginalGPUreference",
+  "limitation": "Diagnosticunderconcurrentload; not an isolateddeploymentspeedbenchmark."
+}

@@ -1,0 +1,92 @@
+{
+  "jan": {
+    "macro_recall_gap": 0.24385060267618236,
+    "minority_contribution": 0.08887806624053654,
+    "majority_contribution": 0.15497253643564582,
+    "minority_fraction_of_gap": 0.3644775336420259,
+    "minority_fraction_class_balanced": 0.30555801329617965,
+    "minority_fraction_natural": 0.2764675204264936,
+    "micro_accuracy_gap": 0.2484325201367561,
+    "micro_minority_contribution": 0.08580865735643509,
+    "micro_minority_fraction_of_gap": 0.34540026124276924,
+    "supported": {
+      "n": 18,
+      "models": {
+        "M2": {
+          "minority": 0.6071894935758345,
+          "majority": 0.7854596772345386
+        },
+        "M3": {
+          "minority": 0.2797535079439462,
+          "majority": 0.5161387725099604
+        },
+        "M5": {
+          "minority": 0.28477599008690424,
+          "majority": 0.5238551166574331
+        }
+      }
+    },
+    "train_10_to_90_percent": {
+      "n": 16,
+      "models": {
+        "M2": {
+          "minority": 0.6060484977331313,
+          "majority": 0.7663649785447566
+        },
+        "M3": {
+          "minority": 0.3041949186591618,
+          "majority": 0.4751884591287523
+        },
+        "M5": {
+          "minority": 0.3102936237684022,
+          "majority": 0.48266980127415715
+        }
+      }
+    }
+  },
+  "apr": {
+    "macro_recall_gap": 0.21455725797625627,
+    "minority_contribution": 0.06254520261744664,
+    "majority_contribution": 0.15201205535880963,
+    "minority_fraction_of_gap": 0.29150821187493053,
+    "minority_fraction_class_balanced": 0.24300933698696178,
+    "minority_fraction_natural": 0.17845482787174902,
+    "micro_accuracy_gap": 0.23628063735185686,
+    "micro_minority_contribution": 0.05957583717041936,
+    "micro_minority_fraction_of_gap": 0.25214015772990367,
+    "supported": {
+      "n": 19,
+      "models": {
+        "M2": {
+          "minority": 0.5215162992345889,
+          "majority": 0.6429573987209142
+        },
+        "M3": {
+          "minority": 0.2746822954375056,
+          "majority": 0.4323514657291149
+        },
+        "M5": {
+          "minority": 0.27460877291854735,
+          "majority": 0.4370578144503961
+        }
+      }
+    },
+    "train_10_to_90_percent": {
+      "n": 16,
+      "models": {
+        "M2": {
+          "minority": 0.5111421191359348,
+          "majority": 0.5964936738696555
+        },
+        "M3": {
+          "minority": 0.2832554103701467,
+          "majority": 0.3746362551528241
+        },
+        "M5": {
+          "minority": 0.28328744248225424,
+          "majority": 0.37758116280614096
+        }
+      }
+    }
+  }
+}

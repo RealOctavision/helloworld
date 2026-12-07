@@ -1,0 +1,14 @@
+{
+  "bytes": 825842,
+  "full_dev_accuracy": 0.36472916666666666,
+  "full_dev_macro_f1": 0.10580188640925806,
+  "parent": "distilled_tuned_boundary",
+  "pilot": {
+    "tag": "distilled_tuned_boundary_bits_group_mse276",
+    "average": 2.76,
+    "bytes": 825842,
+    "acc": 0.3672142857142857,
+    "f1": 0.11446136190960957
+  },
+  "mode": "mse"
+}

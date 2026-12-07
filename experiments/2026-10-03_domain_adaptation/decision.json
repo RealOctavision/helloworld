@@ -1,0 +1,78 @@
+{
+  "status": "development_decision_complete",
+  "created_utc": "2026-10-03T14:06:20.959870+00:00",
+  "advance_criterion_passed": false,
+  "checks": {
+    "native_correct_gain_at_least2": true,
+    "native_argmax_not_lower": true,
+    "gains_at_least2_classes": true,
+    "native_unknown_no_increase": true,
+    "202505_unknown_no_increase": true,
+    "202505_source_correct_loss_at_most2": true,
+    "QUIC22_Week47_unknown_no_increase": false,
+    "QUIC22_Week47_source_correct_loss_at_most2": true
+  },
+  "gain_classes": [
+    "youtube",
+    "instagram",
+    "snapchat"
+  ],
+  "policy_adopted": false,
+  "seed_confirmation_started": false,
+  "test_readout_performed": false,
+  "headline_ko": "새 환경 자료를 섞은 모델은 개발 입력에서 분류를 개선했지만, 과거 자료의 대상 밖 거절 조건을 아직 만족하지 못했다.",
+  "decision_ko": "소량 적응의 효과는 확인했지만, 현재 모델은 채택하지 않았다.",
+  "reason_ko": "개발 연결 9개에서 거절 전 정답은 B의 1개에서 C의 7개로, 올바른 수락은 1개에서 5개로 늘었다. YouTube·Instagram·Snapchat에서 회복했지만 Spotify는 개발 두 연결 모두 계속 틀렸다. 2022년 참조의 대상 밖 오수락은 69/256에서 72/256으로 늘어 사전에 정한 다음 단계 진입 기준을 통과하지 못했다. 작은 표본에서 관측한 차이이며 통계적으로 유의한 악화라고 주장하지 않는다.",
+  "next_ko": "같은 시작 가중치와 같은 표본 순서를 사용하되, 마지막 CNN 블록·풀링·분류 부분만 학습하는 두 대조군을 비교한다. 업데이트 범위를 줄여 새 환경의 이득을 유지하면서 대상 밖 입력의 확신 증가를 제한할 수 있는지 보는 가설이다. dropout 동작과 BN 통계, 학습 횟수, 거절 기준은 그대로 유지한다. 이 제한 학습은 아직 실행하지 않았고, 최종 평가 세션도 아직 열지 않았다.",
+  "unknown_crossing_diagnostic": [
+    {
+      "id": "QUIC22_Week47/CESNET-QUIC22:144764047",
+      "argmax_unchanged": true,
+      "argmax": "spotify",
+      "B_entropy": 0.43237478015861197,
+      "C_entropy": 0.46194182917683757
+    },
+    {
+      "id": "QUIC22_Week47/CESNET-QUIC22:152670017",
+      "argmax_unchanged": true,
+      "argmax": "google-safebrowsing",
+      "B_entropy": 0.42751029620902925,
+      "C_entropy": 0.456072009946227
+    },
+    {
+      "id": "QUIC22_Week47/CESNET-QUIC22:141479754",
+      "argmax_unchanged": true,
+      "argmax": "spotify",
+      "B_entropy": 0.44050637907920376,
+      "C_entropy": 0.488332341021798
+    },
+    {
+      "id": "QUIC22_Week47/CESNET-QUIC22:117142308",
+      "argmax_unchanged": true,
+      "argmax": "youtube",
+      "B_entropy": 0.41113796004819103,
+      "C_entropy": 0.5194124030804103
+    },
+    {
+      "id": "QUIC22_Week47/CESNET-QUIC22:141264284",
+      "argmax_unchanged": true,
+      "argmax": "spotify",
+      "B_entropy": 0.4059280940883455,
+      "C_entropy": 0.4710194550567981
+    },
+    {
+      "id": "QUIC22_Week47/CESNET-QUIC22:142655819",
+      "argmax_unchanged": true,
+      "argmax": "spotify",
+      "B_entropy": 0.436624731549045,
+      "C_entropy": 0.4916068098481394
+    }
+  ],
+  "next_plan": "experiments/2026-10-03_domain_adaptation/next_restricted_adaptation_plan.json",
+  "sources_sha256": {
+    "experiments/2026-10-03_domain_adaptation/training_plan.json": "fca8ab75669f0746efe1b116acb42b6f119d5b06c71c07b5c57cbc70003a3e5b",
+    "experiments/2026-10-03_domain_adaptation/readout.json": "a6e0012418def980f96ff081e835af8756e9006fa21842bf8844f4cdf17b46d9",
+    "experiments/2026-10-03_domain_adaptation/pilot_seed42/summary.json": "554f7b602b6445b22b9fb1917f66047cd09790c66a27bd23818b21752f1e9cc4",
+    "experiments/2026-10-03_domain_adaptation/next_restricted_adaptation_plan.json": "cd7f55eaedd34d3db02c7402cc6b4bcfdd34b5d2009fa83c5a07a846fc33ca83"
+  }
+}

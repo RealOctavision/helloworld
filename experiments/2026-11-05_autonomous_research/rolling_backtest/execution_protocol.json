@@ -1,0 +1,28 @@
+{
+  "created_utc": "2026-11-04T16:36:24.516250+00:00",
+  "state": "frozen_before_encoding",
+  "preparation_protocol_sha256": "2f628eea8d2ebf6ea15bde80237447905e64f69ab065c1d5f379183edc771fe9",
+  "prepared_manifest_sha256": "0359a2e0d8e7dfbf769fac04111226dcae4ab20ff5a9f2336ec7b92ee780c367",
+  "run_code_sha256": "c826ac917fb8482a5e7b871558bdb80a6db06c8dbdc01393f967ceff7c2221a5",
+  "source_encoding_code_sha256": "8f4c18351228ac8cc1c97f2aa47b9c9e38eecdca1a0a85bc18254904ad68b27e",
+  "encoder": {
+    "source": "frozen_public_pretraining",
+    "checkpoint": "research/2026-09-22_plan_support/models/30pktTCNET_256_CESNET_QUIC22_Week46_Domains.pth",
+    "sha256": "dc4b3333388239ac25b8c028c922965e2333cc151dd5fad951950099e86fabc4",
+    "dimension": 448,
+    "representation": "Existing Representation(public448): pretrained global GeM pooling before feature refinement; L2 normalization.",
+    "downstream_backbone_fit": false
+  },
+  "device": "cpu",
+  "torch_threads": 2,
+  "interop_threads": 1,
+  "nnpack_enabled": false,
+  "eligible_origins": [
+    "202411_to_202412",
+    "202501_to_202502"
+  ],
+  "new_heads": 0,
+  "new_backbone_fits": 0,
+  "query_feature_storage": "RAM-only per query; no full-month or query embedding file",
+  "model_selection": "None; all three predeclared policies, both fixed support seeds and both fixed query populations are reported."
+}

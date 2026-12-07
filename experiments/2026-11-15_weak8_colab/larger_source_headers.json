@@ -1,0 +1,18 @@
+{
+  "CESNET-QUICEXT-25-L.h5": {
+    "content-range": "bytes 0-4095/35295330331",
+    "content-length": "4096",
+    "etag": "\"8e33017301efd3fcfdc450eafe2da742-4208\"",
+    "last-modified": "Fri, 23 Oct 2026 09:24:21 GMT",
+    "status": 206,
+    "header_magic_hex": "894844460d0a1a0a"
+  },
+  "CESNET-QUICEXT-25.h5": {
+    "content-range": "bytes 0-4095/68569320426",
+    "content-length": "4096",
+    "etag": "\"14a4dce5fb0f4e6957f10709805148cc-8175\"",
+    "last-modified": "Tue, 27 Oct 2026 23:28:01 GMT",
+    "status": 206,
+    "header_magic_hex": "894844460d0a1a0a"
+  }
+}

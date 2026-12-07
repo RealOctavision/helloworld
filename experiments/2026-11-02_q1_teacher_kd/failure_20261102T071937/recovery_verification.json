@@ -1,0 +1,98 @@
+{
+  "state": "verified",
+  "verified": true,
+  "checked_utc": "2026-11-02T07:25:54.710176+00:00",
+  "protocol_sha256": "a9261dd0c9616803b4c8aced89aaf40fdf13a5f201be22a786fba73ec6089699",
+  "remote_index_sha256": "430829a1542fa01da7fafdc219c35118b52986d843512c6ef728c9d62971b175",
+  "archives": [
+    {
+      "name": "google_q1matched5000_teacher_e500_s301.zip",
+      "bytes": 20924130,
+      "sha256": "6e81573977ff614bcb6d1a9c00d03a3b15cba1e158137b428ffff18188b6442b",
+      "files": 7
+    },
+    {
+      "name": "operations.zip",
+      "bytes": 45805,
+      "sha256": "6ddea52a883ad2ec68cb603cdb5ddf4a5189d38fb7bb7217db9a5dfd95c48fc4",
+      "files": 21
+    }
+  ],
+  "completed_fits": 0,
+  "fits": [],
+  "partial_fits": [
+    {
+      "id": "google_q1matched5000_teacher_e500_s301",
+      "state": {
+        "state": "failed",
+        "job": "google_q1matched5000_teacher_e500_s301",
+        "completed": false,
+        "completed_epochs": 156,
+        "completed_updates": 18942,
+        "elapsed_seconds": 718.350713182,
+        "reason": "Traceback (most recent call last):\n  File \"/content/q1_teacher_kd_20261102/campaign.py\", line 506, in fit\n    if not gradients or not torch.stack(gradients).all(): raise FloatingPointError('Missing or nonfinite gradients')\n                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFloatingPointError: Missing or nonfinite gradients\n"
+      },
+      "checkpoints": [
+        {
+          "file": "best.pt",
+          "sha256": "e2f2672a264460140fc0124d388d2083596d21c3b52eef58e23239a9563b3d7e"
+        },
+        {
+          "file": "epoch_0050.pt",
+          "sha256": "db638665f1f593a087ab39620a8ab8f3ee91ccfebff6175cfa42ffed0eb82e1d"
+        },
+        {
+          "file": "epoch_0150.pt",
+          "sha256": "8b5d9c0a2689237440607e22fc5714f9e05e93d62a2b46a92e7b6959beb7bc88"
+        },
+        {
+          "file": "last.pt",
+          "sha256": "8859b2ffb799ef92c04d43236dc70b303d20c6de63013eb409bc555e0a5ac7d1"
+        },
+        {
+          "file": "resume.pt",
+          "sha256": "ffb9f3d5170a3b56316e5151074f6cb6bbb8302ee2a3dbdb8b8c4ca9ad72f13b"
+        }
+      ]
+    }
+  ],
+  "unstarted_jobs": [
+    "google_q1matched5000_student_ce_e500_s301",
+    "google_q1matched5000_student_kd_e500_s301",
+    "google_q1matched5000_teacher_e500_s302",
+    "google_q1matched5000_student_ce_e500_s302",
+    "google_q1matched5000_student_kd_e500_s302"
+  ],
+  "planned_jobs": 6,
+  "remote_terminal": {
+    "state": "failed",
+    "reason": "Traceback (most recent call last):\n  File \"/content/q1_teacher_kd_20261102/campaign.py\", line 624, in main\n    fit(job, protocol, deadline, resume=args.resume)\n    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/content/q1_teacher_kd_20261102/campaign.py\", line 506, in fit\n    if not gradients or not torch.stack(gradients).all(): raise FloatingPointError('Missing or nonfinite gradients')\n                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFloatingPointError: Missing or nonfinite gradients\n",
+    "completed_fits": 0,
+    "planned_fits": 6,
+    "incomplete_or_unstarted_jobs": [
+      "google_q1matched5000_teacher_e500_s301",
+      "google_q1matched5000_student_ce_e500_s301",
+      "google_q1matched5000_student_kd_e500_s301",
+      "google_q1matched5000_teacher_e500_s302",
+      "google_q1matched5000_student_ce_e500_s302",
+      "google_q1matched5000_student_kd_e500_s302"
+    ],
+    "skipped_jobs": [],
+    "active_job": "google_q1matched5000_teacher_e500_s301",
+    "elapsed_seconds": 721.8691639900208,
+    "deadline_unix": 1793615350.902464,
+    "finished_utc": "2026-11-02T07:19:37.776941+00:00"
+  },
+  "original_archives_preserved": true,
+  "pair_checks": [
+    {
+      "seed": 301,
+      "state": "incomplete_pair"
+    },
+    {
+      "seed": 302,
+      "state": "incomplete_pair"
+    }
+  ],
+  "note": "Verified recovery may be partial relative to priority queue. Only completed fits are performance results."
+}

@@ -1,0 +1,27 @@
+{
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "files": 54,
+  "missing": [
+    "deadline_teacher_adaptation/Deadline_teacher_full/full/202503/predictions.npz",
+    "deadline_teacher_adaptation/Deadline_teacher_full/full/202504/predictions.npz",
+    "deadline_teacher_adaptation/Deadline_teacher_full/full/202505/predictions.npz",
+    "deadline_teacher_adaptation/Deadline_teacher_full/1000ms/202503/predictions.npz",
+    "deadline_teacher_adaptation/Deadline_teacher_full/1000ms/202504/predictions.npz",
+    "deadline_teacher_adaptation/Deadline_teacher_full/1000ms/202505/predictions.npz",
+    "deadline_teacher_adaptation/Deadline_teacher_1000ms/full/202503/predictions.npz",
+    "deadline_teacher_adaptation/Deadline_teacher_1000ms/full/202504/predictions.npz",
+    "deadline_teacher_adaptation/Deadline_teacher_1000ms/full/202505/predictions.npz",
+    "scaled_size_mixture/seed43/mix25/runs/seed43_n5000/Deadline_teacher_full/best.pt",
+    "scaled_size_mixture/seed43/mix25/runs/seed43_n5000/Deadline_teacher_full/config.json",
+    "scaled_size_mixture/seed43/mix25/runs/seed43_n5000/Deadline_teacher_full/metrics.json",
+    "deadline_teacher_seed_confirmation/seed43/Deadline_teacher_full/202503/predictions.npz",
+    "deadline_teacher_seed_confirmation/seed43/Deadline_teacher_full/202504/predictions.npz",
+    "deadline_teacher_seed_confirmation/seed43/Deadline_teacher_full/202505/predictions.npz",
+    "scaled_size_mixture/seed44/mix25/runs/seed44_n5000/Deadline_teacher_full/best.pt",
+    "scaled_size_mixture/seed44/mix25/runs/seed44_n5000/Deadline_teacher_full/config.json",
+    "scaled_size_mixture/seed44/mix25/runs/seed44_n5000/Deadline_teacher_full/metrics.json",
+    "deadline_teacher_seed_confirmation/seed44/Deadline_teacher_full/202503/predictions.npz",
+    "deadline_teacher_seed_confirmation/seed44/Deadline_teacher_full/202504/predictions.npz",
+    "deadline_teacher_seed_confirmation/seed44/Deadline_teacher_full/202505/predictions.npz"
+  ]
+}

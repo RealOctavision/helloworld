@@ -1,0 +1,118 @@
+[
+  {
+    "cohort": "confirmation",
+    "model": "first30_no_ipt",
+    "baseline": "reference_ensemble_no_ipt",
+    "delta_pp": 0.2709289936300152,
+    "day_block_bootstrap95_low_pp": 0.14269795458742518,
+    "day_block_bootstrap95_high_pp": 0.3988986133259975,
+    "days": 361,
+    "replicates": 1000,
+    "note": "paired day bootstrap, fixed trained models; does not include seed uncertainty"
+  },
+  {
+    "cohort": "confirmation",
+    "model": "whole_flow_no_ipt",
+    "baseline": "reference_ensemble_no_ipt",
+    "delta_pp": 1.3120883143072692,
+    "day_block_bootstrap95_low_pp": 1.2007169803425888,
+    "day_block_bootstrap95_high_pp": 1.4198680652324223,
+    "days": 361,
+    "replicates": 1000,
+    "note": "paired day bootstrap, fixed trained models; does not include seed uncertainty"
+  },
+  {
+    "cohort": "confirmation",
+    "model": "first30_with_ipt",
+    "baseline": "reference_ensemble_with_ipt",
+    "delta_pp": 0.19169443295078414,
+    "day_block_bootstrap95_low_pp": 0.056251885026847026,
+    "day_block_bootstrap95_high_pp": 0.33137928534977573,
+    "days": 361,
+    "replicates": 1000,
+    "note": "paired day bootstrap, fixed trained models; does not include seed uncertainty"
+  },
+  {
+    "cohort": "confirmation",
+    "model": "whole_flow_with_ipt",
+    "baseline": "reference_ensemble_with_ipt",
+    "delta_pp": 1.0939291275395169,
+    "day_block_bootstrap95_low_pp": 0.9597351964860338,
+    "day_block_bootstrap95_high_pp": 1.2363283250690873,
+    "days": 361,
+    "replicates": 1000,
+    "note": "paired day bootstrap, fixed trained models; does not include seed uncertainty"
+  },
+  {
+    "cohort": "confirmation",
+    "model": "first30_with_ipt",
+    "baseline": "first30_no_ipt",
+    "delta_pp": 0.9554241417073284,
+    "note": "independently selected arm comparison; consult matched selection controls for timing ablation"
+  },
+  {
+    "cohort": "confirmation",
+    "model": "whole_flow_with_ipt",
+    "baseline": "whole_flow_no_ipt",
+    "delta_pp": 0.8164995156188071,
+    "note": "independently selected arm comparison; consult matched selection controls for timing ablation"
+  },
+  {
+    "cohort": "xs_reference",
+    "model": "first30_no_ipt",
+    "baseline": "reference_ensemble_no_ipt",
+    "delta_pp": 0.12875143923648524,
+    "day_block_bootstrap95_low_pp": -0.20666990527452356,
+    "day_block_bootstrap95_high_pp": 0.4386554840611931,
+    "days": 361,
+    "replicates": 1000,
+    "note": "paired day bootstrap, fixed trained models; does not include seed uncertainty"
+  },
+  {
+    "cohort": "xs_reference",
+    "model": "whole_flow_no_ipt",
+    "baseline": "reference_ensemble_no_ipt",
+    "delta_pp": 1.3311644484709895,
+    "day_block_bootstrap95_low_pp": 0.9946656328402148,
+    "day_block_bootstrap95_high_pp": 1.6449139931846186,
+    "days": 361,
+    "replicates": 1000,
+    "note": "paired day bootstrap, fixed trained models; does not include seed uncertainty"
+  },
+  {
+    "cohort": "xs_reference",
+    "model": "first30_with_ipt",
+    "baseline": "reference_ensemble_with_ipt",
+    "delta_pp": 0.4258026706179363,
+    "day_block_bootstrap95_low_pp": 0.13568115684819804,
+    "day_block_bootstrap95_high_pp": 0.6967136108486437,
+    "days": 361,
+    "replicates": 1000,
+    "note": "paired day bootstrap, fixed trained models; does not include seed uncertainty"
+  },
+  {
+    "cohort": "xs_reference",
+    "model": "whole_flow_with_ipt",
+    "baseline": "reference_ensemble_with_ipt",
+    "delta_pp": 1.226662648646648,
+    "day_block_bootstrap95_low_pp": 0.967834072087817,
+    "day_block_bootstrap95_high_pp": 1.5082708555980477,
+    "days": 361,
+    "replicates": 1000,
+    "note": "paired day bootstrap, fixed trained models; does not include seed uncertainty"
+  },
+  {
+    "cohort": "xs_reference",
+    "model": "first30_with_ipt",
+    "baseline": "first30_no_ipt",
+    "delta_pp": 1.2734613397287986,
+    "note": "independently selected arm comparison; consult matched selection controls for timing ablation"
+  },
+  {
+    "cohort": "xs_reference",
+    "model": "whole_flow_with_ipt",
+    "baseline": "whole_flow_no_ipt",
+    "delta_pp": 0.8719083085230062,
+    "note": "independently selected arm comparison; consult matched selection controls for timing ablation"
+  }
+]

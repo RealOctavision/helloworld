@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "checkpoint_migration_unchanged_fields": {
+    "model": true,
+    "optimizer": true,
+    "scheduler": true,
+    "cursor": true,
+    "history": true,
+    "best_key": true,
+    "best_f1": true,
+    "best_f1_epoch": true,
+    "elapsed_seconds": true,
+    "rng_cpu": true,
+    "rng_cuda": true,
+    "rng_augmentation": true,
+    "best_weights": true
+  },
+  "optimizer_steps": 0,
+  "test_scope": "isolated local metadata-migration fixture; no model training"
+}

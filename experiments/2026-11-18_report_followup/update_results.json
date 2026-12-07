@@ -1,0 +1,39 @@
+{
+  "cohort": "historical M novel-pattern confirmation",
+  "rows": 3988457,
+  "policies": {
+    "initial": {
+      "macro_f1": 0.8669443771021647,
+      "accuracy": 0.9199352030120922,
+      "rows": 3988457,
+      "wrong_to_right": 0,
+      "right_to_wrong": 0,
+      "changed": 0
+    },
+    "always": {
+      "macro_f1": 0.8947647735634953,
+      "accuracy": 0.9337460576859673,
+      "rows": 3988457,
+      "wrong_to_right": 112866,
+      "right_to_wrong": 57782,
+      "changed": 213475
+    },
+    "selected": {
+      "macro_f1": 0.8957485589656698,
+      "accuracy": 0.9342139077843888,
+      "rows": 3988457,
+      "wrong_to_right": 111024,
+      "right_to_wrong": 54074,
+      "changed": 207157
+    },
+    "cautious": {
+      "macro_f1": 0.894934551488823,
+      "accuracy": 0.9345313237675622,
+      "rows": 3988457,
+      "wrong_to_right": 97231,
+      "right_to_wrong": 39015,
+      "changed": 171272
+    }
+  },
+  "frozen_sha256": "fbfe125233fd7a2fccfeaffc76b99f16dfca1b32279f5ae2e1275f0f6836d0fa"
+}

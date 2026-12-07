@@ -1,0 +1,28 @@
+{
+  "observed_utc": "2026-10-04T02:13:09.682022+00:00",
+  "platform": "Linux-6.6.122+-x86_64-with-glibc2.39",
+  "python": "3.13.15 (main, Aug  6 2026, 11:06:22) [GCC 13.3.0]",
+  "uid": 0,
+  "tools": {
+    "chrome": {
+      "path": "/content/quic_independent_probe_20261004/tool_setup/chrome-linux64/chrome",
+      "sha256": "439f367a9a24dde467dca9c4e4c2feedd3266899c5a8e3eb17b68b05d4da9f5f",
+      "version": "Google Chrome for Testing 154.0.8037.92"
+    },
+    "node": {
+      "path": "/tools/node/bin/node",
+      "sha256": "34bc6627675906f8431892630b5e91fc4cc9f1e03ce15e9716025aa551e5c823",
+      "version": "v20.19.0"
+    },
+    "tcpdump": {
+      "path": "/usr/bin/tcpdump",
+      "sha256": "0d28d014ffd7839852a426cfde6448bda549aef90a4937f787673a6ca3152cf0",
+      "version": "tcpdump version 4.99.4\nlibpcap version 1.10.4 (with TPACKET_V3)\nOpenSSL 3.0.13 30 Jan 2024"
+    }
+  },
+  "AB_process_poll": 0,
+  "AB_registered_sessions": 48,
+  "AC_scope_exists": false,
+  "new_capture_sessions": 0,
+  "new_model_calls": 0
+}

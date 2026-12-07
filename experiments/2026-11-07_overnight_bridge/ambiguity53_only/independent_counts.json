@@ -1,0 +1,22 @@
+{
+  "checks": 12,
+  "all_53_prefix_cells_agree": true,
+  "full_input_cross_label_composition": [
+    {
+      "month": "April",
+      "labels": {
+        "google-background": 1,
+        "dns-doh": 1
+      }
+    },
+    {
+      "month": "April",
+      "labels": {
+        "facebook-rupload": 1,
+        "facebook-graph": 1
+      }
+    }
+  ],
+  "code": "0a3e80de44dddcbc8ef67b04f5a1028d07f8fba99a1d7d0e00c452c7a1b2ce9e",
+  "primary": "da7d7195f9656033c977c4c3a3c6c2e8c7ced28a03f619018c727fa052568abe"
+}

@@ -1,0 +1,265 @@
+{
+  "protocol_sha256": "f90b9e8befaaa324e3dc624bf03cddd450d6097f3cbdcff656fe264706a4af61",
+  "records": [
+    {
+      "support": "e2_january_s401",
+      "component": "encoder_and_normalization",
+      "n": 200,
+      "median_ms": 0.610771,
+      "p95_ms": 0.6868077,
+      "mean_ms": 0.600378885
+    },
+    {
+      "support": "e2_january_s401",
+      "component": "resident_search_1nn",
+      "n": 200,
+      "median_ms": 0.0171455,
+      "p95_ms": 0.017875,
+      "mean_ms": 0.01672205
+    },
+    {
+      "support": "e2_january_s401",
+      "component": "resident_linear_head",
+      "n": 200,
+      "median_ms": 0.0030835,
+      "p95_ms": 0.0033360499999999993,
+      "mean_ms": 0.0030843750000000003
+    },
+    {
+      "support": "e2_january_s401",
+      "component": "end_to_end_1nn",
+      "n": 200,
+      "median_ms": 0.5189375,
+      "p95_ms": 0.6694996499999999,
+      "mean_ms": 0.542079715
+    },
+    {
+      "support": "e2_january_s401",
+      "component": "end_to_end_linear",
+      "n": 200,
+      "median_ms": 0.588812,
+      "p95_ms": 0.9235083499999991,
+      "mean_ms": 0.6616085049999999
+    },
+    {
+      "support": "e2_march_s401",
+      "component": "encoder_and_normalization",
+      "n": 200,
+      "median_ms": 0.6047085000000001,
+      "p95_ms": 1.9657455,
+      "mean_ms": 0.791233295
+    },
+    {
+      "support": "e2_march_s401",
+      "component": "resident_search_1nn",
+      "n": 200,
+      "median_ms": 0.019854,
+      "p95_ms": 0.11243989999999995,
+      "mean_ms": 0.03218793
+    },
+    {
+      "support": "e2_march_s401",
+      "component": "resident_linear_head",
+      "n": 200,
+      "median_ms": 0.002834,
+      "p95_ms": 0.004639249999999981,
+      "mean_ms": 0.003696255
+    },
+    {
+      "support": "e2_march_s401",
+      "component": "end_to_end_1nn",
+      "n": 200,
+      "median_ms": 0.6085415000000001,
+      "p95_ms": 1.3778354,
+      "mean_ms": 0.735370645
+    },
+    {
+      "support": "e2_march_s401",
+      "component": "end_to_end_linear",
+      "n": 200,
+      "median_ms": 0.5176875000000001,
+      "p95_ms": 0.67142915,
+      "mean_ms": 0.53591687
+    },
+    {
+      "support": "e2_q1mix_s401",
+      "component": "encoder_and_normalization",
+      "n": 200,
+      "median_ms": 0.5699164999999999,
+      "p95_ms": 0.8996056499999997,
+      "mean_ms": 0.655711855
+    },
+    {
+      "support": "e2_q1mix_s401",
+      "component": "resident_search_1nn",
+      "n": 200,
+      "median_ms": 0.01725,
+      "p95_ms": 0.018085099999999996,
+      "mean_ms": 0.01703811
+    },
+    {
+      "support": "e2_q1mix_s401",
+      "component": "resident_linear_head",
+      "n": 200,
+      "median_ms": 0.003083,
+      "p95_ms": 0.003375,
+      "mean_ms": 0.0030670050000000003
+    },
+    {
+      "support": "e2_q1mix_s401",
+      "component": "end_to_end_1nn",
+      "n": 200,
+      "median_ms": 0.6212495,
+      "p95_ms": 0.7071023999999999,
+      "mean_ms": 0.612662715
+    },
+    {
+      "support": "e2_q1mix_s401",
+      "component": "end_to_end_linear",
+      "n": 200,
+      "median_ms": 0.5868955,
+      "p95_ms": 0.6831684,
+      "mean_ms": 0.589500845
+    },
+    {
+      "support": "e2_january_s402",
+      "component": "encoder_and_normalization",
+      "n": 200,
+      "median_ms": 0.5286875,
+      "p95_ms": 0.9621687499999982,
+      "mean_ms": 0.591080185
+    },
+    {
+      "support": "e2_january_s402",
+      "component": "resident_search_1nn",
+      "n": 200,
+      "median_ms": 0.024417,
+      "p95_ms": 0.026326449999999987,
+      "mean_ms": 0.024511690000000003
+    },
+    {
+      "support": "e2_january_s402",
+      "component": "resident_linear_head",
+      "n": 200,
+      "median_ms": 0.002833,
+      "p95_ms": 0.0033371999999999985,
+      "mean_ms": 0.0031797800000000005
+    },
+    {
+      "support": "e2_january_s402",
+      "component": "end_to_end_1nn",
+      "n": 200,
+      "median_ms": 0.582042,
+      "p95_ms": 1.5605461499999997,
+      "mean_ms": 0.700158585
+    },
+    {
+      "support": "e2_january_s402",
+      "component": "end_to_end_linear",
+      "n": 200,
+      "median_ms": 0.519292,
+      "p95_ms": 0.6733527,
+      "mean_ms": 0.54387149
+    },
+    {
+      "support": "e2_march_s402",
+      "component": "encoder_and_normalization",
+      "n": 200,
+      "median_ms": 0.6042295,
+      "p95_ms": 0.6898410500000001,
+      "mean_ms": 0.5967507999999999
+    },
+    {
+      "support": "e2_march_s402",
+      "component": "resident_search_1nn",
+      "n": 200,
+      "median_ms": 0.01875,
+      "p95_ms": 0.022293099999999996,
+      "mean_ms": 0.018876655
+    },
+    {
+      "support": "e2_march_s402",
+      "component": "resident_linear_head",
+      "n": 200,
+      "median_ms": 0.003083,
+      "p95_ms": 0.0034180999999999994,
+      "mean_ms": 0.0030599349999999997
+    },
+    {
+      "support": "e2_march_s402",
+      "component": "end_to_end_1nn",
+      "n": 200,
+      "median_ms": 0.5662085,
+      "p95_ms": 0.7131271,
+      "mean_ms": 0.585245635
+    },
+    {
+      "support": "e2_march_s402",
+      "component": "end_to_end_linear",
+      "n": 200,
+      "median_ms": 0.603167,
+      "p95_ms": 0.6800693999999999,
+      "mean_ms": 0.5974413
+    },
+    {
+      "support": "e2_q1mix_s402",
+      "component": "encoder_and_normalization",
+      "n": 200,
+      "median_ms": 0.5546880000000001,
+      "p95_ms": 0.6472146,
+      "mean_ms": 0.55554748
+    },
+    {
+      "support": "e2_q1mix_s402",
+      "component": "resident_search_1nn",
+      "n": 200,
+      "median_ms": 0.0171665,
+      "p95_ms": 0.017666050000000003,
+      "mean_ms": 0.016734600000000002
+    },
+    {
+      "support": "e2_q1mix_s402",
+      "component": "resident_linear_head",
+      "n": 200,
+      "median_ms": 0.003125,
+      "p95_ms": 0.003458,
+      "mean_ms": 0.00315604
+    },
+    {
+      "support": "e2_q1mix_s402",
+      "component": "end_to_end_1nn",
+      "n": 200,
+      "median_ms": 0.5831459999999999,
+      "p95_ms": 0.70356075,
+      "mean_ms": 0.59118459
+    },
+    {
+      "support": "e2_q1mix_s402",
+      "component": "end_to_end_linear",
+      "n": 200,
+      "median_ms": 0.6047085,
+      "p95_ms": 0.67546105,
+      "mean_ms": 0.59938498
+    }
+  ],
+  "query_selection": "first5/class in frozen common March validation;100actual queries",
+  "device": "CPU2threads,NNPACKoff",
+  "cost_scope": {
+    "queries": "first5 per class in common March validation,100fixed flows",
+    "warmup": 10,
+    "rounds": 2,
+    "threads": 2,
+    "measure": [
+      "encoder_and_normalization",
+      "resident_search_1nn",
+      "resident_linear_head",
+      "end_to_end_encoder_plus_each_predictor"
+    ],
+    "exclude": [
+      "packet collection",
+      "disk IO",
+      "cache load",
+      "support encoding from query time"
+    ]
+  }
+}

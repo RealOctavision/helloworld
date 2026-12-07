@@ -1,0 +1,287 @@
+{
+  "implementation": "sklearn.metrics.f1_score",
+  "checks": [
+    {
+      "seed": 301,
+      "arm": "teacher",
+      "natural_difference": 1.2212453270876722e-15,
+      "uniform_difference": 1.3322676295501878e-15,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 301,
+      "arm": "full_CE",
+      "natural_difference": 1.1102230246251565e-15,
+      "uniform_difference": 2.9976021664879227e-15,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 301,
+      "arm": "full_KD",
+      "natural_difference": 8.881784197001252e-16,
+      "uniform_difference": 3.219646771412954e-15,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 301,
+      "arm": "prefix2_CE",
+      "natural_difference": 9.992007221626409e-16,
+      "uniform_difference": 8.881784197001252e-16,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 301,
+      "arm": "prefix2_KD",
+      "natural_difference": 1.1102230246251565e-15,
+      "uniform_difference": 8.881784197001252e-16,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 301,
+      "arm": "rank72_CE",
+      "natural_difference": 1.3322676295501878e-15,
+      "uniform_difference": 3.9968028886505635e-15,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 301,
+      "arm": "rank72_KD",
+      "natural_difference": 8.881784197001252e-16,
+      "uniform_difference": 2.6645352591003757e-15,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 301,
+      "arm": "rank72_direct",
+      "natural_difference": 1.4432899320127035e-15,
+      "uniform_difference": 7.771561172376096e-15,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 302,
+      "arm": "teacher",
+      "natural_difference": 9.992007221626409e-16,
+      "uniform_difference": 1.1102230246251565e-16,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 302,
+      "arm": "full_CE",
+      "natural_difference": 1.5543122344752192e-15,
+      "uniform_difference": 3.4416913763379853e-15,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 302,
+      "arm": "full_KD",
+      "natural_difference": 1.7763568394002505e-15,
+      "uniform_difference": 3.885780586188048e-15,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 302,
+      "arm": "prefix2_CE",
+      "natural_difference": 1.5543122344752192e-15,
+      "uniform_difference": 3.885780586188048e-15,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 302,
+      "arm": "prefix2_KD",
+      "natural_difference": 1.6653345369377348e-15,
+      "uniform_difference": 4.551914400963142e-15,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 302,
+      "arm": "rank72_CE",
+      "natural_difference": 1.5543122344752192e-15,
+      "uniform_difference": 4.107825191113079e-15,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 302,
+      "arm": "rank72_KD",
+      "natural_difference": 1.7763568394002505e-15,
+      "uniform_difference": 4.107825191113079e-15,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 302,
+      "arm": "rank72_direct",
+      "natural_difference": 1.6653345369377348e-15,
+      "uniform_difference": 1.1102230246251565e-15,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 303,
+      "arm": "teacher",
+      "natural_difference": 5.551115123125783e-16,
+      "uniform_difference": 5.551115123125783e-16,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 303,
+      "arm": "full_CE",
+      "natural_difference": 6.661338147750939e-16,
+      "uniform_difference": 2.886579864025407e-15,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 303,
+      "arm": "full_KD",
+      "natural_difference": 5.551115123125783e-16,
+      "uniform_difference": 2.886579864025407e-15,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 303,
+      "arm": "prefix2_CE",
+      "natural_difference": 5.551115123125783e-16,
+      "uniform_difference": 9.992007221626409e-16,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 303,
+      "arm": "prefix2_KD",
+      "natural_difference": 7.771561172376096e-16,
+      "uniform_difference": 3.3306690738754696e-16,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 303,
+      "arm": "rank72_CE",
+      "natural_difference": 8.881784197001252e-16,
+      "uniform_difference": 2.4424906541753444e-15,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 303,
+      "arm": "rank72_KD",
+      "natural_difference": 5.551115123125783e-16,
+      "uniform_difference": 3.774758283725532e-15,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 303,
+      "arm": "rank72_direct",
+      "natural_difference": 7.771561172376096e-16,
+      "uniform_difference": 1.3322676295501878e-15,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 304,
+      "arm": "teacher",
+      "natural_difference": 1.1102230246251565e-15,
+      "uniform_difference": 3.6637359812630166e-15,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 304,
+      "arm": "full_CE",
+      "natural_difference": 2.1094237467877974e-15,
+      "uniform_difference": 1.9984014443252818e-15,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 304,
+      "arm": "full_KD",
+      "natural_difference": 1.887379141862766e-15,
+      "uniform_difference": 1.9984014443252818e-15,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 304,
+      "arm": "prefix2_CE",
+      "natural_difference": 1.9984014443252818e-15,
+      "uniform_difference": 4.551914400963142e-15,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 304,
+      "arm": "prefix2_KD",
+      "natural_difference": 1.7763568394002505e-15,
+      "uniform_difference": 5.329070518200751e-15,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 304,
+      "arm": "rank72_CE",
+      "natural_difference": 1.9984014443252818e-15,
+      "uniform_difference": 2.886579864025407e-15,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 304,
+      "arm": "rank72_KD",
+      "natural_difference": 1.7763568394002505e-15,
+      "uniform_difference": 4.3298697960381105e-15,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 304,
+      "arm": "rank72_direct",
+      "natural_difference": 2.1094237467877974e-15,
+      "uniform_difference": 6.994405055138486e-15,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 305,
+      "arm": "teacher",
+      "natural_difference": 9.992007221626409e-16,
+      "uniform_difference": 1.1102230246251565e-15,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 305,
+      "arm": "full_CE",
+      "natural_difference": 1.2212453270876722e-15,
+      "uniform_difference": 4.3298697960381105e-15,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 305,
+      "arm": "full_KD",
+      "natural_difference": 9.992007221626409e-16,
+      "uniform_difference": 4.218847493575595e-15,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 305,
+      "arm": "prefix2_CE",
+      "natural_difference": 1.3322676295501878e-15,
+      "uniform_difference": 2.1094237467877974e-15,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 305,
+      "arm": "prefix2_KD",
+      "natural_difference": 1.2212453270876722e-15,
+      "uniform_difference": 2.6645352591003757e-15,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 305,
+      "arm": "rank72_CE",
+      "natural_difference": 7.771561172376096e-16,
+      "uniform_difference": 3.9968028886505635e-15,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 305,
+      "arm": "rank72_KD",
+      "natural_difference": 7.771561172376096e-16,
+      "uniform_difference": 4.3298697960381105e-15,
+      "parent_readout_checked": false
+    },
+    {
+      "seed": 305,
+      "arm": "rank72_direct",
+      "natural_difference": 1.2212453270876722e-15,
+      "uniform_difference": 2.3314683517128287e-15,
+      "parent_readout_checked": false
+    }
+  ],
+  "max_natural_error": 2.1094237467877974e-15,
+  "max_uniform_error": 7.771561172376096e-15
+}

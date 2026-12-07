@@ -1,0 +1,162 @@
+{
+  "test": {
+    "merged53": {
+      "macro_f1": 0.9088886482948415,
+      "named_macro_f1": 0.9081787593749002,
+      "other_f1": 0.9443830942919008,
+      "accuracy": 0.9446956739792172,
+      "other_as_service": 39886.666666666664,
+      "service_as_other": 44434.666666666664,
+      "service_as_different_service": 46830.0,
+      "other_as_service_rate": 0.05277773367136488,
+      "service_as_other_rate": 0.02750180520311114
+    },
+    "trained51": {
+      "macro_f1": 0.9051046750416062,
+      "named_macro_f1": 0.9045039690576026,
+      "other_f1": 0.9351399742417805,
+      "accuracy": 0.9411920480651483,
+      "other_as_service": 44461.333333333336,
+      "service_as_other": 54206.333333333336,
+      "service_as_different_service": 40792.333333333336,
+      "other_as_service_rate": 0.05883089777721321,
+      "service_as_other_rate": 0.03354975139774298
+    },
+    "rows": 2371448,
+    "other": 755748,
+    "days": 361,
+    "background_false_positives": {
+      "default-background": {
+        "rows": 343130,
+        "merged53": [
+          12975,
+          13081,
+          13290
+        ],
+        "trained51": [
+          16334,
+          16360,
+          16796
+        ]
+      },
+      "google-background": {
+        "rows": 379768,
+        "merged53": [
+          25898,
+          24856,
+          24708
+        ],
+        "trained51": [
+          26029,
+          26156,
+          26439
+        ]
+      },
+      "facebook-background": {
+        "rows": 32850,
+        "merged53": [
+          1703,
+          1559,
+          1590
+        ],
+        "trained51": [
+          1739,
+          1775,
+          1756
+        ]
+      }
+    },
+    "delta_macro95_pp": [
+      -0.47120528573453596,
+      -0.2866063517804334
+    ],
+    "delta_other_as_service95": [
+      4270.941666666667,
+      4874.008333333333
+    ],
+    "delta_service_as_other95": [
+      8895.666666666666,
+      10654.625
+    ]
+  },
+  "blind": {
+    "merged53": {
+      "macro_f1": 0.9080042987405855,
+      "named_macro_f1": 0.9073071522500354,
+      "other_f1": 0.9428616232680863,
+      "accuracy": 0.9422308526455022,
+      "other_as_service": 9468.666666666666,
+      "service_as_other": 11046.666666666666,
+      "service_as_different_service": 11644.0,
+      "other_as_service_rate": 0.05297897141791393,
+      "service_as_other_rate": 0.02922692404703824
+    },
+    "trained51": {
+      "macro_f1": 0.9025226623710892,
+      "named_macro_f1": 0.9019119920092682,
+      "other_f1": 0.9330561804621404,
+      "accuracy": 0.9385597292553984,
+      "other_as_service": 10578.333333333334,
+      "service_as_other": 13549.666666666666,
+      "service_as_different_service": 10075.0,
+      "other_as_service_rate": 0.05918776518860447,
+      "service_as_other_rate": 0.03584928290851109
+    },
+    "rows": 556687,
+    "other": 178725,
+    "days": 361,
+    "background_false_positives": {
+      "default-background": {
+        "rows": 82782,
+        "merged53": [
+          3075,
+          3082,
+          3146
+        ],
+        "trained51": [
+          3908,
+          3934,
+          3979
+        ]
+      },
+      "google-background": {
+        "rows": 88072,
+        "merged53": [
+          6148,
+          5869,
+          5899
+        ],
+        "trained51": [
+          6111,
+          6196,
+          6269
+        ]
+      },
+      "facebook-background": {
+        "rows": 7871,
+        "merged53": [
+          422,
+          367,
+          398
+        ],
+        "trained51": [
+          438,
+          462,
+          438
+        ]
+      }
+    },
+    "delta_macro95_pp": [
+      -0.7461626682096395,
+      -0.3646448753435602
+    ],
+    "delta_other_as_service95": [
+      1004.9333333333334,
+      1223.4083333333333
+    ],
+    "delta_service_as_other95": [
+      2248.3083333333334,
+      2747.3416666666667
+    ]
+  }
+}

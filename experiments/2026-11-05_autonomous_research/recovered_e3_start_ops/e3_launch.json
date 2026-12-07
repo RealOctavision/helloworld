@@ -1,0 +1,20 @@
+{
+  "pid": 10625,
+  "started_utc": "2026-11-04T16:09:02.726959+00:00",
+  "planned_fits": 10,
+  "max_updates_per_fit": 60500,
+  "device": "T4",
+  "protocol_sha256": "eea8643f4897a97c45d7e8801dfeb7bc86a4077a796bea2e802fbaa9a54648eb",
+  "throughput_decision": {
+    "rates": {
+      "ce": 0.023044129330000943,
+      "kd": 0.029494909119998736
+    },
+    "projected_seconds": 15502.786953830038,
+    "projected_hours": 4.306329709397233,
+    "conservative_hours": 6.459494564095849,
+    "measured_unix": 1793808490.6079824,
+    "note": "Conservative first100updates including CUDA startup and one validation. Initial estimate cell assumed two observations; actual preflight had one."
+  },
+  "stop_utc": "2026-11-04T22:45:00+00:00"
+}

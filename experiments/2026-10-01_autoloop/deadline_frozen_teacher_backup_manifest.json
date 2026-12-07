@@ -1,0 +1,82 @@
+{
+  "bytes": 47630666,
+  "sha256": "20fdd99c56781a21aa1db45d82ece251a507ae769f2e3f6b0505a09233263d7f",
+  "files": {
+    "code/run_deadline_frozen_public.py": {
+      "bytes": 14242,
+      "sha256": "9e7ffb0032a8d8bd6f8568f96a9c5889598236e90e2a5f76c4034a5e6dcee802"
+    },
+    "code/run_deadline_frozen_public_v1.py": {
+      "bytes": 13603,
+      "sha256": "6019b6c07293c2d11e422a3c46c9c23f4fc8f2643a1ab61a3af83b1bb57fe57c"
+    },
+    "deadline_frozen_teacher/202503/metrics.json": {
+      "bytes": 80149,
+      "sha256": "8ab14afe1cbe4f7185db4f5d5526cf62e03467dc52b3ec24804eb409a9458c65"
+    },
+    "deadline_frozen_teacher/202503/predictions.npz": {
+      "bytes": 14370411,
+      "sha256": "ffabb2a403d98a168132a4bbe4ca3b42412928f7fe8687b5b3e0fa19a987241d"
+    },
+    "deadline_frozen_teacher/202504/metrics.json": {
+      "bytes": 80302,
+      "sha256": "c5500b3228d04626b43539dd54b3b6c5cbe727454e77839f87d21324cd77178a"
+    },
+    "deadline_frozen_teacher/202504/predictions.npz": {
+      "bytes": 14667254,
+      "sha256": "52a006efa57bef138dbde3ca70c930d318d5cac7a762d751b48fb8d47b7d0aba"
+    },
+    "deadline_frozen_teacher/202505/metrics.json": {
+      "bytes": 80213,
+      "sha256": "c71c348c1c6206ad3ef3d6744e0c8dbc1eb088bb56ec1f42ff42557dbfd3cccc"
+    },
+    "deadline_frozen_teacher/202505/predictions.npz": {
+      "bytes": 14779828,
+      "sha256": "3ea88980b129c780b453bf17b0acf8328a4af9d70505f70923f93b71f0cdbc8b"
+    },
+    "deadline_frozen_teacher/best.pt": {
+      "bytes": 3661447,
+      "sha256": "cb268def46e72bc6b5238a4afa180cca411a5a49d185369f9b9aca069d45f957"
+    },
+    "deadline_frozen_teacher/config.json": {
+      "bytes": 423,
+      "sha256": "80cc1314e94a553af164fcd6810be6fb8a797e143d23640c4ef18a410cfc2e37"
+    },
+    "deadline_frozen_teacher/data_manifest.json": {
+      "bytes": 630,
+      "sha256": "0cc0dc02e8065a43a50301ac7f95a555b1146f306616ed0ff221886f217655dd"
+    },
+    "deadline_frozen_teacher/head.npz": {
+      "bytes": 76434,
+      "sha256": "bcb118eb1eb5fce5ab22a826c63b78fc1bf9a693ea0e19f8f76a8e35e0c76e5c"
+    },
+    "deadline_frozen_teacher/metrics.json": {
+      "bytes": 7186,
+      "sha256": "291d37bf5792544afc296efce015457a69f0ee72869d6f2567788be24ac42710"
+    },
+    "deadline_frozen_teacher/plan.json": {
+      "bytes": 3852,
+      "sha256": "3112b29db5d6d73c3cd420bc44d696988f64004caea5f77e37b6ff6ef39995e9"
+    },
+    "deadline_frozen_teacher/progress.json": {
+      "bytes": 51,
+      "sha256": "cfe12fd7be5fbe901e93a3b7a12d1fe77ed38fd514416ad082ba334c2a51b929"
+    },
+    "deadline_frozen_teacher/summary.json": {
+      "bytes": 295228,
+      "sha256": "693deaafb17e1606e6b71d6c48a5dcfb569f0f413bc1e4b668de895a2e248aa4"
+    },
+    "deadline_frozen_teacher/validation_predictions.npz": {
+      "bytes": 303756,
+      "sha256": "21ed799824c34ed8fdcf78730f32bf1ca28f99ed6e978eae171ac591ff9bbeb0"
+    },
+    "deadline_frozen_teacher.log": {
+      "bytes": 1606,
+      "sha256": "2e8b3291e59bfb8f528d37e03a6bcab9eb61efd5a30aafe1e70d66aca6bdba10"
+    },
+    "deadline_frozen_teacher_queue.json": {
+      "bytes": 58,
+      "sha256": "fa9f182837a081fcb7bf3072d6099d194a7cc2e714fdeff9703e3b7275aa76d3"
+    }
+  }
+}

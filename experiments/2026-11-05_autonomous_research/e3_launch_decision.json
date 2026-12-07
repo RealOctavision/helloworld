@@ -1,0 +1,11 @@
+{
+  "observed_utc": "2026-11-04T16:08:39.510162+00:00",
+  "device": "Tesla T4",
+  "torch": "2.11.0+cu130",
+  "rate_compute_units_per_hour": 1.15,
+  "projected_seconds": 15502.786953830038,
+  "projected_hours": 4.306329709397233,
+  "conservative_hours": 6.459494564095849,
+  "decision": "Run frozen ten-fit 60500-update protocol; projected duration below six hours and 1.5x duration before07:45KST stop. First100updates include startup, so conservatively slow. Embedded stop and per-fit recovery remain active.",
+  "additional_purchase": false
+}

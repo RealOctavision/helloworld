@@ -1,0 +1,32 @@
+{
+  "status": "portable_controller_prepared_not_executed",
+  "source_path": "experiments/2026-10-04_native_diversity/controller_shutdown10.cjs",
+  "source_sha256": "277b0b10e0d5732edfa03dc07296c9658382562726e6812550382232119be272",
+  "controller_path": "experiments/2026-10-04_independent_environment_probe/controller_colab.cjs",
+  "controller_sha256": "19a7c5e4ae04ac1705ec4f7720c7f2af1f71fb462d24b6e7df4c032d0a5366bc",
+  "changes": [
+    "Require real/effective non-root UID before browser launch.",
+    "Require executable CHROME_BIN and fresh/empty absolute PROFILE_DIR environment paths; no PATH browser fallback.",
+    "Use PROFILE_DIR both for --user-data-dir and DevToolsActivePort.",
+    "Remove --no-sandbox; add no sandbox-disabling or certificate-bypass flags.",
+    "Record executable/profile/UID in client.json."
+  ],
+  "preserved": "CDP workload/interception handlers, navigation, observation duration, Browser.close and 10s graceful-close wait, hard timeout, error accounting and output filenames are unchanged.",
+  "syntax_check": {
+    "command": "node --check experiments/2026-10-04_independent_environment_probe/controller_colab.cjs",
+    "exit_code": 0,
+    "local_node_version": "v24.19.0"
+  },
+  "invocation_as_non_root": "env CHROME_BIN=/absolute/path/to/chrome PROFILE_DIR=/absolute/fresh/session/profile node --experimental-websocket /absolute/path/to/controller_colab.cjs MODE URL HOST IPV4 OUTPUT_DIR 10000",
+  "invocation_from_root_template": "setpriv --reuid=65534 --regid=65534 --clear-groups --no-new-privs env CHROME_BIN=/absolute/path/to/chrome PROFILE_DIR=/absolute/fresh/session/profile node --experimental-websocket /absolute/path/to/controller_colab.cjs MODE URL HOST IPV4 OUTPUT_DIR 10000",
+  "invocation_requirements": [
+    "MODE is fullpage or document_only; URL/HOST/IPV4 are the registered session values.",
+    "Chrome and controller must be readable/executable by that non-root UID; fresh profile parent/output must be writable by it.",
+    "Do not wrap the controller in --map-root-user: its non-root guard deliberately rejects UID0. Chrome may create its own sandbox namespaces.",
+    "Root collector owns packet capture separately; this controller neither invokes tcpdump nor changes capture privileges."
+  ],
+  "runtime_validation": "Syntax only. Non-root Chrome startup, active Chrome sandbox and transport/capture admission require the separately registered Colab smoke/preflight.",
+  "browser_launched": false,
+  "captures_executed": 0,
+  "model_forwards": 0
+}

@@ -1,0 +1,55 @@
+{
+  "options": [
+    {
+      "method": "original",
+      "power": 0,
+      "macro_f1": 0.9230666402054263
+    },
+    {
+      "method": "expert",
+      "power": 0,
+      "macro_f1": 0.9343861399694461
+    },
+    {
+      "method": "expert",
+      "power": 0.25,
+      "macro_f1": 0.9324202406000669
+    },
+    {
+      "method": "expert",
+      "power": 0.5,
+      "macro_f1": 0.9260592036547841
+    },
+    {
+      "method": "base",
+      "power": 0,
+      "macro_f1": 0.9361457265395415
+    },
+    {
+      "method": "base",
+      "power": 0.25,
+      "macro_f1": 0.9332026391699919
+    },
+    {
+      "method": "base",
+      "power": 0.5,
+      "macro_f1": 0.9209865853499857
+    }
+  ],
+  "selection": {
+    "method": "base",
+    "power": 0,
+    "macro_f1": 0.9361457265395415
+  },
+  "validation_named_rows": 163460,
+  "test": {
+    "macro_f1": 0.9426981651583785,
+    "accuracy": 0.9622101875348146,
+    "rescued": 30376
+  },
+  "blind": {
+    "macro_f1": 0.938503025701267,
+    "accuracy": 0.9594800535503569,
+    "rescued": 7337
+  }
+}

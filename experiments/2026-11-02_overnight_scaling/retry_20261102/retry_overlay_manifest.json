@@ -1,0 +1,17 @@
+{
+  "name": "retry_overlay.zip",
+  "bytes": 30195,
+  "sha256": "f6638d772f41ff6e566389c88d08e13bc863d029317b2610ae9a1c29bf604abe",
+  "files": [
+    "campaign.py",
+    "protocol.json",
+    "input_hashes.json",
+    "launch_retry.py",
+    "recovery_widget.py",
+    "postprocess.py",
+    "retry_provenance.json",
+    "overlay_hashes.json"
+  ],
+  "apply_after_original_bundle_sha256": "48267855db07e9ecfb8b594c27b4ba907eee3bce49973575e645a900c7361fbf",
+  "remote_base": "/content/overnight_scaling_retry_20261102"
+}

@@ -1,0 +1,191 @@
+{
+  "packet30_seed42_n1000": {
+    "teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed42_n1000_teacher",
+    "small_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed42_n1000_student_small_CE",
+    "small_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed42_n1000_student_small_KD",
+    "residual_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed42_n1000_student_residual_CE",
+    "residual_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed42_n1000_student_residual_KD"
+  },
+  "packet30_seed43_n1000": {
+    "teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed43_n1000_teacher",
+    "small_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed43_n1000_student_small_CE",
+    "small_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed43_n1000_student_small_KD",
+    "residual_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed43_n1000_student_residual_CE",
+    "residual_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed43_n1000_student_residual_KD"
+  },
+  "packet30_seed44_n1000": {
+    "teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed44_n1000_teacher",
+    "small_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed44_n1000_student_small_CE",
+    "small_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed44_n1000_student_small_KD",
+    "residual_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed44_n1000_student_residual_CE",
+    "residual_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed44_n1000_student_residual_KD"
+  },
+  "packet30_seed42_n200": {
+    "teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed42_n200_teacher",
+    "small_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed42_n200_student_small_CE",
+    "small_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed42_n200_student_small_KD",
+    "residual_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed42_n200_student_residual_CE",
+    "residual_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed42_n200_student_residual_KD"
+  },
+  "packet30_seed43_n200": {
+    "teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed43_n200_teacher",
+    "small_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed43_n200_student_small_CE",
+    "small_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed43_n200_student_small_KD",
+    "residual_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed43_n200_student_residual_CE",
+    "residual_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed43_n200_student_residual_KD"
+  },
+  "packet30_seed44_n200": {
+    "teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed44_n200_teacher",
+    "small_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed44_n200_student_small_CE",
+    "small_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed44_n200_student_small_KD",
+    "residual_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed44_n200_student_residual_CE",
+    "residual_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed44_n200_student_residual_KD"
+  },
+  "packet30_seed42_n50": {
+    "teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed42_n50_teacher",
+    "small_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed42_n50_student_small_CE",
+    "small_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed42_n50_student_small_KD",
+    "residual_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed42_n50_student_residual_CE",
+    "residual_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed42_n50_student_residual_KD"
+  },
+  "packet30_seed43_n50": {
+    "teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed43_n50_teacher",
+    "small_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed43_n50_student_small_CE",
+    "small_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed43_n50_student_small_KD",
+    "residual_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed43_n50_student_residual_CE",
+    "residual_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed43_n50_student_residual_KD"
+  },
+  "packet30_seed44_n50": {
+    "teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed44_n50_teacher",
+    "small_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed44_n50_student_small_CE",
+    "small_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed44_n50_student_small_KD",
+    "residual_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed44_n50_student_residual_CE",
+    "residual_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet30_seed44_n50_student_residual_KD"
+  },
+  "packet10_seed42_n1000": {
+    "teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed42_n1000_teacher",
+    "small_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed42_n1000_student_small_CE",
+    "small_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed42_n1000_student_small_KD",
+    "residual_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed42_n1000_student_residual_CE",
+    "residual_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed42_n1000_student_residual_KD"
+  },
+  "packet10_seed43_n1000": {
+    "teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed43_n1000_teacher",
+    "small_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed43_n1000_student_small_CE",
+    "small_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed43_n1000_student_small_KD",
+    "residual_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed43_n1000_student_residual_CE",
+    "residual_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed43_n1000_student_residual_KD"
+  },
+  "packet10_seed44_n1000": {
+    "teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed44_n1000_teacher",
+    "small_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed44_n1000_student_small_CE",
+    "small_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed44_n1000_student_small_KD",
+    "residual_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed44_n1000_student_residual_CE",
+    "residual_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed44_n1000_student_residual_KD"
+  },
+  "packet10_seed42_n200": {
+    "teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed42_n200_teacher",
+    "small_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed42_n200_student_small_CE",
+    "small_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed42_n200_student_small_KD",
+    "residual_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed42_n200_student_residual_CE",
+    "residual_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed42_n200_student_residual_KD"
+  },
+  "packet10_seed43_n200": {
+    "teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed43_n200_teacher",
+    "small_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed43_n200_student_small_CE",
+    "small_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed43_n200_student_small_KD",
+    "residual_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed43_n200_student_residual_CE",
+    "residual_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed43_n200_student_residual_KD"
+  },
+  "packet10_seed44_n200": {
+    "teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed44_n200_teacher",
+    "small_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed44_n200_student_small_CE",
+    "small_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed44_n200_student_small_KD",
+    "residual_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed44_n200_student_residual_CE",
+    "residual_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed44_n200_student_residual_KD"
+  },
+  "packet10_seed42_n50": {
+    "teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed42_n50_teacher",
+    "small_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed42_n50_student_small_CE",
+    "small_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed42_n50_student_small_KD",
+    "residual_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed42_n50_student_residual_CE",
+    "residual_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed42_n50_student_residual_KD"
+  },
+  "packet10_seed43_n50": {
+    "teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed43_n50_teacher",
+    "small_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed43_n50_student_small_CE",
+    "small_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed43_n50_student_small_KD",
+    "residual_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed43_n50_student_residual_CE",
+    "residual_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed43_n50_student_residual_KD"
+  },
+  "packet10_seed44_n50": {
+    "teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed44_n50_teacher",
+    "small_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed44_n50_student_small_CE",
+    "small_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed44_n50_student_small_KD",
+    "residual_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed44_n50_student_residual_CE",
+    "residual_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet10_seed44_n50_student_residual_KD"
+  },
+  "packet5_seed42_n1000": {
+    "teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed42_n1000_teacher",
+    "small_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed42_n1000_student_small_CE",
+    "small_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed42_n1000_student_small_KD",
+    "residual_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed42_n1000_student_residual_CE",
+    "residual_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed42_n1000_student_residual_KD"
+  },
+  "packet5_seed43_n1000": {
+    "teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed43_n1000_teacher",
+    "small_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed43_n1000_student_small_CE",
+    "small_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed43_n1000_student_small_KD",
+    "residual_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed43_n1000_student_residual_CE",
+    "residual_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed43_n1000_student_residual_KD"
+  },
+  "packet5_seed44_n1000": {
+    "teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed44_n1000_teacher",
+    "small_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed44_n1000_student_small_CE",
+    "small_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed44_n1000_student_small_KD",
+    "residual_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed44_n1000_student_residual_CE",
+    "residual_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed44_n1000_student_residual_KD"
+  },
+  "packet5_seed42_n200": {
+    "teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed42_n200_teacher",
+    "small_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed42_n200_student_small_CE",
+    "small_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed42_n200_student_small_KD",
+    "residual_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed42_n200_student_residual_CE",
+    "residual_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed42_n200_student_residual_KD"
+  },
+  "packet5_seed43_n200": {
+    "teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed43_n200_teacher",
+    "small_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed43_n200_student_small_CE",
+    "small_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed43_n200_student_small_KD",
+    "residual_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed43_n200_student_residual_CE",
+    "residual_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed43_n200_student_residual_KD"
+  },
+  "packet5_seed44_n200": {
+    "teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed44_n200_teacher",
+    "small_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed44_n200_student_small_CE",
+    "small_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed44_n200_student_small_KD",
+    "residual_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed44_n200_student_residual_CE",
+    "residual_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed44_n200_student_residual_KD"
+  },
+  "packet5_seed42_n50": {
+    "teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed42_n50_teacher",
+    "small_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed42_n50_student_small_CE",
+    "small_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed42_n50_student_small_KD",
+    "residual_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed42_n50_student_residual_CE",
+    "residual_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed42_n50_student_residual_KD"
+  },
+  "packet5_seed43_n50": {
+    "teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed43_n50_teacher",
+    "small_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed43_n50_student_small_CE",
+    "small_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed43_n50_student_small_KD",
+    "residual_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed43_n50_student_residual_CE",
+    "residual_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed43_n50_student_residual_KD"
+  },
+  "packet5_seed44_n50": {
+    "teacher_pretrained": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed44_n50_teacher",
+    "small_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed44_n50_student_small_CE",
+    "small_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed44_n50_student_small_KD",
+    "residual_CE": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed44_n50_student_residual_CE",
+    "residual_KD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/packet5_seed44_n50_student_residual_KD"
+  }
+}

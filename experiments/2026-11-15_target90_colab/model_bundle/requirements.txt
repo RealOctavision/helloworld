@@ -1,0 +1,4 @@
+numpy>=2.4,<3
+torch>=2.14,<3
+cesnet-models==0.4.1
+xgboost==3.4.1

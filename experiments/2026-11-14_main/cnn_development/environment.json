@@ -1,0 +1,10 @@
+{
+  "python": "3.13.16",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "numpy": "2.4.6",
+  "cesnet_models": "0.4.1",
+  "device": "NVIDIA L4",
+  "runner_sha256": "49442957d24fd3d6f44969e85e54869d1dd52f1cc5dc74afb98a3ae182676ec6",
+  "protocol_sha256": "aaa74ea9c87d47dcc791f0c3463c2877544c58b472f81c5567e4de9f4416495f"
+}

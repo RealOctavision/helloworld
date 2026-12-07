@@ -1,0 +1,50 @@
+[
+  {
+    "method": "author_ft",
+    "seed": 701,
+    "step": 1560,
+    "source_validation_f1": 0.9809339686890919,
+    "human_f1": 0.713827009183907,
+    "human_accuracy": 0.7710843373493976
+  },
+  {
+    "method": "position",
+    "seed": 701,
+    "step": 480,
+    "source_validation_f1": 0.9835671431462474,
+    "human_f1": 0.6704945799457994,
+    "human_accuracy": 0.7349397590361446
+  },
+  {
+    "method": "lgb_packet",
+    "seed": 701,
+    "step": 100,
+    "source_validation_f1": 0.9760101070209162,
+    "human_f1": 0.7512927479990299,
+    "human_accuracy": 0.7710843373493976
+  },
+  {
+    "method": "author_ft",
+    "seed": 702,
+    "step": 760,
+    "source_validation_f1": 0.9896725708095102,
+    "human_f1": 0.7145079830563701,
+    "human_accuracy": 0.7710843373493976
+  },
+  {
+    "method": "position",
+    "seed": 702,
+    "step": 640,
+    "source_validation_f1": 0.9885582989332505,
+    "human_f1": 0.6731456498578426,
+    "human_accuracy": 0.7349397590361446
+  },
+  {
+    "method": "lgb_packet",
+    "seed": 702,
+    "step": 100,
+    "source_validation_f1": 0.943381433996211,
+    "human_f1": 0.717078010065815,
+    "human_accuracy": 0.7469879518072289
+  }
+]

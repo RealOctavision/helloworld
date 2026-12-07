@@ -1,0 +1,11 @@
+{
+  "registered_utc": "2026-10-03T15:56:00.630146+00:00",
+  "status": "registered_before_admission",
+  "source": "experiments/2026-10-03_domain_adaptation/prepare_sessions.py",
+  "source_sha256": "c284a633245990f372e0e643ee54e0c4cce190a66d3ed1a14ef1a7e6482101b1",
+  "preparer": "experiments/2026-10-04_native_diversity/prepare_fullpage_sessions.py",
+  "preparer_sha256": "7ee11924ead3283cec7c8de0107ee5a71cf872652df2f657f1e08ce6f5179eb6",
+  "change": "Accept fullpage as a homepage workload descriptor for outside main endpoints. Controller mode, exact controlled host, certificate, HTTP3, tuple, frozen20 exclusion, exporter-prefix equality and all capture gates unchanged. Original preparer preserved.",
+  "reason": "Preflight plan uses workload=fullpage while the older preparer only accepts homepage/document names; controller already supports fullpage.",
+  "model_outputs_opened": false
+}

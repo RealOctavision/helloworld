@@ -1,0 +1,103 @@
+{
+  "status": "descriptive_frozen_candidate_comparison_complete",
+  "cohort_status": "complete",
+  "full_cohort_complete": true,
+  "registered_sessions": 24,
+  "admitted_sessions": 24,
+  "model_quality_pass_not_preregistered": true,
+  "candidate_selected": false,
+  "policy_adopted": false,
+  "final_test_opened": false,
+  "prior_K_L_M_P_negative_results_preserved": true,
+  "outside_rejection_assessed": false,
+  "readout_sha256": "2be8453e20f45e378d150bb99ffd47add16602df5a42d12ca21797270c235dd2",
+  "completed_utc": "2026-10-03T21:56:04.531397+00:00",
+  "actual_work": {
+    "new_capture_sessions": 24,
+    "admitted_sessions": 24,
+    "actual_model_forward_batches": 432,
+    "model_seed_readouts": 18,
+    "new_fits": 0,
+    "new_calibrations": 0
+  },
+  "interpretation": {
+    "main_finding": "Native-adapted L succeeds mainly on the two adapted control services; the two native-unadapted source-known services remain weak.",
+    "L_control_correct_accepts_of_12": [
+      11,
+      12,
+      9
+    ],
+    "L_unadapted_correct_accepts_of_12": [
+      0,
+      3,
+      0
+    ],
+    "A_unadapted_raw_correct_of_12": [
+      0,
+      3,
+      4
+    ],
+    "L_unadapted_raw_correct_of_12": [
+      0,
+      4,
+      3
+    ],
+    "A_to_L_unadapted_raw_paired": {
+      "gain_predictions": 1,
+      "loss_predictions": 1,
+      "same_unique_sessions_per_seed": 12
+    },
+    "facebook_L_raw_correct_of_6": [
+      0,
+      0,
+      0
+    ],
+    "facebook_A_raw_correct_of_6": [
+      0,
+      0,
+      1
+    ],
+    "causal_limit": "The weak new-service performance predates adaptation; one loss and one gain across seeds do not support wholesale forgetting. Results motivate testing additional native-positive class coverage, not proving encoder inadequacy.",
+    "no_outside_claim": true,
+    "independent_session_count": 24,
+    "seeds_do_not_multiply_sessions": true
+  },
+  "next_bounded_experiment": {
+    "stage": "S_native_known_coverage",
+    "status": "preparing_not_registered",
+    "question": "Does adding eight fresh native-positive training sessions improve the two previously unsupported native services while retaining source/native performance?",
+    "planned_capture_sessions": 8,
+    "services": [
+      "google-www",
+      "facebook-web"
+    ],
+    "modes": [
+      "document_only",
+      "fullpage"
+    ],
+    "repetitions_per_cell": 2,
+    "cohort_role": "train",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "planned_fits": 3,
+    "planned_calibrations": 0,
+    "encoder": "frozen_A",
+    "reference": "L",
+    "objective": "Unchanged L source/native CE, outside-uniform CE, and source-known A-KL weights; add only fresh native-positive coverage.",
+    "evaluation_cohorts": [
+      "source_guards",
+      "local48",
+      "O46",
+      "R24"
+    ],
+    "final_test_opened": false,
+    "prohibited": [
+      "Train/calibrate on R/O/N/Q",
+      "Change gate using development outcomes",
+      "Erase previous K/L/M/P failures"
+    ]
+  }
+}

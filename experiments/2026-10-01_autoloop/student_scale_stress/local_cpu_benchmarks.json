@@ -1,0 +1,96 @@
+{
+  "status": "stage_complete",
+  "rows": [
+    {
+      "label": "teacher",
+      "name": "Scale_T_refined_bn1_cosine_lr0.001",
+      "checkpoint_sha256": "db24336e124424547e8f813fd1ce61cdb87b0ace8aea0616a73508da219f9f78",
+      "batch": 1,
+      "threads": 1,
+      "precision": "FP32",
+      "warmups": 100,
+      "samples": 500,
+      "preprocessing": {
+        "p50_ms": 0.0111455,
+        "p95_ms": 0.034645849999999985
+      },
+      "inference": {
+        "p50_ms": 0.5496665000000001,
+        "p95_ms": 0.9284618499999998
+      },
+      "total": {
+        "p50_ms": 0.5621665,
+        "p95_ms": 0.9539541499999996
+      },
+      "parameters": 897641,
+      "inference_parameters": 897641,
+      "peak_process_rss_mib": 275.515625,
+      "platform": "macOS-27.0-arm64-arm-64bit",
+      "torch_version": "2.14.0",
+      "note": "Fresh CPU process; inference includes internal encodings; excludes packet acquisition, flow assembly and external application overhead. RSS includes imports/model loading."
+    },
+    {
+      "label": "CE",
+      "name": "Followup_b128_ce_a0p5",
+      "checkpoint_sha256": "d4a8024afca7a54b7e43105720c54d1d8c474f5a9e7db5bcdafdfcbd3550677a",
+      "batch": 1,
+      "threads": 1,
+      "precision": "FP32",
+      "warmups": 100,
+      "samples": 500,
+      "preprocessing": {
+        "p50_ms": 0.008,
+        "p95_ms": 0.014851749999999983
+      },
+      "inference": {
+        "p50_ms": 0.082979,
+        "p95_ms": 0.18839584999999986
+      },
+      "total": {
+        "p50_ms": 0.091167,
+        "p95_ms": 0.1975725999999999
+      },
+      "parameters": 77588,
+      "inference_parameters": 77588,
+      "peak_process_rss_mib": 268.5,
+      "platform": "macOS-27.0-arm64-arm-64bit",
+      "torch_version": "2.14.0",
+      "note": "Fresh CPU process; inference includes internal encodings; excludes packet acquisition, flow assembly and external application overhead. RSS includes imports/model loading."
+    },
+    {
+      "label": "KD",
+      "name": "Followup_b128_public5000_a0p5",
+      "checkpoint_sha256": "6839c200baaa2029f9c0b462691bd4e6097512604a5b5800ed17a292daf9a804",
+      "batch": 1,
+      "threads": 1,
+      "precision": "FP32",
+      "warmups": 100,
+      "samples": 500,
+      "preprocessing": {
+        "p50_ms": 0.00775,
+        "p95_ms": 0.011708
+      },
+      "inference": {
+        "p50_ms": 0.077354,
+        "p95_ms": 0.10490419999999998
+      },
+      "total": {
+        "p50_ms": 0.0853125,
+        "p95_ms": 0.11532469999999977
+      },
+      "parameters": 77588,
+      "inference_parameters": 77588,
+      "peak_process_rss_mib": 268.9375,
+      "platform": "macOS-27.0-arm64-arm-64bit",
+      "torch_version": "2.14.0",
+      "note": "Fresh CPU process; inference includes internal encodings; excludes packet acquisition, flow assembly and external application overhead. RSS includes imports/model loading."
+    }
+  ],
+  "source_sha256": "46d088e6cba4d48dc9e00446dd51e3c924f6d6ea75ef138ab057f2f7390d707f",
+  "comparison": "Same local Mac, separate fresh CPU processes, one thread, batch1,500 timed samples plus100 warmups; first64 February rows, excludes packet acquisition/flow assembly/application overhead.",
+  "checkpoint_files_unchanged": true,
+  "checkpoint_files_verified_after_benchmark": true,
+  "teacher_over_kd_total_p50_ratio": 6.589497435897436,
+  "teacher_over_student_parameter_ratio": 11.569327731092438,
+  "repeat_limit": "One sequential fresh-process session per model; CE and KD share architecture. Timing differences between those students do not demonstrate a distillation speed effect."
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "model": "continue_mlp_30000_no_ipt_s1815",
+    "prediction_agreement": 1.0,
+    "macro_f1_delta": 0.0
+  },
+  {
+    "model": "continue_mlp_30000_with_ipt_s1815",
+    "prediction_agreement": 1.0,
+    "macro_f1_delta": 0.0
+  },
+  {
+    "model": "fresh_mlp_100000_no_ipt_s815",
+    "prediction_agreement": 1.0,
+    "macro_f1_delta": 0.0
+  },
+  {
+    "model": "fresh_mlp_100000_with_ipt_s815",
+    "prediction_agreement": 1.0,
+    "macro_f1_delta": 0.0
+  }
+]

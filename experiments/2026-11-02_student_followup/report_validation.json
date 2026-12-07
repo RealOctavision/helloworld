@@ -1,0 +1,48 @@
+{
+  "checked_utc": "2026-11-01T17:22:03.662653+00:00",
+  "static_local_links_and_fragments_passed": true,
+  "pages": [
+    {
+      "file": "experimental_questions.html",
+      "local_links_and_images_checked": 15,
+      "sha256": "bee9e3ed077427bf55be70ccb87fe8a1e571a66ef6cead06541b9c8eec67e9d4"
+    },
+    {
+      "file": "google_packet_analysis.html",
+      "local_links_and_images_checked": 38,
+      "sha256": "4ba10683e305f4ea406397dee63c93cab6d2a4bdd6d302fc2b8085e8a2f13e46"
+    },
+    {
+      "file": "literature_methods.html",
+      "local_links_and_images_checked": 14,
+      "sha256": "cae5073bc9e20f89b2b01fcdca5b883b3df715937e664a7e8fa139acaed6df73"
+    },
+    {
+      "file": "one_nn_analysis.html",
+      "local_links_and_images_checked": 12,
+      "sha256": "be8b7808699051df7707c9107064930bf6ad1e72b974e6f0ec3ef044941bbd9d"
+    },
+    {
+      "file": "report.html",
+      "local_links_and_images_checked": 92,
+      "sha256": "0e8326df8e05a204f8f6450fe2da2f75c8f970c9636cb128c4304426a50ddc2d"
+    },
+    {
+      "file": "training_analysis.html",
+      "local_links_and_images_checked": 13,
+      "sha256": "48458722921dfadab80dec66f6b051d2b4ee65998d57725d1dbbb87a9da0ed99"
+    }
+  ],
+  "issues": [],
+  "figures": 11,
+  "export_files": 33,
+  "visually_inspected_figures": [
+    "05_size_robustness.png",
+    "06_width_cpu_cost.png"
+  ],
+  "browser_html_review": {
+    "state": "blocked_by_browser_url_policy",
+    "reason": "file: protocol is not allowed. No alternative browser route attempted.",
+    "fallback": "Offline HTML local-link/anchor validation and visual inspection of representative exported figures."
+  }
+}

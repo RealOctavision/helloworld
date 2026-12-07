@@ -1,0 +1,9 @@
+{
+  "full_original_forward_max_abs_error": 0.0,
+  "no_size_original_forward_max_abs_error": 0.0,
+  "no_ipt_excluded_values_have_no_effect": true,
+  "no_dir_excluded_values_have_no_effect": true,
+  "no_size_excluded_values_have_no_effect": true,
+  "no_dir_valid_packets_and_other_channel_gradients_preserved": true,
+  "mps_cpu_initial_logits_max_abs_error": 5.960464477539063e-08
+}

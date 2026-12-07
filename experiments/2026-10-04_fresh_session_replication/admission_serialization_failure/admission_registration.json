@@ -1,0 +1,18 @@
+{
+  "status": "registered_before_admission_or_model_scores",
+  "registered_utc": "2026-10-04T01:33:28.562367+00:00",
+  "source_sha256": {
+    "experiments/2026-10-04_fresh_session_replication/design.json": "a33047a91c17cba5a371d793969ed3cf29e35de2d5993739670071172f848b7e",
+    "experiments/2026-10-04_fresh_session_replication/prepare_cloud_development.py": "e9a0c371fcaeb744a2a724c21211c2afa9ad54f4fc976d86829c1c157bbb2ebc",
+    "experiments/2026-10-04_fresh_session_replication/novelty_registry.json": "55eba95f548508fb959a86d000b33f57ae60b102083d9e675533dca7a83f3c59",
+    "experiments/2026-10-04_fresh_session_replication/novelty_registry.npz": "3c241cfd86deabb0444a05c5cbcdbf916368ae95ef5fa0a48fcbf458b8386020",
+    "experiments/2026-10-04_independent_environment_probe/prepare_cloud_preflight.py": "c51b99eecd6095a0a0faa2a6d8f67f48446aa4a71ca929e61ce33e7aece01d92",
+    "experiments/2026-10-04_known_endpoint_readiness/label_contract.py": "601885e5239e5d2b6e232f0583c082d5f7d79122b245b54849a6626288babdb5"
+  },
+  "capture_in_progress": true,
+  "captures_inspected_for_model_quality": 0,
+  "model_forwards": 0,
+  "attempted_denominator": 48,
+  "admission": "Inherited strictO/R technical checks, followed by frozen observed-input novelty membership and chronological firstadmissiblewithinbatch. No refill orscore-basedretry.",
+  "execution": "research/2026-09-22_plan_support/.venv/bin/python experiments/2026-10-04_fresh_session_replication/prepare_cloud_development.py <returned capture_directory> --design-sha a33047a91c17cba5a371d793969ed3cf29e35de2d5993739670071172f848b7e"
+}

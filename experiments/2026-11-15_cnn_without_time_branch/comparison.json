@@ -1,0 +1,254 @@
+{
+  "overall": {
+    "subset": "all",
+    "rows": 912170,
+    "baseline_f1_pct": 84.91200659264237,
+    "physical_f1_pct": 84.75240031206035,
+    "delta_f1_pp": -0.1596062805820142,
+    "baseline_accuracy_pct": 90.77419779207823,
+    "physical_accuracy_pct": 90.7405417849743
+  },
+  "raw_macro_f1_pct": {
+    "baseline": 66.48298180878436,
+    "physical": 66.87225148192829
+  },
+  "prediction_disagreements": 39100,
+  "test_train_id_overlap": 0,
+  "test_train_input_group_overlap": 0,
+  "paired_group_bootstrap_delta_f1_95pct_pp": [
+    -0.45849277623413176,
+    0.1618383292125993
+  ],
+  "bootstrap_replicates": 300,
+  "bootstrap_limit": "Conditional on this one fitted model pair and corpus; not training-seed or external-domain uncertainty",
+  "benchmark": {
+    "sizes": {
+      "baseline": {
+        "parameters": 816074,
+        "state_tensor_bytes": 3303632,
+        "serialized_weights_bytes": 3339625,
+        "input_float32_bytes_per_flow": 360
+      },
+      "physical": {
+        "parameters": 811674,
+        "state_tensor_bytes": 3284432,
+        "serialized_weights_bytes": 3319853,
+        "input_float32_bytes_per_flow": 240
+      },
+      "converted": {
+        "parameters": 811674,
+        "state_tensor_bytes": 3284432,
+        "serialized_weights_bytes": 3319853,
+        "input_float32_bytes_per_flow": 240
+      }
+    },
+    "rows": [
+      {
+        "device": "cpu",
+        "batch": 1,
+        "model": "baseline",
+        "repeats": 120,
+        "p50_ms": 1.9240625,
+        "p95_ms": 6.208979499999999,
+        "block_p50_ms": [
+          1.417021,
+          2.0057505,
+          2.9434994999999997,
+          2.369021
+        ],
+        "flows_per_second_at_median": 519.733636511288
+      },
+      {
+        "device": "cpu",
+        "batch": 1,
+        "model": "physical",
+        "repeats": 120,
+        "p50_ms": 1.795167,
+        "p95_ms": 6.9787627999999975,
+        "block_p50_ms": [
+          1.3056665,
+          2.3459375,
+          1.440937,
+          2.373646
+        ],
+        "flows_per_second_at_median": 557.0512381299344
+      },
+      {
+        "device": "cpu",
+        "batch": 1,
+        "model": "converted",
+        "repeats": 120,
+        "p50_ms": 1.7389375,
+        "p95_ms": 10.914183949999998,
+        "block_p50_ms": [
+          1.6234994999999999,
+          1.8112085,
+          1.692771,
+          2.5320419999999997
+        ],
+        "flows_per_second_at_median": 575.0637961398843
+      },
+      {
+        "device": "cpu",
+        "batch": 256,
+        "model": "baseline",
+        "repeats": 120,
+        "p50_ms": 45.832896500000004,
+        "p95_ms": 88.39221665,
+        "block_p50_ms": [
+          42.859375,
+          46.9517085,
+          46.265541999999996,
+          44.873938
+        ],
+        "flows_per_second_at_median": 5585.507780421427
+      },
+      {
+        "device": "cpu",
+        "batch": 256,
+        "model": "physical",
+        "repeats": 120,
+        "p50_ms": 44.474083,
+        "p95_ms": 81.51735654999999,
+        "block_p50_ms": [
+          48.620167,
+          43.973604,
+          41.8988335,
+          45.414542
+        ],
+        "flows_per_second_at_median": 5756.161403035561
+      },
+      {
+        "device": "cpu",
+        "batch": 256,
+        "model": "converted",
+        "repeats": 120,
+        "p50_ms": 43.148604,
+        "p95_ms": 88.5459753,
+        "block_p50_ms": [
+          45.0736665,
+          43.234958500000005,
+          41.614771000000005,
+          43.7740625
+        ],
+        "flows_per_second_at_median": 5932.984529464731
+      },
+      {
+        "device": "mps",
+        "batch": 1,
+        "model": "baseline",
+        "repeats": 120,
+        "p50_ms": 5.335021,
+        "p95_ms": 9.79781875,
+        "block_p50_ms": [
+          5.3434170000000005,
+          6.0392085,
+          5.3227495000000005,
+          4.9638545
+        ],
+        "flows_per_second_at_median": 187.44068673769044
+      },
+      {
+        "device": "mps",
+        "batch": 1,
+        "model": "physical",
+        "repeats": 120,
+        "p50_ms": 5.2700205,
+        "p95_ms": 9.67037465,
+        "block_p50_ms": [
+          5.3451255,
+          5.077958499999999,
+          5.176583,
+          5.7216045
+        ],
+        "flows_per_second_at_median": 189.75258255636766
+      },
+      {
+        "device": "mps",
+        "batch": 1,
+        "model": "converted",
+        "repeats": 120,
+        "p50_ms": 5.4254995,
+        "p95_ms": 8.80530175,
+        "block_p50_ms": [
+          5.2787915000000005,
+          6.4942709999999995,
+          5.2952495,
+          5.0045415
+        ],
+        "flows_per_second_at_median": 184.31482668093508
+      },
+      {
+        "device": "mps",
+        "batch": 256,
+        "model": "baseline",
+        "repeats": 120,
+        "p50_ms": 17.7633545,
+        "p95_ms": 23.31271635,
+        "block_p50_ms": [
+          16.28275,
+          17.1679795,
+          18.309813,
+          19.190792000000002
+        ],
+        "flows_per_second_at_median": 14411.692341105956
+      },
+      {
+        "device": "mps",
+        "batch": 256,
+        "model": "physical",
+        "repeats": 120,
+        "p50_ms": 17.6181665,
+        "p95_ms": 22.250210099999997,
+        "block_p50_ms": [
+          17.0173335,
+          16.9074375,
+          17.947687000000002,
+          18.474604
+        ],
+        "flows_per_second_at_median": 14530.456389999492
+      },
+      {
+        "device": "mps",
+        "batch": 256,
+        "model": "converted",
+        "repeats": 120,
+        "p50_ms": 17.250729,
+        "p95_ms": 22.847316999999997,
+        "block_p50_ms": [
+          15.207646,
+          17.4719165,
+          17.32775,
+          17.9878335
+        ],
+        "flows_per_second_at_median": 14839.9525608454
+      }
+    ],
+    "hardware": {
+      "platform": "macOS-27.0.1-arm64-arm-64bit",
+      "machine": "arm64",
+      "torch": "2.14.0",
+      "cpu": "Apple M5",
+      "memory_bytes": 25769803776,
+      "threads": 4,
+      "dtype": "float32"
+    },
+    "method": "120 rotating-order repeats of all3 models after20 warmups/model; explicit GPU sync; canonical validation, clipping/padding, tensor transfer, model, CPU logits and fixed decision bias/argmax included",
+    "excludes": "PCAP parsing, disk I/O, model load and wait for first30 packets; not a line-rate guarantee",
+    "sanity": "Public two-channel Predictor and benchmark call agree on2048 rows; both agree with stored calibration decisions; old3-channel API rejected"
+  },
+  "conversion_control": {
+    "operation": "Deterministic deletion, retain original bias; no test-dependent choice",
+    "new_training_updates": 0,
+    "rows": 912170,
+    "prediction_disagreements_vs_baseline": 0,
+    "max_logit_difference_vs_cached_baseline": 0.0,
+    "macro_f1_pct": 84.91200659264237,
+    "accuracy_pct": 90.77419779207823,
+    "elapsed_seconds": 69.14174120803364,
+    "checkpoint_sha256": "36df88ba8f29d414e822aea21ab7e905606f64bafd33bb9640e47777029b0da0",
+    "frozen_before_test": true
+  },
+  "baseline_sha256": "7b986758596eece1d271c3594a033b4fd9e58f363945f04322fcbe7fdbe1dd15",
+  "candidate_sha256": "55052c550ad3ec0124f10c8340e2cb80d205f55f9ef9f3ad14e870093a70bca1"
+}

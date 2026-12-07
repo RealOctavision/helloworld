@@ -1,0 +1,371 @@
+{
+  "status": "registered_before_capture",
+  "registered_utc": "2026-10-03T13:49:18.049004+00:00",
+  "question": "Can new native multi-service training improve the frozen teacher beyond class- and update-matched source continuation?",
+  "image_id": "sha256:394c5c2679ea2a2092e90e6edb07263209d6988064fbb8f2623bf993a1fc57b3",
+  "max_capture_packets": 40000,
+  "controller_sha256": {
+    "experiments/2026-10-03_document_probe/controller.cjs": "75cf9a4b599762c1c750f4a1b343969e74fdd44c8ba97f0dab23341ecb22909d",
+    "experiments/2026-10-03_video_ready_probe/controller.cjs": "f2fab4e30f051c6d7e4512270f2f97e82f02f2ce6a5f7f95705661f386be7342"
+  },
+  "sessions": [
+    {
+      "id": "train_snapchat_2",
+      "split": "train",
+      "service": "snapchat",
+      "known": true,
+      "workload": "homepage",
+      "url": "https://www.snapchat.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    },
+    {
+      "id": "train_youtube_2",
+      "split": "train",
+      "service": "youtube",
+      "known": true,
+      "workload": "video",
+      "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
+      "controller": "experiments/2026-10-03_video_ready_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 20000
+    },
+    {
+      "id": "development_spotify_1",
+      "split": "development",
+      "service": "spotify",
+      "known": true,
+      "workload": "homepage",
+      "url": "https://open.spotify.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    },
+    {
+      "id": "train_snapchat_4",
+      "split": "train",
+      "service": "snapchat",
+      "known": true,
+      "workload": "homepage",
+      "url": "https://www.snapchat.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    },
+    {
+      "id": "train_instagram_2",
+      "split": "train",
+      "service": "instagram",
+      "known": true,
+      "workload": "homepage",
+      "url": "https://www.instagram.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    },
+    {
+      "id": "development_cloudflare_2",
+      "split": "development",
+      "service": "cloudflare",
+      "known": false,
+      "workload": "document_only",
+      "url": "https://www.cloudflare.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "document_only",
+      "observation_ms": 10000
+    },
+    {
+      "id": "train_instagram_4",
+      "split": "train",
+      "service": "instagram",
+      "known": true,
+      "workload": "homepage",
+      "url": "https://www.instagram.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    },
+    {
+      "id": "train_spotify_4",
+      "split": "train",
+      "service": "spotify",
+      "known": true,
+      "workload": "homepage",
+      "url": "https://open.spotify.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    },
+    {
+      "id": "development_youtube_1",
+      "split": "development",
+      "service": "youtube",
+      "known": true,
+      "workload": "homepage",
+      "url": "https://www.youtube.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    },
+    {
+      "id": "train_snapchat_3",
+      "split": "train",
+      "service": "snapchat",
+      "known": true,
+      "workload": "homepage",
+      "url": "https://www.snapchat.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    },
+    {
+      "id": "development_spotify_2",
+      "split": "development",
+      "service": "spotify",
+      "known": true,
+      "workload": "homepage",
+      "url": "https://open.spotify.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    },
+    {
+      "id": "development_python_2",
+      "split": "development",
+      "service": "python",
+      "known": false,
+      "workload": "document_only",
+      "url": "https://www.python.org/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "document_only",
+      "observation_ms": 10000
+    },
+    {
+      "id": "train_instagram_1",
+      "split": "train",
+      "service": "instagram",
+      "known": true,
+      "workload": "homepage",
+      "url": "https://www.instagram.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    },
+    {
+      "id": "train_snapchat_1",
+      "split": "train",
+      "service": "snapchat",
+      "known": true,
+      "workload": "homepage",
+      "url": "https://www.snapchat.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    },
+    {
+      "id": "train_youtube_4",
+      "split": "train",
+      "service": "youtube",
+      "known": true,
+      "workload": "video",
+      "url": "https://www.youtube.com/watch?v=GUqsH5y1j1M",
+      "controller": "experiments/2026-10-03_video_ready_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 20000
+    },
+    {
+      "id": "development_instagram_2",
+      "split": "development",
+      "service": "instagram",
+      "known": true,
+      "workload": "homepage",
+      "url": "https://www.instagram.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    },
+    {
+      "id": "development_discord_1",
+      "split": "development",
+      "service": "discord",
+      "known": false,
+      "workload": "document_only",
+      "url": "https://discord.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "document_only",
+      "observation_ms": 10000
+    },
+    {
+      "id": "train_youtube_3",
+      "split": "train",
+      "service": "youtube",
+      "known": true,
+      "workload": "homepage",
+      "url": "https://www.youtube.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    },
+    {
+      "id": "development_discord_2",
+      "split": "development",
+      "service": "discord",
+      "known": false,
+      "workload": "document_only",
+      "url": "https://discord.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "document_only",
+      "observation_ms": 10000
+    },
+    {
+      "id": "development_snapchat_2",
+      "split": "development",
+      "service": "snapchat",
+      "known": true,
+      "workload": "homepage",
+      "url": "https://www.snapchat.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    },
+    {
+      "id": "development_instagram_1",
+      "split": "development",
+      "service": "instagram",
+      "known": true,
+      "workload": "homepage",
+      "url": "https://www.instagram.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    },
+    {
+      "id": "train_spotify_3",
+      "split": "train",
+      "service": "spotify",
+      "known": true,
+      "workload": "homepage",
+      "url": "https://open.spotify.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    },
+    {
+      "id": "train_youtube_1",
+      "split": "train",
+      "service": "youtube",
+      "known": true,
+      "workload": "homepage",
+      "url": "https://www.youtube.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    },
+    {
+      "id": "train_instagram_3",
+      "split": "train",
+      "service": "instagram",
+      "known": true,
+      "workload": "homepage",
+      "url": "https://www.instagram.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    },
+    {
+      "id": "development_youtube_2",
+      "split": "development",
+      "service": "youtube",
+      "known": true,
+      "workload": "video",
+      "url": "https://www.youtube.com/watch?v=wMnOo2zcjXA",
+      "controller": "experiments/2026-10-03_video_ready_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 20000
+    },
+    {
+      "id": "development_snapchat_1",
+      "split": "development",
+      "service": "snapchat",
+      "known": true,
+      "workload": "homepage",
+      "url": "https://www.snapchat.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    },
+    {
+      "id": "development_cloudflare_1",
+      "split": "development",
+      "service": "cloudflare",
+      "known": false,
+      "workload": "document_only",
+      "url": "https://www.cloudflare.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "document_only",
+      "observation_ms": 10000
+    },
+    {
+      "id": "development_python_1",
+      "split": "development",
+      "service": "python",
+      "known": false,
+      "workload": "document_only",
+      "url": "https://www.python.org/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "document_only",
+      "observation_ms": 10000
+    },
+    {
+      "id": "train_spotify_1",
+      "split": "train",
+      "service": "spotify",
+      "known": true,
+      "workload": "homepage",
+      "url": "https://open.spotify.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    },
+    {
+      "id": "train_spotify_2",
+      "split": "train",
+      "service": "spotify",
+      "known": true,
+      "workload": "homepage",
+      "url": "https://open.spotify.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    }
+  ],
+  "counts": {
+    "known_train_sessions": 16,
+    "known_development_sessions": 8,
+    "outside_development_sessions": 6,
+    "test_sessions_captured": 0
+  },
+  "outside_label_basis": "Explicit controlled discord.com / www.cloudflare.com / www.python.org endpoint services absent from frozen20 class list; certificate+HTTP3 response+unique tuple proof required. Not map-absence alone.",
+  "preflight_sources_sha256": {
+    "experiments/2026-10-03_domain_adaptation/preflight/input_manifest.json": "5c0392be8512495b6aecbfc1a0494aa7a08a7e38a047b507930ca03ab7411045",
+    "experiments/2026-10-03_domain_adaptation/outside_preflight/input_manifest.json": "c6be00121923b99111ca768d9e4a7192337da047b46edfa51ac040ad5e223ae2",
+    "experiments/2026-10-03_domain_adaptation/python_preflight/input_manifest.json": "967a597fa266ba8923476f8c3869e94acfe22e34c127c76b9f6b80bec64bd4b6"
+  },
+  "preflight_exclusions": {
+    "discord_fullpage": "Unclean browser shutdown and incomplete NetLog; outside workload changed to document_only before model readout.",
+    "wikipedia": "ERR_QUIC_PROTOCOL_ERROR; excluded before model readout; Python chosen by successfulprotocol evidence."
+  },
+  "sampling": "Fresh profile and container eachsession, resolveIPv4 per session, fixed random interleaving train/development. One measured-quality retry at most, no score-driven retries. Same physical host/network/date, not independent environments.",
+  "label_scope": "KnownYT homepage/video with separately attributed main/media; IG/Spotify/Snapchat homepageonly. Outsidecontrolleddocumentsonly. Not whole-app accuracy.",
+  "split_policy": "All main/media connections from one capture_id stay together. Planned train and developmentIDs immutable. Test notyetcollected; after recipe/candidatesfrozen capture new test16known/12outside with sameworkload rules. Development never reported as final test.",
+  "video_policy": "TrainpublicAPI andNASAlanding sessions; developmentNASAflight session. Playback success required for media admission; failed playback main may be endpoint-labeled separately with failureflag.",
+  "training": "Design: sourceonly vs source+native, matching labels/steps/OE; all20outputclasses maintained, no test inference or fitting gates. Exactadmitted inputs and trainersource registered separately before100step fits.",
+  "sources": [
+    "https://discord.com/",
+    "https://www.cloudflare.com/",
+    "https://www.python.org/"
+  ],
+  "new_fits": 0,
+  "inference_performed": false
+}

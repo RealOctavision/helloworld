@@ -1,0 +1,1447 @@
+{
+  "completed": true,
+  "checked_cases": 180,
+  "all_exact": true,
+  "records": [
+    {
+      "source_id": 127250491,
+      "month": "202501",
+      "service": "google-www",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 115275881,
+      "month": "202501",
+      "service": "google-www",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 119259613,
+      "month": "202501",
+      "service": "google-www",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 128061635,
+      "month": "202501",
+      "service": "google-play",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 112132580,
+      "month": "202501",
+      "service": "google-play",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 121325755,
+      "month": "202501",
+      "service": "google-play",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 113915787,
+      "month": "202501",
+      "service": "google-services",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 119608252,
+      "month": "202501",
+      "service": "google-services",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 124204705,
+      "month": "202501",
+      "service": "google-services",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 112695899,
+      "month": "202501",
+      "service": "google-gstatic",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 127988814,
+      "month": "202501",
+      "service": "google-gstatic",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 129780100,
+      "month": "202501",
+      "service": "google-gstatic",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 132218073,
+      "month": "202501",
+      "service": "google-usercontent",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 123144340,
+      "month": "202501",
+      "service": "google-usercontent",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 117475219,
+      "month": "202501",
+      "service": "google-usercontent",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 112921121,
+      "month": "202501",
+      "service": "google-authentication",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 128323834,
+      "month": "202501",
+      "service": "google-authentication",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 131240177,
+      "month": "202501",
+      "service": "google-authentication",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 117816469,
+      "month": "202501",
+      "service": "google-fonts",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 125954568,
+      "month": "202501",
+      "service": "google-fonts",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 123135560,
+      "month": "202501",
+      "service": "google-fonts",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 122895063,
+      "month": "202501",
+      "service": "google-drive",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 116015929,
+      "month": "202501",
+      "service": "google-drive",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 124681758,
+      "month": "202501",
+      "service": "google-drive",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 127544979,
+      "month": "202501",
+      "service": "google-docs",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 113596358,
+      "month": "202501",
+      "service": "google-docs",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 121304361,
+      "month": "202501",
+      "service": "google-docs",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 117570214,
+      "month": "202501",
+      "service": "google-photos",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 132722211,
+      "month": "202501",
+      "service": "google-photos",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 111410980,
+      "month": "202501",
+      "service": "google-photos",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 132552053,
+      "month": "202501",
+      "service": "google-translate",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 130447036,
+      "month": "202501",
+      "service": "google-translate",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 112402161,
+      "month": "202501",
+      "service": "google-translate",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 113724875,
+      "month": "202501",
+      "service": "youtube",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 115100327,
+      "month": "202501",
+      "service": "youtube",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 113255127,
+      "month": "202501",
+      "service": "youtube",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 119501170,
+      "month": "202501",
+      "service": "google-hangouts",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 113923847,
+      "month": "202501",
+      "service": "google-hangouts",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 115559311,
+      "month": "202501",
+      "service": "google-hangouts",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 127967484,
+      "month": "202501",
+      "service": "google-ads",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 131645065,
+      "month": "202501",
+      "service": "google-ads",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 118794710,
+      "month": "202501",
+      "service": "google-ads",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 114876755,
+      "month": "202501",
+      "service": "google-safebrowsing",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 125242839,
+      "month": "202501",
+      "service": "google-safebrowsing",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 127723781,
+      "month": "202501",
+      "service": "google-safebrowsing",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 121727423,
+      "month": "202501",
+      "service": "google-recaptcha",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 129377621,
+      "month": "202501",
+      "service": "google-recaptcha",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 117022835,
+      "month": "202501",
+      "service": "google-recaptcha",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 124695716,
+      "month": "202501",
+      "service": "google-imasdk",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 121366302,
+      "month": "202501",
+      "service": "google-imasdk",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 128024648,
+      "month": "202501",
+      "service": "google-imasdk",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 113121269,
+      "month": "202501",
+      "service": "google-calendar",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 125586275,
+      "month": "202501",
+      "service": "google-calendar",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 125666822,
+      "month": "202501",
+      "service": "google-calendar",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 126383614,
+      "month": "202501",
+      "service": "google-autofill",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 126387958,
+      "month": "202501",
+      "service": "google-autofill",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 128158887,
+      "month": "202501",
+      "service": "google-autofill",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 112481518,
+      "month": "202501",
+      "service": "firebase-crashlytics",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 119375696,
+      "month": "202501",
+      "service": "firebase-crashlytics",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 127108602,
+      "month": "202501",
+      "service": "firebase-crashlytics",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 165234493,
+      "month": "202504",
+      "service": "google-www",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 178022960,
+      "month": "202504",
+      "service": "google-www",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 163798294,
+      "month": "202504",
+      "service": "google-www",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 172999029,
+      "month": "202504",
+      "service": "google-play",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 172937536,
+      "month": "202504",
+      "service": "google-play",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 178545186,
+      "month": "202504",
+      "service": "google-play",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 173274552,
+      "month": "202504",
+      "service": "google-services",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 177668101,
+      "month": "202504",
+      "service": "google-services",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 170052660,
+      "month": "202504",
+      "service": "google-services",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 175405511,
+      "month": "202504",
+      "service": "google-gstatic",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 162578668,
+      "month": "202504",
+      "service": "google-gstatic",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 166090818,
+      "month": "202504",
+      "service": "google-gstatic",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 173243217,
+      "month": "202504",
+      "service": "google-usercontent",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 170322287,
+      "month": "202504",
+      "service": "google-usercontent",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 164838931,
+      "month": "202504",
+      "service": "google-usercontent",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 166155198,
+      "month": "202504",
+      "service": "google-authentication",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 162659894,
+      "month": "202504",
+      "service": "google-authentication",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 168379827,
+      "month": "202504",
+      "service": "google-authentication",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 176901079,
+      "month": "202504",
+      "service": "google-fonts",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 176975868,
+      "month": "202504",
+      "service": "google-fonts",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 166945778,
+      "month": "202504",
+      "service": "google-fonts",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 172963878,
+      "month": "202504",
+      "service": "google-drive",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 170153363,
+      "month": "202504",
+      "service": "google-drive",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 178954928,
+      "month": "202504",
+      "service": "google-drive",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 178309999,
+      "month": "202504",
+      "service": "google-docs",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 175707203,
+      "month": "202504",
+      "service": "google-docs",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 175943091,
+      "month": "202504",
+      "service": "google-docs",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 163642860,
+      "month": "202504",
+      "service": "google-photos",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 173153882,
+      "month": "202504",
+      "service": "google-photos",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 167519964,
+      "month": "202504",
+      "service": "google-photos",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 172841769,
+      "month": "202504",
+      "service": "google-translate",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 167616973,
+      "month": "202504",
+      "service": "google-translate",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 178950564,
+      "month": "202504",
+      "service": "google-translate",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 163739265,
+      "month": "202504",
+      "service": "youtube",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 165723004,
+      "month": "202504",
+      "service": "youtube",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 173101331,
+      "month": "202504",
+      "service": "youtube",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 178036345,
+      "month": "202504",
+      "service": "google-hangouts",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 166729246,
+      "month": "202504",
+      "service": "google-hangouts",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 177906080,
+      "month": "202504",
+      "service": "google-hangouts",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 175448694,
+      "month": "202504",
+      "service": "google-ads",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 176121054,
+      "month": "202504",
+      "service": "google-ads",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 165931930,
+      "month": "202504",
+      "service": "google-ads",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 167841543,
+      "month": "202504",
+      "service": "google-safebrowsing",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 169754559,
+      "month": "202504",
+      "service": "google-safebrowsing",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 175879672,
+      "month": "202504",
+      "service": "google-safebrowsing",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 170437321,
+      "month": "202504",
+      "service": "google-recaptcha",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 166522369,
+      "month": "202504",
+      "service": "google-recaptcha",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 174577253,
+      "month": "202504",
+      "service": "google-recaptcha",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 163143319,
+      "month": "202504",
+      "service": "google-imasdk",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 166865327,
+      "month": "202504",
+      "service": "google-imasdk",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 170498863,
+      "month": "202504",
+      "service": "google-imasdk",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 172411743,
+      "month": "202504",
+      "service": "google-calendar",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 172554701,
+      "month": "202504",
+      "service": "google-calendar",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 176572036,
+      "month": "202504",
+      "service": "google-calendar",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 174754483,
+      "month": "202504",
+      "service": "google-autofill",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 178856076,
+      "month": "202504",
+      "service": "google-autofill",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 173624509,
+      "month": "202504",
+      "service": "google-autofill",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 170770004,
+      "month": "202504",
+      "service": "firebase-crashlytics",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 168774007,
+      "month": "202504",
+      "service": "firebase-crashlytics",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 177454812,
+      "month": "202504",
+      "service": "firebase-crashlytics",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 180123893,
+      "month": "202505",
+      "service": "google-www",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 181811773,
+      "month": "202505",
+      "service": "google-www",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 181975306,
+      "month": "202505",
+      "service": "google-www",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 189064212,
+      "month": "202505",
+      "service": "google-play",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 188193306,
+      "month": "202505",
+      "service": "google-play",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 183727542,
+      "month": "202505",
+      "service": "google-play",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 192316903,
+      "month": "202505",
+      "service": "google-services",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 179830596,
+      "month": "202505",
+      "service": "google-services",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 184753249,
+      "month": "202505",
+      "service": "google-services",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 191819831,
+      "month": "202505",
+      "service": "google-gstatic",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 187726815,
+      "month": "202505",
+      "service": "google-gstatic",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 183683843,
+      "month": "202505",
+      "service": "google-gstatic",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 193882856,
+      "month": "202505",
+      "service": "google-usercontent",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 181164631,
+      "month": "202505",
+      "service": "google-usercontent",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 184258576,
+      "month": "202505",
+      "service": "google-usercontent",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 182805792,
+      "month": "202505",
+      "service": "google-authentication",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 191182059,
+      "month": "202505",
+      "service": "google-authentication",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 188075935,
+      "month": "202505",
+      "service": "google-authentication",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 185223372,
+      "month": "202505",
+      "service": "google-fonts",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 186148111,
+      "month": "202505",
+      "service": "google-fonts",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 180130006,
+      "month": "202505",
+      "service": "google-fonts",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 185674721,
+      "month": "202505",
+      "service": "google-drive",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 180168193,
+      "month": "202505",
+      "service": "google-drive",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 187585502,
+      "month": "202505",
+      "service": "google-drive",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 186358550,
+      "month": "202505",
+      "service": "google-docs",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 186913019,
+      "month": "202505",
+      "service": "google-docs",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 190426829,
+      "month": "202505",
+      "service": "google-docs",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 188739054,
+      "month": "202505",
+      "service": "google-photos",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 190180073,
+      "month": "202505",
+      "service": "google-photos",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 193255193,
+      "month": "202505",
+      "service": "google-photos",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 186412001,
+      "month": "202505",
+      "service": "google-translate",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 189232787,
+      "month": "202505",
+      "service": "google-translate",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 187379895,
+      "month": "202505",
+      "service": "google-translate",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 187328823,
+      "month": "202505",
+      "service": "youtube",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 185431865,
+      "month": "202505",
+      "service": "youtube",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 194198755,
+      "month": "202505",
+      "service": "youtube",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 179705123,
+      "month": "202505",
+      "service": "google-hangouts",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 189341311,
+      "month": "202505",
+      "service": "google-hangouts",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 193817523,
+      "month": "202505",
+      "service": "google-hangouts",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 182802469,
+      "month": "202505",
+      "service": "google-ads",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 193905239,
+      "month": "202505",
+      "service": "google-ads",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 188394483,
+      "month": "202505",
+      "service": "google-ads",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 184576472,
+      "month": "202505",
+      "service": "google-safebrowsing",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 187167591,
+      "month": "202505",
+      "service": "google-safebrowsing",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 181435382,
+      "month": "202505",
+      "service": "google-safebrowsing",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 188838797,
+      "month": "202505",
+      "service": "google-recaptcha",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 188639348,
+      "month": "202505",
+      "service": "google-recaptcha",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 179650689,
+      "month": "202505",
+      "service": "google-recaptcha",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 186237501,
+      "month": "202505",
+      "service": "google-imasdk",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 189837099,
+      "month": "202505",
+      "service": "google-imasdk",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 185242751,
+      "month": "202505",
+      "service": "google-imasdk",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 193479053,
+      "month": "202505",
+      "service": "google-calendar",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 189690743,
+      "month": "202505",
+      "service": "google-calendar",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 192183838,
+      "month": "202505",
+      "service": "google-calendar",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 192920905,
+      "month": "202505",
+      "service": "google-autofill",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 191605279,
+      "month": "202505",
+      "service": "google-autofill",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 194269392,
+      "month": "202505",
+      "service": "google-autofill",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 185203104,
+      "month": "202505",
+      "service": "firebase-crashlytics",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 193396312,
+      "month": "202505",
+      "service": "firebase-crashlytics",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    },
+    {
+      "source_id": 185107380,
+      "month": "202505",
+      "service": "firebase-crashlytics",
+      "input_and_prediction_exact": true,
+      "canonical_matches_raw_transform": true,
+      "changed_scalar_count": 0
+    }
+  ]
+}

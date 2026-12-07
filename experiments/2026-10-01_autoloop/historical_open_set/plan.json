@@ -1,0 +1,174 @@
+{
+  "month": "202410",
+  "known_seed": 20261022,
+  "outside_seed": 20261023,
+  "rows_per_group": 100000,
+  "candidates": [
+    {
+      "name": "Deadline_teacher_full",
+      "checkpoint_sha256": "99779fae92f1e1c6cf1361aea14fc9ab8ccb0d7c18e31cc52ed747ff69528baf",
+      "run_dir": "/content/quic_autoloop_20261001/scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_full",
+      "calibration": {
+        "before_nll": 0.5455487425130565,
+        "after_nll": 0.5351933598083923,
+        "bounds": [
+          0.05,
+          20.0
+        ],
+        "fit_split": "OriginalFebruaryknownvalidation withinputmode 1000ms",
+        "temperature": 1.1944604162934926,
+        "rejection_threshold": 0.4072684943675995,
+        "target_known_coverage": 0.9
+      }
+    },
+    {
+      "name": "Deadline_teacher_1000ms",
+      "checkpoint_sha256": "150dfa7755058ae3fbaa80c6d429f61580c617ea290dbd3eaf77ffe2cb85075e",
+      "run_dir": "/content/quic_autoloop_20261001/scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_1000ms",
+      "calibration": {
+        "before_nll": 0.42845850687161807,
+        "after_nll": 0.42746994217411055,
+        "bounds": [
+          0.05,
+          20.0
+        ],
+        "fit_split": "OriginalFebruaryknownvalidation withinputmode 1000ms",
+        "temperature": 1.056908265349567,
+        "rejection_threshold": 0.5022705793380737,
+        "target_known_coverage": 0.9
+      }
+    },
+    {
+      "name": "Deadline_student_CE",
+      "checkpoint_sha256": "72a8146dd9cd775a163184128543887a10f0ad931d75bfb18a533a6d339589e4",
+      "run_dir": "/content/quic_autoloop_20261001/deadline_student_distillation/work/runs/seed42_n5000/Deadline_student_CE",
+      "calibration": {
+        "before_nll": 0.7127115431086462,
+        "after_nll": 0.7084593378460669,
+        "bounds": [
+          0.05,
+          20.0
+        ],
+        "fit_split": "validation only",
+        "temperature": 1.096284425587434,
+        "ece_before": 0.025207075078040358,
+        "ece_after": 0.010525026375427841,
+        "rejection_threshold": 0.38926106691360474,
+        "target_known_coverage": 0.9,
+        "note": "Calibration fit and diagnostics share validation; ECE is in-sample"
+      }
+    },
+    {
+      "name": "Deadline_student_KD_old",
+      "checkpoint_sha256": "2b6d7e7c3463d44a416d0a5e557fa8752a1ee45f4df137b9091ca3a063e0bc3a",
+      "run_dir": "/content/quic_autoloop_20261001/deadline_student_distillation/work/runs/seed42_n5000/Deadline_student_KD_old",
+      "calibration": {
+        "before_nll": 0.780251416678055,
+        "after_nll": 0.6817779697261753,
+        "bounds": [
+          0.05,
+          20.0
+        ],
+        "fit_split": "validation only",
+        "temperature": 1.628260246678568,
+        "ece_before": 0.09281038402765987,
+        "ece_after": 0.038839020127430554,
+        "rejection_threshold": 0.3518117666244507,
+        "target_known_coverage": 0.9,
+        "note": "Calibration fit and diagnostics share validation; ECE is in-sample"
+      }
+    },
+    {
+      "name": "Deadline_student_KD_new",
+      "checkpoint_sha256": "14668d9ce362132999aca5a6e0b871692f90cca4227c87f310e6f02c780d3fdd",
+      "run_dir": "/content/quic_autoloop_20261001/deadline_student_distillation/work/runs/seed42_n5000/Deadline_student_KD_new",
+      "calibration": {
+        "before_nll": 0.7401148781689255,
+        "after_nll": 0.7034326276753411,
+        "bounds": [
+          0.05,
+          20.0
+        ],
+        "fit_split": "validation only",
+        "temperature": 1.3142289831003882,
+        "ece_before": 0.06189414629526435,
+        "ece_after": 0.01827115900442005,
+        "rejection_threshold": 0.37095651030540466,
+        "target_known_coverage": 0.9,
+        "note": "Calibration fit and diagnostics share validation; ECE is in-sample"
+      }
+    }
+  ],
+  "exclusions": [
+    {
+      "path": "data/domain_pretrain_train.npz",
+      "sha256": "607a1be80005105865b092c8e9186215a9a34bb42d2b78c838a4e11a7cd44360",
+      "rows": 115200
+    },
+    {
+      "path": "data/domain_pretrain_validation.npz",
+      "sha256": "6451e7009fe59f949d576d377575b4b386548525eb332cf4c514102f016327c3",
+      "rows": 12800
+    },
+    {
+      "path": "data/pretrain_2024.npz",
+      "sha256": "2d99afb22832e04749dede04704b4f0c268b8317610de4de5f562064988f5b3e",
+      "rows": 100000
+    },
+    {
+      "path": "data/train_seed42.npz",
+      "sha256": "98aaf386285f33474a346c537998f9650de673cf15e260164b982183504bb315",
+      "rows": 100000
+    },
+    {
+      "path": "data/train_seed43.npz",
+      "sha256": "1c1792374d6d21f9830d61ab7e6f5346b0917ed80f834628b4373d2cda6556af",
+      "rows": 100000
+    },
+    {
+      "path": "data/train_seed44.npz",
+      "sha256": "7db4898a380ae4e28f0616bae33e038a5b2268471317b01db6dfc81639ba0551",
+      "rows": 100000
+    },
+    {
+      "path": "data/validation.npz",
+      "sha256": "4b271a7d9f62b0439094f1a1fd889bf37d0aef93a735054fd7a24b31f1c2e844",
+      "rows": 4000
+    },
+    {
+      "path": "temporal_sampling/train_seed42.npz",
+      "sha256": "25c07c71c8f0349a781939d2f40149692ecbf07d55e40bd51ed768f83d6d74ba",
+      "rows": 4000
+    },
+    {
+      "path": "temporal_sampling/train_seed43.npz",
+      "sha256": "5d4f2e72e56d5738935e8bd487b835674a5a3ea9a3fe1559c613a2b036fcbdbc",
+      "rows": 4000
+    },
+    {
+      "path": "temporal_sampling/train_seed44.npz",
+      "sha256": "c565a4fcd53bc52857b6089222326a7dde35174622cfca430b1bfe7e5a43c3fd",
+      "rows": 4000
+    },
+    {
+      "path": "temporal_sampling/validation.npz",
+      "sha256": "4b271a7d9f62b0439094f1a1fd889bf37d0aef93a735054fd7a24b31f1c2e844",
+      "rows": 4000
+    },
+    {
+      "path": "rejector_data/january_rejector_train.npz",
+      "sha256": "34afcb804469b51fff4a37eb0ccc7db31cea218873b6ad4eb3223e89aca74e37",
+      "rows": 20000
+    }
+  ],
+  "excluded_unique_ids": 482540,
+  "source_sha256": "6b323c4c53b7c9d0ec9011f895b3c5ba6b35247576e41ef19fe84ab8632810ab",
+  "prepare_sha256": "cc5963f04b655bed56bdd1872124c7fb2f48386726cdd3ef1ba595ef891ce9de",
+  "protocol": "Uniformknown/outside samplesafterqualityfilterandexcludingallloopdata,temporaltrainingandJannegativeIDs; frozen5seed42models,1000msinputs,original1000msFebruarycalibration unchanged.",
+  "limitations": [
+    "Octoberwasalreadyusedbyotherpretraining/temporalexperiments; thisisnewID-disjointflowdiagnosis, notanuntouchedperiod.",
+    "SameCESNETnetworkanddatasetlabels, reversetemporaltransfer andartificial50/50prevalence.",
+    "DifferentflowIDdoesnotguaranteedifferentpacketpattern; reportexactinputoverlapwithdevelopmentinputs separately.",
+    "Do notselectmodels,epochs,thresholds orchangeprotocolusingthesefreshpredictions."
+  ]
+}

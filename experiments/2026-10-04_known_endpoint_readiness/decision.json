@@ -1,0 +1,82 @@
+{
+  "status": "Q_complete_transport_and_input_feasibility_only",
+  "completed_utc": "2026-10-03T21:34:03.138714+00:00",
+  "http_only_requests": 4,
+  "curl_ready_new_known": [
+    "google-www",
+    "facebook-web"
+  ],
+  "curl_outlook_exclusion": "HTTP301; no follow or replacement",
+  "browser_registered": 6,
+  "browser_collected": 6,
+  "browser_strict_admitted": 6,
+  "browser_readout_sha256": "2a45e418fc63efbe2ebc0a906204df7a866eb5b68d1dac8bca04dab9a377d6ab",
+  "browser_design_sha256": "fe7cd5e3c31d5294cc31cbfd1d7085f1fe4cbd7e46a624e406bb44f8bbef67a7",
+  "zip_sha256": "21427297a9d15678901c6be22d91d8bac2b242cddd7bd27d7c5fb7eeb09f878f",
+  "new_model_forwards": 0,
+  "neural_fits": 0,
+  "calibrations": 0,
+  "all_preflight_excluded_from": [
+    "train",
+    "development",
+    "finaltest"
+  ],
+  "old_mapper_and_admissions_unchanged": true,
+  "label_contract_version": "Q_explicit_service_before_background_v1",
+  "subresource_inventory_not_admitted": "Observed background/subresource requests are not visits or independent samples; no scores produced.",
+  "next_bounded_experiment": {
+    "stage": "R_native_unadapted_known_retention",
+    "status": "selected_not_registered",
+    "question": "Do frozen native-adapted heads retain two source-known services absent from native adaptation under the same fresh cloud input contract?",
+    "services": {
+      "google-www": "source_known_native_unadapted",
+      "facebook-web": "source_known_native_unadapted",
+      "youtube": "native_adapted_control",
+      "spotify": "native_adapted_control"
+    },
+    "modes": [
+      "document_only",
+      "fullpage"
+    ],
+    "repetitions_per_cell": 3,
+    "planned_capture_sessions": 24,
+    "models": [
+      "A_original",
+      "B_source_continuation",
+      "T_temporal",
+      "K",
+      "L",
+      "M"
+    ],
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "planned_fits": 0,
+    "planned_calibrations": 0,
+    "cohort_role": "development_diagnostic",
+    "final_test_permitted": false,
+    "registration_required_before_capture": true,
+    "actual_R_captures": 0,
+    "actual_R_model_forwards": 0,
+    "primary_readouts": [
+      "argmax_accuracy_by_service_and_mode",
+      "correct_accept_count",
+      "known_wrong_accept_count",
+      "rejection_count",
+      "paired_per_session_prediction_changes"
+    ],
+    "interpretation_limits": [
+      "One cloud environment and four unauthenticated homepage endpoints; no service-wide generalization claim.",
+      "Three seeds share the same sessions and are not independent samples.",
+      "No new outside-class cohort in R; do not infer improved outside rejection or pool O samples into R.",
+      "Q six feasibility sessions remain permanently excluded from any model scores."
+    ],
+    "decision_rules": [
+      "If old models succeed but adapted models lose correctness, investigate preservation objective on source-known classes.",
+      "If all models fail on new classes, inspect embedding/domain mismatch; do not attribute the entire failure to forgetting.",
+      "If input admission fails, preserve missing cells and report partial cohort; do not refill based on outcome."
+    ]
+  }
+}

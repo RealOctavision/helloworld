@@ -1,0 +1,555 @@
+{
+  "passed": true,
+  "protocol_sha256": "b748d97089739d588ea08eb8e2f5f349ee9be7542fefd68549044aaa6a2f1c1b",
+  "prior_counts_sha256": "62e0f51dcce9e40a10ce6222c36ccede1c9c479fe79d552132ba48f32f7442e6",
+  "selection_sha256": "a12dab8965740cf99bd6aa2aa83338b706b1708dfcf76fcd0180b23d22f312c9",
+  "summary_sha256": "209026d8da0589fd5a217e2cbe184337e43e7c367624838c521d59054ebf74a7",
+  "source_count_from_saved_audit_rows_exact": true,
+  "native_boundary_day_checks": [
+    {
+      "day": 20250101,
+      "all_audited_valid_target_rows": 4409,
+      "included_past_valid_rows": 4409,
+      "complete_native_cutoff_join_match": true
+    },
+    {
+      "day": 20250325,
+      "all_audited_valid_target_rows": 9788,
+      "included_past_valid_rows": 262,
+      "complete_native_cutoff_join_match": true
+    }
+  ],
+  "prior_smoothing_exact": true,
+  "selection_recomputed": true,
+  "chosen_guard_recomputed": true,
+  "original_e1_files_unchanged": true,
+  "old_raw_and_selected_confusions_reproduced": 36,
+  "new_readout_metrics_checked": 72,
+  "max_metric_error": 2.731148640577885e-14,
+  "selection_precedes_all_new_readout_files": true,
+  "original_day_mapping_manifest_unchanged": true,
+  "checks": [
+    {
+      "job": "google_q1matched5000_teacher_e500_s301",
+      "dataset": "calibration_holdout",
+      "policy": "raw",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_teacher_e500_s301",
+      "dataset": "calibration_holdout",
+      "policy": "original_e1_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_teacher_e500_s301",
+      "dataset": "calibration_holdout",
+      "policy": "past_valid_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_teacher_e500_s301",
+      "dataset": "calibration_holdout",
+      "policy": "past_valid_lambda1",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_teacher_e500_s301",
+      "dataset": "202504",
+      "policy": "raw",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_teacher_e500_s301",
+      "dataset": "202504",
+      "policy": "original_e1_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_teacher_e500_s301",
+      "dataset": "202504",
+      "policy": "past_valid_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_teacher_e500_s301",
+      "dataset": "202504",
+      "policy": "past_valid_lambda1",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_teacher_e500_s301",
+      "dataset": "202505",
+      "policy": "raw",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_teacher_e500_s301",
+      "dataset": "202505",
+      "policy": "original_e1_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_teacher_e500_s301",
+      "dataset": "202505",
+      "policy": "past_valid_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_teacher_e500_s301",
+      "dataset": "202505",
+      "policy": "past_valid_lambda1",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s301",
+      "dataset": "calibration_holdout",
+      "policy": "raw",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s301",
+      "dataset": "calibration_holdout",
+      "policy": "original_e1_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s301",
+      "dataset": "calibration_holdout",
+      "policy": "past_valid_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s301",
+      "dataset": "calibration_holdout",
+      "policy": "past_valid_lambda1",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s301",
+      "dataset": "202504",
+      "policy": "raw",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s301",
+      "dataset": "202504",
+      "policy": "original_e1_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s301",
+      "dataset": "202504",
+      "policy": "past_valid_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s301",
+      "dataset": "202504",
+      "policy": "past_valid_lambda1",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s301",
+      "dataset": "202505",
+      "policy": "raw",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s301",
+      "dataset": "202505",
+      "policy": "original_e1_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s301",
+      "dataset": "202505",
+      "policy": "past_valid_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s301",
+      "dataset": "202505",
+      "policy": "past_valid_lambda1",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s301",
+      "dataset": "calibration_holdout",
+      "policy": "raw",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s301",
+      "dataset": "calibration_holdout",
+      "policy": "original_e1_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s301",
+      "dataset": "calibration_holdout",
+      "policy": "past_valid_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s301",
+      "dataset": "calibration_holdout",
+      "policy": "past_valid_lambda1",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s301",
+      "dataset": "202504",
+      "policy": "raw",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s301",
+      "dataset": "202504",
+      "policy": "original_e1_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s301",
+      "dataset": "202504",
+      "policy": "past_valid_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s301",
+      "dataset": "202504",
+      "policy": "past_valid_lambda1",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s301",
+      "dataset": "202505",
+      "policy": "raw",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s301",
+      "dataset": "202505",
+      "policy": "original_e1_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s301",
+      "dataset": "202505",
+      "policy": "past_valid_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s301",
+      "dataset": "202505",
+      "policy": "past_valid_lambda1",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_teacher_e500_s302",
+      "dataset": "calibration_holdout",
+      "policy": "raw",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_teacher_e500_s302",
+      "dataset": "calibration_holdout",
+      "policy": "original_e1_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_teacher_e500_s302",
+      "dataset": "calibration_holdout",
+      "policy": "past_valid_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_teacher_e500_s302",
+      "dataset": "calibration_holdout",
+      "policy": "past_valid_lambda1",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_teacher_e500_s302",
+      "dataset": "202504",
+      "policy": "raw",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_teacher_e500_s302",
+      "dataset": "202504",
+      "policy": "original_e1_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_teacher_e500_s302",
+      "dataset": "202504",
+      "policy": "past_valid_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_teacher_e500_s302",
+      "dataset": "202504",
+      "policy": "past_valid_lambda1",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_teacher_e500_s302",
+      "dataset": "202505",
+      "policy": "raw",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_teacher_e500_s302",
+      "dataset": "202505",
+      "policy": "original_e1_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_teacher_e500_s302",
+      "dataset": "202505",
+      "policy": "past_valid_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_teacher_e500_s302",
+      "dataset": "202505",
+      "policy": "past_valid_lambda1",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s302",
+      "dataset": "calibration_holdout",
+      "policy": "raw",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s302",
+      "dataset": "calibration_holdout",
+      "policy": "original_e1_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s302",
+      "dataset": "calibration_holdout",
+      "policy": "past_valid_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s302",
+      "dataset": "calibration_holdout",
+      "policy": "past_valid_lambda1",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s302",
+      "dataset": "202504",
+      "policy": "raw",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s302",
+      "dataset": "202504",
+      "policy": "original_e1_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s302",
+      "dataset": "202504",
+      "policy": "past_valid_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s302",
+      "dataset": "202504",
+      "policy": "past_valid_lambda1",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s302",
+      "dataset": "202505",
+      "policy": "raw",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s302",
+      "dataset": "202505",
+      "policy": "original_e1_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s302",
+      "dataset": "202505",
+      "policy": "past_valid_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s302",
+      "dataset": "202505",
+      "policy": "past_valid_lambda1",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s302",
+      "dataset": "calibration_holdout",
+      "policy": "raw",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s302",
+      "dataset": "calibration_holdout",
+      "policy": "original_e1_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s302",
+      "dataset": "calibration_holdout",
+      "policy": "past_valid_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s302",
+      "dataset": "calibration_holdout",
+      "policy": "past_valid_lambda1",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s302",
+      "dataset": "202504",
+      "policy": "raw",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s302",
+      "dataset": "202504",
+      "policy": "original_e1_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s302",
+      "dataset": "202504",
+      "policy": "past_valid_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s302",
+      "dataset": "202504",
+      "policy": "past_valid_lambda1",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s302",
+      "dataset": "202505",
+      "policy": "raw",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s302",
+      "dataset": "202505",
+      "policy": "original_e1_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s302",
+      "dataset": "202505",
+      "policy": "past_valid_selected",
+      "independent_f1": true,
+      "confusion_exact": true
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s302",
+      "dataset": "202505",
+      "policy": "past_valid_lambda1",
+      "independent_f1": true,
+      "confusion_exact": true
+    }
+  ],
+  "prior_does_not_use_tune_holdout_or_future_record_ids": [
+    {
+      "dataset": "tune",
+      "prior_source_id_overlap": 0
+    },
+    {
+      "dataset": "calibration_holdout",
+      "prior_source_id_overlap": 0
+    },
+    {
+      "dataset": "202504",
+      "prior_source_id_overlap": 0
+    },
+    {
+      "dataset": "202505",
+      "prior_source_id_overlap": 0
+    }
+  ]
+}

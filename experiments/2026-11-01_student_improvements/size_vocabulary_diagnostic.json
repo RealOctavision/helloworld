@@ -1,0 +1,155 @@
+{
+  "records": [
+    {
+      "cohort": "google_only20",
+      "seed": 201,
+      "train_size_categories": 1238,
+      "packet_changed_fraction": 0.9740436338912553,
+      "original_unseen_packet_fraction": 0.0008898754174415581,
+      "rounded_unseen_packet_fraction": 0.01941728158057872,
+      "original_any_unseen_flow_fraction": 0.01875,
+      "rounded_any_unseen_flow_fraction": 0.1365
+    },
+    {
+      "cohort": "google_only20",
+      "seed": 202,
+      "train_size_categories": 1242,
+      "packet_changed_fraction": 0.9740436338912553,
+      "original_unseen_packet_fraction": 0.0008098866158737777,
+      "rounded_unseen_packet_fraction": 0.0018397424360589516,
+      "original_any_unseen_flow_fraction": 0.0175,
+      "rounded_any_unseen_flow_fraction": 0.02825
+    },
+    {
+      "cohort": "google_only20",
+      "seed": 203,
+      "train_size_categories": 1259,
+      "packet_changed_fraction": 0.9740436338912553,
+      "original_unseen_packet_fraction": 0.000619913212150299,
+      "rounded_unseen_packet_fraction": 0.01882736416901634,
+      "original_any_unseen_flow_fraction": 0.01425,
+      "rounded_any_unseen_flow_fraction": 0.1355
+    },
+    {
+      "cohort": "google_only20",
+      "seed": 204,
+      "train_size_categories": 1253,
+      "packet_changed_fraction": 0.9740436338912553,
+      "original_unseen_packet_fraction": 0.0004999300097986282,
+      "rounded_unseen_packet_fraction": 0.016237726718259442,
+      "original_any_unseen_flow_fraction": 0.00975,
+      "rounded_any_unseen_flow_fraction": 0.0815
+    },
+    {
+      "cohort": "google_only20",
+      "seed": 205,
+      "train_size_categories": 1256,
+      "packet_changed_fraction": 0.9740436338912553,
+      "original_unseen_packet_fraction": 0.0005899174115623813,
+      "rounded_unseen_packet_fraction": 0.015337852700621914,
+      "original_any_unseen_flow_fraction": 0.014,
+      "rounded_any_unseen_flow_fraction": 0.06075
+    },
+    {
+      "cohort": "non_google13",
+      "seed": 201,
+      "train_size_categories": 1230,
+      "packet_changed_fraction": 0.9901374045801526,
+      "original_unseen_packet_fraction": 0.001267175572519084,
+      "rounded_unseen_packet_fraction": 0.031297709923664124,
+      "original_any_unseen_flow_fraction": 0.027307692307692307,
+      "rounded_any_unseen_flow_fraction": 0.1346153846153846
+    },
+    {
+      "cohort": "non_google13",
+      "seed": 202,
+      "train_size_categories": 1212,
+      "packet_changed_fraction": 0.9901374045801526,
+      "original_unseen_packet_fraction": 0.0018778625954198474,
+      "rounded_unseen_packet_fraction": 0.028610687022900764,
+      "original_any_unseen_flow_fraction": 0.03538461538461538,
+      "rounded_any_unseen_flow_fraction": 0.12192307692307693
+    },
+    {
+      "cohort": "non_google13",
+      "seed": 203,
+      "train_size_categories": 1226,
+      "packet_changed_fraction": 0.9901374045801526,
+      "original_unseen_packet_fraction": 0.0020763358778625954,
+      "rounded_unseen_packet_fraction": 0.026274809160305345,
+      "original_any_unseen_flow_fraction": 0.03576923076923077,
+      "rounded_any_unseen_flow_fraction": 0.08115384615384616
+    },
+    {
+      "cohort": "non_google13",
+      "seed": 204,
+      "train_size_categories": 1227,
+      "packet_changed_fraction": 0.9901374045801526,
+      "original_unseen_packet_fraction": 0.0015419847328244274,
+      "rounded_unseen_packet_fraction": 0.03546564885496183,
+      "original_any_unseen_flow_fraction": 0.02923076923076923,
+      "rounded_any_unseen_flow_fraction": 0.24923076923076923
+    },
+    {
+      "cohort": "non_google13",
+      "seed": 205,
+      "train_size_categories": 1208,
+      "packet_changed_fraction": 0.9901374045801526,
+      "original_unseen_packet_fraction": 0.002381679389312977,
+      "rounded_unseen_packet_fraction": 0.03398473282442748,
+      "original_any_unseen_flow_fraction": 0.04153846153846154,
+      "rounded_any_unseen_flow_fraction": 0.16423076923076924
+    },
+    {
+      "cohort": "google_included20",
+      "seed": 201,
+      "train_size_categories": 1267,
+      "packet_changed_fraction": 0.97744762061111,
+      "original_unseen_packet_fraction": 0.000646405778662453,
+      "rounded_unseen_packet_fraction": 0.014108062629537666,
+      "original_any_unseen_flow_fraction": 0.01175,
+      "rounded_any_unseen_flow_fraction": 0.05525
+    },
+    {
+      "cohort": "google_included20",
+      "seed": 202,
+      "train_size_categories": 1267,
+      "packet_changed_fraction": 0.97744762061111,
+      "original_unseen_packet_fraction": 0.000441197594960087,
+      "rounded_unseen_packet_fraction": 0.013789989944798998,
+      "original_any_unseen_flow_fraction": 0.01,
+      "rounded_any_unseen_flow_fraction": 0.05325
+    },
+    {
+      "cohort": "google_included20",
+      "seed": 203,
+      "train_size_categories": 1272,
+      "packet_changed_fraction": 0.97744762061111,
+      "original_unseen_packet_fraction": 0.0005951037327368616,
+      "rounded_unseen_packet_fraction": 0.013789989944798998,
+      "original_any_unseen_flow_fraction": 0.01075,
+      "rounded_any_unseen_flow_fraction": 0.05325
+    },
+    {
+      "cohort": "google_included20",
+      "seed": 204,
+      "train_size_categories": 1267,
+      "packet_changed_fraction": 0.97744762061111,
+      "original_unseen_packet_fraction": 0.0004719788225154419,
+      "rounded_unseen_packet_fraction": 0.030627321417578134,
+      "original_any_unseen_flow_fraction": 0.011,
+      "rounded_any_unseen_flow_fraction": 0.10325
+    },
+    {
+      "cohort": "google_included20",
+      "seed": 205,
+      "train_size_categories": 1268,
+      "packet_changed_fraction": 0.97744762061111,
+      "original_unseen_packet_fraction": 0.0005643225051815067,
+      "rounded_unseen_packet_fraction": 0.01927930885883729,
+      "original_any_unseen_flow_fraction": 0.01125,
+      "rounded_any_unseen_flow_fraction": 0.10225
+    }
+  ],
+  "definition": "Seen means at least one valid January training packet of this exact clipped byte size; per seed vocabulary; no fitting."
+}

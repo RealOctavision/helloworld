@@ -1,0 +1,56 @@
+{
+  "frozen_utc": "2026-11-14T13:05:15Z",
+  "model": "Existing pretrained M2 pooled448 CNN; 695593 trainable parameters; stable algebraic log-space GeM",
+  "pretrained_checkpoint": "research/2026-09-22_plan_support/models/30pktTCNET_256_CESNET_QUIC22_Week46_Domains.pth",
+  "pretrained_sha256": "dc4b3333388239ac25b8c028c922965e2333cc151dd5fad951950099e86fabc4",
+  "train_months": [
+    202407,
+    202501,
+    202503
+  ],
+  "target_months": {
+    "202407": 202410,
+    "202501": 202504,
+    "202503": 202504
+  },
+  "primary_confirmation": "202407 to 202410; no performance from these transformation arms used to choose method",
+  "discovery_replication": "202501 to 202504; already used for method selection",
+  "recent_training_tradeoff": "202503 to 202504; already inspected with HGB",
+  "exposure_caveat": "All 12 months type prevalence and some historical experiments were previously inspected. July-to-October is a new evaluation of the frozen method, not a completely unseen dataset. No claim of external dataset validation.",
+  "seeds": [
+    801,
+    802,
+    803,
+    804,
+    805
+  ],
+  "arms": [
+    "raw",
+    "zero8",
+    "drop_long"
+  ],
+  "transformation": "drop_long removes datagrams having any QP & 31 bit among original first 30, stably compacts remaining entries, preserves original per-packet IPT, zero-pads. No refill and no empty fallback. zero8 zeros all three channels at positions 0..7. Same processing in train/validation/test.",
+  "train_per_class": 200,
+  "validation_per_class": 100,
+  "validation": "Fixed source-month-only class-balanced holdout after raw-PPI exact grouping and conflicting-label quarantine; no future labels in curation or selection. All arms same IDs. Transformed collisions retained and counted.",
+  "epochs": 50,
+  "batch_size": 128,
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "warmup_epochs": 5,
+  "optimizer": "AdamW; linear warmup then cosine to zero; no clipping of finite gradients",
+  "bn": "Pretrained running statistics frozen; affine trainable; GeM p trainable",
+  "checkpoint_selection": "Within-source-month validation Macro-F1, then lower CE, then earlier epoch; exactly 50 epochs per fit",
+  "device": "local Apple MPS FP32; deterministic algorithms requested; CPU/MPS forward agreement preflight",
+  "test_policy": "Train all 45 fits before evaluating any target model scores. No hyperparameter or rule changes after target evaluation. Natural full 20-class target populations. Common exclusion of train-input matches is secondary.",
+  "decision_rule": "Recommend advancing the method only if drop_long gains at least 2 percentage points mean Macro-F1 over raw in both discovery replication and July-to-October, with paired 5-seed t95 lower bound >0, and beats zero8 on July-to-October. Report recent-training penalty and per-service/empty-flow effects; this is a practical screening criterion, not a publication guarantee.",
+  "source_hashes_reused_from_prior_audit": true,
+  "manifest_sha256": "25d7c65e4ad1de8ed1400c60f73cd173ecf37cba1844c4f269b9af806e290c0a",
+  "code_sha256": {
+    "model.py": "acbc031c0bf4ba85bf214f066542ee34b3b81063358730f7494925f50e938faf",
+    "run.py": "0eef6dbddd841a0c11a7b9d899eade687ba7253c6231830f3f3a4f43127c1f9a",
+    "prepare.py": "2c21bf6b23073ba2257b32c473b5592fc989ab2113c58fd941582aea486d00b6",
+    "preflight.py": "ac6e06adb68d0457e70a988e39570d91bbca6f56fca4a976997b45b82ca8d362"
+  },
+  "preflight_sha256": "187e552a78830e9abf228162ba787086129adaceab92e602344a0e688485300b"
+}

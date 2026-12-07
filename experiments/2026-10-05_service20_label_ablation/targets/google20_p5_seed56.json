@@ -1,0 +1,30 @@
+{
+  "binding": {
+    "checkpoint_sha256": "82b307eb2ea3c233a0e01b0bc6f8fb6b126a85a48548461bb7387d64c9245709",
+    "train_sha256": "a2ee17df360601c60ba6599f39ea2edfc4cda2db20a47620a02b57cd98fdef18",
+    "packets": 5,
+    "classes": [
+      "youtube",
+      "instagram",
+      "tiktok",
+      "snapchat",
+      "spotify",
+      "discord",
+      "google-www",
+      "google-play",
+      "google-services",
+      "google-gstatic",
+      "google-usercontent",
+      "google-authentication",
+      "google-fonts",
+      "google-drive",
+      "google-docs",
+      "google-translate",
+      "google-ads",
+      "google-safebrowsing",
+      "google-imasdk",
+      "google-calendar"
+    ]
+  },
+  "sha256": "4a6c342ef4ec74a5e6c915401b75b539d92322dc711a9c2518a5a830dd26e774"
+}

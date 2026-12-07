@@ -1,0 +1,158 @@
+{
+  "split": "purchase",
+  "n": 1024,
+  "selection": "151edb05239f4c8dcec256c0d1d86103c2fcafd1ebc55b4798afc509ea3ab422",
+  "panel": "64484ae17e025d431e5e458b88e2d2c2c39c95bc61b4f755105107da0795b312",
+  "fit_receipt_before_disclosure": null,
+  "utc": "2026-11-07T00:38:09.414622+00:00",
+  "raw_queried": 1024,
+  "counts": {
+    "chrome-remotedesktop": 6,
+    "google-www": 71,
+    "google-gstatic": 48,
+    "google-fonts": 42,
+    "apple-privaterelay": 3,
+    "instagram": 47,
+    "default-background": 50,
+    "google-usercontent": 27,
+    "google-calendar": 12,
+    "google-services": 55,
+    "youtube": 63,
+    "whatsapp": 5,
+    "google-play": 56,
+    "discord": 40,
+    "google-background": 45,
+    "facebook-media": 34,
+    "cedexis": 3,
+    "google-photos": 4,
+    "facebook-graph": 39,
+    "google-ads": 51,
+    "facebook-web": 20,
+    "dns-doh": 23,
+    "snapchat": 25,
+    "google-translate": 20,
+    "google-autofill": 15,
+    "spotify": 59,
+    "cloudflare-cdnjs": 7,
+    "google-safebrowsing": 29,
+    "google-authentication": 19,
+    "facebook-rupload": 2,
+    "openx": 8,
+    "facebook-connect": 12,
+    "connectad": 5,
+    "jsdelivr": 6,
+    "tawkto": 2,
+    "tiktok": 2,
+    "usercentrics": 1,
+    "firebase-crashlytics": 1,
+    "google-recaptcha": 1,
+    "fontawesome": 5,
+    "forum24": 2,
+    "csgo-market": 3,
+    "chess-com": 2,
+    "google-drive": 4,
+    "joinhoney": 5,
+    "google-docs": 6,
+    "sme-sk": 2,
+    "hubspot": 4,
+    "facebook-messenger": 6,
+    "overleaf-compile": 3,
+    "google-imasdk": 2,
+    "google-scholar": 1,
+    "alza-webapi": 1,
+    "google-colab": 2,
+    "kiwi-com": 2,
+    "playradio": 3,
+    "microsoft-substrate": 1,
+    "microsoft-outlook": 3,
+    "google-pay": 3,
+    "etoro": 1,
+    "easybrain": 1,
+    "xhamster": 2,
+    "facebook-gamesgraph": 1,
+    "medium": 1
+  },
+  "mapped": 678,
+  "supports": [
+    {
+      "service": "youtube",
+      "n": 63
+    },
+    {
+      "service": "instagram",
+      "n": 47
+    },
+    {
+      "service": "tiktok",
+      "n": 2
+    },
+    {
+      "service": "snapchat",
+      "n": 25
+    },
+    {
+      "service": "spotify",
+      "n": 59
+    },
+    {
+      "service": "discord",
+      "n": 40
+    },
+    {
+      "service": "google-www",
+      "n": 71
+    },
+    {
+      "service": "google-play",
+      "n": 56
+    },
+    {
+      "service": "google-services",
+      "n": 55
+    },
+    {
+      "service": "google-gstatic",
+      "n": 48
+    },
+    {
+      "service": "google-usercontent",
+      "n": 27
+    },
+    {
+      "service": "google-authentication",
+      "n": 19
+    },
+    {
+      "service": "google-fonts",
+      "n": 42
+    },
+    {
+      "service": "google-drive",
+      "n": 4
+    },
+    {
+      "service": "google-docs",
+      "n": 6
+    },
+    {
+      "service": "google-translate",
+      "n": 20
+    },
+    {
+      "service": "google-ads",
+      "n": 51
+    },
+    {
+      "service": "google-safebrowsing",
+      "n": 29
+    },
+    {
+      "service": "google-imasdk",
+      "n": 2
+    },
+    {
+      "service": "google-calendar",
+      "n": 12
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "bytes": 123464,
+  "sha256": "809069990346a4795ab007f3ea64e929f0900a6d0505831f901461b2661ed833",
+  "files": {
+    "code/run_ucdavis19_date_validation.py": {
+      "bytes": 4731,
+      "sha256": "fdfab0659b47ccfe52d6dc9447abf8864aca7842b7a4f266fa2e8aa654bdf713"
+    },
+    "code/run_ucdavis19_date_validation_v1.py": {
+      "bytes": 4441,
+      "sha256": "6036a8576fb830d69094806854a0588042666a059b51923f12b7f135121cb23d"
+    },
+    "ucdavis19_second_date_block/first30_head.npz": {
+      "bytes": 24508,
+      "sha256": "dae409d0622f45f2fdec5b360ee2245453ce10a65baddc192079b73ab26081bf"
+    },
+    "ucdavis19_second_date_block/first30_predictions.npz": {
+      "bytes": 15587,
+      "sha256": "07b6869b5554a4fbdb2f4208f9b11e192b8e84f5e951141c8953bae07c09cf04"
+    },
+    "ucdavis19_second_date_block/mix50_head.npz": {
+      "bytes": 24688,
+      "sha256": "ab2d163eddb4ac0266a1841658000e3e24e3142ba3dc80390f7ad9a16bb370a9"
+    },
+    "ucdavis19_second_date_block/mix50_predictions.npz": {
+      "bytes": 15447,
+      "sha256": "746c27fcdbf0acddd21f071a2a0c42f8e6516ae7d915eefd97bedf07ff0b6f11"
+    },
+    "ucdavis19_second_date_block/one_second_head.npz": {
+      "bytes": 24791,
+      "sha256": "453fd20614aec316eead04f4fca19c6ec7462a12f7921047d33627d4b1442a75"
+    },
+    "ucdavis19_second_date_block/one_second_predictions.npz": {
+      "bytes": 15402,
+      "sha256": "cfc3565023d1fcf5203526ae693cb8852cd4740e356816c0c3549412d4603ad7"
+    },
+    "ucdavis19_second_date_block/plan.json": {
+      "bytes": 2139,
+      "sha256": "8590db6fe0e2b77185a5f3d6eb553adef36f45a0dda5b3178485d0d73808a51a"
+    },
+    "ucdavis19_second_date_block/split.npz": {
+      "bytes": 31364,
+      "sha256": "2e9e2881a4bfa919e3676e734bc87645e0eaeecf245af65446981388450432b0"
+    },
+    "ucdavis19_second_date_block/summary.json": {
+      "bytes": 6108,
+      "sha256": "3e6a17caf36cc26e4ee28b55f09a8a783e1dc5c5e29e29524c0cc5c9997e46ad"
+    },
+    "ucdavis19_second_date_block.log": {
+      "bytes": 5116,
+      "sha256": "efa449a867e74021b9bca78858e61876eccbe6b727c937d4865e590006876a3d"
+    },
+    "ucdavis19_second_date_block_queue.json": {
+      "bytes": 58,
+      "sha256": "47976e8230c1d503a8ddd419609d9921d3f8005efa82d8df6fccf0d017ad1133"
+    }
+  }
+}

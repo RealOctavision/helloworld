@@ -1,0 +1,18 @@
+{
+  "files": {
+    "experiments/2026-11-07_overnight_bridge/literature16k/baselines.py": "46652729797060a939fc3688bae208f451bddeda60ad38b94fcc20e094a4fa63",
+    "experiments/2026-11-07_overnight_bridge/literature16k/PLAN.md": "bf2d651bfeed79279f23884529d423afaeb3726a29167eda2382fb92aba72e76",
+    "experiments/2026-11-07_overnight_bridge/paired_five/design.json": "da16d7bc1706e77d0060a7aff2f965e336744ac8e1234329d09a67189d44944c",
+    "experiments/2026-10-30_midterm_restart/models.py": "8e01ad21e877e7c9e54b69eb73f2283ebe1367a7a6392853d0583216dfbd16b1",
+    "experiments/2026-10-30_midterm_restart/config.json": "f1b4de11292ae7bbd0d4a76f47deedf6f63798e8edc509e55a2a82f9ed8409fa",
+    "side_experiments/2026-11-05_all_services/benchmark/baseline_models.py": "26936a3987548be20e3d11a6c422ad627fff8a615911093b32d750b39c4b2106",
+    "experiments/2026-11-06_mixed20_paired_final/review/tabular_baseline/model_cost.csv": "a1b6c7ebbd9754e7b702d349cb80cdb0683b2615c0dc94e3d8142c23bc35caf5"
+  },
+  "seeds": [
+    301,
+    302,
+    303,
+    304,
+    305
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "bytes": 63780288,
+  "sha256": "06a092d054d3d2f3066a496c5ad5b7454d4240a9ba2f836393312993effa9b1f",
+  "files": {
+    "code/run_deadline_500ms_adaptation.py": {
+      "bytes": 10866,
+      "sha256": "87bc4c20d3e64cebf2c9e9b29f14038f196ec30be4b1eb99369ed1412984b32a"
+    },
+    "code/run_deadline_latency_budget.py": {
+      "bytes": 10035,
+      "sha256": "b87e3d3dd95a745b5ca5dd0ba02f4da954a0732b2b15a455320a5459bba50886"
+    },
+    "code/run_teacher_outlier_exposure.py": {
+      "bytes": 13500,
+      "sha256": "56023334dddac10f9005ef282bf5105a8e42aa10bdbe707583ba74e2b51170cc"
+    },
+    "deadline_staged_compute_cost.json": {
+      "bytes": 15704,
+      "sha256": "18d738705e464e5d073328821dbffa88b661f80ab739d76beb66ecb71dcf9b18"
+    },
+    "deadline_teacher_500ms_adaptation/202503_predictions.npz": {
+      "bytes": 14115201,
+      "sha256": "6a4f730111e764f3f92744803e762aee5af2c3691d79434c09abe70b8c292087"
+    },
+    "deadline_teacher_500ms_adaptation/202504_predictions.npz": {
+      "bytes": 14407237,
+      "sha256": "dbe659702ae18532943d2e6fd38cff0c9f5d06bc4bf1e3cbda58fc8056235faf"
+    },
+    "deadline_teacher_500ms_adaptation/202505_predictions.npz": {
+      "bytes": 14529310,
+      "sha256": "0beacd9dd0c4c9ba4104520bfa4421621ce59d1d06069c84acacfdd8232e3641"
+    },
+    "deadline_teacher_500ms_adaptation/QUIC22_Week47_predictions.npz": {
+      "bytes": 17053006,
+      "sha256": "ea954ab4125501a8d4a844814e44ac489856c1f94792eaf33742332a42a75197"
+    },
+    "deadline_teacher_500ms_adaptation/calibration.json": {
+      "bytes": 279,
+      "sha256": "0827a253ebb3ec21e47aa3cae17325e122f4070af908929ae3f59757ab56d05c"
+    },
+    "deadline_teacher_500ms_adaptation/comparison.csv": {
+      "bytes": 793,
+      "sha256": "8ae5531cb4d23ed7831f4a6718a4b47d281438d43ae87ebb4fcc525eaf30d336"
+    },
+    "deadline_teacher_500ms_adaptation/plan.json": {
+      "bytes": 4056,
+      "sha256": "ba7763a04c67017c6abe13a90634f1f5826fc419668ef011e0d901beb39cf575"
+    },
+    "deadline_teacher_500ms_adaptation/progress.json": {
+      "bytes": 67,
+      "sha256": "4c60a19bfa1e70f5b63efd091bd70a42f74aa9b56937c300a9266402b91757c6"
+    },
+    "deadline_teacher_500ms_adaptation/readout.json": {
+      "bytes": 2120,
+      "sha256": "b13ad7f15c830b00bb9b727eba01db068d1887d0493e1a2b435424b99870eafe"
+    },
+    "deadline_teacher_500ms_adaptation/summary.json": {
+      "bytes": 423838,
+      "sha256": "d699fde2d495b5b0d037bdc17c035220458d620ab757c485388df80a1d77a453"
+    },
+    "deadline_teacher_500ms_adaptation/validation_predictions.npz": {
+      "bytes": 295268,
+      "sha256": "ef76b41fa97e31f9f3fee005b1b4b99847334e099118562911a306613f234673"
+    },
+    "deadline_teacher_500ms_adaptation.log": {
+      "bytes": 4814,
+      "sha256": "3dd84fb26c25d609cce659cef744952e36ca6364c3a31c12b55ad56848eda4b2"
+    },
+    "deadline_teacher_500ms_adaptation_process.json": {
+      "bytes": 58,
+      "sha256": "b52944e7d7be53fad7c038fc0f09b10bd45ddc32e567d689c2d7096bd826eb3d"
+    },
+    "deadline_time_shift_diagnostic.json": {
+      "bytes": 42368,
+      "sha256": "9fb858ef9744924be41fd523c83f220d31fe98c26dab78215a4ab9f479576a74"
+    },
+    "scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_500ms/best.pt": {
+      "bytes": 3661447,
+      "sha256": "05470032a9b1914e88bc91cf2b5ce9678312fc9837dce84848c537115fd87d74"
+    },
+    "scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_500ms/config.json": {
+      "bytes": 598,
+      "sha256": "5b5aee57af633391dad58c1011d144956f40019e30706402b483354ed43e83c7"
+    },
+    "scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_500ms/history.csv": {
+      "bytes": 1649,
+      "sha256": "f710f7e2995b49dac93e41479c28b026134a174e297be38ae8e0af89cd9a627d"
+    },
+    "scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_500ms/metrics.json": {
+      "bytes": 9710,
+      "sha256": "8990af1faf1ad9cca56b2b06a82768f3370f4efd5ef06b5006fa98aabc025790"
+    },
+    "scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_500ms/validation_predictions.npz": {
+      "bytes": 1693,
+      "sha256": "db1ff1f9c1918250dff028690b3bfbd34e4e3d72d745f22ef568cfc23abf58bd"
+    }
+  }
+}

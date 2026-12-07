@@ -1,0 +1,15 @@
+{
+  "checked": [
+    {
+      "partition_store": "data",
+      "rows": 10000000,
+      "nonzero_first_ipt": 0
+    },
+    {
+      "partition_store": "medium",
+      "rows": 1307507,
+      "nonzero_first_ipt": 0
+    }
+  ],
+  "scope": "Canonical XS evaluation population and selected M training population; metadata contract only, no test predictions or scores."
+}

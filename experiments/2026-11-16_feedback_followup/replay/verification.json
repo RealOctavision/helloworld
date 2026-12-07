@@ -1,0 +1,32 @@
+{
+  "flows": 64,
+  "packet_events": 1665,
+  "source": "first64 of the previously verified 4096-row M confirmation sample; not a performance estimate",
+  "incremental_batch_prediction_parity": true,
+  "truth_only_returned_at_end": true,
+  "duplicate_and_out_of_order_rejected": true,
+  "torch_version": "2.14.0",
+  "xgboost_version": "3.4.1",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "threads": 2,
+  "warmup": 10,
+  "repeats": 100,
+  "batch": 1,
+  "timing_scope": "input validation/conversion, features, model, bias; excludes collection, wait, HTTP, queue and file loading",
+  "steady_ms": {
+    "early": {
+      "p50": 0.617833,
+      "p95": 0.70531695,
+      "p99": 0.7496714200000001
+    },
+    "final": {
+      "p50": 3.766,
+      "p95": 4.2165673,
+      "p99": 4.3677041700000006
+    }
+  },
+  "manifest_sha256": "95a7230a5ec4c13d822236e64cc766d1dea4daf2961fec2c6c84df2a42d59081",
+  "full_stats_passed_to_classifier_only_at_end": true,
+  "cpu": "Apple M5",
+  "cpu_observation": "machdep.cpu.brand_string on the same local machine"
+}

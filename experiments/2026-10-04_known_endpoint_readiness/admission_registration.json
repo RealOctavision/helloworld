@@ -1,0 +1,9 @@
+{
+  "registered_utc": "2026-10-03T21:29:19.686945+00:00",
+  "stage": "Q_browser_offline_admission",
+  "status": "registered_before_download_and_admission",
+  "browser_design_sha256": "fe7cd5e3c31d5294cc31cbfd1d7085f1fe4cbd7e46a624e406bb44f8bbef67a7",
+  "parser_sha256": "9fa10eedf21b7ddd0889be45081b878751fa6e7f0a72ebba0249247705780d07",
+  "contract_change": "None: pinned N functions and Q label contract remain frozen",
+  "model_forwards": 0
+}

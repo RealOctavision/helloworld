@@ -1,0 +1,724 @@
+{
+  "created_utc": "2026-11-01T17:35:57.715600+00:00",
+  "purpose": "User-authorized seven-hour scaling exploration; original campaigns preserved.",
+  "user_start_utc": "2026-11-01T17:27:32Z",
+  "user_deadline_utc": "2026-11-02T00:27:32Z",
+  "train_stop_utc": "2026-11-01T23:40:00Z",
+  "recovery_reserve_seconds": 180,
+  "seeds": [
+    301,
+    302
+  ],
+  "jobs": [
+    {
+      "id": "google_jan200_baseline_e500_s301",
+      "dataset": "google_jan200",
+      "cohort": "google_only20",
+      "variant": "baseline",
+      "seed": 301,
+      "max_epochs": 500,
+      "priority": 1,
+      "optional": false
+    },
+    {
+      "id": "google_jan200_baseline_e500_s302",
+      "dataset": "google_jan200",
+      "cohort": "google_only20",
+      "variant": "baseline",
+      "seed": 302,
+      "max_epochs": 500,
+      "priority": 2,
+      "optional": false
+    },
+    {
+      "id": "google_jan200_wide4_e500_s301",
+      "dataset": "google_jan200",
+      "cohort": "google_only20",
+      "variant": "wide4",
+      "seed": 301,
+      "max_epochs": 500,
+      "priority": 3,
+      "optional": false
+    },
+    {
+      "id": "google_jan200_wide4_e500_s302",
+      "dataset": "google_jan200",
+      "cohort": "google_only20",
+      "variant": "wide4",
+      "seed": 302,
+      "max_epochs": 500,
+      "priority": 4,
+      "optional": false
+    },
+    {
+      "id": "google_jan200_hybrid_jitter_e500_s301",
+      "dataset": "google_jan200",
+      "cohort": "google_only20",
+      "variant": "hybrid_jitter",
+      "seed": 301,
+      "max_epochs": 500,
+      "priority": 5,
+      "optional": false
+    },
+    {
+      "id": "google_jan200_hybrid_jitter_e500_s302",
+      "dataset": "google_jan200",
+      "cohort": "google_only20",
+      "variant": "hybrid_jitter",
+      "seed": 302,
+      "max_epochs": 500,
+      "priority": 6,
+      "optional": false
+    },
+    {
+      "id": "google_jan5000_baseline_e500_s301",
+      "dataset": "google_jan5000",
+      "cohort": "google_only20",
+      "variant": "baseline",
+      "seed": 301,
+      "max_epochs": 500,
+      "priority": 7,
+      "optional": false
+    },
+    {
+      "id": "google_jan5000_baseline_e500_s302",
+      "dataset": "google_jan5000",
+      "cohort": "google_only20",
+      "variant": "baseline",
+      "seed": 302,
+      "max_epochs": 500,
+      "priority": 8,
+      "optional": false
+    },
+    {
+      "id": "google_jan5000_wide4_e500_s301",
+      "dataset": "google_jan5000",
+      "cohort": "google_only20",
+      "variant": "wide4",
+      "seed": 301,
+      "max_epochs": 500,
+      "priority": 9,
+      "optional": false
+    },
+    {
+      "id": "google_jan5000_wide4_e500_s302",
+      "dataset": "google_jan5000",
+      "cohort": "google_only20",
+      "variant": "wide4",
+      "seed": 302,
+      "max_epochs": 500,
+      "priority": 10,
+      "optional": false
+    },
+    {
+      "id": "google_jan5000_hybrid_jitter_e500_s301",
+      "dataset": "google_jan5000",
+      "cohort": "google_only20",
+      "variant": "hybrid_jitter",
+      "seed": 301,
+      "max_epochs": 500,
+      "priority": 11,
+      "optional": false
+    },
+    {
+      "id": "google_jan5000_hybrid_jitter_e500_s302",
+      "dataset": "google_jan5000",
+      "cohort": "google_only20",
+      "variant": "hybrid_jitter",
+      "seed": 302,
+      "max_epochs": 500,
+      "priority": 12,
+      "optional": false
+    },
+    {
+      "id": "google_jan20000_baseline_e500_s301",
+      "dataset": "google_jan20000",
+      "cohort": "google_only20",
+      "variant": "baseline",
+      "seed": 301,
+      "max_epochs": 500,
+      "priority": 13,
+      "optional": false
+    },
+    {
+      "id": "google_jan20000_baseline_e500_s302",
+      "dataset": "google_jan20000",
+      "cohort": "google_only20",
+      "variant": "baseline",
+      "seed": 302,
+      "max_epochs": 500,
+      "priority": 14,
+      "optional": false
+    },
+    {
+      "id": "google_jan20000_wide4_e500_s301",
+      "dataset": "google_jan20000",
+      "cohort": "google_only20",
+      "variant": "wide4",
+      "seed": 301,
+      "max_epochs": 500,
+      "priority": 15,
+      "optional": false
+    },
+    {
+      "id": "google_jan20000_wide4_e500_s302",
+      "dataset": "google_jan20000",
+      "cohort": "google_only20",
+      "variant": "wide4",
+      "seed": 302,
+      "max_epochs": 500,
+      "priority": 16,
+      "optional": false
+    },
+    {
+      "id": "google_jan20000_hybrid_jitter_e500_s301",
+      "dataset": "google_jan20000",
+      "cohort": "google_only20",
+      "variant": "hybrid_jitter",
+      "seed": 301,
+      "max_epochs": 500,
+      "priority": 17,
+      "optional": false
+    },
+    {
+      "id": "google_jan20000_hybrid_jitter_e500_s302",
+      "dataset": "google_jan20000",
+      "cohort": "google_only20",
+      "variant": "hybrid_jitter",
+      "seed": 302,
+      "max_epochs": 500,
+      "priority": 18,
+      "optional": false
+    },
+    {
+      "id": "google_q1matched5000_baseline_e500_s301",
+      "dataset": "google_q1matched5000",
+      "cohort": "google_only20",
+      "variant": "baseline",
+      "seed": 301,
+      "max_epochs": 500,
+      "priority": 19,
+      "optional": false
+    },
+    {
+      "id": "google_q1matched5000_baseline_e500_s302",
+      "dataset": "google_q1matched5000",
+      "cohort": "google_only20",
+      "variant": "baseline",
+      "seed": 302,
+      "max_epochs": 500,
+      "priority": 20,
+      "optional": false
+    },
+    {
+      "id": "google_q1matched5000_wide4_e500_s301",
+      "dataset": "google_q1matched5000",
+      "cohort": "google_only20",
+      "variant": "wide4",
+      "seed": 301,
+      "max_epochs": 500,
+      "priority": 21,
+      "optional": false
+    },
+    {
+      "id": "google_q1matched5000_wide4_e500_s302",
+      "dataset": "google_q1matched5000",
+      "cohort": "google_only20",
+      "variant": "wide4",
+      "seed": 302,
+      "max_epochs": 500,
+      "priority": 22,
+      "optional": false
+    },
+    {
+      "id": "google_q1matched5000_hybrid_jitter_e500_s301",
+      "dataset": "google_q1matched5000",
+      "cohort": "google_only20",
+      "variant": "hybrid_jitter",
+      "seed": 301,
+      "max_epochs": 500,
+      "priority": 23,
+      "optional": false
+    },
+    {
+      "id": "google_q1matched5000_hybrid_jitter_e500_s302",
+      "dataset": "google_q1matched5000",
+      "cohort": "google_only20",
+      "variant": "hybrid_jitter",
+      "seed": 302,
+      "max_epochs": 500,
+      "priority": 24,
+      "optional": false
+    },
+    {
+      "id": "google_jan1000_baseline_e500_s301",
+      "dataset": "google_jan1000",
+      "cohort": "google_only20",
+      "variant": "baseline",
+      "seed": 301,
+      "max_epochs": 500,
+      "priority": 25,
+      "optional": false
+    },
+    {
+      "id": "google_jan1000_baseline_e500_s302",
+      "dataset": "google_jan1000",
+      "cohort": "google_only20",
+      "variant": "baseline",
+      "seed": 302,
+      "max_epochs": 500,
+      "priority": 26,
+      "optional": false
+    },
+    {
+      "id": "google_jan1000_wide4_e500_s301",
+      "dataset": "google_jan1000",
+      "cohort": "google_only20",
+      "variant": "wide4",
+      "seed": 301,
+      "max_epochs": 500,
+      "priority": 27,
+      "optional": false
+    },
+    {
+      "id": "google_jan1000_wide4_e500_s302",
+      "dataset": "google_jan1000",
+      "cohort": "google_only20",
+      "variant": "wide4",
+      "seed": 302,
+      "max_epochs": 500,
+      "priority": 28,
+      "optional": false
+    },
+    {
+      "id": "google_jan1000_hybrid_jitter_e500_s301",
+      "dataset": "google_jan1000",
+      "cohort": "google_only20",
+      "variant": "hybrid_jitter",
+      "seed": 301,
+      "max_epochs": 500,
+      "priority": 29,
+      "optional": false
+    },
+    {
+      "id": "google_jan1000_hybrid_jitter_e500_s302",
+      "dataset": "google_jan1000",
+      "cohort": "google_only20",
+      "variant": "hybrid_jitter",
+      "seed": 302,
+      "max_epochs": 500,
+      "priority": 30,
+      "optional": false
+    },
+    {
+      "id": "google_jan200_hybrid_e500_s301",
+      "dataset": "google_jan200",
+      "cohort": "google_only20",
+      "variant": "hybrid",
+      "seed": 301,
+      "max_epochs": 500,
+      "priority": 31,
+      "optional": false
+    },
+    {
+      "id": "google_jan200_hybrid_e500_s302",
+      "dataset": "google_jan200",
+      "cohort": "google_only20",
+      "variant": "hybrid",
+      "seed": 302,
+      "max_epochs": 500,
+      "priority": 32,
+      "optional": false
+    },
+    {
+      "id": "google_jan5000_hybrid_e500_s301",
+      "dataset": "google_jan5000",
+      "cohort": "google_only20",
+      "variant": "hybrid",
+      "seed": 301,
+      "max_epochs": 500,
+      "priority": 33,
+      "optional": false
+    },
+    {
+      "id": "google_jan5000_hybrid_e500_s302",
+      "dataset": "google_jan5000",
+      "cohort": "google_only20",
+      "variant": "hybrid",
+      "seed": 302,
+      "max_epochs": 500,
+      "priority": 34,
+      "optional": false
+    },
+    {
+      "id": "google_jan5000_prefix_fullstats_e500_s301",
+      "dataset": "google_jan5000",
+      "cohort": "google_only20",
+      "variant": "prefix_fullstats",
+      "seed": 301,
+      "max_epochs": 500,
+      "priority": 35,
+      "optional": false
+    },
+    {
+      "id": "google_jan5000_prefix_fullstats_e500_s302",
+      "dataset": "google_jan5000",
+      "cohort": "google_only20",
+      "variant": "prefix_fullstats",
+      "seed": 302,
+      "max_epochs": 500,
+      "priority": 36,
+      "optional": false
+    },
+    {
+      "id": "nongoogle_jan5000_baseline_e500_s301",
+      "dataset": "nongoogle_jan5000",
+      "cohort": "non_google13",
+      "variant": "baseline",
+      "seed": 301,
+      "max_epochs": 500,
+      "priority": 37,
+      "optional": false
+    },
+    {
+      "id": "nongoogle_jan5000_baseline_e500_s302",
+      "dataset": "nongoogle_jan5000",
+      "cohort": "non_google13",
+      "variant": "baseline",
+      "seed": 302,
+      "max_epochs": 500,
+      "priority": 38,
+      "optional": false
+    },
+    {
+      "id": "nongoogle_jan5000_hybrid_jitter_e500_s301",
+      "dataset": "nongoogle_jan5000",
+      "cohort": "non_google13",
+      "variant": "hybrid_jitter",
+      "seed": 301,
+      "max_epochs": 500,
+      "priority": 39,
+      "optional": false
+    },
+    {
+      "id": "nongoogle_jan5000_hybrid_jitter_e500_s302",
+      "dataset": "nongoogle_jan5000",
+      "cohort": "non_google13",
+      "variant": "hybrid_jitter",
+      "seed": 302,
+      "max_epochs": 500,
+      "priority": 40,
+      "optional": false
+    },
+    {
+      "id": "mixed_jan5000_baseline_e500_s301",
+      "dataset": "mixed_jan5000",
+      "cohort": "google_included20",
+      "variant": "baseline",
+      "seed": 301,
+      "max_epochs": 500,
+      "priority": 41,
+      "optional": false
+    },
+    {
+      "id": "mixed_jan5000_baseline_e500_s302",
+      "dataset": "mixed_jan5000",
+      "cohort": "google_included20",
+      "variant": "baseline",
+      "seed": 302,
+      "max_epochs": 500,
+      "priority": 42,
+      "optional": false
+    },
+    {
+      "id": "mixed_jan5000_hybrid_jitter_e500_s301",
+      "dataset": "mixed_jan5000",
+      "cohort": "google_included20",
+      "variant": "hybrid_jitter",
+      "seed": 301,
+      "max_epochs": 500,
+      "priority": 43,
+      "optional": false
+    },
+    {
+      "id": "mixed_jan5000_hybrid_jitter_e500_s302",
+      "dataset": "mixed_jan5000",
+      "cohort": "google_included20",
+      "variant": "hybrid_jitter",
+      "seed": 302,
+      "max_epochs": 500,
+      "priority": 44,
+      "optional": false
+    },
+    {
+      "id": "google_jan5000_hybrid_e1000_s301",
+      "dataset": "google_jan5000",
+      "cohort": "google_only20",
+      "variant": "hybrid",
+      "seed": 301,
+      "max_epochs": 1000,
+      "priority": 45,
+      "optional": true
+    },
+    {
+      "id": "google_jan5000_hybrid_e1000_s302",
+      "dataset": "google_jan5000",
+      "cohort": "google_only20",
+      "variant": "hybrid",
+      "seed": 302,
+      "max_epochs": 1000,
+      "priority": 46,
+      "optional": true
+    },
+    {
+      "id": "google_jan5000_hybrid_jitter_e1000_s301",
+      "dataset": "google_jan5000",
+      "cohort": "google_only20",
+      "variant": "hybrid_jitter",
+      "seed": 301,
+      "max_epochs": 1000,
+      "priority": 47,
+      "optional": true
+    },
+    {
+      "id": "google_jan5000_hybrid_jitter_e1000_s302",
+      "dataset": "google_jan5000",
+      "cohort": "google_only20",
+      "variant": "hybrid_jitter",
+      "seed": 302,
+      "max_epochs": 1000,
+      "priority": 48,
+      "optional": true
+    }
+  ],
+  "planned_fits": 48,
+  "core_fits": 44,
+  "optional_fits": 4,
+  "cohorts": {
+    "google_only20": {
+      "classes": [
+        "google-www",
+        "google-play",
+        "google-services",
+        "google-gstatic",
+        "google-usercontent",
+        "google-authentication",
+        "google-fonts",
+        "google-drive",
+        "google-docs",
+        "google-photos",
+        "google-translate",
+        "youtube",
+        "google-hangouts",
+        "google-ads",
+        "google-safebrowsing",
+        "google-recaptcha",
+        "google-imasdk",
+        "google-calendar",
+        "google-autofill",
+        "firebase-crashlytics"
+      ],
+      "codes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        20,
+        21,
+        22,
+        23
+      ],
+      "eligibility": "January only; exact post-clean support >=1000 rechecked during preparation"
+    },
+    "non_google13": {
+      "classes": [
+        "snapchat",
+        "apple-privaterelay",
+        "facebook-graph",
+        "instagram",
+        "spotify",
+        "facebook-media",
+        "facebook-web",
+        "tiktok",
+        "discord",
+        "whatsapp",
+        "unitygames",
+        "openx",
+        "facebook-connect"
+      ],
+      "codes": [
+        36,
+        40,
+        25,
+        31,
+        48,
+        26,
+        27,
+        35,
+        50,
+        32,
+        37,
+        43,
+        28
+      ],
+      "eligibility": "January only; exact post-clean support >=1000 rechecked during preparation"
+    },
+    "google_included20": {
+      "classes": [
+        "youtube",
+        "instagram",
+        "tiktok",
+        "snapchat",
+        "spotify",
+        "discord",
+        "google-www",
+        "google-play",
+        "google-services",
+        "google-gstatic",
+        "google-usercontent",
+        "google-authentication",
+        "google-fonts",
+        "google-drive",
+        "google-docs",
+        "google-translate",
+        "google-ads",
+        "google-safebrowsing",
+        "google-imasdk",
+        "google-calendar"
+      ],
+      "codes": [
+        14,
+        31,
+        35,
+        36,
+        48,
+        50,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        13,
+        16,
+        17,
+        20,
+        21
+      ],
+      "eligibility": "January only; exact post-clean support >=1000 rechecked during preparation"
+    }
+  },
+  "input_index_sha256": "2d73e3b4c17abf733d65f6fd4868e3282b1de69474c0cb454c71399c59109544",
+  "initial_refs": {
+    "google_only20": {
+      "301": {
+        "baseline": "9cb089be918e0d33ed0c8d0652dabf1525ad3ba822f5bbfc69c4a4b6c1c60dac",
+        "wide4": "67b171ac253c017d7a2f4cd1854b1a4b91c6b5635e78d248290eacf84d4fa3b1",
+        "hybrid_jitter": "5a94d91a7668084cea3c315a17cbe55c779951a8bc2e774eda727c962f06dd49",
+        "hybrid": "5a94d91a7668084cea3c315a17cbe55c779951a8bc2e774eda727c962f06dd49",
+        "prefix_fullstats": "b45412fec662d839f4659cb1e9edae5f4dbe11844f91a0f3db5bb9eabd87492e"
+      },
+      "302": {
+        "baseline": "11b64c2ebb0920c15cc0cf2b0c370d5c0b3b3c10a9f284b0c364adf9b6f135b0",
+        "wide4": "f27049757c2b4136ccd3739415389db2e417b1cd419460a53ed64d06376a8ea9",
+        "hybrid_jitter": "2825ac22d5e4891feb173987bb4c8757e6cc66b7a0d4ebddab9c7c1e60523621",
+        "hybrid": "2825ac22d5e4891feb173987bb4c8757e6cc66b7a0d4ebddab9c7c1e60523621",
+        "prefix_fullstats": "9c9ff9db425be3a6a556bd572629b99dc2faef4c6ca9a97b5a53d0df7c004930"
+      }
+    },
+    "non_google13": {
+      "301": {
+        "baseline": "5346bdda110727be040cd6582349c3794a4dd7a938a494f659278c3a27732d03",
+        "hybrid_jitter": "2bcb1d52f54bd9e32030a693386e5ceb5d70467f5a32f9cca8cee91888fcf8b5"
+      },
+      "302": {
+        "baseline": "91d762c4ab983cb37375dbe65c312641d59e1096c5eb3222b5e496f46de0a78a",
+        "hybrid_jitter": "9c286dd31e9a3f383df1253c003e472826310e01bd65f502d515789b01b7afb3"
+      }
+    },
+    "google_included20": {
+      "301": {
+        "baseline": "9cb089be918e0d33ed0c8d0652dabf1525ad3ba822f5bbfc69c4a4b6c1c60dac",
+        "hybrid_jitter": "5a94d91a7668084cea3c315a17cbe55c779951a8bc2e774eda727c962f06dd49"
+      },
+      "302": {
+        "baseline": "11b64c2ebb0920c15cc0cf2b0c370d5c0b3b3c10a9f284b0c364adf9b6f135b0",
+        "hybrid_jitter": "2825ac22d5e4891feb173987bb4c8757e6cc66b7a0d4ebddab9c7c1e60523621"
+      }
+    }
+  },
+  "initial_index_sha256": "4fde4f33269fb7295eca6060e809fdde8f3a8c892177b5c0c859474e6b710bf3",
+  "training": {
+    "device": "cuda_only",
+    "precision": "FP32",
+    "tf32": false,
+    "batch_size": 512,
+    "optimizer": "AdamW",
+    "lr": 0.003,
+    "weight_decay": 0.0001,
+    "warmup_epochs": 5,
+    "eval_every": 5,
+    "min_epochs": 200,
+    "patience_epochs": 100,
+    "class_weighting": "Inverse selected-training class frequency, normalized to mean 1; weighted cross entropy on every new run.",
+    "checkpoint": "February unweighted natural macro-F1, lower unweighted ground-truth CE, earlier evaluated epoch",
+    "schedule": "Linear warmup then cosine to each job maximum; early stopping preserves original horizon.",
+    "milestones": [
+      50,
+      150,
+      300,
+      500,
+      1000
+    ],
+    "early_stopping": "At least200epochs, then100epochs without strict February natural macro-F1 improvement; checkpoint ties still use lower unweighted GT CE and earlier evaluated epoch.",
+    "initial_seed": "seed+10000",
+    "training_seed": "seed+30000"
+  },
+  "execution": {
+    "queue": "Fixed ordered priority; run only while measured ETA fits absolute time budget. Unstarted/partial jobs stay explicit.",
+    "timing": "Check hard absolute training deadline during optimization, save current state and archives before exit.",
+    "devices": "A100 neural training only; local MPS evaluation and CPU inference cost after recovery.",
+    "purchases": false,
+    "new_permissions": false,
+    "drive_mount": false
+  },
+  "evaluation": {
+    "months": [
+      "202501",
+      "202504",
+      "202505"
+    ],
+    "population": "Same prior source IDs and exact canonical non-overlap query sets. No new test-driven job selection.",
+    "primary": "service-equal-prior macro-F1 with natural macro-F1, accuracy, per-class support/precision/recall/F1 retained",
+    "selection": "February only; already-inspected months are exploratory rather than blind confirmation.",
+    "expected_max_monthly": 144
+  },
+  "limitations": [
+    "Caps are min(cap, available unique eligible flows) for each class, never a claim of equal5000/20000-per-class.",
+    "All new comparisons share batch512 and inverse-frequency CE. Original batch128 unweighted results are historical references, not pure data-size controls.",
+    "New January200 reference uses the same curation, seeds, weighting, batch and500epoch horizon as larger January datasets.",
+    "January budgets are nested within seed. Q1 matched uses exactly the January5000 per-class counts to assess month composition separately.",
+    "Q1 train includes January-February-March excluding all fixed heldout IDs and canonical PPI, including February validation. No April/May train.",
+    "Evaluation inputs are used solely for overlap exclusion; this is not an untouched prospective data collection.",
+    "Two seeds give limited uncertainty estimation. Time-limited pending jobs are not completed results.",
+    "Milestone weights from one schedule are learning trajectories, not independently optimized short-horizon runs.",
+    "Only first30 ordered PPI exist. Prefix statistics do not add later packets.",
+    "New teacher training, M0 tree fitting, FLOWSTATS expansion, new purchases or new external permissions are outside this queue.",
+    "Q1-global training-label conflict quarantine is applied before restricting to January. January-only input therefore is not a prospective information-available-by-January protocol."
+  ]
+}

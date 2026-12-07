@@ -1,0 +1,588 @@
+{
+  "month": "202410",
+  "rows": 200000,
+  "classes": [
+    "google-ads",
+    "youtube",
+    "google-play",
+    "snapchat",
+    "apple-privaterelay",
+    "google-gstatic",
+    "facebook-graph",
+    "instagram",
+    "google-www",
+    "google-services",
+    "google-usercontent",
+    "google-calendar",
+    "google-fonts",
+    "spotify",
+    "microsoft-outlook",
+    "facebook-media",
+    "facebook-web",
+    "google-authentication",
+    "tiktok",
+    "google-safebrowsing"
+  ],
+  "codes": [
+    16,
+    14,
+    2,
+    36,
+    40,
+    4,
+    25,
+    31,
+    1,
+    3,
+    5,
+    21,
+    8,
+    48,
+    33,
+    26,
+    27,
+    6,
+    35,
+    17
+  ],
+  "app_names": {
+    "0": "default-background",
+    "1": "google-www",
+    "2": "google-play",
+    "3": "google-services",
+    "4": "google-gstatic",
+    "5": "google-usercontent",
+    "6": "google-authentication",
+    "7": "google-conncheck",
+    "8": "google-fonts",
+    "9": "google-drive",
+    "10": "google-docs",
+    "11": "google-photos",
+    "12": "google-colab",
+    "13": "google-translate",
+    "14": "youtube",
+    "15": "google-hangouts",
+    "16": "google-ads",
+    "17": "google-safebrowsing",
+    "18": "google-recaptcha",
+    "19": "google-pay",
+    "20": "google-imasdk",
+    "21": "google-calendar",
+    "22": "google-autofill",
+    "23": "firebase-crashlytics",
+    "24": "chrome-remotedesktop",
+    "25": "facebook-graph",
+    "26": "facebook-media",
+    "27": "facebook-web",
+    "28": "facebook-connect",
+    "29": "facebook-rupload",
+    "30": "facebook-messenger",
+    "31": "instagram",
+    "32": "whatsapp",
+    "33": "microsoft-outlook",
+    "34": "microsoft-substrate",
+    "35": "tiktok",
+    "36": "snapchat",
+    "37": "unitygames",
+    "38": "jsdelivr",
+    "39": "cloudflare-cdnjs",
+    "40": "apple-privaterelay",
+    "41": "dns-doh",
+    "42": "uber",
+    "43": "openx",
+    "44": "connectad",
+    "45": "joinhoney",
+    "46": "dm-de",
+    "47": "revolut",
+    "48": "spotify",
+    "49": "usercentrics",
+    "50": "discord",
+    "51": "google-background",
+    "52": "facebook-background"
+  },
+  "initial_quality_rows": 1178038,
+  "removed_development_rows": 41008,
+  "candidate_known_rows": 714787,
+  "candidate_outside_rows": 422243,
+  "quality": {
+    "20241001": {
+      "candidates": 52538,
+      "accepted": 52538,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20241002": {
+      "candidates": 50921,
+      "accepted": 50921,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20241003": {
+      "candidates": 48970,
+      "accepted": 48970,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20241004": {
+      "candidates": 41046,
+      "accepted": 41046,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20241005": {
+      "candidates": 18374,
+      "accepted": 18374,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20241006": {
+      "candidates": 22132,
+      "accepted": 22132,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20241007": {
+      "candidates": 49979,
+      "accepted": 49979,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20241008": {
+      "candidates": 52720,
+      "accepted": 52720,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20241009": {
+      "candidates": 47356,
+      "accepted": 47356,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20241010": {
+      "candidates": 45224,
+      "accepted": 45224,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20241011": {
+      "candidates": 40771,
+      "accepted": 40771,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20241012": {
+      "candidates": 18889,
+      "accepted": 18889,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20241013": {
+      "candidates": 22398,
+      "accepted": 22398,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20241014": {
+      "candidates": 50436,
+      "accepted": 50436,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20241015": {
+      "candidates": 51868,
+      "accepted": 51868,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20241016": {
+      "candidates": 50960,
+      "accepted": 50960,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20241017": {
+      "candidates": 49880,
+      "accepted": 49880,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20241018": {
+      "candidates": 41488,
+      "accepted": 41488,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20241019": {
+      "candidates": 19988,
+      "accepted": 19988,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20241020": {
+      "candidates": 22864,
+      "accepted": 22864,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20241021": {
+      "candidates": 50957,
+      "accepted": 50957,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20241022": {
+      "candidates": 53234,
+      "accepted": 53234,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20241023": {
+      "candidates": 52727,
+      "accepted": 52727,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20241024": {
+      "candidates": 49580,
+      "accepted": 49580,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20241025": {
+      "candidates": 41051,
+      "accepted": 41051,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20241026": {
+      "candidates": 18122,
+      "accepted": 18122,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20241027": {
+      "candidates": 19110,
+      "accepted": 19110,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20241028": {
+      "candidates": 38227,
+      "accepted": 38227,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20241029": {
+      "candidates": 52122,
+      "accepted": 52122,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20241030": {
+      "candidates": 4106,
+      "accepted": 4106,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    }
+  },
+  "sampled_app_counts": {
+    "0": 41752,
+    "1": 6300,
+    "2": 10836,
+    "3": 4146,
+    "4": 5089,
+    "5": 2863,
+    "6": 1623,
+    "7": 17,
+    "8": 2978,
+    "9": 201,
+    "10": 209,
+    "11": 518,
+    "12": 17,
+    "13": 384,
+    "14": 12195,
+    "15": 261,
+    "16": 14610,
+    "17": 809,
+    "18": 237,
+    "19": 117,
+    "20": 277,
+    "21": 2416,
+    "22": 582,
+    "23": 327,
+    "24": 7,
+    "25": 6878,
+    "26": 2226,
+    "27": 2508,
+    "28": 634,
+    "29": 199,
+    "30": 51,
+    "31": 6411,
+    "32": 395,
+    "33": 2628,
+    "34": 154,
+    "35": 3314,
+    "36": 6976,
+    "37": 674,
+    "38": 259,
+    "39": 144,
+    "40": 3154,
+    "41": 1930,
+    "42": 16,
+    "43": 478,
+    "44": 122,
+    "45": 16,
+    "46": 28,
+    "47": 29,
+    "48": 2040,
+    "49": 80,
+    "50": 1391,
+    "51": 44898,
+    "52": 3596
+  },
+  "source_id_overlap_development": 0,
+  "plan_sha256": "cd64c2debc4754844ee335aeda52d1ae10d10f150c8c66d90c14d06025a12486",
+  "npz_sha256": "8985f76ecefb1df47c998fe2c949af9134f4d1971cfb824b1de9efcc02d22c16",
+  "npz_bytes": 13080509
+}

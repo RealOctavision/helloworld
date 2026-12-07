@@ -1,0 +1,48 @@
+{
+  "methods": {
+    "shape": {
+      "window": 86400,
+      "alpha": 2,
+      "weight": 0.0,
+      "mix": 1.0,
+      "accuracy": 0.9474333333333333,
+      "f1": 0.9006764285006674
+    },
+    "prefix": {
+      "window": 2419200,
+      "alpha": 2,
+      "weight": 0.25,
+      "mix": 1.0,
+      "accuracy": 0.9487416666666667,
+      "f1": 0.9056827631128975
+    },
+    "host": {
+      "window": 2419200,
+      "alpha": 2,
+      "weight": 0.55,
+      "mix": 1.0,
+      "accuracy": 0.9561416666666667,
+      "f1": 0.9164527023744121
+    },
+    "hierarchy": {
+      "window": 2419200,
+      "alpha": 2,
+      "weight": 0.55,
+      "mix": 0,
+      "accuracy": 0.9561416666666667,
+      "f1": 0.9164527023744121
+    },
+    "shuffled": {
+      "window": 86400,
+      "alpha": 2,
+      "weight": 0.0,
+      "mix": 0,
+      "accuracy": 0.9474333333333333,
+      "f1": 0.9006764285006674
+    }
+  },
+  "base_accuracy": 0.9474333333333333,
+  "base_f1": 0.9006764285006674,
+  "history": 2928135,
+  "selection": "development only, held-out outcomes not read"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "complete",
+  "pid": 72793,
+  "started_utc": "2026-10-04T12:15:42.873203+00:00",
+  "device": "Apple M5 (Metal/MPS)",
+  "checkpoint_policy": "atomic save after every completed epoch",
+  "root": "~/Dev/캡스톤디자인/experiments/2026-10-04_large_teacher/local_MPS",
+  "log": "~/Dev/캡스톤디자인/experiments/2026-10-04_large_teacher/local_MPS/training_mps.log",
+  "initial_epoch": 14,
+  "limitations": "CPU FP64 GeM; CUDA-to-MPS runtime/package migration recorded. MPS repeated runs are not bit-identical.",
+  "caffeinate_pid": 72795,
+  "finished_utc": "2026-10-04T14:49:37.852530+00:00"
+}

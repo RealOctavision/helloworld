@@ -1,0 +1,54 @@
+{
+  "test": {
+    "prior20": {
+      "2": {
+        "reachable": 42124,
+        "repair_all_macro": 0.9239732690885579,
+        "optimistic_upper_macro": 0.9306746923806791
+      },
+      "6": {
+        "reachable": 72253,
+        "repair_all_macro": 0.9634492392145664,
+        "optimistic_upper_macro": 0.9692286234631937
+      }
+    },
+    "dev20": {
+      "2": {
+        "reachable": 18958,
+        "repair_all_macro": 0.9222976305598304,
+        "optimistic_upper_macro": 0.92861936318217
+      },
+      "6": {
+        "reachable": 42143,
+        "repair_all_macro": 0.9606235908982457,
+        "optimistic_upper_macro": 0.9665198759258055
+      }
+    }
+  },
+  "blind": {
+    "prior20": {
+      "2": {
+        "reachable": 9899,
+        "repair_all_macro": 0.919887773426241,
+        "optimistic_upper_macro": 0.9264098049434661
+      },
+      "6": {
+        "reachable": 17361,
+        "repair_all_macro": 0.9612322380770403,
+        "optimistic_upper_macro": 0.966770511472087
+      }
+    },
+    "dev20": {
+      "2": {
+        "reachable": 4456,
+        "repair_all_macro": 0.9181095851509703,
+        "optimistic_upper_macro": 0.9240698912328603
+      },
+      "6": {
+        "reachable": 10254,
+        "repair_all_macro": 0.9588444447292082,
+        "optimistic_upper_macro": 0.964361464379412
+      }
+    }
+  }
+}

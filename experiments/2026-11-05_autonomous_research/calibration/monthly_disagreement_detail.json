@@ -1,0 +1,14 @@
+[
+  {
+    "row": 74431,
+    "id": 183973269,
+    "true": "google-play",
+    "old_prediction": "google-docs",
+    "cpu_prediction": "google-calendar",
+    "cpu_top2_logit_gap": 4.76837158203125e-07,
+    "cpu_top2_classes": [
+      "google-calendar",
+      "google-docs"
+    ]
+  }
+]

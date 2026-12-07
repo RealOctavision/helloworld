@@ -1,0 +1,29 @@
+[
+  {
+    "file": "com.instagram.android_2025-07-09-1221_313.pcap",
+    "bytes": 4647731,
+    "sha256": "5b756f7f56897a655d00bab3dbc9da4f08bbe0116bb24017c346e83d6c3b6921",
+    "format": "pcap",
+    "linktype": 276,
+    "counts": {
+      "packets": 10176,
+      "udp_packets": 655,
+      "recognized_quic_long_header_packets": 37
+    },
+    "versions": {
+      "faceb002": 33,
+      "00000001": 4
+    }
+  },
+  {
+    "file": "com.spotify.music_2025-01-17-1604_151.pcap",
+    "bytes": 2328881,
+    "sha256": "a28bffb494ddf631c2d87af1cb4b4cee3c1334a7d8669651e6c827913859414d",
+    "format": "pcap",
+    "linktype": 276,
+    "counts": {
+      "packets": 5466
+    },
+    "versions": {}
+  }
+]

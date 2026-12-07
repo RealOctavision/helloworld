@@ -1,0 +1,17 @@
+{
+  "created_utc": "2026-11-15T07:09:23.342157+00:00",
+  "purpose": "Requested post-hoc architectural comparison on existing test; no test-based tuning",
+  "rule": "Same class/length bias candidate procedures as baseline; highest full-selection F1, class wins ties",
+  "candidates": [
+    {
+      "run": "physical_no_ipt_mlp_medium30k_s815",
+      "run_path": "~/Dev/캡스톤디자인/experiments/2026-11-15_cnn_without_time_branch/runs/physical_no_ipt_mlp_medium30k_s815",
+      "checkpoint_sha256": "55052c550ad3ec0124f10c8340e2cb80d205f55f9ef9f3ad14e870093a70bca1",
+      "bias_file": "~/Dev/캡스톤디자인/experiments/2026-11-15_cnn_without_time_branch/full_selection/physical_no_ipt_mlp_medium30k_s815/length_bias.json",
+      "bias_sha256": "b4f0f9d63aaf8169c1a7111673455a731cf392912a4a99681221254e491b7bb5",
+      "data_manifest_sha256": "f96d150b460587ee2627f9ed68edb7c62baeaa34273f4280a4db87ff07595fd5",
+      "selection_macro_f1": 0.8515392590918498,
+      "decision": "length"
+    }
+  ]
+}

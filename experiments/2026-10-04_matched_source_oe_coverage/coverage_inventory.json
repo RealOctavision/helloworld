@@ -1,0 +1,1184 @@
+{
+  "status": "TRAIN_cache_and_APP_mass_prepared_without_scoring_or_fit",
+  "created_utc": "2026-10-03T23:44:45.861143+00:00",
+  "seeds": {
+    "42": {
+      "seed": 42,
+      "source_OE_rows": 10000,
+      "U_source_OE_rows": 3832,
+      "newly_supported_source_OE_indices": 6168,
+      "APP_count": 33,
+      "all_APPs_have_positive_U_support": true,
+      "per_APP": {
+        "0": {
+          "U_unique_indices": 628,
+          "full_indices": 1667,
+          "U_weight": 799.0,
+          "X_weight": 798.9999999999999,
+          "X_per_index_weight": 0.4793041391721656,
+          "absolute_mass_error": 1.1368683772161603e-13,
+          "new_indices": 1039,
+          "APP_name": "default-background"
+        },
+        "7": {
+          "U_unique_indices": 67,
+          "full_indices": 161,
+          "U_weight": 78.0,
+          "X_weight": 78.00000000000003,
+          "X_per_index_weight": 0.484472049689441,
+          "absolute_mass_error": 2.842170943040401e-14,
+          "new_indices": 94,
+          "APP_name": "google-conncheck"
+        },
+        "9": {
+          "U_unique_indices": 62,
+          "full_indices": 190,
+          "U_weight": 77.0,
+          "X_weight": 77.00000000000001,
+          "X_per_index_weight": 0.4052631578947368,
+          "absolute_mass_error": 1.4210854715202004e-14,
+          "new_indices": 128,
+          "APP_name": "google-drive"
+        },
+        "10": {
+          "U_unique_indices": 68,
+          "full_indices": 190,
+          "U_weight": 83.0,
+          "X_weight": 83.0,
+          "X_per_index_weight": 0.4368421052631579,
+          "absolute_mass_error": 0.0,
+          "new_indices": 122,
+          "APP_name": "google-docs"
+        },
+        "11": {
+          "U_unique_indices": 81,
+          "full_indices": 190,
+          "U_weight": 103.0,
+          "X_weight": 103.0,
+          "X_per_index_weight": 0.5421052631578948,
+          "absolute_mass_error": 0.0,
+          "new_indices": 109,
+          "APP_name": "google-photos"
+        },
+        "12": {
+          "U_unique_indices": 45,
+          "full_indices": 106,
+          "U_weight": 61.0,
+          "X_weight": 60.99999999999999,
+          "X_per_index_weight": 0.5754716981132075,
+          "absolute_mass_error": 7.105427357601002e-15,
+          "new_indices": 61,
+          "APP_name": "google-colab"
+        },
+        "13": {
+          "U_unique_indices": 77,
+          "full_indices": 190,
+          "U_weight": 100.0,
+          "X_weight": 100.0,
+          "X_per_index_weight": 0.5263157894736842,
+          "absolute_mass_error": 0.0,
+          "new_indices": 113,
+          "APP_name": "google-translate"
+        },
+        "15": {
+          "U_unique_indices": 90,
+          "full_indices": 190,
+          "U_weight": 110.0,
+          "X_weight": 110.00000000000004,
+          "X_per_index_weight": 0.5789473684210527,
+          "absolute_mass_error": 4.263256414560601e-14,
+          "new_indices": 100,
+          "APP_name": "google-hangouts"
+        },
+        "18": {
+          "U_unique_indices": 72,
+          "full_indices": 190,
+          "U_weight": 90.0,
+          "X_weight": 90.0,
+          "X_per_index_weight": 0.47368421052631576,
+          "absolute_mass_error": 0.0,
+          "new_indices": 118,
+          "APP_name": "google-recaptcha"
+        },
+        "19": {
+          "U_unique_indices": 72,
+          "full_indices": 189,
+          "U_weight": 88.0,
+          "X_weight": 87.99999999999999,
+          "X_per_index_weight": 0.4656084656084656,
+          "absolute_mass_error": 1.4210854715202004e-14,
+          "new_indices": 117,
+          "APP_name": "google-pay"
+        },
+        "20": {
+          "U_unique_indices": 77,
+          "full_indices": 189,
+          "U_weight": 96.0,
+          "X_weight": 95.99999999999999,
+          "X_per_index_weight": 0.5079365079365079,
+          "absolute_mass_error": 1.4210854715202004e-14,
+          "new_indices": 112,
+          "APP_name": "google-imasdk"
+        },
+        "22": {
+          "U_unique_indices": 81,
+          "full_indices": 189,
+          "U_weight": 96.0,
+          "X_weight": 95.99999999999999,
+          "X_per_index_weight": 0.5079365079365079,
+          "absolute_mass_error": 1.4210854715202004e-14,
+          "new_indices": 108,
+          "APP_name": "google-autofill"
+        },
+        "23": {
+          "U_unique_indices": 66,
+          "full_indices": 189,
+          "U_weight": 79.0,
+          "X_weight": 79.0,
+          "X_per_index_weight": 0.41798941798941797,
+          "absolute_mass_error": 0.0,
+          "new_indices": 123,
+          "APP_name": "firebase-crashlytics"
+        },
+        "24": {
+          "U_unique_indices": 18,
+          "full_indices": 50,
+          "U_weight": 22.0,
+          "X_weight": 22.000000000000004,
+          "X_per_index_weight": 0.44,
+          "absolute_mass_error": 3.552713678800501e-15,
+          "new_indices": 32,
+          "APP_name": "chrome-remotedesktop"
+        },
+        "28": {
+          "U_unique_indices": 73,
+          "full_indices": 189,
+          "U_weight": 97.0,
+          "X_weight": 97.00000000000003,
+          "X_per_index_weight": 0.5132275132275133,
+          "absolute_mass_error": 2.842170943040401e-14,
+          "new_indices": 116,
+          "APP_name": "facebook-connect"
+        },
+        "29": {
+          "U_unique_indices": 79,
+          "full_indices": 189,
+          "U_weight": 98.0,
+          "X_weight": 97.99999999999997,
+          "X_per_index_weight": 0.5185185185185185,
+          "absolute_mass_error": 2.842170943040401e-14,
+          "new_indices": 110,
+          "APP_name": "facebook-rupload"
+        },
+        "30": {
+          "U_unique_indices": 53,
+          "full_indices": 137,
+          "U_weight": 72.0,
+          "X_weight": 72.00000000000003,
+          "X_per_index_weight": 0.5255474452554745,
+          "absolute_mass_error": 2.842170943040401e-14,
+          "new_indices": 84,
+          "APP_name": "facebook-messenger"
+        },
+        "32": {
+          "U_unique_indices": 76,
+          "full_indices": 189,
+          "U_weight": 92.0,
+          "X_weight": 91.99999999999997,
+          "X_per_index_weight": 0.48677248677248675,
+          "absolute_mass_error": 2.842170943040401e-14,
+          "new_indices": 113,
+          "APP_name": "whatsapp"
+        },
+        "34": {
+          "U_unique_indices": 63,
+          "full_indices": 189,
+          "U_weight": 77.0,
+          "X_weight": 76.99999999999997,
+          "X_per_index_weight": 0.4074074074074074,
+          "absolute_mass_error": 2.842170943040401e-14,
+          "new_indices": 126,
+          "APP_name": "microsoft-substrate"
+        },
+        "37": {
+          "U_unique_indices": 68,
+          "full_indices": 189,
+          "U_weight": 81.0,
+          "X_weight": 81.0,
+          "X_per_index_weight": 0.42857142857142855,
+          "absolute_mass_error": 0.0,
+          "new_indices": 121,
+          "APP_name": "unitygames"
+        },
+        "38": {
+          "U_unique_indices": 55,
+          "full_indices": 189,
+          "U_weight": 67.0,
+          "X_weight": 67.0,
+          "X_per_index_weight": 0.3544973544973545,
+          "absolute_mass_error": 0.0,
+          "new_indices": 134,
+          "APP_name": "jsdelivr"
+        },
+        "39": {
+          "U_unique_indices": 64,
+          "full_indices": 189,
+          "U_weight": 78.0,
+          "X_weight": 78.0,
+          "X_per_index_weight": 0.4126984126984127,
+          "absolute_mass_error": 0.0,
+          "new_indices": 125,
+          "APP_name": "cloudflare-cdnjs"
+        },
+        "41": {
+          "U_unique_indices": 73,
+          "full_indices": 189,
+          "U_weight": 91.0,
+          "X_weight": 91.0,
+          "X_per_index_weight": 0.48148148148148145,
+          "absolute_mass_error": 0.0,
+          "new_indices": 116,
+          "APP_name": "dns-doh"
+        },
+        "42": {
+          "U_unique_indices": 35,
+          "full_indices": 82,
+          "U_weight": 46.0,
+          "X_weight": 46.0,
+          "X_per_index_weight": 0.5609756097560976,
+          "absolute_mass_error": 0.0,
+          "new_indices": 47,
+          "APP_name": "uber"
+        },
+        "43": {
+          "U_unique_indices": 80,
+          "full_indices": 189,
+          "U_weight": 95.0,
+          "X_weight": 94.99999999999997,
+          "X_per_index_weight": 0.5026455026455027,
+          "absolute_mass_error": 2.842170943040401e-14,
+          "new_indices": 109,
+          "APP_name": "openx"
+        },
+        "44": {
+          "U_unique_indices": 66,
+          "full_indices": 189,
+          "U_weight": 80.0,
+          "X_weight": 80.0,
+          "X_per_index_weight": 0.42328042328042326,
+          "absolute_mass_error": 0.0,
+          "new_indices": 123,
+          "APP_name": "connectad"
+        },
+        "45": {
+          "U_unique_indices": 25,
+          "full_indices": 54,
+          "U_weight": 31.0,
+          "X_weight": 30.99999999999999,
+          "X_per_index_weight": 0.5740740740740741,
+          "absolute_mass_error": 1.0658141036401503e-14,
+          "new_indices": 29,
+          "APP_name": "joinhoney"
+        },
+        "46": {
+          "U_unique_indices": 31,
+          "full_indices": 97,
+          "U_weight": 38.0,
+          "X_weight": 38.0,
+          "X_per_index_weight": 0.3917525773195876,
+          "absolute_mass_error": 0.0,
+          "new_indices": 66,
+          "APP_name": "dm-de"
+        },
+        "47": {
+          "U_unique_indices": 62,
+          "full_indices": 149,
+          "U_weight": 74.0,
+          "X_weight": 74.0,
+          "X_per_index_weight": 0.4966442953020134,
+          "absolute_mass_error": 0.0,
+          "new_indices": 87,
+          "APP_name": "revolut"
+        },
+        "49": {
+          "U_unique_indices": 58,
+          "full_indices": 189,
+          "U_weight": 67.0,
+          "X_weight": 67.0,
+          "X_per_index_weight": 0.3544973544973545,
+          "absolute_mass_error": 0.0,
+          "new_indices": 131,
+          "APP_name": "usercentrics"
+        },
+        "50": {
+          "U_unique_indices": 89,
+          "full_indices": 189,
+          "U_weight": 104.0,
+          "X_weight": 104.00000000000003,
+          "X_per_index_weight": 0.5502645502645502,
+          "absolute_mass_error": 2.842170943040401e-14,
+          "new_indices": 100,
+          "APP_name": "discord"
+        },
+        "51": {
+          "U_unique_indices": 653,
+          "full_indices": 1667,
+          "U_weight": 834.0,
+          "X_weight": 833.9999999999998,
+          "X_per_index_weight": 0.5002999400119976,
+          "absolute_mass_error": 2.2737367544323206e-13,
+          "new_indices": 1014,
+          "APP_name": "google-background"
+        },
+        "52": {
+          "U_unique_indices": 625,
+          "full_indices": 1666,
+          "U_weight": 796.0,
+          "X_weight": 795.9999999999998,
+          "X_per_index_weight": 0.4777911164465786,
+          "absolute_mass_error": 2.2737367544323206e-13,
+          "new_indices": 1041,
+          "APP_name": "facebook-background"
+        }
+      },
+      "APP_total_weight_conserved": true,
+      "maximum_APP_weight_error": 2.2737367544323206e-13,
+      "source_OE_weight_before": 4800.0,
+      "source_OE_weight_after": 4800.0,
+      "unchanged_U_roles": {
+        "0": {
+          "rows": 100000,
+          "weight": 100000.0,
+          "features_labels_weights_metadata_and_order_exact": true,
+          "feature_sha256": "92adb0fb66b309b9e3afc4e7e9a4d5875fa512cf3306e8f0349ce164d1e78f6f",
+          "multiplicity_sha256": "2c0e5e65cdf2c2539bb8a69a7fe19f0a5ceb8efd76787e7af96b50e37c085c95"
+        },
+        "1": {
+          "rows": 46,
+          "weight": 1600.0,
+          "features_labels_weights_metadata_and_order_exact": true,
+          "feature_sha256": "2abf0358300d1aeaf2bcd984b34a2d98db8ee67130512e5ce5bfe001016a32f6",
+          "multiplicity_sha256": "c43bad3535c358636e0ca4235ad4a89cb94e4a21ad8eca63f1010d3c7c046856"
+        },
+        "3": {
+          "rows": 24,
+          "weight": 1600.0,
+          "features_labels_weights_metadata_and_order_exact": true,
+          "feature_sha256": "e2e474ff30f21212391de862a36d8d28ca9267c9ed3328919356d265c79dc1ce",
+          "multiplicity_sha256": "ec3d7772e9da1cc155dc4b1fd804eb5c145501bd5500a7e4dea3773e0c32dcd6"
+        }
+      },
+      "M_U_overlap_features_exact": true,
+      "source_index_ID_file_row_APP_exact": true,
+      "all_rows_TRAIN": true,
+      "M_feature_file_sha256": "66a8989862dcca270056ef5ce7d93df97b91befdd097d778eb5ca80e9f1fbebe",
+      "U_feature_file_sha256": "a90a39e3b5f266e155003dacf232b83f179c18116dc248b82c7854314ce7598d",
+      "extractor_state_sha256": "78a92a20e903d637df53797dc41591910f0bc68fa0b9ba7e0a2448ce9953b4c8",
+      "A_checkpoint_sha256": "150dfa7755058ae3fbaa80c6d429f61580c617ea290dbd3eaf77ffe2cb85075e",
+      "extractor_state_unchanged": true,
+      "source_target_file_bytes_exact_U": true,
+      "source_targets_sha256": "56aec7d10d55f06ba0f2820831da6b7034aea29abe94ea053f9f31d966eee5c3",
+      "new_feature_forward_rows": 0,
+      "new_feature_forward_batches": 0,
+      "new_target_forwards": 0,
+      "development_forward_rows": 0,
+      "calibration_fits": 0,
+      "original_U_source_indices_sha256": "7dcb84508c0aa228aea4e1ae448239fed8b8e62e100cc7b2779b5f86300252f1",
+      "canonical_source_ids_sha256": "1ad8f1f55b71965a04d7c7a1d1365bfedfe057336da480d57d4ffa3232b82952",
+      "source_APP_sha256": "fb18f30ede8feb4f102dc69187e7114fe79bd6d9b184d7242a46979a808d3c6c",
+      "group2_feature_sha256": "ffee1107a7557a3966e4126fb59bb38cac646295910f0ef7a9d3b9640686babc",
+      "group2_weight_sha256": "067124e0982a65207bdd25fbfe086f0cd45342cbaf13893e9893f1079b374651",
+      "shape": [
+        110070,
+        448
+      ]
+    },
+    "43": {
+      "seed": 43,
+      "source_OE_rows": 10000,
+      "U_source_OE_rows": 3801,
+      "newly_supported_source_OE_indices": 6199,
+      "APP_count": 33,
+      "all_APPs_have_positive_U_support": true,
+      "per_APP": {
+        "0": {
+          "U_unique_indices": 667,
+          "full_indices": 1667,
+          "U_weight": 852.0,
+          "X_weight": 852.0000000000002,
+          "X_per_index_weight": 0.5110977804439112,
+          "absolute_mass_error": 2.2737367544323206e-13,
+          "new_indices": 1000,
+          "APP_name": "default-background"
+        },
+        "7": {
+          "U_unique_indices": 60,
+          "full_indices": 161,
+          "U_weight": 75.0,
+          "X_weight": 75.0,
+          "X_per_index_weight": 0.4658385093167702,
+          "absolute_mass_error": 0.0,
+          "new_indices": 101,
+          "APP_name": "google-conncheck"
+        },
+        "9": {
+          "U_unique_indices": 78,
+          "full_indices": 190,
+          "U_weight": 102.0,
+          "X_weight": 102.0,
+          "X_per_index_weight": 0.5368421052631579,
+          "absolute_mass_error": 0.0,
+          "new_indices": 112,
+          "APP_name": "google-drive"
+        },
+        "10": {
+          "U_unique_indices": 61,
+          "full_indices": 190,
+          "U_weight": 73.0,
+          "X_weight": 73.0,
+          "X_per_index_weight": 0.38421052631578945,
+          "absolute_mass_error": 0.0,
+          "new_indices": 129,
+          "APP_name": "google-docs"
+        },
+        "11": {
+          "U_unique_indices": 56,
+          "full_indices": 190,
+          "U_weight": 77.0,
+          "X_weight": 77.00000000000001,
+          "X_per_index_weight": 0.4052631578947368,
+          "absolute_mass_error": 1.4210854715202004e-14,
+          "new_indices": 134,
+          "APP_name": "google-photos"
+        },
+        "12": {
+          "U_unique_indices": 38,
+          "full_indices": 106,
+          "U_weight": 45.0,
+          "X_weight": 45.00000000000001,
+          "X_per_index_weight": 0.42452830188679247,
+          "absolute_mass_error": 7.105427357601002e-15,
+          "new_indices": 68,
+          "APP_name": "google-colab"
+        },
+        "13": {
+          "U_unique_indices": 76,
+          "full_indices": 190,
+          "U_weight": 101.0,
+          "X_weight": 101.0,
+          "X_per_index_weight": 0.531578947368421,
+          "absolute_mass_error": 0.0,
+          "new_indices": 114,
+          "APP_name": "google-translate"
+        },
+        "15": {
+          "U_unique_indices": 69,
+          "full_indices": 190,
+          "U_weight": 81.0,
+          "X_weight": 81.00000000000003,
+          "X_per_index_weight": 0.4263157894736842,
+          "absolute_mass_error": 2.842170943040401e-14,
+          "new_indices": 121,
+          "APP_name": "google-hangouts"
+        },
+        "18": {
+          "U_unique_indices": 75,
+          "full_indices": 190,
+          "U_weight": 100.0,
+          "X_weight": 100.0,
+          "X_per_index_weight": 0.5263157894736842,
+          "absolute_mass_error": 0.0,
+          "new_indices": 115,
+          "APP_name": "google-recaptcha"
+        },
+        "19": {
+          "U_unique_indices": 73,
+          "full_indices": 189,
+          "U_weight": 93.0,
+          "X_weight": 93.0,
+          "X_per_index_weight": 0.49206349206349204,
+          "absolute_mass_error": 0.0,
+          "new_indices": 116,
+          "APP_name": "google-pay"
+        },
+        "20": {
+          "U_unique_indices": 66,
+          "full_indices": 189,
+          "U_weight": 82.0,
+          "X_weight": 82.0,
+          "X_per_index_weight": 0.43386243386243384,
+          "absolute_mass_error": 0.0,
+          "new_indices": 123,
+          "APP_name": "google-imasdk"
+        },
+        "22": {
+          "U_unique_indices": 74,
+          "full_indices": 189,
+          "U_weight": 97.0,
+          "X_weight": 97.00000000000003,
+          "X_per_index_weight": 0.5132275132275133,
+          "absolute_mass_error": 2.842170943040401e-14,
+          "new_indices": 115,
+          "APP_name": "google-autofill"
+        },
+        "23": {
+          "U_unique_indices": 65,
+          "full_indices": 189,
+          "U_weight": 86.0,
+          "X_weight": 86.0,
+          "X_per_index_weight": 0.455026455026455,
+          "absolute_mass_error": 0.0,
+          "new_indices": 124,
+          "APP_name": "firebase-crashlytics"
+        },
+        "24": {
+          "U_unique_indices": 22,
+          "full_indices": 50,
+          "U_weight": 25.0,
+          "X_weight": 25.0,
+          "X_per_index_weight": 0.5,
+          "absolute_mass_error": 0.0,
+          "new_indices": 28,
+          "APP_name": "chrome-remotedesktop"
+        },
+        "28": {
+          "U_unique_indices": 72,
+          "full_indices": 189,
+          "U_weight": 92.0,
+          "X_weight": 91.99999999999997,
+          "X_per_index_weight": 0.48677248677248675,
+          "absolute_mass_error": 2.842170943040401e-14,
+          "new_indices": 117,
+          "APP_name": "facebook-connect"
+        },
+        "29": {
+          "U_unique_indices": 78,
+          "full_indices": 189,
+          "U_weight": 102.0,
+          "X_weight": 101.99999999999997,
+          "X_per_index_weight": 0.5396825396825397,
+          "absolute_mass_error": 2.842170943040401e-14,
+          "new_indices": 111,
+          "APP_name": "facebook-rupload"
+        },
+        "30": {
+          "U_unique_indices": 49,
+          "full_indices": 137,
+          "U_weight": 61.0,
+          "X_weight": 61.000000000000014,
+          "X_per_index_weight": 0.44525547445255476,
+          "absolute_mass_error": 1.4210854715202004e-14,
+          "new_indices": 88,
+          "APP_name": "facebook-messenger"
+        },
+        "32": {
+          "U_unique_indices": 53,
+          "full_indices": 189,
+          "U_weight": 72.0,
+          "X_weight": 71.99999999999999,
+          "X_per_index_weight": 0.38095238095238093,
+          "absolute_mass_error": 1.4210854715202004e-14,
+          "new_indices": 136,
+          "APP_name": "whatsapp"
+        },
+        "34": {
+          "U_unique_indices": 73,
+          "full_indices": 189,
+          "U_weight": 86.0,
+          "X_weight": 86.0,
+          "X_per_index_weight": 0.455026455026455,
+          "absolute_mass_error": 0.0,
+          "new_indices": 116,
+          "APP_name": "microsoft-substrate"
+        },
+        "37": {
+          "U_unique_indices": 65,
+          "full_indices": 189,
+          "U_weight": 74.0,
+          "X_weight": 74.0,
+          "X_per_index_weight": 0.3915343915343915,
+          "absolute_mass_error": 0.0,
+          "new_indices": 124,
+          "APP_name": "unitygames"
+        },
+        "38": {
+          "U_unique_indices": 69,
+          "full_indices": 189,
+          "U_weight": 91.0,
+          "X_weight": 91.0,
+          "X_per_index_weight": 0.48148148148148145,
+          "absolute_mass_error": 0.0,
+          "new_indices": 120,
+          "APP_name": "jsdelivr"
+        },
+        "39": {
+          "U_unique_indices": 67,
+          "full_indices": 189,
+          "U_weight": 86.0,
+          "X_weight": 86.0,
+          "X_per_index_weight": 0.455026455026455,
+          "absolute_mass_error": 0.0,
+          "new_indices": 122,
+          "APP_name": "cloudflare-cdnjs"
+        },
+        "41": {
+          "U_unique_indices": 75,
+          "full_indices": 189,
+          "U_weight": 97.0,
+          "X_weight": 97.00000000000003,
+          "X_per_index_weight": 0.5132275132275133,
+          "absolute_mass_error": 2.842170943040401e-14,
+          "new_indices": 114,
+          "APP_name": "dns-doh"
+        },
+        "42": {
+          "U_unique_indices": 28,
+          "full_indices": 82,
+          "U_weight": 38.0,
+          "X_weight": 38.0,
+          "X_per_index_weight": 0.4634146341463415,
+          "absolute_mass_error": 0.0,
+          "new_indices": 54,
+          "APP_name": "uber"
+        },
+        "43": {
+          "U_unique_indices": 68,
+          "full_indices": 189,
+          "U_weight": 79.0,
+          "X_weight": 79.0,
+          "X_per_index_weight": 0.41798941798941797,
+          "absolute_mass_error": 0.0,
+          "new_indices": 121,
+          "APP_name": "openx"
+        },
+        "44": {
+          "U_unique_indices": 74,
+          "full_indices": 189,
+          "U_weight": 90.0,
+          "X_weight": 90.0,
+          "X_per_index_weight": 0.47619047619047616,
+          "absolute_mass_error": 0.0,
+          "new_indices": 115,
+          "APP_name": "connectad"
+        },
+        "45": {
+          "U_unique_indices": 25,
+          "full_indices": 54,
+          "U_weight": 34.0,
+          "X_weight": 33.99999999999999,
+          "X_per_index_weight": 0.6296296296296297,
+          "absolute_mass_error": 7.105427357601002e-15,
+          "new_indices": 29,
+          "APP_name": "joinhoney"
+        },
+        "46": {
+          "U_unique_indices": 35,
+          "full_indices": 97,
+          "U_weight": 49.0,
+          "X_weight": 49.0,
+          "X_per_index_weight": 0.5051546391752577,
+          "absolute_mass_error": 0.0,
+          "new_indices": 62,
+          "APP_name": "dm-de"
+        },
+        "47": {
+          "U_unique_indices": 57,
+          "full_indices": 149,
+          "U_weight": 75.0,
+          "X_weight": 75.0,
+          "X_per_index_weight": 0.5033557046979866,
+          "absolute_mass_error": 0.0,
+          "new_indices": 92,
+          "APP_name": "revolut"
+        },
+        "49": {
+          "U_unique_indices": 65,
+          "full_indices": 189,
+          "U_weight": 78.0,
+          "X_weight": 78.0,
+          "X_per_index_weight": 0.4126984126984127,
+          "absolute_mass_error": 0.0,
+          "new_indices": 124,
+          "APP_name": "usercentrics"
+        },
+        "50": {
+          "U_unique_indices": 70,
+          "full_indices": 189,
+          "U_weight": 79.0,
+          "X_weight": 79.0,
+          "X_per_index_weight": 0.41798941798941797,
+          "absolute_mass_error": 0.0,
+          "new_indices": 119,
+          "APP_name": "discord"
+        },
+        "51": {
+          "U_unique_indices": 648,
+          "full_indices": 1667,
+          "U_weight": 808.0,
+          "X_weight": 808.0000000000002,
+          "X_per_index_weight": 0.48470305938812236,
+          "absolute_mass_error": 2.2737367544323206e-13,
+          "new_indices": 1019,
+          "APP_name": "google-background"
+        },
+        "52": {
+          "U_unique_indices": 650,
+          "full_indices": 1666,
+          "U_weight": 820.0,
+          "X_weight": 820.0000000000001,
+          "X_per_index_weight": 0.4921968787515006,
+          "absolute_mass_error": 1.1368683772161603e-13,
+          "new_indices": 1016,
+          "APP_name": "facebook-background"
+        }
+      },
+      "APP_total_weight_conserved": true,
+      "maximum_APP_weight_error": 2.2737367544323206e-13,
+      "source_OE_weight_before": 4800.0,
+      "source_OE_weight_after": 4800.0,
+      "unchanged_U_roles": {
+        "0": {
+          "rows": 100000,
+          "weight": 100000.0,
+          "features_labels_weights_metadata_and_order_exact": true,
+          "feature_sha256": "7f2da333dc40fc527920ac9655215603af52dbd1bfba2bf2b320cd287cf12082",
+          "multiplicity_sha256": "2c0e5e65cdf2c2539bb8a69a7fe19f0a5ceb8efd76787e7af96b50e37c085c95"
+        },
+        "1": {
+          "rows": 46,
+          "weight": 1600.0,
+          "features_labels_weights_metadata_and_order_exact": true,
+          "feature_sha256": "5dd7eee8ab96655e3c9d2f57c87c5ecbeccba75f42b51abdef5d75ebb2a000f2",
+          "multiplicity_sha256": "19ca1329025a09a9c4119fc9b97f39ed36120428b3491c6a00f32794d31c6fe8"
+        },
+        "3": {
+          "rows": 24,
+          "weight": 1600.0,
+          "features_labels_weights_metadata_and_order_exact": true,
+          "feature_sha256": "232a2a751dd765d0bf008060675ebadb9ca067d6fef26d5aac20665b7192c02b",
+          "multiplicity_sha256": "157ca294642c9173fa57b4e62b56f4879414460b382802a5d207ea926055f41e"
+        }
+      },
+      "M_U_overlap_features_exact": true,
+      "source_index_ID_file_row_APP_exact": true,
+      "all_rows_TRAIN": true,
+      "M_feature_file_sha256": "3943339a2c3daefdde5dae27075210a3b12f95d0d110b1cb85ec65d537147936",
+      "U_feature_file_sha256": "8efdfbd4e07275c5e63ead9bee4fca3b0c674cd1b4ad2a706b6553e42694c3e6",
+      "extractor_state_sha256": "977306ae9cb61a5e0b4c878ec12e6def6616719a5d5b812a5b1519b73979795e",
+      "A_checkpoint_sha256": "75ccc8218b98adc9328ea2ca5a9610aed28f3c3a7b1c2d0bf49d7a5a500452ad",
+      "extractor_state_unchanged": true,
+      "source_target_file_bytes_exact_U": true,
+      "source_targets_sha256": "9d08c2f2ca1e8f6f607bc7e7f7d08bde076a6f40f992abeb865f24f4c9f9f134",
+      "new_feature_forward_rows": 0,
+      "new_feature_forward_batches": 0,
+      "new_target_forwards": 0,
+      "development_forward_rows": 0,
+      "calibration_fits": 0,
+      "original_U_source_indices_sha256": "0b66b5d0e48340845a9c109954c35347ab41e6923f8ba4017c2fce4b0c8a4bd9",
+      "canonical_source_ids_sha256": "1ad8f1f55b71965a04d7c7a1d1365bfedfe057336da480d57d4ffa3232b82952",
+      "source_APP_sha256": "fb18f30ede8feb4f102dc69187e7114fe79bd6d9b184d7242a46979a808d3c6c",
+      "group2_feature_sha256": "040c46b755180fe6c1e9aed09931d9362d00bc32cf4d9c9dbe39a7959ef35c38",
+      "group2_weight_sha256": "8fe4aad5f2e9625ddca2272abae6fc1f11a39cf7d7c3d5d4e8e0547bf55f60a0",
+      "shape": [
+        110070,
+        448
+      ]
+    },
+    "44": {
+      "seed": 44,
+      "source_OE_rows": 10000,
+      "U_source_OE_rows": 3818,
+      "newly_supported_source_OE_indices": 6182,
+      "APP_count": 33,
+      "all_APPs_have_positive_U_support": true,
+      "per_APP": {
+        "0": {
+          "U_unique_indices": 627,
+          "full_indices": 1667,
+          "U_weight": 797.0,
+          "X_weight": 796.9999999999998,
+          "X_per_index_weight": 0.47810437912417514,
+          "absolute_mass_error": 2.2737367544323206e-13,
+          "new_indices": 1040,
+          "APP_name": "default-background"
+        },
+        "7": {
+          "U_unique_indices": 64,
+          "full_indices": 161,
+          "U_weight": 80.0,
+          "X_weight": 80.0,
+          "X_per_index_weight": 0.4968944099378882,
+          "absolute_mass_error": 0.0,
+          "new_indices": 97,
+          "APP_name": "google-conncheck"
+        },
+        "9": {
+          "U_unique_indices": 64,
+          "full_indices": 190,
+          "U_weight": 83.0,
+          "X_weight": 83.0,
+          "X_per_index_weight": 0.4368421052631579,
+          "absolute_mass_error": 0.0,
+          "new_indices": 126,
+          "APP_name": "google-drive"
+        },
+        "10": {
+          "U_unique_indices": 67,
+          "full_indices": 190,
+          "U_weight": 88.0,
+          "X_weight": 88.00000000000001,
+          "X_per_index_weight": 0.4631578947368421,
+          "absolute_mass_error": 1.4210854715202004e-14,
+          "new_indices": 123,
+          "APP_name": "google-docs"
+        },
+        "11": {
+          "U_unique_indices": 66,
+          "full_indices": 190,
+          "U_weight": 87.0,
+          "X_weight": 87.0,
+          "X_per_index_weight": 0.45789473684210524,
+          "absolute_mass_error": 0.0,
+          "new_indices": 124,
+          "APP_name": "google-photos"
+        },
+        "12": {
+          "U_unique_indices": 43,
+          "full_indices": 106,
+          "U_weight": 53.0,
+          "X_weight": 53.0,
+          "X_per_index_weight": 0.5,
+          "absolute_mass_error": 0.0,
+          "new_indices": 63,
+          "APP_name": "google-colab"
+        },
+        "13": {
+          "U_unique_indices": 77,
+          "full_indices": 190,
+          "U_weight": 98.0,
+          "X_weight": 98.00000000000003,
+          "X_per_index_weight": 0.5157894736842106,
+          "absolute_mass_error": 2.842170943040401e-14,
+          "new_indices": 113,
+          "APP_name": "google-translate"
+        },
+        "15": {
+          "U_unique_indices": 69,
+          "full_indices": 190,
+          "U_weight": 82.0,
+          "X_weight": 82.0,
+          "X_per_index_weight": 0.43157894736842106,
+          "absolute_mass_error": 0.0,
+          "new_indices": 121,
+          "APP_name": "google-hangouts"
+        },
+        "18": {
+          "U_unique_indices": 76,
+          "full_indices": 190,
+          "U_weight": 95.0,
+          "X_weight": 95.0,
+          "X_per_index_weight": 0.5,
+          "absolute_mass_error": 0.0,
+          "new_indices": 114,
+          "APP_name": "google-recaptcha"
+        },
+        "19": {
+          "U_unique_indices": 78,
+          "full_indices": 189,
+          "U_weight": 95.0,
+          "X_weight": 94.99999999999997,
+          "X_per_index_weight": 0.5026455026455027,
+          "absolute_mass_error": 2.842170943040401e-14,
+          "new_indices": 111,
+          "APP_name": "google-pay"
+        },
+        "20": {
+          "U_unique_indices": 82,
+          "full_indices": 189,
+          "U_weight": 101.0,
+          "X_weight": 101.00000000000001,
+          "X_per_index_weight": 0.5343915343915344,
+          "absolute_mass_error": 1.4210854715202004e-14,
+          "new_indices": 107,
+          "APP_name": "google-imasdk"
+        },
+        "22": {
+          "U_unique_indices": 84,
+          "full_indices": 189,
+          "U_weight": 106.0,
+          "X_weight": 106.00000000000001,
+          "X_per_index_weight": 0.5608465608465608,
+          "absolute_mass_error": 1.4210854715202004e-14,
+          "new_indices": 105,
+          "APP_name": "google-autofill"
+        },
+        "23": {
+          "U_unique_indices": 76,
+          "full_indices": 189,
+          "U_weight": 107.0,
+          "X_weight": 107.0,
+          "X_per_index_weight": 0.5661375661375662,
+          "absolute_mass_error": 0.0,
+          "new_indices": 113,
+          "APP_name": "firebase-crashlytics"
+        },
+        "24": {
+          "U_unique_indices": 19,
+          "full_indices": 50,
+          "U_weight": 25.0,
+          "X_weight": 25.0,
+          "X_per_index_weight": 0.5,
+          "absolute_mass_error": 0.0,
+          "new_indices": 31,
+          "APP_name": "chrome-remotedesktop"
+        },
+        "28": {
+          "U_unique_indices": 70,
+          "full_indices": 189,
+          "U_weight": 96.0,
+          "X_weight": 95.99999999999999,
+          "X_per_index_weight": 0.5079365079365079,
+          "absolute_mass_error": 1.4210854715202004e-14,
+          "new_indices": 119,
+          "APP_name": "facebook-connect"
+        },
+        "29": {
+          "U_unique_indices": 84,
+          "full_indices": 189,
+          "U_weight": 103.0,
+          "X_weight": 103.0,
+          "X_per_index_weight": 0.544973544973545,
+          "absolute_mass_error": 0.0,
+          "new_indices": 105,
+          "APP_name": "facebook-rupload"
+        },
+        "30": {
+          "U_unique_indices": 55,
+          "full_indices": 137,
+          "U_weight": 66.0,
+          "X_weight": 66.0,
+          "X_per_index_weight": 0.48175182481751827,
+          "absolute_mass_error": 0.0,
+          "new_indices": 82,
+          "APP_name": "facebook-messenger"
+        },
+        "32": {
+          "U_unique_indices": 65,
+          "full_indices": 189,
+          "U_weight": 76.0,
+          "X_weight": 75.99999999999999,
+          "X_per_index_weight": 0.4021164021164021,
+          "absolute_mass_error": 1.4210854715202004e-14,
+          "new_indices": 124,
+          "APP_name": "whatsapp"
+        },
+        "34": {
+          "U_unique_indices": 65,
+          "full_indices": 189,
+          "U_weight": 78.0,
+          "X_weight": 78.0,
+          "X_per_index_weight": 0.4126984126984127,
+          "absolute_mass_error": 0.0,
+          "new_indices": 124,
+          "APP_name": "microsoft-substrate"
+        },
+        "37": {
+          "U_unique_indices": 68,
+          "full_indices": 189,
+          "U_weight": 82.0,
+          "X_weight": 82.0,
+          "X_per_index_weight": 0.43386243386243384,
+          "absolute_mass_error": 0.0,
+          "new_indices": 121,
+          "APP_name": "unitygames"
+        },
+        "38": {
+          "U_unique_indices": 71,
+          "full_indices": 189,
+          "U_weight": 92.0,
+          "X_weight": 91.99999999999997,
+          "X_per_index_weight": 0.48677248677248675,
+          "absolute_mass_error": 2.842170943040401e-14,
+          "new_indices": 118,
+          "APP_name": "jsdelivr"
+        },
+        "39": {
+          "U_unique_indices": 77,
+          "full_indices": 189,
+          "U_weight": 98.0,
+          "X_weight": 97.99999999999997,
+          "X_per_index_weight": 0.5185185185185185,
+          "absolute_mass_error": 2.842170943040401e-14,
+          "new_indices": 112,
+          "APP_name": "cloudflare-cdnjs"
+        },
+        "41": {
+          "U_unique_indices": 74,
+          "full_indices": 189,
+          "U_weight": 90.0,
+          "X_weight": 90.0,
+          "X_per_index_weight": 0.47619047619047616,
+          "absolute_mass_error": 0.0,
+          "new_indices": 115,
+          "APP_name": "dns-doh"
+        },
+        "42": {
+          "U_unique_indices": 32,
+          "full_indices": 82,
+          "U_weight": 42.0,
+          "X_weight": 42.0,
+          "X_per_index_weight": 0.5121951219512195,
+          "absolute_mass_error": 0.0,
+          "new_indices": 50,
+          "APP_name": "uber"
+        },
+        "43": {
+          "U_unique_indices": 77,
+          "full_indices": 189,
+          "U_weight": 97.0,
+          "X_weight": 97.00000000000003,
+          "X_per_index_weight": 0.5132275132275133,
+          "absolute_mass_error": 2.842170943040401e-14,
+          "new_indices": 112,
+          "APP_name": "openx"
+        },
+        "44": {
+          "U_unique_indices": 76,
+          "full_indices": 189,
+          "U_weight": 99.0,
+          "X_weight": 99.0,
+          "X_per_index_weight": 0.5238095238095238,
+          "absolute_mass_error": 0.0,
+          "new_indices": 113,
+          "APP_name": "connectad"
+        },
+        "45": {
+          "U_unique_indices": 15,
+          "full_indices": 54,
+          "U_weight": 21.0,
+          "X_weight": 21.000000000000004,
+          "X_per_index_weight": 0.3888888888888889,
+          "absolute_mass_error": 3.552713678800501e-15,
+          "new_indices": 39,
+          "APP_name": "joinhoney"
+        },
+        "46": {
+          "U_unique_indices": 36,
+          "full_indices": 97,
+          "U_weight": 40.0,
+          "X_weight": 40.0,
+          "X_per_index_weight": 0.41237113402061853,
+          "absolute_mass_error": 0.0,
+          "new_indices": 61,
+          "APP_name": "dm-de"
+        },
+        "47": {
+          "U_unique_indices": 54,
+          "full_indices": 149,
+          "U_weight": 67.0,
+          "X_weight": 67.00000000000001,
+          "X_per_index_weight": 0.44966442953020136,
+          "absolute_mass_error": 1.4210854715202004e-14,
+          "new_indices": 95,
+          "APP_name": "revolut"
+        },
+        "49": {
+          "U_unique_indices": 78,
+          "full_indices": 189,
+          "U_weight": 97.0,
+          "X_weight": 97.00000000000003,
+          "X_per_index_weight": 0.5132275132275133,
+          "absolute_mass_error": 2.842170943040401e-14,
+          "new_indices": 111,
+          "APP_name": "usercentrics"
+        },
+        "50": {
+          "U_unique_indices": 72,
+          "full_indices": 189,
+          "U_weight": 93.0,
+          "X_weight": 93.0,
+          "X_per_index_weight": 0.49206349206349204,
+          "absolute_mass_error": 0.0,
+          "new_indices": 117,
+          "APP_name": "discord"
+        },
+        "51": {
+          "U_unique_indices": 640,
+          "full_indices": 1667,
+          "U_weight": 806.0,
+          "X_weight": 806.0,
+          "X_per_index_weight": 0.483503299340132,
+          "absolute_mass_error": 0.0,
+          "new_indices": 1027,
+          "APP_name": "google-background"
+        },
+        "52": {
+          "U_unique_indices": 617,
+          "full_indices": 1666,
+          "U_weight": 760.0,
+          "X_weight": 759.9999999999998,
+          "X_per_index_weight": 0.4561824729891957,
+          "absolute_mass_error": 2.2737367544323206e-13,
+          "new_indices": 1049,
+          "APP_name": "facebook-background"
+        }
+      },
+      "APP_total_weight_conserved": true,
+      "maximum_APP_weight_error": 2.2737367544323206e-13,
+      "source_OE_weight_before": 4800.0,
+      "source_OE_weight_after": 4800.0,
+      "unchanged_U_roles": {
+        "0": {
+          "rows": 100000,
+          "weight": 100000.0,
+          "features_labels_weights_metadata_and_order_exact": true,
+          "feature_sha256": "cbb930893e9f9dbd62edce1f3f5034bc10af018d19758a597c960a2f179f17c9",
+          "multiplicity_sha256": "2c0e5e65cdf2c2539bb8a69a7fe19f0a5ceb8efd76787e7af96b50e37c085c95"
+        },
+        "1": {
+          "rows": 46,
+          "weight": 1599.9999999999998,
+          "features_labels_weights_metadata_and_order_exact": true,
+          "feature_sha256": "e9777875776c65d4663fdbba5debe5eab32a64eddc319e30b3e84911d2bcc9a1",
+          "multiplicity_sha256": "85ee83bab3fc3e5d4ff9bdc66f5c74fe40589b8dfea2fa072b2cffdc20f33292"
+        },
+        "3": {
+          "rows": 24,
+          "weight": 1600.0,
+          "features_labels_weights_metadata_and_order_exact": true,
+          "feature_sha256": "29e0a0f8e070c5939b4cee0ddecc12efeb356dc4cd93c352deaf3428b13b0f83",
+          "multiplicity_sha256": "9a9ecd47e24842574aa15aa01c307e396b3069ad31371a4fc02ef76fe9d3eb4d"
+        }
+      },
+      "M_U_overlap_features_exact": true,
+      "source_index_ID_file_row_APP_exact": true,
+      "all_rows_TRAIN": true,
+      "M_feature_file_sha256": "cf386997be9edd69ae7d14a6ebd6af61fba897179550d5601028dcb54f758c6c",
+      "U_feature_file_sha256": "c27ca317d3d3706306c782105e3c72bf6007c6d724e4d1ddcc492c7ec6e2e399",
+      "extractor_state_sha256": "7ddff3fb605e3206e3de6cb271339bcb6b81ce38b5a643aecac0b10dbcc456f6",
+      "A_checkpoint_sha256": "71fb4f177c29395cd1d9fea78842867bb0c36dceb0b23b2db878b95be74f5023",
+      "extractor_state_unchanged": true,
+      "source_target_file_bytes_exact_U": true,
+      "source_targets_sha256": "e378633d4ac180b1f1cf143b6d35b0a9d94526377910832cfea56041c63a4f0a",
+      "new_feature_forward_rows": 0,
+      "new_feature_forward_batches": 0,
+      "new_target_forwards": 0,
+      "development_forward_rows": 0,
+      "calibration_fits": 0,
+      "original_U_source_indices_sha256": "d34d7abf8d3a6f4f6e50237c723a57361218d0a5a65ddc8b11783b5a90ce8dea",
+      "canonical_source_ids_sha256": "1ad8f1f55b71965a04d7c7a1d1365bfedfe057336da480d57d4ffa3232b82952",
+      "source_APP_sha256": "fb18f30ede8feb4f102dc69187e7114fe79bd6d9b184d7242a46979a808d3c6c",
+      "group2_feature_sha256": "82cf33d828affddae240dbc80e2c499d55d7d612b30ac2980cd6f2204c10b04d",
+      "group2_weight_sha256": "59ea7679e2ec39d8aa6893f3af9be3388de45fa691a525f2a12122f2616b72be",
+      "shape": [
+        110070,
+        448
+      ]
+    }
+  },
+  "new_model_loads": 0,
+  "new_model_forwards": 0,
+  "new_fits": 0,
+  "new_calibrations": 0,
+  "new_target_forwards": 0
+}

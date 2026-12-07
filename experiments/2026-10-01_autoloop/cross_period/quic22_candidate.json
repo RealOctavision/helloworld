@@ -1,0 +1,77 @@
+{
+  "status": "eligible_by_reported_dates_deferred_publisher_unavailable",
+  "observed_utc": "2026-10-01T08:04:34.851401+00:00",
+  "source_url": "https://raw.githubusercontent.com/CESNET/cesnet-datazoo/refs/heads/main/cesnet_datazoo/datasets/datasets_constants.py",
+  "source_access": "Official source files retrieved by Colab requests overHTTPS and verifiedbase64export to publisher_sources; dataH5unavailable.",
+  "matched_known_classes": {
+    "google-ads": 17,
+    "youtube": 15,
+    "google-play": 2,
+    "snapchat": 45,
+    "apple-privaterelay": 38,
+    "google-gstatic": 4,
+    "facebook-graph": 27,
+    "instagram": 34,
+    "google-www": 1,
+    "google-services": 3,
+    "google-usercontent": 5,
+    "google-calendar": 22,
+    "google-fonts": 8,
+    "spotify": 101,
+    "microsoft-outlook": 36,
+    "facebook-media": 29,
+    "facebook-web": 30,
+    "google-authentication": 6,
+    "tiktok": 44,
+    "google-safebrowsing": 18
+  },
+  "candidate_period": "W-2022-47:20221121..20221127",
+  "official_dataset_docs": "https://cesnet.github.io/cesnet-datazoo/reference_datasets/",
+  "limitations": [
+    "Name equality is verified; labeling rules and per-period support remain to verify on data.",
+    "Existing encoder is QUIC22 Week46 domain pretrained. Confirm all pretraining/selection dates before claiming disjoint evaluation.",
+    "Same CESNET organization, reverse temporal transfer rather than independent network-site validation.",
+    "No QUIC22 data download or evaluation performed yet."
+  ],
+  "pretraining_provenance": {
+    "paper": "https://arxiv.org/html/2502.12930v2#S3.SS1",
+    "paper_section": "III-A",
+    "reported_period": "W-2022-46",
+    "reported_scope": "Training, hyperparameter tuning and final pretraining evaluation use33.7million third-week flows",
+    "weights_metadata": "https://raw.githubusercontent.com/CESNET/cesnet-models/main/cesnet_models/models.py",
+    "assessment": "Week47 is date-disjoint from reported pretraining and selection; raw pretraining flow IDs unavailable for exact overlap audit"
+  },
+  "ppi_units": {
+    "source": "https://cesnet.github.io/cesnet-datazoo/features/",
+    "channels": [
+      "IPT_milliseconds",
+      "DIR",
+      "SIZE_transport_payload_bytes"
+    ],
+    "length": 30,
+    "padding": "trailing zeros"
+  },
+  "evaluation_policy": {
+    "period": "20221121..20221127",
+    "known_sample": 100000,
+    "outside_sample": 100000,
+    "sampling": "Uniform without replacement within known/outside groups after unchangedqualityfilter; seeds20261013/20261014; frozen before model scores",
+    "class_matching": "Exact officialappname; no claim labelingregexidentical",
+    "ids": "Dataset-qualified, never intersect unqualified sourceIDs acrossQUIC22andQUICEXT25",
+    "calibration": "OriginalFebruary2025 temperature/90%knownretentionthreshold, unchanged",
+    "interpretation": "Reverse temporal diagnostic on sameCESNETnetwork, single downstreamseed42; full20classF1 reportwithactual support"
+  },
+  "download_probe": {
+    "url": "https://liberouter.org/datazoo/download?bucket=cesnet-quic22&file=CESNET-QUIC22-XS.h5",
+    "method": "GET Range0-1023 after HEAD read timeout45s",
+    "error": "HTTPSConnectionPool(host='liberouter.org', port=443): Read timed out. (read timeout=30)"
+  },
+  "fallback": "Evaluate predeclared8frozenmodels onApril/May2025open-set with originalFebruary calibration. No newtraining.",
+  "archived_official_source_sha256": {
+    "datasets.py": "0074fc7c48370abc0f016d72caf4df314bf1c970db790b817749a12279a3ca99",
+    "publisher_probe.json": "1773ffd0c233704294c5defc32da8f36e86a1aa6efd84edfe5be43ae5e5779d8",
+    "datasets_constants.py": "548f06bb80b5b8050f562a24cc8b49d98a381bf499de13ba9c9c8f0d73a5e10c",
+    "metadata.csv": "71013e542440f1db5a296144142e255416095f647298298f0bc6b4754dacbcff"
+  },
+  "matched_known_classes_checked_against_downloaded_source": true
+}

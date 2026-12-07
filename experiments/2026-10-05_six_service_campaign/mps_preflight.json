@@ -1,0 +1,29 @@
+{
+  "device": "Apple M5 MPS",
+  "checks": [
+    {
+      "kind": "teacher",
+      "seconds_3_steps": 1.1887157500023022,
+      "loss": 1.4141768217086792,
+      "finite": true
+    },
+    {
+      "kind": "small",
+      "seconds_3_steps": 0.35091358300996944,
+      "loss": 1.6501164436340332,
+      "finite": true
+    },
+    {
+      "kind": "width4",
+      "seconds_3_steps": 0.06099833399639465,
+      "loss": 1.155759334564209,
+      "finite": true
+    },
+    {
+      "kind": "residual",
+      "seconds_3_steps": 0.5025495829759166,
+      "loss": 0.4622948169708252,
+      "finite": true
+    }
+  ]
+}

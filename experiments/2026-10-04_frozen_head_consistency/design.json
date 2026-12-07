@@ -1,0 +1,106 @@
+{
+  "status": "designed_before_training",
+  "registered_utc": "2026-10-03T17:46:10.368409+00:00",
+  "stage": "K_frozen_head_known_source_consistency",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "question": "With all I training conditions fixed, does adding known-source prediction preservation recover source behavior without losing native discrimination?",
+  "trigger": {
+    "J_source_guards_all_failed": true,
+    "J_fresh_known_correct_accepts": [
+      22,
+      22,
+      22
+    ],
+    "J_old_and_new_known_correct_accepts": [
+      9,
+      9,
+      9
+    ],
+    "I_weight_delta_l2_from_A": [
+      12.807914849900904,
+      6.753675857279109,
+      7.475225122132515
+    ]
+  },
+  "contrast": {
+    "control": "I terminal frozen head, already fitted and evaluated as J",
+    "changed": "Add exactly one known-source distillation KL objective term to I; no other fit change",
+    "features": "Exact saved I classifier-input448D training feature caches; verify hashes and all role/source identity receipts",
+    "initialization": "Original perseed A head, same as I; do not initialize from I",
+    "unchanged": "Same12800 scheduled draws collapsed by role/index, same multiplicities, native58 trainconnections, eval/dropoutoff frozen A encoder, FP64 head, same LBFGS settings and single500iterationcap, noL2decay, no new trainingdata",
+    "target": "Original A logits from existing448D cached features and originalA classifier, sameFloat64 computation as Iobjective; no targetencoder forward"
+  },
+  "objective": {
+    "base": "I: .75sourceknownCE+.25nativeknownCE+.1*(.75sourceOEuniformCE+.25nativeOEuniformCE)",
+    "addition": ".5 * T^2 * sum_known_source(multiplicity_i * KL(softmax(A_logits_i/T) || softmax(K_logits_i/T))) / 4800",
+    "temperature": 2.0,
+    "coefficient": 0.5,
+    "normalization": "Onlysourceknown4800draws; NOT /6400 and no extra .75 factor; matches standalone known-source strength inherited from F",
+    "outside_anchor": false,
+    "targets_detached": true,
+    "hyperparameter_selection": "One fixed objective; T2 and .5 inherited as conventional prior F values, not tuned on J. No coefficient/temperature/LR/budget grid."
+  },
+  "training": {
+    "fits": 3,
+    "new_encoder_forwards": 0,
+    "cache_dtype": "FP32 cachedfeatures materialized asFloat64 outsideinference_mode",
+    "stop": "Sole terminal iterate. Retain stop/cap/convergence evidence. No selection of closure, seed, or checkpoint based on development.",
+    "settings": {
+      "lr": 1.0,
+      "max_iter": 500,
+      "max_eval": 1000,
+      "tolerance_grad": 1e-06,
+      "tolerance_change": 1e-10,
+      "history_size": 20,
+      "line_search_fn": "strong_wolfe"
+    }
+  },
+  "evaluation": {
+    "when": "After all3soleterminalfits; register separate evaluator plan with actual hashes before scoring",
+    "cohorts": "ExactJdevelopment80 andMay512+QUIC22512 perseed; no native trainrows, no newcapture, no finaltest",
+    "runtime": "SameCPU1FP32 with headcast error recorded; originalT/gate unchanged",
+    "source_native_guards": {
+      "source_preservation": "All3seeds pass originalB sourceguard separatelyMay/QUIC22: knowncorrectaccept loss<=2 and unknownaccepts no increase. Record whetherfailedG43/44recover.",
+      "native_preservation_vs_G": "Eachseed knowncorrectaccept and rawcorrect loss<=1 separatelyfreshknown24,oldnative9,newnative9. Unknownaccepts noincrease separatelyfreshtraining-services18,Bing6,fullpage12,document_only12,old6,newOE6,Bing2.",
+      "success": "All source and native preservation guards pass; this answers the restricted mask contrast only.",
+      "if_fail": "Preserve result and diagnose optimization/representation separately; same-budget failure does not prove frozen representations intrinsically insufficient. No LR/step/temperature grid on these development rows."
+    },
+    "additional_I_retention": "Knownrawcorrect andknowncorrectaccept loss<=1 vsI separatelyfresh24,old9,new9 foreachseed",
+    "success": "All existing Bsource/Gnative guards AND addedIknownretention across3seeds. Partialimprovement is notsuccess."
+  },
+  "interpretation_limits": [
+    "A itself doesnotmeet every B-relative sourceunknown budget, so perfect A preservation cannotguarantee Bguardpass.",
+    "Known-only anchor maynotprevent noveloutsidefalseaccepts; nooutsideconfidenceanchor added.",
+    "I optimizationstoppedat500; K is fixed-budget causalcontrast, not provenoptimumcomparison.",
+    "E/F usedBtargets andfullnetwork100steps/oldernativepool; preserve theirfailures anddonotcallK a directreplication.",
+    "AllJcohorts repeatedlyobserveddevelopment fromsameenvironment; no independentdeploymentproof."
+  ],
+  "next_if_fail": "Record source recovery/native tradeoff. Do not grid thisdevelopmentset. Consider broader source training support and a newenvironment validation design.",
+  "sources_sha256": {
+    "experiments/2026-10-04_frozen_feature_fit/design.json": "f60bf7b8a1f6a4930f4b66d9552dfe958ce35328f36b79ca781692dc092937d5",
+    "experiments/2026-10-04_frozen_feature_fit/execution_plan.json": "c2af0e2730cc3149f6f72fb7ee9a189a95aae240e42f97972b6b59ae4ed38486",
+    "experiments/2026-10-04_frozen_feature_fit/fit_frozen_head.py": "758f28df5244676783350f362053aeff321cee3df1c5869f8421ed295b8d38ca",
+    "experiments/2026-10-04_frozen_feature_fit/runs/summary.json": "0916da2fd9ef395c1ce135c26894185355604dbd09ef33bcda591ca43d3b6d6a",
+    "experiments/2026-10-04_linear_probe_development/readout.json": "67de4d4cbc16eab831635044347adcd3717f9b8306d4fa101f2d08a65cbfe92a",
+    "experiments/2026-10-04_linear_probe_development/decision.json": "0d03bcf114a4d4ba496b752684ee4d6a4dfcf4e913bbb28c10d838b67a0f6427",
+    "experiments/2026-10-04_known_consistency/design.json": "a1770f421e9748fe72b9ff79946aa303bc3be18aed7b2d07bee30b2d071784f9",
+    "experiments/2026-10-03_input_contract/frozen_protocol.json": "127d42aff765c0811c0e49ff65a637cfa31b227ef3194ed60273cdc1144521d2"
+  },
+  "background": [
+    {
+      "url": "https://arxiv.org/abs/1606.09282",
+      "use": "Prediction-preservation motivation only. LwF original vision setting uses new-taskdata without olddata; our source-rehearsal frozenheadcontrast differs."
+    },
+    {
+      "url": "https://arxiv.org/abs/2202.10054",
+      "use": "LP/FT distinction; doesnotguarantee transfer to QUIC. LP-FT deferred until fixedheadpreservationquestion answered."
+    }
+  ],
+  "new_calibrations": 0,
+  "new_capture_sessions": 0,
+  "final_test_opened": false
+}

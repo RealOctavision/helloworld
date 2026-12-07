@@ -1,0 +1,69 @@
+{
+  "status": "registered_before_training",
+  "registered_utc": "2026-10-03T14:19:03.375248+00:00",
+  "steps": 100,
+  "output_dir": "runs",
+  "model_seed": 42,
+  "new_neural_fits": 2,
+  "question": "Does limiting trainable parameters preserve the native-development gains while avoiding extra unknown acceptance at the fixed operating point?",
+  "basis": "Full-layer native substitution improved native argmax1/9->7/9 and correctaccept1/9->5/9 vs sourcecontinuation, but QUIC22unknown69/256->72/256 fails preregistered guard. All6 newlyacceptedunknowns kept sameargmax; this is observedconfidencecrossing, not proof lower-levelrepresentationdamage.",
+  "trainable_prefixes": [
+    "backbone.cnn_ppi.3.",
+    "backbone.cnn_ppi_global_pool.",
+    "backbone.mlp_shared.",
+    "backbone.classifier."
+  ],
+  "expected_trainable_parameters": 516117,
+  "rng_seeds": {
+    "schedule": 2026100301,
+    "common_source": 2026100302,
+    "native": 2026100303,
+    "substitute": 2026100304,
+    "outside": 2026100305,
+    "known_dropout": 2026100306,
+    "outside_dropout_base": 2026100307
+  },
+  "advance_criterion": {
+    "purpose": "Decide whether to repeatseeds before opening anytest; not deployment adoption.",
+    "native_development": "C gains at least2 fixed-gate correctknown accepts over B and ungatedcorrect count is not lower; netfixed-gate gains occur in at least2knownendpointclasses.",
+    "unknown": "C has no more unknownaccepts thanB separately on local6,May256 andQUIC22_256.",
+    "source_forgetting": "C correctknownaccepts not morethan2belowB separatelyonMay256andQUIC22_256.",
+    "if_pass": "Repeatcommon recipe seeds43/44, then freeze candidate andcollectnewheldouttest.",
+    "if_fail": "Preservefailedtradeoffs and inspect class/role errors before defining one changedtrainingvariable. Nohyperparametergrid onthese development sessions."
+  },
+  "changed_variable": "Trainable parameter mask alone:897641->516117. Both arms restart from the same frozen A; keep every module train/dropout mode.",
+  "training_modes": "Keep inherited Teacher options.freeze=none and same module train/dropout behavior; manually freeze parameter gradients outsideprefixes. freeze=last would additionally change dropout and is not this comparison. BN runningbuffers remain frozen.",
+  "arms": {
+    "B_last": "48common source+16same-class source replacements+64source OE",
+    "C_last": "same48source+16native+same64source OE"
+  },
+  "fixed_gate": "Frozen originalseed42 temperature/gate forA/B/C; nofit or threshold search. Rawargmax reported toavoidconflating classification withgatecalibration.",
+  "checkpoint_selection": "Last100 only; complete both arms before new evaluation.",
+  "observed_data_policy": "Adaptive followup on previously observed development. Original criteria unchanged; no independent test captured or opened. Passing permits seed confirmation only.",
+  "limitations": [
+    "Adaptivefollowup onobserved development; smallcells, samephysicalnetwork.",
+    "Freezingearlyweights is a constrained-update hypothesis; it does not establish whatcaused the6confidencecrossings.",
+    "Spotify0/2developmentargmax remains unresolved despite4/4trainargmax."
+  ],
+  "inference_performed_before_registration": false,
+  "base_plan_path": "experiments/2026-10-03_domain_adaptation/training_plan.json",
+  "base_plan_sha256": "fca8ab75669f0746efe1b116acb42b6f119d5b06c71c07b5c57cbc70003a3e5b",
+  "base_readout_path": "experiments/2026-10-03_domain_adaptation/readout.json",
+  "base_readout_sha256": "a6e0012418def980f96ff081e835af8756e9006fa21842bf8844f4cdf17b46d9",
+  "base_schedule_path": "experiments/2026-10-03_domain_adaptation/pilot_seed42/schedule.npz",
+  "base_schedule_sha256": "50ee8ac9a23bd3a9f703b5fc54886f5fbd34f16d4d5695033467ff624b044774",
+  "base_design_path": "experiments/2026-10-03_domain_adaptation/training_design.json",
+  "base_design_sha256": "47b3b4362c4b842f8cfcf25be8cbfd992141425d40ce04ac7bc55d2cce95e50a",
+  "input_manifest_path": "experiments/2026-10-03_domain_adaptation/admitted_data/input_manifest.json",
+  "input_manifest_sha256": "329669378fcccf2f1023af906b78e79783763c9f149a288a3dcc7607f067db37",
+  "inputs_path": "experiments/2026-10-03_domain_adaptation/admitted_data/inputs.npz",
+  "inputs_sha256": "c610d34ddec7374a7dc2848fa6088ddc44e78b8c5f8adeb645944a3d5929b278",
+  "base_trainer_path": "experiments/2026-10-03_domain_adaptation/train_pilot.py",
+  "base_trainer_sha256": "3d9f435cc72d74ddfd3f4469c1bd51a2938f73b55bdc1d9a3736b1017bc2ac18",
+  "base_summary_path": "experiments/2026-10-03_domain_adaptation/pilot_seed42/summary.json",
+  "base_summary_sha256": "554f7b602b6445b22b9fb1917f66047cd09790c66a27bd23818b21752f1e9cc4",
+  "proposal_path": "experiments/2026-10-03_domain_adaptation/next_restricted_adaptation_plan.json",
+  "proposal_sha256": "cd7f55eaedd34d3db02c7402cc6b4bcfdd34b5d2009fa83c5a07a846fc33ca83",
+  "trainer_sha256": "dd8e40d2d76fa03cff7fde73700596c1db90c1fa78b072dbe3a3aff8479e3d82",
+  "evaluator_sha256": "3485e1304f6e3777e9b889629fe77797e178049da29ab351fc63ff211b22580d"
+}

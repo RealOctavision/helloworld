@@ -1,0 +1,237 @@
+{
+  "status": "registered_before_oracle_counts",
+  "created_utc": "2026-10-04T02:40:18.764188+00:00",
+  "purpose": "Posthoc descriptive A/U label-oracle selection feasibility versus saved B source guards; not a trained router.",
+  "sources_sha256": {
+    "experiments/2026-10-04_matched_instagram_support/readout.json": "d916f92f6eebc4eef08db0d3c591feedb2f7d3dc99817dff22461323b5e6a6d9",
+    "experiments/2026-10-04_native_oe_confirmation/readout.json": "0575cbd8e6b917a0906d83d0ac45ad46a6ce8a1963b50478eb840756715d414b",
+    "experiments/2026-10-04_fresh_session_replication/readout.json": "14af5ba36b7bc14ac96a5a4df601849f105dedde854485cd3b3a929ad56d22e4",
+    "experiments/2026-10-03_input_contract/frozen_protocol.json": "127d42aff765c0811c0e49ff65a637cfa31b227ef3194ed60273cdc1144521d2",
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline500_entropy_control/plan.json": "fa81860bf0aec5e7edcb3546685a5a06b04eba93666d7080eafe4f6f9b9e6dbf",
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_gate_cpu_cost/summary.json": "88d2f79db05373d7241c236d23da3becfff28813125053fbadb4ee7c82ea4813",
+    "experiments/2026-10-01_autoloop/run_deadline500_entropy_control.py": "a45c11aaa4bdcfa6e4963705195d4fa0fcc7d6e1a1a7d430d760b797f4169a04",
+    "experiments/2026-10-01_autoloop/run_deadline_latency_budget.py": "b87e3d3dd95a745b5ca5dd0ba02f4da954a0732b2b15a455320a5459bba50886",
+    "experiments/2026-10-01_autoloop/benchmark_deadline_temporal_gate.py": "6d4fdc35dfb9c201d5896d309e63c1430b4797ac95a5b1ea83921e9256325d8b",
+    "experiments/2026-10-04_native_oe_confirmation/evaluate_confirmation.py": "807b90efb3f18bad12ded152c03ac6778de7ba5db7c330c536406dd8046c5629",
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline500_entropy_control/seed42/summary.json": "9f3d0a1c2cdcbc7cc6de37a0776d3bed68b27c3d6c7d87b37385d8b4597158ef",
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_gate_cpu_cost/202505_half_pool.npz": "3e99b9102ddcbd91e550ef233d72f1afa230de384386367f6be0906ea98533cd",
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline500_entropy_control/seed42/202505_predictions.npz": "723349d134ebdad2d8ff6193f4b4762ceabf1c691813312094f7dae699412105",
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_gate_cpu_cost/QUIC22_Week47_half_pool.npz": "f7ec63916caf90d5bec22ec3c6b9db8f68dcf037de10ea63e0757c292f88ee33",
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline500_entropy_control/seed42/QUIC22_Week47_predictions.npz": "34f4745b8baa896908fc8752e7e2cbf07867e5c022861be7147b164f1867376b",
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline500_entropy_control/seed43/summary.json": "e7e39cf9cc91999ea4674fb183e849ae7d009bfab2ac768a641fd3ddc294e233",
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline500_entropy_control/seed43/202505_predictions.npz": "02c63b271dc0e5bdf8b1f4ac158b268ba25d347841604b53a2f86aa8edeb8bca",
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline500_entropy_control/seed43/QUIC22_Week47_predictions.npz": "c46db44a4fc2db3fde30ccf1892a9727b720ddc9770c53b2fa742b5a0bf37f87",
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline500_entropy_control/seed44/summary.json": "8664bee67a36ad9dc3fc03eb0b930bf8697745f3c945a698c980bb6bebada4de",
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline500_entropy_control/seed44/202505_predictions.npz": "a2e123c70dd86f75a03b0ecffd6e5641e65e0390a64d837e1737a562d73fa2b7",
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline500_entropy_control/seed44/QUIC22_Week47_predictions.npz": "b2d9db96cde5a4a558098dbb6b249dc0463ff29b79a9d88250fbb1ccbfe5e780",
+    "experiments/2026-10-04_selection_feasibility/analyze_saved_selection.py": "b604e09a3137026f5584a660b317fc9c9562c814ee79336275df59af3975c811"
+  },
+  "row_identity": {
+    "42": {
+      "202505": {
+        "n": 512,
+        "known": 256,
+        "outside": 256,
+        "row_identity_sha256": "0fe215ce028c070ff01d89c478f90f652b7d5829d5575059d8bb21e60ea26345",
+        "input_pool_sha256": "3e99b9102ddcbd91e550ef233d72f1afa230de384386367f6be0906ea98533cd",
+        "source_cohort_sha256": "9f7001ca5308429def7c4663c3ac59b594154f0c27d0fb9ad1fff1c7b73160ae",
+        "selected_source_indices_sha256": "e385d9ca0f116b0cb74348a4ebfe57f1d587c78ba251787e2e3bf93e91701306",
+        "A_checkpoint_sha256": "150dfa7755058ae3fbaa80c6d429f61580c617ea290dbd3eaf77ffe2cb85075e",
+        "A_cache_ID_label_and_original_policy_exact": true,
+        "U_B_cached_predictions_exact": true,
+        "input_contract": "Same frozen raw pool; inclusive500ms crop then official clip, verified from pinned original and confirmation code.",
+        "runtime_caveat": "A saved A100 FP32 scores; B/U saved CPU FP32 scores. No numerical rerun; seed42 A policy parity with prior CPU cache checked."
+      },
+      "QUIC22_Week47": {
+        "n": 512,
+        "known": 256,
+        "outside": 256,
+        "row_identity_sha256": "deaa6eb5acbf3c4fbdbe53460d7c52bd555a7d5284fae51ea122208ecffd849f",
+        "input_pool_sha256": "f7ec63916caf90d5bec22ec3c6b9db8f68dcf037de10ea63e0757c292f88ee33",
+        "source_cohort_sha256": "f4af54208f9ae66f169e33487860e4ba622d4d105360827628b23d8a516cc232",
+        "selected_source_indices_sha256": "e385d9ca0f116b0cb74348a4ebfe57f1d587c78ba251787e2e3bf93e91701306",
+        "A_checkpoint_sha256": "150dfa7755058ae3fbaa80c6d429f61580c617ea290dbd3eaf77ffe2cb85075e",
+        "A_cache_ID_label_and_original_policy_exact": true,
+        "U_B_cached_predictions_exact": true,
+        "input_contract": "Same frozen raw pool; inclusive500ms crop then official clip, verified from pinned original and confirmation code.",
+        "runtime_caveat": "A saved A100 FP32 scores; B/U saved CPU FP32 scores. No numerical rerun; seed42 A policy parity with prior CPU cache checked."
+      },
+      "native": {
+        "n": 15,
+        "row_identity_sha256": "2d49133476d6ea5d4245c87c9cae3a58dd1788481b8254851a287504c83d3ebb",
+        "same_saved_input_rows": true
+      },
+      "O_cloud": {
+        "n": 46,
+        "row_identity_sha256": "842529b043916b1a1bf9d2a408d3b4e07ed253c25966e6956e552d13696161f8",
+        "same_saved_input_rows": true
+      },
+      "R_known": {
+        "n": 24,
+        "row_identity_sha256": "9e91e1a63676804ce013504a06d3215934438d137acf6a554a1ea1ae5dc16e00",
+        "same_saved_input_rows": true
+      },
+      "AB_fresh": {
+        "n": 45,
+        "row_identity_sha256": "528b7c705014d96dd7cc825c6a51d4e7baccd5634e3ae33c11f8fa4c39b16bc4",
+        "same_saved_input_rows": true
+      }
+    },
+    "43": {
+      "202505": {
+        "n": 512,
+        "known": 256,
+        "outside": 256,
+        "row_identity_sha256": "0fe215ce028c070ff01d89c478f90f652b7d5829d5575059d8bb21e60ea26345",
+        "input_pool_sha256": "3e99b9102ddcbd91e550ef233d72f1afa230de384386367f6be0906ea98533cd",
+        "source_cohort_sha256": "9f7001ca5308429def7c4663c3ac59b594154f0c27d0fb9ad1fff1c7b73160ae",
+        "selected_source_indices_sha256": "e385d9ca0f116b0cb74348a4ebfe57f1d587c78ba251787e2e3bf93e91701306",
+        "A_checkpoint_sha256": "75ccc8218b98adc9328ea2ca5a9610aed28f3c3a7b1c2d0bf49d7a5a500452ad",
+        "A_cache_ID_label_and_original_policy_exact": true,
+        "U_B_cached_predictions_exact": true,
+        "input_contract": "Same frozen raw pool; inclusive500ms crop then official clip, verified from pinned original and confirmation code.",
+        "runtime_caveat": "A saved A100 FP32 scores; B/U saved CPU FP32 scores. No numerical rerun; seed42 A policy parity with prior CPU cache checked."
+      },
+      "QUIC22_Week47": {
+        "n": 512,
+        "known": 256,
+        "outside": 256,
+        "row_identity_sha256": "deaa6eb5acbf3c4fbdbe53460d7c52bd555a7d5284fae51ea122208ecffd849f",
+        "input_pool_sha256": "f7ec63916caf90d5bec22ec3c6b9db8f68dcf037de10ea63e0757c292f88ee33",
+        "source_cohort_sha256": "f4af54208f9ae66f169e33487860e4ba622d4d105360827628b23d8a516cc232",
+        "selected_source_indices_sha256": "e385d9ca0f116b0cb74348a4ebfe57f1d587c78ba251787e2e3bf93e91701306",
+        "A_checkpoint_sha256": "75ccc8218b98adc9328ea2ca5a9610aed28f3c3a7b1c2d0bf49d7a5a500452ad",
+        "A_cache_ID_label_and_original_policy_exact": true,
+        "U_B_cached_predictions_exact": true,
+        "input_contract": "Same frozen raw pool; inclusive500ms crop then official clip, verified from pinned original and confirmation code.",
+        "runtime_caveat": "A saved A100 FP32 scores; B/U saved CPU FP32 scores. No numerical rerun; seed42 A policy parity with prior CPU cache checked."
+      },
+      "O_cloud": {
+        "n": 46,
+        "row_identity_sha256": "842529b043916b1a1bf9d2a408d3b4e07ed253c25966e6956e552d13696161f8",
+        "same_saved_input_rows": true
+      },
+      "R_known": {
+        "n": 24,
+        "row_identity_sha256": "9e91e1a63676804ce013504a06d3215934438d137acf6a554a1ea1ae5dc16e00",
+        "same_saved_input_rows": true
+      },
+      "AB_fresh": {
+        "n": 45,
+        "row_identity_sha256": "528b7c705014d96dd7cc825c6a51d4e7baccd5634e3ae33c11f8fa4c39b16bc4",
+        "same_saved_input_rows": true
+      }
+    },
+    "44": {
+      "202505": {
+        "n": 512,
+        "known": 256,
+        "outside": 256,
+        "row_identity_sha256": "0fe215ce028c070ff01d89c478f90f652b7d5829d5575059d8bb21e60ea26345",
+        "input_pool_sha256": "3e99b9102ddcbd91e550ef233d72f1afa230de384386367f6be0906ea98533cd",
+        "source_cohort_sha256": "9f7001ca5308429def7c4663c3ac59b594154f0c27d0fb9ad1fff1c7b73160ae",
+        "selected_source_indices_sha256": "e385d9ca0f116b0cb74348a4ebfe57f1d587c78ba251787e2e3bf93e91701306",
+        "A_checkpoint_sha256": "71fb4f177c29395cd1d9fea78842867bb0c36dceb0b23b2db878b95be74f5023",
+        "A_cache_ID_label_and_original_policy_exact": true,
+        "U_B_cached_predictions_exact": true,
+        "input_contract": "Same frozen raw pool; inclusive500ms crop then official clip, verified from pinned original and confirmation code.",
+        "runtime_caveat": "A saved A100 FP32 scores; B/U saved CPU FP32 scores. No numerical rerun; seed42 A policy parity with prior CPU cache checked."
+      },
+      "QUIC22_Week47": {
+        "n": 512,
+        "known": 256,
+        "outside": 256,
+        "row_identity_sha256": "deaa6eb5acbf3c4fbdbe53460d7c52bd555a7d5284fae51ea122208ecffd849f",
+        "input_pool_sha256": "f7ec63916caf90d5bec22ec3c6b9db8f68dcf037de10ea63e0757c292f88ee33",
+        "source_cohort_sha256": "f4af54208f9ae66f169e33487860e4ba622d4d105360827628b23d8a516cc232",
+        "selected_source_indices_sha256": "e385d9ca0f116b0cb74348a4ebfe57f1d587c78ba251787e2e3bf93e91701306",
+        "A_checkpoint_sha256": "71fb4f177c29395cd1d9fea78842867bb0c36dceb0b23b2db878b95be74f5023",
+        "A_cache_ID_label_and_original_policy_exact": true,
+        "U_B_cached_predictions_exact": true,
+        "input_contract": "Same frozen raw pool; inclusive500ms crop then official clip, verified from pinned original and confirmation code.",
+        "runtime_caveat": "A saved A100 FP32 scores; B/U saved CPU FP32 scores. No numerical rerun; seed42 A policy parity with prior CPU cache checked."
+      },
+      "O_cloud": {
+        "n": 46,
+        "row_identity_sha256": "842529b043916b1a1bf9d2a408d3b4e07ed253c25966e6956e552d13696161f8",
+        "same_saved_input_rows": true
+      },
+      "R_known": {
+        "n": 24,
+        "row_identity_sha256": "9e91e1a63676804ce013504a06d3215934438d137acf6a554a1ea1ae5dc16e00",
+        "same_saved_input_rows": true
+      },
+      "AB_fresh": {
+        "n": 45,
+        "row_identity_sha256": "528b7c705014d96dd7cc825c6a51d4e7baccd5634e3ae33c11f8fa4c39b16bc4",
+        "same_saved_input_rows": true
+      }
+    }
+  },
+  "unavailable": [
+    {
+      "seed": 42,
+      "cohort": "new_native",
+      "n": 17,
+      "reason": "No complete saved A predictions in inspected caches; no new evaluation."
+    },
+    {
+      "seed": 42,
+      "cohort": "fresh_native",
+      "n": 48,
+      "reason": "No complete saved A predictions in inspected caches; no new evaluation."
+    },
+    {
+      "seed": 43,
+      "cohort": "native",
+      "n": 15,
+      "reason": "No complete saved A predictions in inspected caches; no new evaluation."
+    },
+    {
+      "seed": 43,
+      "cohort": "new_native",
+      "n": 17,
+      "reason": "No complete saved A predictions in inspected caches; no new evaluation."
+    },
+    {
+      "seed": 43,
+      "cohort": "fresh_native",
+      "n": 48,
+      "reason": "No complete saved A predictions in inspected caches; no new evaluation."
+    },
+    {
+      "seed": 44,
+      "cohort": "native",
+      "n": 15,
+      "reason": "No complete saved A predictions in inspected caches; no new evaluation."
+    },
+    {
+      "seed": 44,
+      "cohort": "new_native",
+      "n": 17,
+      "reason": "No complete saved A predictions in inspected caches; no new evaluation."
+    },
+    {
+      "seed": 44,
+      "cohort": "fresh_native",
+      "n": 48,
+      "reason": "No complete saved A predictions in inspected caches; no new evaluation."
+    }
+  ],
+  "scope": "Only fixed existing source512+512 IDs and observed native development rows. No raw inputs, reserved rows, weights or new predictions.",
+  "method": {
+    "known": "Choose lexicographically correct accepted class, correct raw argmax, rejection, U tie preference.",
+    "outside": "Choose rejection whenever A or U rejects, prefer U on ties.",
+    "second_oracle": "Use the same oracle on source, exactly U on native development; explicit domain-and-label oracle, not deployable routing.",
+    "simultaneous": "Known and outside rows are disjoint; per-row free selection realizes max known CA and min outside accepts simultaneously.",
+    "guard": "Report strict B known-CA no loss and original per-sourcecell loss<=2 separately; outside no increase in each cell. Rowwise B success preservation stricter than count guards.",
+    "retention": "For each available native cohort/seed and service subgroup check U raw/CA no loss, wrong accept/OA no increase; U is an available oracle choice.",
+    "independence": "Repeated seed predictions do not create new sessions; source groups each contain256known+256outside."
+  },
+  "outcome_counts_computed": false,
+  "new_model_forwards": 0,
+  "new_fits": 0,
+  "new_calibrations": 0,
+  "new_captures": 0,
+  "final_test_opened": false
+}

@@ -1,0 +1,60 @@
+{
+  "verified": true,
+  "created_utc": "2026-11-04T15:28:05.196243+00:00",
+  "rows": [
+    {
+      "job": "google_q1matched5000_teacher_e500_s301",
+      "argmax_disagreements": 0,
+      "max_true_logp_error": 2.0538865094010816e-05,
+      "natural_macro_f1": 0.8003471686570511,
+      "uniform_macro_f1": 0.8001356178814651,
+      "accuracy": 0.802186625985253,
+      "n": 3933
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s301",
+      "argmax_disagreements": 0,
+      "max_true_logp_error": 1.1041933483113553e-05,
+      "natural_macro_f1": 0.7387546920501911,
+      "uniform_macro_f1": 0.736943522623881,
+      "accuracy": 0.7398932112890922,
+      "n": 3933
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s301",
+      "argmax_disagreements": 0,
+      "max_true_logp_error": 1.0269209388624745e-05,
+      "natural_macro_f1": 0.7516506364527482,
+      "uniform_macro_f1": 0.7505046973597145,
+      "accuracy": 0.7541317060767861,
+      "n": 3933
+    },
+    {
+      "job": "google_q1matched5000_teacher_e500_s302",
+      "argmax_disagreements": 0,
+      "max_true_logp_error": 1.9177349647847564e-05,
+      "natural_macro_f1": 0.810571781139368,
+      "uniform_macro_f1": 0.8090647962726625,
+      "accuracy": 0.8126112382405288,
+      "n": 3933
+    },
+    {
+      "job": "google_q1matched5000_student_ce_e500_s302",
+      "argmax_disagreements": 0,
+      "max_true_logp_error": 1.5325322731740698e-05,
+      "natural_macro_f1": 0.7367900683051416,
+      "uniform_macro_f1": 0.7353114220441428,
+      "accuracy": 0.7388761759471142,
+      "n": 3933
+    },
+    {
+      "job": "google_q1matched5000_student_kd_e500_s302",
+      "argmax_disagreements": 0,
+      "max_true_logp_error": 9.125418682032205e-06,
+      "natural_macro_f1": 0.7473946866968967,
+      "uniform_macro_f1": 0.7468096799129991,
+      "accuracy": 0.7470124586829392,
+      "n": 3933
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "status": "registered_before_data_expansion",
+  "registered_utc": "2026-10-03T15:58:14.103444+00:00",
+  "question": "Can broader native training support across page-resource modes improve fresh native DEVELOPMENT results while retaining original source guards?",
+  "arm": "G",
+  "control": "Perseed frozen original D, plus B for original source guards",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "new_train_sessions": 28,
+  "new_development_sessions": 48,
+  "train_known": {
+    "services": [
+      "youtube",
+      "instagram",
+      "spotify",
+      "snapchat"
+    ],
+    "per_service_per_mode": 2,
+    "total": 16
+  },
+  "train_outside": {
+    "services": [
+      "cloudflare",
+      "discord",
+      "python"
+    ],
+    "per_service_per_mode": 2,
+    "total": 12
+  },
+  "development_known": {
+    "services": [
+      "youtube",
+      "instagram",
+      "spotify",
+      "snapchat"
+    ],
+    "per_service_per_mode": 3,
+    "total": 24
+  },
+  "development_outside": {
+    "services": [
+      "cloudflare",
+      "discord",
+      "python",
+      "bing"
+    ],
+    "per_service_per_mode": 3,
+    "total": 24
+  },
+  "modes": [
+    "fullpage",
+    "document_only"
+  ],
+  "new_workloads": "Homepage main endpoint only in both loading modes; no additional video content in this comparison. Existing known training video sessions remain in their original role.",
+  "sampling": {
+    "known": "Keep D class slots exactly. For each class, balanced fullpage/document_only slots, then uniform capture session within mode, then uniform admitted connection within session.",
+    "outside": "Keep D service slots exactly for cloudflare/discord/python. Per service modes differ by at most one slot; uniform session then connection. Bing excluded.",
+    "source": "Same seed original D common_source and first48 sourceoutside indices exactly.",
+    "budget": "100steps; known48source+16native; OE48source+16native; loss knownCE+.1uniformOE. No E/F consistency term.",
+    "candidate_initialization": "Original perseed A, not continued D. Full897641parameters, BNbuffers frozen; same optimizer, source mixture, class order, known/OE dropout streams, original temperature/gate; last100 only."
+  },
+  "role_policy": {
+    "old_train": "Reuse original known18 connections/16sessions and outside12connections/12sessions; pool with only new train.",
+    "old_development": "Preserved, evaluation-only; never resplit to train.",
+    "new_development": "Capture only after training recipe and data admission are fixed; no model scoring until frozen G. New development, not final test.",
+    "preflight": "All preflights, including failed attempts, excluded from train/development/test.",
+    "unit": "One admitted main endpoint per new browser session. Additional existing media connections grouped by capture session; not independent sessions.",
+    "admission": "Same exact controlled host, verified certificate/HTTP3, unique tuple and raw-prefix/exporter equivalence. Do not label subresources from main page ownership.",
+    "failures": "Preserve and exclude failures. Existing capture loss/cap retry allowed. Stop for controller failure. If any train service/mode has fewer than2 admitted new sessions, or development cell fewer than3, report incomplete planned cohort; no silent missing-cell pass."
+  },
+  "decision_guards": {
+    "purpose": "Progression toward separate final validation only, never deployment adoption.",
+    "fresh_known": "At least2of3 seeds: G gains>=3 correctaccepts outof24 vsD and gains in>=2knownclasses. Remainingseed correctaccepts do not decrease. Eachseed rawcorrect not lower and wrongknownaccepts not higher.",
+    "fresh_unknown": "For eachseed, unknownaccepts do not increase vsD separately on training-services18, Bing6, fullpage12 and document_only12.",
+    "source": "All3seeds must pass original B-relative May256 andQUIC22_256 guard: unknownaccepts no increase and correctknownaccepts loss<=2 separately.",
+    "existing_native": "Eachseed oldnative and newnative known correctaccept/raw loss<=1 vsD; localunknown no increase separately on old6,newOE6,Bing2.",
+    "no_threshold_selection": "No calibration, gate, checkpoint, step or loss-grid selection on old or new development."
+  },
+  "limitations": [
+    "Data support and mode sampling change together; not pure samplecount effect.",
+    "Same physical host/network and short collection window; cannot establish device/network/general deployment generalization.",
+    "Three model seeds reuse the same sessions and do not triple data sample size.",
+    "Raw microsecond native inputs do not resolve official XS source quantization parity.",
+    "New endpoint homepage cohort does not establish full application/video behavior."
+  ],
+  "preflight_evidence": {
+    "path": "experiments/2026-10-04_native_diversity/preflight_shutdown10/input_manifest.json",
+    "sha256": "157c2230422e371825767f6c666b5c5944de49edd6bcd78ceb24a4861e9fe9b6",
+    "admitted": 4,
+    "model_inference": false
+  },
+  "final_test_opened": false,
+  "policy_adopted": false
+}

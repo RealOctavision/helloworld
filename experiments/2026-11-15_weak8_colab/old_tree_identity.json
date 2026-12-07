@@ -1,0 +1,10 @@
+{
+  "no_ipt": {
+    "rounds": 400,
+    "tree_sha256": "9a13f257dd032b29346068da8a741ef45ff1cfeb9c538eeb1ae7010a6566b5c6"
+  },
+  "with_ipt": {
+    "rounds": 400,
+    "tree_sha256": "7d9804ab27686dd0c04c7ea3bc3a4dfb391d383b37bce2908c8ddfc3910c9faf"
+  }
+}

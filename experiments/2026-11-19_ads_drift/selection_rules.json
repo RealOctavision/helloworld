@@ -1,0 +1,18 @@
+{
+  "selection_source": "development only; 240000 group-separated flows for 53-way mixed-year selection",
+  "unseen_verification_source": "M hash3 without XS patterns, 556687 rows; open only after final_lock.json",
+  "canonical": "Highest development top-1 accuracy among finished packet/statistic models with development macro-F1 at least the frozen original's value. Ties use greater macro-F1, then smaller inference footprint.",
+  "extended": "Same selection for models additionally allowed the prespecified public QUIC/TLS header features.",
+  "student": "Highest development accuracy among standalone exported weight-compressed models on the fixed development set, under 2.5 MB.",
+  "temporal": "Select temporal update methods by development macro-F1 on January 2025 alone, then show every future month, accuracy and macro-F1, with natural-500 and simple update controls.",
+  "controls": [
+    "frozen baseline",
+    "basic-feature shortlist",
+    "first directional shortlist",
+    "hard-label student",
+    "original soft-target student"
+  ],
+  "inference_fields": "First 30 packet directions, sizes and gaps, original flow statistics. No direct identities, hostname, absolute dates, or ground-truth class at inference. The optional header group can include whitelisted TLS extension types/order and public header summaries.",
+  "selection_cutoff_utc": "2026-11-18T21:35:00Z",
+  "reason_for_cutoff": "Reserve fifty minutes in the six-hour session for unopened-cohort scoring, deployment parity, and reporting."
+}

@@ -1,0 +1,122 @@
+[
+ {
+  "pair": [
+   "google-imasdk",
+   "google-fonts"
+  ],
+  "train": [
+   42835,
+   60000
+  ],
+  "subgroups": [
+   2,
+   3
+  ],
+  "eval": [
+   4265,
+   59520
+  ],
+  "bin+burst": {
+   "auc": 0.9769196380737184,
+   "f1_minority": 0.7324279247081249
+  },
+  "sub+burst": {
+   "auc": 0.9810289663931223,
+   "f1_minority": 0.754895022410946
+  },
+  "rand+burst": {
+   "auc": 0.9773832039670234,
+   "f1_minority": 0.7361641221374046
+  }
+ },
+ {
+  "pair": [
+   "google-fonts",
+   "google-gstatic"
+  ],
+  "train": [
+   60000,
+   60000
+  ],
+  "subgroups": [
+   3,
+   4
+  ],
+  "eval": [
+   59520,
+   119184
+  ],
+  "bin+burst": {
+   "auc": 0.9573625437360251,
+   "f1_minority": 0.8335749313758751
+  },
+  "sub+burst": {
+   "auc": 0.9659613756863201,
+   "f1_minority": 0.8493089753772836
+  },
+  "rand+burst": {
+   "auc": 0.9516482239116224,
+   "f1_minority": 0.8233415271884639
+  }
+ },
+ {
+  "pair": [
+   "google-translate",
+   "google-background"
+  ],
+  "train": [
+   50499,
+   60000
+  ],
+  "subgroups": [
+   5,
+   26
+  ],
+  "eval": [
+   6442,
+   631528
+  ],
+  "bin+burst": {
+   "auc": 0.9813473181602768,
+   "f1_minority": 0.6354079759719673
+  },
+  "sub+burst": {
+   "auc": 0.9897310236875511,
+   "f1_minority": 0.7044925124792013
+  },
+  "rand+burst": {
+   "auc": 0.9675347969919931,
+   "f1_minority": 0.5257181028724115
+  }
+ },
+ {
+  "pair": [
+   "facebook-messenger",
+   "facebook-web"
+  ],
+  "train": [
+   4543,
+   60000
+  ],
+  "subgroups": [
+   2,
+   4
+  ],
+  "eval": [
+   595,
+   60436
+  ],
+  "bin+burst": {
+   "auc": 0.9871802159211688,
+   "f1_minority": 0.5586776859504132
+  },
+  "sub+burst": {
+   "auc": 0.989294793964975,
+   "f1_minority": 0.5784313725490197
+  },
+  "rand+burst": {
+   "auc": 0.9876040269837499,
+   "f1_minority": 0.5714285714285714
+  }
+ }
+]

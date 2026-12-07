@@ -1,0 +1,43 @@
+{
+  "binding": {
+    "prefix_manifest_sha256": "636075fb17569ef0e57162a46130d042f53bc4b0e22fa36971f65a65cf6ff4e4",
+    "source_sha256": "c265985f3b77f547b3d2a6798af35706e818fd06b5393f588828fd9c04ef325b",
+    "seeds": [
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
+    ],
+    "packets": 5,
+    "budget": 50
+  },
+  "artifacts": {
+    "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/prefix_data/packet5_seed45_n50_train.npz": "50899e12ef4d940e042acd9764043c8d0b456d126cd5b33a63b103999fdc1dba",
+    "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/prefix_data/packet5_seed46_n50_train.npz": "64f64f802866425acb1994c340914018f0d4233a084925912b4d4a413d93ff5b",
+    "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/prefix_data/packet5_seed47_n50_train.npz": "eca11f176b0ce0c4f54f1610553314576d84e2a40a5417314879a2c017122e0e",
+    "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/prefix_data/packet5_seed48_n50_train.npz": "2f645ec79ab356012bbf626edddde4041503037aaf7b192a9dd4370d1ba1b931",
+    "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/prefix_data/packet5_seed49_n50_train.npz": "067b01bb0207b151c725eff68da0a37a54a548ae19b97d2b55ee81f3b1be9b47",
+    "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/prefix_data/packet5_seed50_n50_train.npz": "ff7954429491f7c7824ad7890232530e5df4b48424011ca240e9e3df796c8c3f",
+    "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/prefix_data/packet5_seed51_n50_train.npz": "6e3874fdab5ff1f3e3cdb949c76a0eeedfb4149bfe877d9a629d65abe6fa68df",
+    "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/prefix_data/packet5_seed52_n50_train.npz": "7dd62face8701cb40a02c1d9df7174cf2b54a98914c05b3e8d5256a4c842ca2e",
+    "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/prefix_data/packet5_seed53_n50_train.npz": "e6bde92b9803b6b5cfbd4ec2ffb4bc32154fbafc9876d2cf314f6792616402c0",
+    "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/prefix_data/packet5_seed54_n50_train.npz": "f4d65a4d8d246eeedfbd901fa219b1a3404b07ec25293f21369bd86b042ad4f7",
+    "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/prefix_data/packet5_seed45_n50_validation.npz": "575664fd0d24c92eb996fe41d7dae1442e7f9aa2c6dcdf2f5c8568cf55d99767",
+    "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/prefix_data/packet5_seed46_n50_validation.npz": "ec67691a4cf027b43eefd01d55118d55ce1ce08fdc40b9136faadfd654c4ac57",
+    "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/prefix_data/packet5_seed47_n50_validation.npz": "99d11b3813e26c75959c0fce2ab6ceed43afe2ae96d4591267eb69139f9846aa",
+    "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/prefix_data/packet5_seed48_n50_validation.npz": "c8cf6a02b829d9b4d25295d0ae38ef6de307a9d282b30a8cc81dc0114032d5d2",
+    "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/prefix_data/packet5_seed49_n50_validation.npz": "9d78d25e5a1ce1657e97c1d3b778dad240b938a868580862976201bc67e7381b",
+    "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/prefix_data/packet5_seed50_n50_validation.npz": "b572066e7708f26e4f7afdf4fdf62d615c1bd93c600a22eea0c96b91a676c419",
+    "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/prefix_data/packet5_seed51_n50_validation.npz": "70e23e3071a7be12e50c602fb4e9ae08ff53921afb373081f064db7dc41623a0",
+    "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/prefix_data/packet5_seed52_n50_validation.npz": "34320a3f2134762d0a1c97ca640aeaf063f82ed67030f9c0a0f7bc38c187339b",
+    "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/prefix_data/packet5_seed53_n50_validation.npz": "4fb9abb3d9e16fd5a40b19a99f82a094e24b55054adf1d0d6b3e0d1fbbc39a61",
+    "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/prefix_data/packet5_seed54_n50_validation.npz": "67a18803ec3afe17a8c4d78da42c620c156a82d33046bb90510f0f932ce9cbc2"
+  },
+  "scope": "January training/February development only; no March access"
+}

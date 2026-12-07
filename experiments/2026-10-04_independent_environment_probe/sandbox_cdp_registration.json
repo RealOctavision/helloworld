@@ -1,0 +1,12 @@
+{
+  "registered_utc": "2026-10-03T19:20:03.878085+00:00",
+  "source_sha256": "3684d5107159e67fa6d5e72d1267c6f78ab986a602af088dafee9c5b42a0f9f6",
+  "before_execution": true,
+  "question": "Distinguish actual browser/renderer/sandbox readiness and graceful CDP close from dump-dom about:blank timeout.",
+  "preserved_previous_failure": "uid65534 dump-dom smoke timeout30sec; no sandbox fatal in stderr",
+  "public_navigations": 0,
+  "packet_captures": 0,
+  "sandbox_disabling_flags": [],
+  "max_seconds": 60,
+  "cleanup": "only task-owned child process group"
+}

@@ -1,0 +1,20 @@
+{
+  "runs": [
+    "google25_mlp30k_no_ipt_s815",
+    "google25_mlp30k_with_ipt_s815"
+  ],
+  "matching": [
+    "train_indices_sha256",
+    "train_manifest_sha256",
+    "initial_state_sha256",
+    "parameters",
+    "steps",
+    "batch",
+    "lr",
+    "seed",
+    "device",
+    "bn_mode",
+    "complete.batch_order_sha256"
+  ],
+  "protocol_sha256": "9d7582ffb6b74462695619c32156f9724d58f92b5c20034322400c587a1822b2"
+}

@@ -1,0 +1,21 @@
+{
+  "frozen_utc": "2026-11-14T13:11:15Z",
+  "role": "secondary diagnostic of model/data-budget confounding; does not affect frozen CNN go criteria",
+  "source_month": 202501,
+  "target_month": 202504,
+  "seeds": [
+    801,
+    802,
+    803,
+    804,
+    805
+  ],
+  "arms": [
+    "raw",
+    "drop_long"
+  ],
+  "training_ids": "Exactly the CNN prepared train_202501_s*.npz files, 200/class",
+  "recipe": "Original small-budget HGB:100iterations,lr.05,63leaves,minleaf20,noearlystopping,random_state=seed",
+  "CNN_protocol_sha256": "ad5491156fd2289f23bf2835616a610008cd151c86fdca7ca409861f6bd6484d",
+  "code_sha256": "8eb7a15c050137a7bc917db9ab82c7305bc77c84ee99a893ffc14e17b10ddf55"
+}

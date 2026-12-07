@@ -1,0 +1,533 @@
+{
+  "status": "draft_before_S_capture_or_fit",
+  "created_utc": "2026-10-03T21:59:20.546291+00:00",
+  "stage": "S_native_known_coverage",
+  "question": "Does eight-session native-positive coverage expansion improve Google/Facebook development classification while preserving prior source/native behavior?",
+  "trigger": "R24: L adapted controls correct accepts11/12/9 of12; Google/Facebook0/3/0 of12. A also weak; aggregate rawcorrect A7 andL7 across36predictions, so wholesale forgetting unsupported.",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "notebook_url": "<private-colab-link>",
+  "allocation": {
+    "known_sessions": 8,
+    "outside_sessions": 0,
+    "services": [
+      "google-www",
+      "facebook-web"
+    ],
+    "modes": [
+      "fullpage",
+      "document_only"
+    ],
+    "per_service_mode": 2,
+    "order_rule": "Two repetitions, two alternating-mode passes through Google/Facebook; mode=(service_index+pass_index+repetition-1)%2; orderfixedbeforecapture"
+  },
+  "cohort_role": "train",
+  "attempts_per_session": 1,
+  "model_inference_permitted": false,
+  "new_model_forwards": 0,
+  "new_fits": 0,
+  "new_calibrations": 0,
+  "controller_sha256": "38be3941bd933f457eac3e794e93c21e593e6c196791c7906ac69a50112eec5b",
+  "label_contract_version": "Q_explicit_service_before_background_v1",
+  "all_N_Q_preflight_excluded_from": [
+    "train",
+    "development",
+    "finaltest"
+  ],
+  "excluded_from": [
+    "development",
+    "finaltest"
+  ],
+  "sessions": [
+    {
+      "id": "S_training_google-www_fullpage_1",
+      "session_id": "S_training_google-www_fullpage_1",
+      "split": "train",
+      "service": "google-www",
+      "known": true,
+      "expected_class_index": 8,
+      "url": "https://www.google.com/",
+      "host": "www.google.com",
+      "mode": "fullpage",
+      "workload": "homepage",
+      "observation_ms": 10000,
+      "repetition": 1,
+      "order": 1,
+      "model_inference_permitted": false,
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "www.google.com",
+        "raw_candidates": [
+          "google-background",
+          "google-www"
+        ],
+        "matches": [
+          {
+            "tag": "google-www",
+            "category": "Other services and APIs",
+            "pattern": "www.google.com"
+          },
+          {
+            "tag": "google-background",
+            "category": "default",
+            "pattern": "*.google.com"
+          }
+        ],
+        "service_candidates": [
+          "google-www"
+        ],
+        "background_candidates": [
+          "google-background"
+        ],
+        "resolved_tag": "google-www",
+        "status": "unique_explicit_service"
+      },
+      "adaptation_group": "new_native_positive_training"
+    },
+    {
+      "id": "S_training_facebook-web_document_only_1",
+      "session_id": "S_training_facebook-web_document_only_1",
+      "split": "train",
+      "service": "facebook-web",
+      "known": true,
+      "expected_class_index": 16,
+      "url": "https://www.facebook.com/",
+      "host": "www.facebook.com",
+      "mode": "document_only",
+      "workload": "document_only",
+      "observation_ms": 10000,
+      "repetition": 1,
+      "order": 2,
+      "model_inference_permitted": false,
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "www.facebook.com",
+        "raw_candidates": [
+          "facebook-background",
+          "facebook-web"
+        ],
+        "matches": [
+          {
+            "tag": "facebook-web",
+            "category": "Social",
+            "pattern": "www.facebook.com"
+          },
+          {
+            "tag": "facebook-background",
+            "category": "default",
+            "pattern": "*.facebook.com"
+          }
+        ],
+        "service_candidates": [
+          "facebook-web"
+        ],
+        "background_candidates": [
+          "facebook-background"
+        ],
+        "resolved_tag": "facebook-web",
+        "status": "unique_explicit_service"
+      },
+      "adaptation_group": "new_native_positive_training"
+    },
+    {
+      "id": "S_training_google-www_document_only_1",
+      "session_id": "S_training_google-www_document_only_1",
+      "split": "train",
+      "service": "google-www",
+      "known": true,
+      "expected_class_index": 8,
+      "url": "https://www.google.com/",
+      "host": "www.google.com",
+      "mode": "document_only",
+      "workload": "document_only",
+      "observation_ms": 10000,
+      "repetition": 1,
+      "order": 3,
+      "model_inference_permitted": false,
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "www.google.com",
+        "raw_candidates": [
+          "google-background",
+          "google-www"
+        ],
+        "matches": [
+          {
+            "tag": "google-www",
+            "category": "Other services and APIs",
+            "pattern": "www.google.com"
+          },
+          {
+            "tag": "google-background",
+            "category": "default",
+            "pattern": "*.google.com"
+          }
+        ],
+        "service_candidates": [
+          "google-www"
+        ],
+        "background_candidates": [
+          "google-background"
+        ],
+        "resolved_tag": "google-www",
+        "status": "unique_explicit_service"
+      },
+      "adaptation_group": "new_native_positive_training"
+    },
+    {
+      "id": "S_training_facebook-web_fullpage_1",
+      "session_id": "S_training_facebook-web_fullpage_1",
+      "split": "train",
+      "service": "facebook-web",
+      "known": true,
+      "expected_class_index": 16,
+      "url": "https://www.facebook.com/",
+      "host": "www.facebook.com",
+      "mode": "fullpage",
+      "workload": "homepage",
+      "observation_ms": 10000,
+      "repetition": 1,
+      "order": 4,
+      "model_inference_permitted": false,
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "www.facebook.com",
+        "raw_candidates": [
+          "facebook-background",
+          "facebook-web"
+        ],
+        "matches": [
+          {
+            "tag": "facebook-web",
+            "category": "Social",
+            "pattern": "www.facebook.com"
+          },
+          {
+            "tag": "facebook-background",
+            "category": "default",
+            "pattern": "*.facebook.com"
+          }
+        ],
+        "service_candidates": [
+          "facebook-web"
+        ],
+        "background_candidates": [
+          "facebook-background"
+        ],
+        "resolved_tag": "facebook-web",
+        "status": "unique_explicit_service"
+      },
+      "adaptation_group": "new_native_positive_training"
+    },
+    {
+      "id": "S_training_google-www_document_only_2",
+      "session_id": "S_training_google-www_document_only_2",
+      "split": "train",
+      "service": "google-www",
+      "known": true,
+      "expected_class_index": 8,
+      "url": "https://www.google.com/",
+      "host": "www.google.com",
+      "mode": "document_only",
+      "workload": "document_only",
+      "observation_ms": 10000,
+      "repetition": 2,
+      "order": 5,
+      "model_inference_permitted": false,
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "www.google.com",
+        "raw_candidates": [
+          "google-background",
+          "google-www"
+        ],
+        "matches": [
+          {
+            "tag": "google-www",
+            "category": "Other services and APIs",
+            "pattern": "www.google.com"
+          },
+          {
+            "tag": "google-background",
+            "category": "default",
+            "pattern": "*.google.com"
+          }
+        ],
+        "service_candidates": [
+          "google-www"
+        ],
+        "background_candidates": [
+          "google-background"
+        ],
+        "resolved_tag": "google-www",
+        "status": "unique_explicit_service"
+      },
+      "adaptation_group": "new_native_positive_training"
+    },
+    {
+      "id": "S_training_facebook-web_fullpage_2",
+      "session_id": "S_training_facebook-web_fullpage_2",
+      "split": "train",
+      "service": "facebook-web",
+      "known": true,
+      "expected_class_index": 16,
+      "url": "https://www.facebook.com/",
+      "host": "www.facebook.com",
+      "mode": "fullpage",
+      "workload": "homepage",
+      "observation_ms": 10000,
+      "repetition": 2,
+      "order": 6,
+      "model_inference_permitted": false,
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "www.facebook.com",
+        "raw_candidates": [
+          "facebook-background",
+          "facebook-web"
+        ],
+        "matches": [
+          {
+            "tag": "facebook-web",
+            "category": "Social",
+            "pattern": "www.facebook.com"
+          },
+          {
+            "tag": "facebook-background",
+            "category": "default",
+            "pattern": "*.facebook.com"
+          }
+        ],
+        "service_candidates": [
+          "facebook-web"
+        ],
+        "background_candidates": [
+          "facebook-background"
+        ],
+        "resolved_tag": "facebook-web",
+        "status": "unique_explicit_service"
+      },
+      "adaptation_group": "new_native_positive_training"
+    },
+    {
+      "id": "S_training_google-www_fullpage_2",
+      "session_id": "S_training_google-www_fullpage_2",
+      "split": "train",
+      "service": "google-www",
+      "known": true,
+      "expected_class_index": 8,
+      "url": "https://www.google.com/",
+      "host": "www.google.com",
+      "mode": "fullpage",
+      "workload": "homepage",
+      "observation_ms": 10000,
+      "repetition": 2,
+      "order": 7,
+      "model_inference_permitted": false,
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "www.google.com",
+        "raw_candidates": [
+          "google-background",
+          "google-www"
+        ],
+        "matches": [
+          {
+            "tag": "google-www",
+            "category": "Other services and APIs",
+            "pattern": "www.google.com"
+          },
+          {
+            "tag": "google-background",
+            "category": "default",
+            "pattern": "*.google.com"
+          }
+        ],
+        "service_candidates": [
+          "google-www"
+        ],
+        "background_candidates": [
+          "google-background"
+        ],
+        "resolved_tag": "google-www",
+        "status": "unique_explicit_service"
+      },
+      "adaptation_group": "new_native_positive_training"
+    },
+    {
+      "id": "S_training_facebook-web_document_only_2",
+      "session_id": "S_training_facebook-web_document_only_2",
+      "split": "train",
+      "service": "facebook-web",
+      "known": true,
+      "expected_class_index": 16,
+      "url": "https://www.facebook.com/",
+      "host": "www.facebook.com",
+      "mode": "document_only",
+      "workload": "document_only",
+      "observation_ms": 10000,
+      "repetition": 2,
+      "order": 8,
+      "model_inference_permitted": false,
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "www.facebook.com",
+        "raw_candidates": [
+          "facebook-background",
+          "facebook-web"
+        ],
+        "matches": [
+          {
+            "tag": "facebook-web",
+            "category": "Social",
+            "pattern": "www.facebook.com"
+          },
+          {
+            "tag": "facebook-background",
+            "category": "default",
+            "pattern": "*.facebook.com"
+          }
+        ],
+        "service_candidates": [
+          "facebook-web"
+        ],
+        "background_candidates": [
+          "facebook-background"
+        ],
+        "resolved_tag": "facebook-web",
+        "status": "unique_explicit_service"
+      },
+      "adaptation_group": "new_native_positive_training"
+    }
+  ],
+  "training": {
+    "reference": "L",
+    "encoder": "frozen_A_448D_classifier_input",
+    "start": "original_A_head_each_seed",
+    "objective": {
+      "base": ".75mean(all100000sourceknownCE)+.25drawweightedmean(nativeknownCE)+.075drawweightedmean(sourceOEuniformCE)+.025drawweightedmean(nativeOEuniformCE)",
+      "anchor": ".5*2^2*mean_all100000_sourceknown KL(pA,T2||pL,T2), detachedA targets fromsamecachedfixedfeatures",
+      "unchanged_role_weights": true,
+      "outside_anchor": false,
+      "implementation_check": "Beforefitting showgenericrolemeanobjective matchesKbase+anchor onoriginalKcaches atA/I/K heads; nofits/devscoringneeded. Noimplicitextraclassweightsor .75anchor."
+    },
+    "optimizer": {
+      "lr": 1.0,
+      "max_iter": 500,
+      "max_eval": 1000,
+      "tolerance_grad": 1e-06,
+      "tolerance_change": 1e-10,
+      "history_size": 20,
+      "line_search_fn": "strong_wolfe"
+    },
+    "precision": "float64_head_same_L",
+    "native_group_total_weight": 1600,
+    "native_known_services": 6,
+    "existing_native_known_weight_multiplier": 0.6666666666666666,
+    "new_native_session_weight": 66.66666666666667,
+    "required_training_admission": 8,
+    "partial_admission_action": "Preserve failures and stop this fit condition; do not refill or redistribute after outcome.",
+    "new_head_fits": 3,
+    "new_calibrations": 0,
+    "selection": "One terminal iterate per seed; no tuning or candidate selection on R.",
+    "changed_factor": "Native-positive support plus within-group weighting: oldfourservices2/3weight,newtwoservices1/3weight; cannot attribute a pure sample-count effect.",
+    "role_weights": [
+      0.75,
+      0.25,
+      0.075,
+      0.025
+    ],
+    "consistency": {
+      "temperature": 2.0,
+      "coefficient": 0.5,
+      "source_known_draw_denominator": 100000,
+      "outside_anchor": false
+    },
+    "native_allocation": {
+      "total_weight": 1600.0,
+      "old_weight_scale": 0.6666666666666666,
+      "new_session_weight": 66.66666666666667,
+      "new_session_count": 8,
+      "services": [
+        "youtube",
+        "instagram",
+        "snapchat",
+        "spotify",
+        "google-www",
+        "facebook-web"
+      ]
+    }
+  },
+  "evaluation": {
+    "cohorts": [
+      "existing_L_source_and_native_guard_cohorts",
+      "local48",
+      "O46",
+      "R24"
+    ],
+    "policy": "Original A per-seed temperature and entropy threshold unchanged.",
+    "guards": {
+      "inherited_L": "Preserve all original B-source/G-native/I-retention conditions using S in place of L.",
+      "source": "For each seed and each May/QUIC22: correctaccept loss<=2/256 vsB and outsideaccept increase0.",
+      "local48_O46": "Each cohort and its preexisting registered groups: rawcorrect/correctaccept loss<=1 vsL and outsideaccept increase0.",
+      "R_new12": "Perseed rawcorrect gain>=1 and correctaccept gain>=1 vsL, knownwrongaccepts no increase.",
+      "R_control12": "Perseed rawcorrect/correctaccept loss<=1 vsL and knownwrongaccepts no increase.",
+      "success": "All declared conditions across all3seeds; diagnostic only, no adoption/final-test claim."
+    },
+    "new_calibrations": 0,
+    "final_test_opened": false,
+    "policy_adopted": false
+  },
+  "interpretation_limits": [
+    "Eight fresh training captures share the same cloud network/time region as R and do not establish independent-domain generalization.",
+    "R/O remain development-only and never supply training or calibration. N/Q permanently excluded from any model use.",
+    "Preserve all K/L/M/P failures and R ambiguity.",
+    "Support and within-group weighting change together; no pure sample-count causal claim.",
+    "Three seeds reuse same8training and sameevaluation sessions; do not multiply independent sample count.",
+    "No logged-in use/search/video playback; endpoints limited to unauthenticatedhomepages."
+  ],
+  "sources_sha256": {
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed42/runs/seed42_n5000/Deadline_temporal50_1000ms/best.pt": "7306a68f532cc3e7209035e169b85fa2e4d06117a2ba3dd1a7ded95ff929b47d",
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed43/runs/seed43_n5000/Deadline_temporal50_1000ms/best.pt": "3922bd7d546350a2832beb0c1e03c9ab720e4ac092ac4e6d1c97bb785057569e",
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed44/runs/seed44_n5000/Deadline_temporal50_1000ms/best.pt": "37459e44d2b40af26b7faac1592742b59d0ffeb8413fffbc8d000ad7ba36e754",
+    "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_1000ms/best.pt": "150dfa7755058ae3fbaa80c6d429f61580c617ea290dbd3eaf77ffe2cb85075e",
+    "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed43/mix25/runs/seed43_n5000/Deadline_teacher_1000ms/best.pt": "75ccc8218b98adc9328ea2ca5a9610aed28f3c3a7b1c2d0bf49d7a5a500452ad",
+    "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed44/mix25/runs/seed44_n5000/Deadline_teacher_1000ms/best.pt": "71fb4f177c29395cd1d9fea78842867bb0c36dceb0b23b2db878b95be74f5023",
+    "experiments/2026-10-03_domain_adaptation/pilot_seed42/B/last.pt": "43c133c2281104543002862029a58e7db2e5497026edcf76265a57a1b06bbcd7",
+    "experiments/2026-10-03_input_contract/frozen_protocol.json": "127d42aff765c0811c0e49ff65a637cfa31b227ef3194ed60273cdc1144521d2",
+    "experiments/2026-10-04_frozen_head_consistency/runs/seed42/terminal_head.pt": "769b4c88a998621d620d66d7768d2ee82530334fb81946c5bbf88d32204e68a9",
+    "experiments/2026-10-04_frozen_head_consistency/runs/seed43/terminal_head.pt": "3b030b0363955ec83ce8468a458f3391630bdea06c63705957624a6e7c113f38",
+    "experiments/2026-10-04_frozen_head_consistency/runs/seed44/terminal_head.pt": "54470d903079404d3cdd1fd60f882056a90ac66c7fa924975b45d97443239a02",
+    "experiments/2026-10-04_full_source_head/decision.json": "7c5860792a207371834b1dd3ddcd283a094dba3ac2114bd71b143db1e2a54f02",
+    "experiments/2026-10-04_full_source_head/design.json": "f001c01dd3019548be12421785a321dcb7c6f7ba26ce05e7e13a9f993f024d31",
+    "experiments/2026-10-04_full_source_head/execution_plan.json": "70fa579217e3edc6d5203a5297171d62e4203b55b073d252fd83613c803a83d2",
+    "experiments/2026-10-04_full_source_head/readout.json": "699def1e45478f5e6201bbfa713fe850ccfaf9c019a23975b305c4437b4d56f6",
+    "experiments/2026-10-04_full_source_head/runs/seed42/terminal_head.pt": "180ef8644ae023f46d8cd00edf15b590e420a25723093176a0905e971c963435",
+    "experiments/2026-10-04_full_source_head/runs/seed43/terminal_head.pt": "5d0d924d2663b504e5bcf8f344abbadd052bde55a6597a317a49cb97b3f46145",
+    "experiments/2026-10-04_full_source_head/runs/seed44/terminal_head.pt": "a6baf8f550a14529a09420656b75a80655b180d89502ce35c7930ec9a2e0aed1",
+    "experiments/2026-10-04_full_source_oe_head/runs/seed42/terminal_head.pt": "6eff719c41ee03a70a69bc742542ec2a114680698ec5c441b02c03953e9e6c68",
+    "experiments/2026-10-04_full_source_oe_head/runs/seed43/terminal_head.pt": "049edab7804c0d7f8929b8ce3baa5c70790ce023f7f5c0451b137b9a47374bfb",
+    "experiments/2026-10-04_full_source_oe_head/runs/seed44/terminal_head.pt": "011430345d07bb5d93da39c06042e236c6a168e22b53d4e31cc092a76caf52ef",
+    "experiments/2026-10-04_independent_environment_development/controller_deadline.cjs": "38be3941bd933f457eac3e794e93c21e593e6c196791c7906ac69a50112eec5b",
+    "experiments/2026-10-04_independent_environment_development/design.json": "37395112d95d2552615a697f36ce53d1bce42f7e5fd58e3bef35b100148f4e87",
+    "experiments/2026-10-04_independent_environment_development/readout.json": "207b656017dfb654c51145b895419254e562ef52bfa56e083b1f843b6d04139a",
+    "experiments/2026-10-04_independent_environment_development/run_cloud_development.py": "2b836242947e69ead5745c90188012f2f6f3324d229c00ae2cc6d3f30761a6b1",
+    "experiments/2026-10-04_independent_environment_probe/prepare_cloud_preflight.py": "c51b99eecd6095a0a0faa2a6d8f67f48446aa4a71ca929e61ce33e7aece01d92",
+    "experiments/2026-10-04_independent_environment_probe/readout.json": "2476193e1c923acbacf3d2ce4bf6cf37af474309320fb43b9f59f393403d6b16",
+    "experiments/2026-10-04_known_endpoint_readiness/browser_design.json": "fe7cd5e3c31d5294cc31cbfd1d7085f1fe4cbd7e46a624e406bb44f8bbef67a7",
+    "experiments/2026-10-04_known_endpoint_readiness/browser_readout.json": "2a45e418fc63efbe2ebc0a906204df7a866eb5b68d1dac8bca04dab9a377d6ab",
+    "experiments/2026-10-04_known_endpoint_readiness/decision.json": "dabe8fe9c7b7f6b25e0c7622a07743f6346b0e48938c80743685b7c03ffe424c",
+    "experiments/2026-10-04_known_endpoint_readiness/label_contract.py": "601885e5239e5d2b6e232f0583c082d5f7d79122b245b54849a6626288babdb5",
+    "experiments/2026-10-04_known_retention_development/admission.json": "420b369e37899f6ae39bd345df6e53b21522715c2a279b42808faf0cedd0855e",
+    "experiments/2026-10-04_known_retention_development/decision.json": "a8c18463eb0aefd0a27ff96f6d4478f798a96d0d5ced061bd747dd5eb16b6e4c",
+    "experiments/2026-10-04_known_retention_development/design.json": "c0b9eaae8549b5ceaf4f4a3fe5e1dd8639bde087b01bea4aff9aade69d422493",
+    "experiments/2026-10-04_known_retention_development/readout.json": "2be8453e20f45e378d150bb99ffd47add16602df5a42d12ca21797270c235dd2",
+    "experiments/2026-10-04_native_known_coverage/run_cloud_training.py": "0251388a71c462156444e05e00c89312e27972169c415e2950f11f87f1c97456",
+    "experiments/2026-10-04_native_oe_confirmation/runs/seed43/B/last.pt": "efe15cb4f15724a354f20c5d46e36b0848dda68c7b90dbae526c49afa729b94a",
+    "experiments/2026-10-04_native_oe_confirmation/runs/seed44/B/last.pt": "b5c11dd54c11902f78eeceec38db09a6e6e5f01db7c61450a1235da1ba7c66d3",
+    "research/2026-09-22_plan_support/data/servicemap.csv": "82ffb23c460865a499a96cfa5e0291f0878ed69acb7287b5260bc2132f984be6"
+  }
+}

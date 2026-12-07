@@ -1,0 +1,18 @@
+{
+  "artifact": "53종_경량분류기.zip",
+  "sha256": "83ab9149c7924029d6f99080c71ab43d737ff09768e7d30da7792793dded0abc",
+  "models": {
+    "student": {
+      "rows": 16,
+      "agreement": 1.0,
+      "bytes": 2144463,
+      "sha256": "ea86c57274483020ef25185e6f30c19287a06e17262644f6c0072cf47df74040"
+    },
+    "compact": {
+      "rows": 16,
+      "agreement": 1.0,
+      "bytes": 837587,
+      "sha256": "40ae5634030313c230bee8c0c53c5bc74e31aee4584d866aa8be34d2fc3bb1aa"
+    }
+  }
+}

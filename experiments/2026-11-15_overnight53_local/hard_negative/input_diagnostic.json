@@ -1,0 +1,26 @@
+{
+  "original": {
+    "rows": 95459,
+    "unique_input_groups": 88001,
+    "conflicting_groups": 238,
+    "rows_in_conflicting_groups": 4029,
+    "short_le8_rows": 6508,
+    "median_packets": 30.0
+  },
+  "random": {
+    "rows": 95459,
+    "unique_input_groups": 87904,
+    "conflicting_groups": 260,
+    "rows_in_conflicting_groups": 4190,
+    "short_le8_rows": 6651,
+    "median_packets": 30.0
+  },
+  "hard": {
+    "rows": 95459,
+    "unique_input_groups": 85888,
+    "conflicting_groups": 427,
+    "rows_in_conflicting_groups": 6261,
+    "short_le8_rows": 8803,
+    "median_packets": 29.0
+  }
+}

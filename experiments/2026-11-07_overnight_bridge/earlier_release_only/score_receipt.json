@@ -1,0 +1,20 @@
+{
+  "score_rows": 72,
+  "service_rows": 2232,
+  "day_rows": 168,
+  "h_rows": 24,
+  "files": {
+    "summary.csv": "681f89406d28a2d35111b6fddc78b3851f39a2739527cc38c0fbb548d453488a",
+    "services.csv": "f43c2ec28a4078146aadae72f0dff3e58395ec6908d5ff589e609f91619c88b0",
+    "hangouts.csv": "35346d1a627f40b5cc0b23648b55da0c25594166f2ce8a804f53fcb2dbd065f6",
+    "hangouts_origins.csv": "1e5b8e75321f8a9dc8f5ffe17de10678a20f543f7ebc83478e072c15bc40443b",
+    "days.csv": "f54cc31f1e785f4f5495614543948ad7086b96960e1ba0124351799c2cd83e7f",
+    "cohort_coverage.csv": "95f88ea8a3e39c6df96ae3e7d763486b7d7fe21ff031cef281cfa5c30d275b36",
+    "paired_models.csv": "6e2b70c95ec280cd5ebaa8fd20e8fc879b0c0851635a84584e171884fb081273",
+    "confusion.npz": "a0a8c102255bc98e2556d5c5c12901a851cafcf116cb5e6e9a9a8fd565013ea7",
+    "unsupported_53_outputs.csv": "43c2e4d334cbe8eab6235305719a5b6afe7a09c191f573fb171d333d09b24ab6",
+    "lock.json": "b51a5f02a91fb793a63b3e725198ead470552c71a86388bb1ce1c7892fd47ac2",
+    "masks.npz": "580e6b7f04f928c9160b386a12b0c88b9dc863dc5ac353bd921c500d425b267c"
+  },
+  "metric": "Unweighted after fixed sampler and exclusions, averaged only across nonempty actual classes; all predictions retained. No inverse inclusion or population estimates."
+}

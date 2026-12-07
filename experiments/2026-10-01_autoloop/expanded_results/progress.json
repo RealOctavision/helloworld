@@ -1,0 +1,23 @@
+{
+  "status": "running",
+  "current": {
+    "name": "Scale_T_refined_bn1_cosine_lr0.001",
+    "model": "M2",
+    "seed": 43,
+    "budget": 5000,
+    "lr": 0.001,
+    "alpha": 0.5,
+    "tau": 2.0,
+    "drop": null,
+    "tap": "refined",
+    "bn_freeze": true,
+    "bn_affine_freeze": false,
+    "schedule": "cosine",
+    "freeze": "none",
+    "max_epochs": 120,
+    "patience": 20,
+    "batch": 256
+  },
+  "updated_unix": 1790808866.2117388,
+  "stage": "teacher"
+}

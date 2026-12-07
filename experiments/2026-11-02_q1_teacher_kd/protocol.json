@@ -1,0 +1,206 @@
+{
+  "created_utc": "2026-11-02T06:56:00.465216+00:00",
+  "purpose": "Authorized matched Q1 teacher, CE and online same-view weighted KD comparison",
+  "authorization": "2026-11-02 user approved new A100 up to4h/27CU, no purchases, CE2 when needed, recover/verify/release/report",
+  "maximum_gpu_seconds": 14400,
+  "maximum_compute_units": 27,
+  "train_stop_utc": null,
+  "deadline_policy": "Operator supplies absolute --train-stop-utc after new runtime allocation/rate; includes recovery reserve under4h/27CU",
+  "new_job_reserve_seconds": 60,
+  "seeds": [
+    301,
+    302
+  ],
+  "jobs": [
+    {
+      "id": "google_q1matched5000_teacher_e500_s301",
+      "dataset": "google_q1matched5000",
+      "cohort": "google_only20",
+      "variant": "teacher",
+      "seed": 301,
+      "max_epochs": 500,
+      "lr": 0.0001,
+      "priority": 1,
+      "optional": false
+    },
+    {
+      "id": "google_q1matched5000_student_ce_e500_s301",
+      "dataset": "google_q1matched5000",
+      "cohort": "google_only20",
+      "variant": "student_ce",
+      "seed": 301,
+      "max_epochs": 500,
+      "lr": 0.003,
+      "priority": 2,
+      "optional": false
+    },
+    {
+      "id": "google_q1matched5000_student_kd_e500_s301",
+      "dataset": "google_q1matched5000",
+      "cohort": "google_only20",
+      "variant": "student_kd",
+      "seed": 301,
+      "max_epochs": 500,
+      "lr": 0.003,
+      "priority": 3,
+      "optional": false,
+      "teacher_job": "google_q1matched5000_teacher_e500_s301"
+    },
+    {
+      "id": "google_q1matched5000_teacher_e500_s302",
+      "dataset": "google_q1matched5000",
+      "cohort": "google_only20",
+      "variant": "teacher",
+      "seed": 302,
+      "max_epochs": 500,
+      "lr": 0.0001,
+      "priority": 4,
+      "optional": false
+    },
+    {
+      "id": "google_q1matched5000_student_ce_e500_s302",
+      "dataset": "google_q1matched5000",
+      "cohort": "google_only20",
+      "variant": "student_ce",
+      "seed": 302,
+      "max_epochs": 500,
+      "lr": 0.003,
+      "priority": 5,
+      "optional": false
+    },
+    {
+      "id": "google_q1matched5000_student_kd_e500_s302",
+      "dataset": "google_q1matched5000",
+      "cohort": "google_only20",
+      "variant": "student_kd",
+      "seed": 302,
+      "max_epochs": 500,
+      "lr": 0.003,
+      "priority": 6,
+      "optional": false,
+      "teacher_job": "google_q1matched5000_teacher_e500_s302"
+    }
+  ],
+  "planned_fits": 6,
+  "core_fits": 6,
+  "optional_fits": 0,
+  "cohorts": {
+    "google_only20": {
+      "classes": [
+        "google-www",
+        "google-play",
+        "google-services",
+        "google-gstatic",
+        "google-usercontent",
+        "google-authentication",
+        "google-fonts",
+        "google-drive",
+        "google-docs",
+        "google-photos",
+        "google-translate",
+        "youtube",
+        "google-hangouts",
+        "google-ads",
+        "google-safebrowsing",
+        "google-recaptcha",
+        "google-imasdk",
+        "google-calendar",
+        "google-autofill",
+        "firebase-crashlytics"
+      ],
+      "codes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        20,
+        21,
+        22,
+        23
+      ],
+      "eligibility": "January only; exact post-clean support >=1000 rechecked during preparation"
+    }
+  },
+  "input_index_sha256": "2d73e3b4c17abf733d65f6fd4868e3282b1de69474c0cb454c71399c59109544",
+  "initial_refs": {
+    "google_only20": {
+      "301": {
+        "teacher": "b68fc1dfca26290eb9fbdc88bc4fbd7b2cab4ff2b7ff70ae861a3ff9ae2a5a68",
+        "student_ce": "5a94d91a7668084cea3c315a17cbe55c779951a8bc2e774eda727c962f06dd49",
+        "student_kd": "5a94d91a7668084cea3c315a17cbe55c779951a8bc2e774eda727c962f06dd49"
+      },
+      "302": {
+        "teacher": "fed2692f6124da56a9d51b74bb57d100c3dbc842a98f4fde2f4db2561a91a25f",
+        "student_ce": "2825ac22d5e4891feb173987bb4c8757e6cc66b7a0d4ebddab9c7c1e60523621",
+        "student_kd": "2825ac22d5e4891feb173987bb4c8757e6cc66b7a0d4ebddab9c7c1e60523621"
+      }
+    }
+  },
+  "initial_index_sha256": "76536cfffee5bd83fae17f164669ba4a755c6cab093d8b6379145854c75e71f8",
+  "public_pretraining": {
+    "source": "research/2026-09-22_plan_support/models/30pktTCNET_256_CESNET_QUIC22_Week46_Domains.pth",
+    "sha256": "dc4b3333388239ac25b8c028c922965e2333cc151dd5fad951950099e86fabc4",
+    "initialization": "Public weights with a new same-seed20-class head, not prior task-finetuned M2"
+  },
+  "ce_rerun_reason": "Shared external augmentation and a dedicated RNG establish matched CE/KD trajectories; original CE remains historical reference",
+  "training": {
+    "device": "cuda_A100_only",
+    "precision": "FP32",
+    "tf32": false,
+    "batch_size": 512,
+    "optimizer": "AdamW",
+    "lr": 0.003,
+    "teacher_lr": 0.0001,
+    "weight_decay": 0.0001,
+    "warmup_epochs": 5,
+    "eval_every": 5,
+    "min_epochs": 200,
+    "patience_epochs": 100,
+    "class_weighting": "Inverse selected-training counts normalized mean1; CE and KL use identical batch sum of weights",
+    "alpha": 0.5,
+    "temperature": 1.0,
+    "teacher_bn": "public running statistics fixed; affine parameters trainable",
+    "checkpoint": "February natural macro-F1, then lower unweighted GT CE, then earlier epoch",
+    "schedule": "warmup5 then cosine to500; same maximum/early-stop rules",
+    "initial_seed": "seed+10000; teacher head seed+20000",
+    "training_seed": "seed+30000",
+    "augmentation_seed": "independent CUDA Generator seed+40000",
+    "batch_order": "independent CPU Generator(seed*100000+epoch)",
+    "augmentation": "Shared single raw SIZE integer jitter[-16,16], valid DIR mask; clipped[1,1500]"
+  },
+  "evaluation": {
+    "months": [
+      "202501",
+      "202504",
+      "202505"
+    ],
+    "primary": "service-equal-prior macro-F1",
+    "selection": "February only; April/May already-inspected exploratory evaluation",
+    "expected_max_monthly": 18
+  },
+  "execution": {
+    "purchases": false,
+    "new_permissions": false,
+    "drive_mount": false,
+    "neural_training": "A100 only",
+    "recovery": "All original job ZIPs and operations ZIP with SHA/CRC/checkpoint validation before release"
+  },
+  "limitations": [
+    "Public pretraining is extra teacher information, not a pure structure-only comparison",
+    "Q1-global label curation; February record-disjoint validation is within Q1, not future-month validation",
+    "Only two seeds; April/May were inspected previously; no new blind future month",
+    "Natural F1 checkpoint selection retained although reported primary is equal-prior F1"
+  ]
+}

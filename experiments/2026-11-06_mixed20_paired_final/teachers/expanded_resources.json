@@ -1,0 +1,13 @@
+{
+  "public_backbone": 686613,
+  "supervised_backbone": 686613,
+  "base_neural_class_head": 8980,
+  "base_multilayer_readout": 582804,
+  "temporal_multilayer_readout": 582804,
+  "total_required_neural_parameters": 2547814,
+  "fixed_projection_coefficients": 36864,
+  "tree_count": 5200,
+  "tree_nodes": 231262,
+  "tree_split_nodes": 113031,
+  "tree_serialized_bytes": 2084623
+}

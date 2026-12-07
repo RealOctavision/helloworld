@@ -1,0 +1,97 @@
+{
+  "archive": "temporal_transfer_restore.zip",
+  "bytes": 22148420,
+  "sha256": "278425079d0779844d1d9f04a911fd6612d4ddc549c41e06afbaa300138d8b05",
+  "files": {
+    "temporal_sampling/current_runtime_recent/runs/seed42_n200/T_refined_bn1_cosine_lr0.001_CurrentRuntimeRecent/best.pt": {
+      "bytes": 3661447,
+      "sha256": "e25be72809c515aa3bf37d04bb27d8b8a03fc42f21e7d22501f2aff3ca3c59fe"
+    },
+    "temporal_sampling/current_runtime_recent/runs/seed42_n200/T_refined_bn1_cosine_lr0.001_CurrentRuntimeRecent/config.json": {
+      "bytes": 443,
+      "sha256": "4612de28ec2e737de422a9ed2426c3372350bac442cd5f37729ac3edb58af052"
+    },
+    "temporal_sampling/current_runtime_recent/runs/seed42_n200/T_refined_bn1_cosine_lr0.001_CurrentRuntimeRecent/metrics.json": {
+      "bytes": 14256,
+      "sha256": "93dff58c9ab5b5f68b03dd3909dfe73789581e986389e4c857600885d5ce9e44"
+    },
+    "temporal_sampling/runs/seed42_n200/T_refined_bn1_cosine_lr0.001_Temporal/best.pt": {
+      "bytes": 3661447,
+      "sha256": "7f326814be6812cddd131bb3cbdbec5bc647f3645ec5f5b501e249782f5f86c8"
+    },
+    "temporal_sampling/runs/seed42_n200/T_refined_bn1_cosine_lr0.001_Temporal/config.json": {
+      "bytes": 431,
+      "sha256": "082559a335f4584e48b7ec20aee9720454691cd2a366b2adeb17a61b4890839c"
+    },
+    "temporal_sampling/runs/seed42_n200/T_refined_bn1_cosine_lr0.001_Temporal/metrics.json": {
+      "bytes": 14309,
+      "sha256": "91b26a1b44f17887a207e16771b221e4825b94b863127d5b454cccec52a19019"
+    },
+    "temporal_sampling/current_runtime_recent/runs/seed43_n200/T_refined_bn1_cosine_lr0.001_CurrentRuntimeRecent/best.pt": {
+      "bytes": 3661447,
+      "sha256": "e077750bd4c0266510c72aa4756c49d38a2eb5f55e5a6b057a9e5c54a6703bf7"
+    },
+    "temporal_sampling/current_runtime_recent/runs/seed43_n200/T_refined_bn1_cosine_lr0.001_CurrentRuntimeRecent/config.json": {
+      "bytes": 443,
+      "sha256": "3b0fde1f4fd850e292dd8b4450d6e28623f02e3f595bef5a3fd5db281f4a909c"
+    },
+    "temporal_sampling/current_runtime_recent/runs/seed43_n200/T_refined_bn1_cosine_lr0.001_CurrentRuntimeRecent/metrics.json": {
+      "bytes": 14348,
+      "sha256": "440ff78c4a274f473642e055afa67f81f09c9cb71a131a7816c410aec2ab3742"
+    },
+    "temporal_sampling/runs/seed43_n200/T_refined_bn1_cosine_lr0.001_Temporal/best.pt": {
+      "bytes": 3661447,
+      "sha256": "9bbc0710840f063015bf0d92f3f72ac171be3001023f9d671e4cf0f616297db7"
+    },
+    "temporal_sampling/runs/seed43_n200/T_refined_bn1_cosine_lr0.001_Temporal/config.json": {
+      "bytes": 431,
+      "sha256": "a85be0c2f2a9ce8c428198c5ed9f84c259fe3184d77eecbaceea913efd91fea6"
+    },
+    "temporal_sampling/runs/seed43_n200/T_refined_bn1_cosine_lr0.001_Temporal/metrics.json": {
+      "bytes": 14231,
+      "sha256": "6065dc2fc22f7f17adf64e8a05d0ce12ad1b2de6f5d517e1c26ba7e906c11726"
+    },
+    "temporal_sampling/current_runtime_recent/runs/seed44_n200/T_refined_bn1_cosine_lr0.001_CurrentRuntimeRecent/best.pt": {
+      "bytes": 3661447,
+      "sha256": "c61d2b9c314cfee8625878ebd0ac03243f421a1fc9a6565b15c7ca82163cd52d"
+    },
+    "temporal_sampling/current_runtime_recent/runs/seed44_n200/T_refined_bn1_cosine_lr0.001_CurrentRuntimeRecent/config.json": {
+      "bytes": 443,
+      "sha256": "d7885ced2f754d8cc922639b081bfe65bda1a652dd6e89599a8d83a1d4a33dfd"
+    },
+    "temporal_sampling/current_runtime_recent/runs/seed44_n200/T_refined_bn1_cosine_lr0.001_CurrentRuntimeRecent/metrics.json": {
+      "bytes": 14492,
+      "sha256": "54dd58631741111dcf0d639381c4f100401ea260a2ea4d17ce11a96469bd4d60"
+    },
+    "temporal_sampling/runs/seed44_n200/T_refined_bn1_cosine_lr0.001_Temporal/best.pt": {
+      "bytes": 3661447,
+      "sha256": "b3aa415776506c73fdf6cf684f95fd6c41c569fc159993391577dd95e01662a1"
+    },
+    "temporal_sampling/runs/seed44_n200/T_refined_bn1_cosine_lr0.001_Temporal/config.json": {
+      "bytes": 431,
+      "sha256": "2ed949385a445ff03b6afbf127fa4dedc7774f312c6b910d304c6566569474dd"
+    },
+    "temporal_sampling/runs/seed44_n200/T_refined_bn1_cosine_lr0.001_Temporal/metrics.json": {
+      "bytes": 14307,
+      "sha256": "e8f5c17032d689bb938fca0abb44336d910a9a85aedee13d8dc19a4e6b53549c"
+    },
+    "temporal_sampling/data_manifest.json": {
+      "bytes": 51734,
+      "sha256": "5543cadc895f67f05b86f58f8465328b06e2f9bbbbffd9d006a9bc392bcaf06e"
+    },
+    "temporal_sampling/current_runtime_recent/data_manifest.json": {
+      "bytes": 24880,
+      "sha256": "0b6270d94b2374d897c2d25dff10424fa3188bc0161faad744ef1eab75508003"
+    },
+    "temporal_sampling/current_runtime_recent/summary.json": {
+      "bytes": 3644,
+      "sha256": "769329dd67ee5205f65b76b84e0e22b6a79d8245478eae2ec75f42b11bc4e3dd"
+    },
+    "temporal_sampling/temporal_sampling_summary.json": {
+      "bytes": 5211,
+      "sha256": "f4ec4a9369d97e861c1d7ae2ed4d98ca3d469b8510388007ec505f56ca5ce4a2"
+    }
+  },
+  "checkpoints_verified": 6,
+  "source_archive": "quic_autoloop_final_20261001.tar.gz"
+}

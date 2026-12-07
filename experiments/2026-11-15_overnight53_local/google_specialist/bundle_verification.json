@@ -1,0 +1,16 @@
+{
+  "records": [
+    {
+      "arm": "no_ipt",
+      "rows": 1024,
+      "predictions_match": true
+    },
+    {
+      "arm": "with_ipt",
+      "rows": 1024,
+      "predictions_match": true
+    }
+  ],
+  "fresh_process": true,
+  "source": "selection only"
+}

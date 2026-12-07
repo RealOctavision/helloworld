@@ -1,0 +1,752 @@
+{
+  "status": "complete",
+  "source_summary_sha256": "0948ab96e28efc09e5a9c32962bd9c15a8691b1c475aac8af33aab05a5aa842d",
+  "formula_source_sha256": "c4c30490a9876f2a25ade0213346f0fe45b9cdfc653d6c0cad49b51eb6fc4613",
+  "protocol": "Reuse project() with fixed conditional rates and observed outside mixture; p0.5 is original cohort composition, p0.1/0.9 are hypothetical; no threshold changes or new inference.",
+  "rows": [
+    {
+      "model": "Deadline_teacher_1000ms",
+      "month": "202503",
+      "methods": {
+        "msp": {
+          "0.1": {
+            "accepted_share": 0.22891899999999998,
+            "correct_known_share": 0.077095,
+            "wrong_known_share": 0.007707000000000001,
+            "outside_accepted_share": 0.144117,
+            "correct_fraction_of_accepted": 0.3367785111764423,
+            "wrong_known_fraction_of_accepted": 0.033666930224227794,
+            "outside_fraction_of_accepted": 0.62955455859933
+          },
+          "0.5": {
+            "accepted_share": 0.504075,
+            "correct_known_share": 0.385475,
+            "wrong_known_share": 0.03853500000000001,
+            "outside_accepted_share": 0.080065,
+            "correct_fraction_of_accepted": 0.7647175519515944,
+            "wrong_known_fraction_of_accepted": 0.07644695729802113,
+            "outside_fraction_of_accepted": 0.15883549075038433
+          },
+          "0.9": {
+            "accepted_share": 0.779231,
+            "correct_known_share": 0.693855,
+            "wrong_known_share": 0.06936300000000002,
+            "outside_accepted_share": 0.016012999999999996,
+            "correct_fraction_of_accepted": 0.8904355704534342,
+            "wrong_known_fraction_of_accepted": 0.08901468242408223,
+            "outside_fraction_of_accepted": 0.020549747122483572
+          }
+        },
+        "detector": {
+          "0.1": {
+            "accepted_share": 0.263766,
+            "correct_known_share": 0.075287,
+            "wrong_known_share": 0.010684000000000004,
+            "outside_accepted_share": 0.177795,
+            "correct_fraction_of_accepted": 0.2854310259851535,
+            "wrong_known_fraction_of_accepted": 0.04050559966030498,
+            "outside_fraction_of_accepted": 0.6740633743545416
+          },
+          "0.5": {
+            "accepted_share": 0.5286299999999999,
+            "correct_known_share": 0.37643499999999996,
+            "wrong_known_share": 0.05342000000000001,
+            "outside_accepted_share": 0.098775,
+            "correct_fraction_of_accepted": 0.7120954164538524,
+            "wrong_known_fraction_of_accepted": 0.10105366702608633,
+            "outside_fraction_of_accepted": 0.1868509165200613
+          },
+          "0.9": {
+            "accepted_share": 0.7934939999999999,
+            "correct_known_share": 0.6775829999999999,
+            "wrong_known_share": 0.09615600000000002,
+            "outside_accepted_share": 0.019754999999999995,
+            "correct_fraction_of_accepted": 0.8539232810834109,
+            "wrong_known_fraction_of_accepted": 0.12118050041966294,
+            "outside_fraction_of_accepted": 0.024896218496926248
+          }
+        },
+        "detector_times_msp": {
+          "0.1": {
+            "accepted_share": 0.232966,
+            "correct_known_share": 0.07579000000000001,
+            "wrong_known_share": 0.009432,
+            "outside_accepted_share": 0.14774400000000001,
+            "correct_fraction_of_accepted": 0.32532644248516956,
+            "wrong_known_fraction_of_accepted": 0.04048659461037232,
+            "outside_fraction_of_accepted": 0.6341869629044582
+          },
+          "0.5": {
+            "accepted_share": 0.50819,
+            "correct_known_share": 0.37895,
+            "wrong_known_share": 0.047159999999999994,
+            "outside_accepted_share": 0.08208,
+            "correct_fraction_of_accepted": 0.7456856687459414,
+            "wrong_known_fraction_of_accepted": 0.09279993703142524,
+            "outside_fraction_of_accepted": 0.16151439422263325
+          },
+          "0.9": {
+            "accepted_share": 0.7834139999999999,
+            "correct_known_share": 0.68211,
+            "wrong_known_share": 0.08488799999999999,
+            "outside_accepted_share": 0.016415999999999997,
+            "correct_fraction_of_accepted": 0.8706890609562761,
+            "wrong_known_fraction_of_accepted": 0.10835650116030604,
+            "outside_fraction_of_accepted": 0.02095443788341796
+          }
+        }
+      }
+    },
+    {
+      "model": "Deadline_teacher_1000ms",
+      "month": "202504",
+      "methods": {
+        "msp": {
+          "0.1": {
+            "accepted_share": 0.229195,
+            "correct_known_share": 0.07620800000000001,
+            "wrong_known_share": 0.007808000000000002,
+            "outside_accepted_share": 0.145179,
+            "correct_fraction_of_accepted": 0.33250289055171367,
+            "wrong_known_fraction_of_accepted": 0.034067060799755675,
+            "outside_fraction_of_accepted": 0.6334300486485307
+          },
+          "0.5": {
+            "accepted_share": 0.500735,
+            "correct_known_share": 0.38104,
+            "wrong_known_share": 0.039040000000000005,
+            "outside_accepted_share": 0.080655,
+            "correct_fraction_of_accepted": 0.7609613867614605,
+            "wrong_known_fraction_of_accepted": 0.07796539087541314,
+            "outside_fraction_of_accepted": 0.1610732223631262
+          },
+          "0.9": {
+            "accepted_share": 0.772275,
+            "correct_known_share": 0.685872,
+            "wrong_known_share": 0.07027200000000002,
+            "outside_accepted_share": 0.016130999999999996,
+            "correct_fraction_of_accepted": 0.8881188695736623,
+            "wrong_known_fraction_of_accepted": 0.09099349325046131,
+            "outside_fraction_of_accepted": 0.020887637175876463
+          }
+        },
+        "detector": {
+          "0.1": {
+            "accepted_share": 0.26467300000000005,
+            "correct_known_share": 0.07394800000000001,
+            "wrong_known_share": 0.010850999999999998,
+            "outside_accepted_share": 0.179874,
+            "correct_fraction_of_accepted": 0.2793938180320622,
+            "wrong_known_fraction_of_accepted": 0.0409977594994578,
+            "outside_fraction_of_accepted": 0.6796084224684799
+          },
+          "0.5": {
+            "accepted_share": 0.523925,
+            "correct_known_share": 0.36974,
+            "wrong_known_share": 0.054254999999999984,
+            "outside_accepted_share": 0.09993,
+            "correct_fraction_of_accepted": 0.7057116953762467,
+            "wrong_known_fraction_of_accepted": 0.10355489812473156,
+            "outside_fraction_of_accepted": 0.19073340649902182
+          },
+          "0.9": {
+            "accepted_share": 0.783177,
+            "correct_known_share": 0.6655320000000001,
+            "wrong_known_share": 0.09765899999999998,
+            "outside_accepted_share": 0.019985999999999997,
+            "correct_fraction_of_accepted": 0.8497849145212386,
+            "wrong_known_fraction_of_accepted": 0.12469594995767237,
+            "outside_fraction_of_accepted": 0.025519135521089097
+          }
+        },
+        "detector_times_msp": {
+          "0.1": {
+            "accepted_share": 0.232715,
+            "correct_known_share": 0.07456499999999999,
+            "wrong_known_share": 0.009569000000000003,
+            "outside_accepted_share": 0.148581,
+            "correct_fraction_of_accepted": 0.3204133811743978,
+            "wrong_known_fraction_of_accepted": 0.041118965257933536,
+            "outside_fraction_of_accepted": 0.6384676535676685
+          },
+          "0.5": {
+            "accepted_share": 0.503215,
+            "correct_known_share": 0.37282499999999996,
+            "wrong_known_share": 0.04784500000000001,
+            "outside_accepted_share": 0.082545,
+            "correct_fraction_of_accepted": 0.7408861023618135,
+            "wrong_known_fraction_of_accepted": 0.09507864431704145,
+            "outside_fraction_of_accepted": 0.16403525332114505
+          },
+          "0.9": {
+            "accepted_share": 0.773715,
+            "correct_known_share": 0.671085,
+            "wrong_known_share": 0.08612100000000003,
+            "outside_accepted_share": 0.016508999999999996,
+            "correct_fraction_of_accepted": 0.8673542583509432,
+            "wrong_known_fraction_of_accepted": 0.11130842752176193,
+            "outside_fraction_of_accepted": 0.021337314127294928
+          }
+        }
+      }
+    },
+    {
+      "model": "Deadline_teacher_1000ms",
+      "month": "202505",
+      "methods": {
+        "msp": {
+          "0.1": {
+            "accepted_share": 0.225249,
+            "correct_known_share": 0.074192,
+            "wrong_known_share": 0.008317000000000001,
+            "outside_accepted_share": 0.14274,
+            "correct_fraction_of_accepted": 0.32937771088883855,
+            "wrong_known_fraction_of_accepted": 0.03692358234664749,
+            "outside_fraction_of_accepted": 0.6336987067645139
+          },
+          "0.5": {
+            "accepted_share": 0.491845,
+            "correct_known_share": 0.37096,
+            "wrong_known_share": 0.041585000000000004,
+            "outside_accepted_share": 0.0793,
+            "correct_fraction_of_accepted": 0.7542213502221229,
+            "wrong_known_fraction_of_accepted": 0.08454899409366773,
+            "outside_fraction_of_accepted": 0.16122965568420947
+          },
+          "0.9": {
+            "accepted_share": 0.758441,
+            "correct_known_share": 0.667728,
+            "wrong_known_share": 0.07485300000000002,
+            "outside_accepted_share": 0.015859999999999996,
+            "correct_fraction_of_accepted": 0.8803954427569184,
+            "wrong_known_fraction_of_accepted": 0.09869324047618735,
+            "outside_fraction_of_accepted": 0.02091131676689419
+          }
+        },
+        "detector": {
+          "0.1": {
+            "accepted_share": 0.263367,
+            "correct_known_share": 0.07199900000000001,
+            "wrong_known_share": 0.011835999999999998,
+            "outside_accepted_share": 0.179532,
+            "correct_fraction_of_accepted": 0.2733789730680002,
+            "wrong_known_fraction_of_accepted": 0.04494108981003693,
+            "outside_fraction_of_accepted": 0.6816799371219628
+          },
+          "0.5": {
+            "accepted_share": 0.518915,
+            "correct_known_share": 0.359995,
+            "wrong_known_share": 0.05917999999999999,
+            "outside_accepted_share": 0.09974,
+            "correct_fraction_of_accepted": 0.6937456038079455,
+            "wrong_known_fraction_of_accepted": 0.11404565294894152,
+            "outside_fraction_of_accepted": 0.19220874324311302
+          },
+          "0.9": {
+            "accepted_share": 0.774463,
+            "correct_known_share": 0.6479910000000001,
+            "wrong_known_share": 0.10652399999999998,
+            "outside_accepted_share": 0.019947999999999994,
+            "correct_fraction_of_accepted": 0.8366971695226242,
+            "wrong_known_fraction_of_accepted": 0.1375456283902523,
+            "outside_fraction_of_accepted": 0.025757202087123586
+          }
+        },
+        "detector_times_msp": {
+          "0.1": {
+            "accepted_share": 0.230732,
+            "correct_known_share": 0.072652,
+            "wrong_known_share": 0.010390000000000005,
+            "outside_accepted_share": 0.14769,
+            "correct_fraction_of_accepted": 0.3148761333495137,
+            "wrong_known_fraction_of_accepted": 0.04503059826985423,
+            "outside_fraction_of_accepted": 0.6400932683806321
+          },
+          "0.5": {
+            "accepted_share": 0.4972600000000001,
+            "correct_known_share": 0.36326,
+            "wrong_known_share": 0.051950000000000024,
+            "outside_accepted_share": 0.08205,
+            "correct_fraction_of_accepted": 0.7305232675059324,
+            "wrong_known_fraction_of_accepted": 0.10447250935124484,
+            "outside_fraction_of_accepted": 0.16500422314282262
+          },
+          "0.9": {
+            "accepted_share": 0.7637880000000001,
+            "correct_known_share": 0.653868,
+            "wrong_known_share": 0.09351000000000005,
+            "outside_accepted_share": 0.016409999999999998,
+            "correct_fraction_of_accepted": 0.85608572012129,
+            "wrong_known_fraction_of_accepted": 0.12242926047541992,
+            "outside_fraction_of_accepted": 0.02148501940328991
+          }
+        }
+      }
+    },
+    {
+      "model": "Deadline_teacher_1000ms",
+      "month": "202410",
+      "methods": {
+        "msp": {
+          "0.1": {
+            "accepted_share": 0.24030500000000002,
+            "correct_known_share": 0.07912600000000002,
+            "wrong_known_share": 0.006720999999999998,
+            "outside_accepted_share": 0.154458,
+            "correct_fraction_of_accepted": 0.32927321528890374,
+            "wrong_known_fraction_of_accepted": 0.02796862320800648,
+            "outside_fraction_of_accepted": 0.6427581615030898
+          },
+          "0.5": {
+            "accepted_share": 0.515045,
+            "correct_known_share": 0.39563,
+            "wrong_known_share": 0.03360499999999998,
+            "outside_accepted_share": 0.08581,
+            "correct_fraction_of_accepted": 0.7681464726383131,
+            "wrong_known_fraction_of_accepted": 0.06524672601423173,
+            "outside_fraction_of_accepted": 0.1666068013474551
+          },
+          "0.9": {
+            "accepted_share": 0.789785,
+            "correct_known_share": 0.7121339999999999,
+            "wrong_known_share": 0.06048899999999997,
+            "outside_accepted_share": 0.017161999999999997,
+            "correct_fraction_of_accepted": 0.9016808371898681,
+            "wrong_known_fraction_of_accepted": 0.0765891983261267,
+            "outside_fraction_of_accepted": 0.02172996448400514
+          }
+        },
+        "detector": {
+          "0.1": {
+            "accepted_share": 0.278075,
+            "correct_known_share": 0.076018,
+            "wrong_known_share": 0.0106,
+            "outside_accepted_share": 0.19145700000000002,
+            "correct_fraction_of_accepted": 0.2733722916479367,
+            "wrong_known_fraction_of_accepted": 0.038119212442686325,
+            "outside_fraction_of_accepted": 0.688508495909377
+          },
+          "0.5": {
+            "accepted_share": 0.539455,
+            "correct_known_share": 0.38009,
+            "wrong_known_share": 0.053,
+            "outside_accepted_share": 0.106365,
+            "correct_fraction_of_accepted": 0.7045814757486722,
+            "wrong_known_fraction_of_accepted": 0.09824730515056862,
+            "outside_fraction_of_accepted": 0.1971712191007591
+          },
+          "0.9": {
+            "accepted_share": 0.800835,
+            "correct_known_share": 0.6841619999999999,
+            "wrong_known_share": 0.0954,
+            "outside_accepted_share": 0.021272999999999997,
+            "correct_fraction_of_accepted": 0.8543108130888385,
+            "wrong_known_fraction_of_accepted": 0.11912566258967203,
+            "outside_fraction_of_accepted": 0.026563524321489444
+          }
+        },
+        "detector_times_msp": {
+          "0.1": {
+            "accepted_share": 0.24848400000000004,
+            "correct_known_share": 0.07699000000000002,
+            "wrong_known_share": 0.009376999999999996,
+            "outside_accepted_share": 0.162117,
+            "correct_fraction_of_accepted": 0.3098388628644098,
+            "wrong_known_fraction_of_accepted": 0.03773683617456253,
+            "outside_fraction_of_accepted": 0.6524243009610277
+          },
+          "0.5": {
+            "accepted_share": 0.5219,
+            "correct_known_share": 0.38495000000000007,
+            "wrong_known_share": 0.04688499999999998,
+            "outside_accepted_share": 0.090065,
+            "correct_fraction_of_accepted": 0.7375934086989846,
+            "wrong_known_fraction_of_accepted": 0.08983521747461196,
+            "outside_fraction_of_accepted": 0.17257137382640353
+          },
+          "0.9": {
+            "accepted_share": 0.795316,
+            "correct_known_share": 0.6929100000000001,
+            "wrong_known_share": 0.08439299999999997,
+            "outside_accepted_share": 0.018012999999999998,
+            "correct_fraction_of_accepted": 0.8712386020147967,
+            "wrong_known_fraction_of_accepted": 0.10611253891534933,
+            "outside_fraction_of_accepted": 0.02264885906985399
+          }
+        }
+      }
+    },
+    {
+      "model": "Deadline_student_KD_new",
+      "month": "202503",
+      "methods": {
+        "msp": {
+          "0.1": {
+            "accepted_share": 0.406048,
+            "correct_known_share": 0.070218,
+            "wrong_known_share": 0.017023000000000003,
+            "outside_accepted_share": 0.318807,
+            "correct_fraction_of_accepted": 0.17293029395539444,
+            "wrong_known_fraction_of_accepted": 0.04192361494207582,
+            "outside_fraction_of_accepted": 0.7851460911025298
+          },
+          "0.5": {
+            "accepted_share": 0.61332,
+            "correct_known_share": 0.35109,
+            "wrong_known_share": 0.08511500000000001,
+            "outside_accepted_share": 0.177115,
+            "correct_fraction_of_accepted": 0.5724417922128743,
+            "wrong_known_fraction_of_accepted": 0.13877747342333532,
+            "outside_fraction_of_accepted": 0.28878073436379054
+          },
+          "0.9": {
+            "accepted_share": 0.820592,
+            "correct_known_share": 0.631962,
+            "wrong_known_share": 0.153207,
+            "outside_accepted_share": 0.03542299999999999,
+            "correct_fraction_of_accepted": 0.7701293700157935,
+            "wrong_known_fraction_of_accepted": 0.18670301440910952,
+            "outside_fraction_of_accepted": 0.04316761557509699
+          }
+        },
+        "detector": {
+          "0.1": {
+            "accepted_share": 0.460097,
+            "correct_known_share": 0.06584999999999999,
+            "wrong_known_share": 0.021296000000000002,
+            "outside_accepted_share": 0.372951,
+            "correct_fraction_of_accepted": 0.14312199384042928,
+            "wrong_known_fraction_of_accepted": 0.04628589188801493,
+            "outside_fraction_of_accepted": 0.8105921142715558
+          },
+          "0.5": {
+            "accepted_share": 0.642925,
+            "correct_known_share": 0.32925,
+            "wrong_known_share": 0.10648000000000002,
+            "outside_accepted_share": 0.207195,
+            "correct_fraction_of_accepted": 0.5121126103355756,
+            "wrong_known_fraction_of_accepted": 0.16561807364778167,
+            "outside_fraction_of_accepted": 0.3222693160166427
+          },
+          "0.9": {
+            "accepted_share": 0.8257530000000001,
+            "correct_known_share": 0.59265,
+            "wrong_known_share": 0.19166400000000003,
+            "outside_accepted_share": 0.04143899999999999,
+            "correct_fraction_of_accepted": 0.7177085641832364,
+            "wrong_known_fraction_of_accepted": 0.23210814856258472,
+            "outside_fraction_of_accepted": 0.05018328725417889
+          }
+        },
+        "detector_times_msp": {
+          "0.1": {
+            "accepted_share": 0.37517,
+            "correct_known_share": 0.06804700000000001,
+            "wrong_known_share": 0.018573999999999997,
+            "outside_accepted_share": 0.288549,
+            "correct_fraction_of_accepted": 0.18137644267931874,
+            "wrong_known_fraction_of_accepted": 0.04950822293893434,
+            "outside_fraction_of_accepted": 0.769115334381747
+          },
+          "0.5": {
+            "accepted_share": 0.59341,
+            "correct_known_share": 0.340235,
+            "wrong_known_share": 0.09287,
+            "outside_accepted_share": 0.160305,
+            "correct_fraction_of_accepted": 0.573355689995113,
+            "wrong_known_fraction_of_accepted": 0.1565022497093072,
+            "outside_fraction_of_accepted": 0.2701420602955798
+          },
+          "0.9": {
+            "accepted_share": 0.8116500000000001,
+            "correct_known_share": 0.612423,
+            "wrong_known_share": 0.167166,
+            "outside_accepted_share": 0.03206099999999999,
+            "correct_fraction_of_accepted": 0.7545407503234153,
+            "wrong_known_fraction_of_accepted": 0.20595823322860837,
+            "outside_fraction_of_accepted": 0.03950101644797633
+          }
+        }
+      }
+    },
+    {
+      "model": "Deadline_student_KD_new",
+      "month": "202504",
+      "methods": {
+        "msp": {
+          "0.1": {
+            "accepted_share": 0.407957,
+            "correct_known_share": 0.068945,
+            "wrong_known_share": 0.017999999999999995,
+            "outside_accepted_share": 0.321012,
+            "correct_fraction_of_accepted": 0.16900065448074186,
+            "wrong_known_fraction_of_accepted": 0.044122297202891465,
+            "outside_fraction_of_accepted": 0.7868770483163667
+          },
+          "0.5": {
+            "accepted_share": 0.613065,
+            "correct_known_share": 0.344725,
+            "wrong_known_share": 0.08999999999999997,
+            "outside_accepted_share": 0.17834,
+            "correct_fraction_of_accepted": 0.5622976356503797,
+            "wrong_known_fraction_of_accepted": 0.1468033569034278,
+            "outside_fraction_of_accepted": 0.2908990074461925
+          },
+          "0.9": {
+            "accepted_share": 0.818173,
+            "correct_known_share": 0.6205050000000001,
+            "wrong_known_share": 0.16199999999999998,
+            "outside_accepted_share": 0.03566799999999999,
+            "correct_fraction_of_accepted": 0.7584031739008743,
+            "wrong_known_fraction_of_accepted": 0.198002134023,
+            "outside_fraction_of_accepted": 0.04359469207612569
+          }
+        },
+        "detector": {
+          "0.1": {
+            "accepted_share": 0.462098,
+            "correct_known_share": 0.06457199999999999,
+            "wrong_known_share": 0.022406000000000002,
+            "outside_accepted_share": 0.37512,
+            "correct_fraction_of_accepted": 0.13973659267081873,
+            "wrong_known_fraction_of_accepted": 0.048487550259901584,
+            "outside_fraction_of_accepted": 0.8117758570692797
+          },
+          "0.5": {
+            "accepted_share": 0.64329,
+            "correct_known_share": 0.32286,
+            "wrong_known_share": 0.11203000000000002,
+            "outside_accepted_share": 0.2084,
+            "correct_fraction_of_accepted": 0.5018887282563074,
+            "wrong_known_fraction_of_accepted": 0.17415162679351462,
+            "outside_fraction_of_accepted": 0.323959644950178
+          },
+          "0.9": {
+            "accepted_share": 0.8244819999999999,
+            "correct_known_share": 0.581148,
+            "wrong_known_share": 0.20165400000000003,
+            "outside_accepted_share": 0.04167999999999999,
+            "correct_fraction_of_accepted": 0.7048643875791103,
+            "wrong_known_fraction_of_accepted": 0.24458265917266847,
+            "outside_fraction_of_accepted": 0.050552953248221295
+          }
+        },
+        "detector_times_msp": {
+          "0.1": {
+            "accepted_share": 0.37858,
+            "correct_known_share": 0.066777,
+            "wrong_known_share": 0.019591000000000004,
+            "outside_accepted_share": 0.292212,
+            "correct_fraction_of_accepted": 0.17638808177928048,
+            "wrong_known_fraction_of_accepted": 0.051748639653441814,
+            "outside_fraction_of_accepted": 0.7718632785672778
+          },
+          "0.5": {
+            "accepted_share": 0.59418,
+            "correct_known_share": 0.333885,
+            "wrong_known_share": 0.09795500000000001,
+            "outside_accepted_share": 0.16234,
+            "correct_fraction_of_accepted": 0.5619256790871453,
+            "wrong_known_fraction_of_accepted": 0.16485745060419402,
+            "outside_fraction_of_accepted": 0.27321687030866065
+          },
+          "0.9": {
+            "accepted_share": 0.8097799999999999,
+            "correct_known_share": 0.600993,
+            "wrong_known_share": 0.17631900000000003,
+            "outside_accepted_share": 0.032468,
+            "correct_fraction_of_accepted": 0.7421682432265554,
+            "wrong_known_fraction_of_accepted": 0.21773691619946164,
+            "outside_fraction_of_accepted": 0.040094840573983055
+          }
+        }
+      }
+    },
+    {
+      "model": "Deadline_student_KD_new",
+      "month": "202505",
+      "methods": {
+        "msp": {
+          "0.1": {
+            "accepted_share": 0.406229,
+            "correct_known_share": 0.066775,
+            "wrong_known_share": 0.019422999999999996,
+            "outside_accepted_share": 0.320031,
+            "correct_fraction_of_accepted": 0.1643777278333157,
+            "wrong_known_fraction_of_accepted": 0.04781293309931097,
+            "outside_fraction_of_accepted": 0.7878093390673734
+          },
+          "0.5": {
+            "accepted_share": 0.608785,
+            "correct_known_share": 0.333875,
+            "wrong_known_share": 0.09711499999999999,
+            "outside_accepted_share": 0.177795,
+            "correct_fraction_of_accepted": 0.5484284271130201,
+            "wrong_known_fraction_of_accepted": 0.15952265578159774,
+            "outside_fraction_of_accepted": 0.29204891710538206
+          },
+          "0.9": {
+            "accepted_share": 0.811341,
+            "correct_known_share": 0.600975,
+            "wrong_known_share": 0.17480699999999996,
+            "outside_accepted_share": 0.03555899999999999,
+            "correct_fraction_of_accepted": 0.7407181444053734,
+            "wrong_known_fraction_of_accepted": 0.21545441435845097,
+            "outside_fraction_of_accepted": 0.04382744123617566
+          }
+        },
+        "detector": {
+          "0.1": {
+            "accepted_share": 0.46261599999999997,
+            "correct_known_share": 0.062247,
+            "wrong_known_share": 0.024412,
+            "outside_accepted_share": 0.375957,
+            "correct_fraction_of_accepted": 0.13455436041987306,
+            "wrong_known_fraction_of_accepted": 0.052769467549760495,
+            "outside_fraction_of_accepted": 0.8126761720303665
+          },
+          "0.5": {
+            "accepted_share": 0.64216,
+            "correct_known_share": 0.311235,
+            "wrong_known_share": 0.12206,
+            "outside_accepted_share": 0.208865,
+            "correct_fraction_of_accepted": 0.4846689298617167,
+            "wrong_known_fraction_of_accepted": 0.1900772393173041,
+            "outside_fraction_of_accepted": 0.3252538308209792
+          },
+          "0.9": {
+            "accepted_share": 0.821704,
+            "correct_known_share": 0.560223,
+            "wrong_known_share": 0.21970800000000001,
+            "outside_accepted_share": 0.04177299999999999,
+            "correct_fraction_of_accepted": 0.6817820042253658,
+            "wrong_known_fraction_of_accepted": 0.26738095469901574,
+            "outside_fraction_of_accepted": 0.05083704107561846
+          }
+        },
+        "detector_times_msp": {
+          "0.1": {
+            "accepted_share": 0.37846,
+            "correct_known_share": 0.064542,
+            "wrong_known_share": 0.021418000000000006,
+            "outside_accepted_share": 0.29250000000000004,
+            "correct_fraction_of_accepted": 0.17053849812397612,
+            "wrong_known_fraction_of_accepted": 0.05659250647360357,
+            "outside_fraction_of_accepted": 0.7728689954024204
+          },
+          "0.5": {
+            "accepted_share": 0.5923,
+            "correct_known_share": 0.32271,
+            "wrong_known_share": 0.10709000000000002,
+            "outside_accepted_share": 0.1625,
+            "correct_fraction_of_accepted": 0.5448421408070234,
+            "wrong_known_fraction_of_accepted": 0.18080364680060781,
+            "outside_fraction_of_accepted": 0.27435421239236873
+          },
+          "0.9": {
+            "accepted_share": 0.80614,
+            "correct_known_share": 0.580878,
+            "wrong_known_share": 0.19276200000000002,
+            "outside_accepted_share": 0.032499999999999994,
+            "correct_fraction_of_accepted": 0.7205671471456572,
+            "wrong_known_fraction_of_accepted": 0.23911727491502718,
+            "outside_fraction_of_accepted": 0.04031557793931575
+          }
+        }
+      }
+    },
+    {
+      "model": "Deadline_student_KD_new",
+      "month": "202410",
+      "methods": {
+        "msp": {
+          "0.1": {
+            "accepted_share": 0.47329800000000005,
+            "correct_known_share": 0.06360400000000001,
+            "wrong_known_share": 0.020597000000000004,
+            "outside_accepted_share": 0.389097,
+            "correct_fraction_of_accepted": 0.13438467941973134,
+            "wrong_known_fraction_of_accepted": 0.04351803726193646,
+            "outside_fraction_of_accepted": 0.8220972833183322
+          },
+          "0.5": {
+            "accepted_share": 0.63717,
+            "correct_known_share": 0.31802,
+            "wrong_known_share": 0.10298500000000001,
+            "outside_accepted_share": 0.216165,
+            "correct_fraction_of_accepted": 0.49911326647519505,
+            "wrong_known_fraction_of_accepted": 0.16162876469388077,
+            "outside_fraction_of_accepted": 0.33925796883092424
+          },
+          "0.9": {
+            "accepted_share": 0.801042,
+            "correct_known_share": 0.5724360000000001,
+            "wrong_known_share": 0.18537300000000004,
+            "outside_accepted_share": 0.04323299999999999,
+            "correct_fraction_of_accepted": 0.7146142149849821,
+            "wrong_known_fraction_of_accepted": 0.23141483218108416,
+            "outside_fraction_of_accepted": 0.053970952833933786
+          }
+        },
+        "detector": {
+          "0.1": {
+            "accepted_share": 0.5603100000000001,
+            "correct_known_share": 0.060001,
+            "wrong_known_share": 0.024758000000000002,
+            "outside_accepted_share": 0.47555100000000006,
+            "correct_fraction_of_accepted": 0.10708536345951347,
+            "wrong_known_fraction_of_accepted": 0.04418625403794328,
+            "outside_fraction_of_accepted": 0.8487283825025432
+          },
+          "0.5": {
+            "accepted_share": 0.68799,
+            "correct_known_share": 0.30000499999999997,
+            "wrong_known_share": 0.12379000000000001,
+            "outside_accepted_share": 0.264195,
+            "correct_fraction_of_accepted": 0.4360601171528656,
+            "wrong_known_fraction_of_accepted": 0.17992994084216343,
+            "outside_fraction_of_accepted": 0.384009942004971
+          },
+          "0.9": {
+            "accepted_share": 0.8156699999999999,
+            "correct_known_share": 0.540009,
+            "wrong_known_share": 0.222822,
+            "outside_accepted_share": 0.05283899999999999,
+            "correct_fraction_of_accepted": 0.6620434734635331,
+            "wrong_known_fraction_of_accepted": 0.2731766523226305,
+            "outside_fraction_of_accepted": 0.06477987421383648
+          }
+        },
+        "detector_times_msp": {
+          "0.1": {
+            "accepted_share": 0.452567,
+            "correct_known_share": 0.061529000000000014,
+            "wrong_known_share": 0.022272000000000004,
+            "outside_accepted_share": 0.368766,
+            "correct_fraction_of_accepted": 0.1359555601712012,
+            "wrong_known_fraction_of_accepted": 0.049212602774837765,
+            "outside_fraction_of_accepted": 0.814831837053961
+          },
+          "0.5": {
+            "accepted_share": 0.623875,
+            "correct_known_share": 0.307645,
+            "wrong_known_share": 0.11136,
+            "outside_accepted_share": 0.20487,
+            "correct_fraction_of_accepted": 0.49311961530755366,
+            "wrong_known_fraction_of_accepted": 0.17849729513123624,
+            "outside_fraction_of_accepted": 0.3283830895612102
+          },
+          "0.9": {
+            "accepted_share": 0.795183,
+            "correct_known_share": 0.5537610000000001,
+            "wrong_known_share": 0.200448,
+            "outside_accepted_share": 0.04097399999999999,
+            "correct_fraction_of_accepted": 0.6963944148705393,
+            "wrong_known_fraction_of_accepted": 0.2520778235953233,
+            "outside_fraction_of_accepted": 0.05152776153413741
+          }
+        }
+      }
+    }
+  ]
+}

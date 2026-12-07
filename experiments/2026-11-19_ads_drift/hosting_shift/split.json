@@ -1,0 +1,54 @@
+{
+  "months": {
+    "202406": [
+      139000,
+      1849
+    ],
+    "202407": [
+      139000,
+      1648
+    ],
+    "202408": [
+      139000,
+      1733
+    ],
+    "202409": [
+      139000,
+      1628
+    ],
+    "202410": [
+      139000,
+      1643
+    ],
+    "202411": [
+      139000,
+      1665
+    ],
+    "202412": [
+      25586,
+      726
+    ],
+    "202501": [
+      31855,
+      731
+    ],
+    "202502": [
+      47275,
+      1067
+    ],
+    "202503": [
+      52604,
+      1193
+    ],
+    "202504": [
+      51935,
+      1134
+    ],
+    "202505": [
+      51109,
+      1143
+    ]
+  },
+  "source": "reconstructed using original sampling seed, checked every label and signed-packet key",
+  "rule": "hash of destination prefix modulo 10: 0–6 historical adaptation; 7 development; 8–9 new-infrastructure test. Source network is CESNET throughout."
+}

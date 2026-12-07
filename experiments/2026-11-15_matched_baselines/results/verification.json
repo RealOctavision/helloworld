@@ -1,0 +1,57 @@
+{
+  "ordered_test_ids_sha256": "4989f96bdffeed0bfb681d466a106867e22ca38ef73c3bd18fc81432616c8759",
+  "rows": 912170,
+  "models": 6,
+  "original_source_hashes": {
+    "~/Dev/캡스톤디자인/experiments/2026-11-15_matched_baselines/runs/lightgbm_no_ipt_s815/evaluation.json": "f22ef6d842e71d66a8a13c91fa710ada12efab53963d463575a981081b33cbfe",
+    "~/Dev/캡스톤디자인/experiments/2026-11-15_matched_baselines/runs/frozen_linear_no_ipt_s815/evaluation.json": "20792c88669701fce03d4d46a17f46ad5da54c1419b5521b7458ee0be3a54759",
+    "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/full_test/public_trainbn_mlp_medium30k_no_ipt_s815/evaluation.json": "ff1e096a50735655a9c0c449a33e02b32c8db6ef221b069892ed8efbc8ef45ad",
+    "~/Dev/캡스톤디자인/experiments/2026-11-15_matched_baselines/runs/lightgbm_with_ipt_s815/evaluation.json": "b3764b688e2dfa496aa402e68807020164bfb6dcf8f1e23f50f277a8f1b60f08",
+    "~/Dev/캡스톤디자인/experiments/2026-11-15_matched_baselines/runs/frozen_linear_with_ipt_s815/evaluation.json": "22d80aaa7f988b03f469fdc58b0dd82ed48f77c4b9a846624015470354d2e94e",
+    "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/full_test/public_trainbn_mlp_medium30k_with_ipt_s815/evaluation.json": "0ad0c9f083bada4cf2f002759569541cacd06778350dbd28f9c9084cfc7542ae"
+  },
+  "metric_recomputed_from_predictions": true,
+  "matched_train_indices": true,
+  "contracts": [
+    {
+      "model": "lightgbm_no_ipt_s815",
+      "train_rows": 1307507,
+      "train_indices_sha256": "c5ca42dd351e51396c46102c943227619b946f12586abb7483102653fb382900",
+      "train_ids_sha256": "fba3f987c5768197707f050596934204670a1bb536c8371c2829d8031e550e69",
+      "frozen_artifacts_unchanged": true,
+      "batch_order_sha256": null,
+      "encoder_unchanged": null
+    },
+    {
+      "model": "frozen_linear_no_ipt_s815",
+      "train_rows": 1307507,
+      "train_indices_sha256": "c5ca42dd351e51396c46102c943227619b946f12586abb7483102653fb382900",
+      "train_ids_sha256": "fba3f987c5768197707f050596934204670a1bb536c8371c2829d8031e550e69",
+      "frozen_artifacts_unchanged": true,
+      "batch_order_sha256": "a3c5e6d3bcd309fd93f3e027594a3de8435c2ca70876e94d4c7c6d36bc5cbc74",
+      "encoder_unchanged": true
+    },
+    {
+      "model": "lightgbm_with_ipt_s815",
+      "train_rows": 1307507,
+      "train_indices_sha256": "c5ca42dd351e51396c46102c943227619b946f12586abb7483102653fb382900",
+      "train_ids_sha256": "fba3f987c5768197707f050596934204670a1bb536c8371c2829d8031e550e69",
+      "frozen_artifacts_unchanged": true,
+      "batch_order_sha256": null,
+      "encoder_unchanged": null
+    },
+    {
+      "model": "frozen_linear_with_ipt_s815",
+      "train_rows": 1307507,
+      "train_indices_sha256": "c5ca42dd351e51396c46102c943227619b946f12586abb7483102653fb382900",
+      "train_ids_sha256": "fba3f987c5768197707f050596934204670a1bb536c8371c2829d8031e550e69",
+      "frozen_artifacts_unchanged": true,
+      "batch_order_sha256": "a3c5e6d3bcd309fd93f3e027594a3de8435c2ca70876e94d4c7c6d36bc5cbc74",
+      "encoder_unchanged": true
+    }
+  ],
+  "bootstrap_days": 361,
+  "bootstrap_replicates": 1000,
+  "seed": 1515815,
+  "scope": "One trained seed; paired day resampling uncertainty, not training-seed or external-site uncertainty"
+}

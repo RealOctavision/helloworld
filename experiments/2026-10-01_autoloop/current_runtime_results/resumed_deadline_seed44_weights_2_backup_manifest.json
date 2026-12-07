@@ -1,0 +1,49 @@
+{
+  "part": "deadline_seed44_weights_2",
+  "bytes": 3457500,
+  "sha256": "83279843becfd85beb13afcd5eeb172d2067951f9b09e051466bb0db9834723b",
+  "files": {
+    "code/run_deadline_teacher_seed_confirmation.py": {
+      "bytes": 12945,
+      "sha256": "4a72a3a99b27e2f7c1858287b22ca7cd246f44331f1827de51718ca592ea4337"
+    },
+    "deadline_teacher_seed_confirmation/plan.json": {
+      "bytes": 144485,
+      "sha256": "7463c9c7121e40055d6f9e19e4705b6ac2047d452eea5e6765912551bc9936dc"
+    },
+    "deadline_teacher_seed_confirmation/seed44/preparation.json": {
+      "bytes": 11387,
+      "sha256": "fc4421423ed3989aff2df54c1a4d034002fd29742c9b90e8ea7e98296b87df91"
+    },
+    "deadline_teacher_seed_confirmation/seed44/summary.json": {
+      "bytes": 512163,
+      "sha256": "9d687e8005849f42a15c392e43a2fb05197b4f5ff2f4d0997f1df4f728275b9c"
+    },
+    "scaled_size_mixture/seed44/mix25/runs/seed44_n5000/Deadline_teacher_1000ms/best.pt": {
+      "bytes": 3661447,
+      "sha256": "71fb4f177c29395cd1d9fea78842867bb0c36dceb0b23b2db878b95be74f5023"
+    },
+    "scaled_size_mixture/seed44/mix25/runs/seed44_n5000/Deadline_teacher_1000ms/config.json": {
+      "bytes": 601,
+      "sha256": "0a0a99f60d482b96db0d2d0ecf487ea268a4d3177e2e59c0b73af472799e1ff8"
+    },
+    "scaled_size_mixture/seed44/mix25/runs/seed44_n5000/Deadline_teacher_1000ms/history.csv": {
+      "bytes": 1652,
+      "sha256": "a2d41e2d2cc9cfecfdd7891d73932dcc284b86ea15e3521977975823d74f39ed"
+    },
+    "scaled_size_mixture/seed44/mix25/runs/seed44_n5000/Deadline_teacher_1000ms/metrics.json": {
+      "bytes": 9729,
+      "sha256": "895f5483e2113cafa3eae1573a4896adaf90ded08da1998c670c0a6f38aa13a7"
+    },
+    "scaled_size_mixture/seed44/mix25/runs/seed44_n5000/Deadline_teacher_1000ms/validation_predictions.npz": {
+      "bytes": 1711,
+      "sha256": "23280c95d5fce13ed1753c7300795783281910c49d349248377bcdb54ad23848"
+    }
+  },
+  "local_verification": {
+    "all_member_hashes": true,
+    "files": 9,
+    "checkpoint_count": 1,
+    "prediction_count": 0
+  }
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "name": "blocks.0.weight",
+    "shape": [
+      32,
+      11,
+      3
+    ],
+    "elements": 1056,
+    "group": "first_conv"
+  },
+  {
+    "name": "blocks.0.bias",
+    "shape": [
+      32
+    ],
+    "elements": 32,
+    "group": "first_conv"
+  },
+  {
+    "name": "blocks.1.weight",
+    "shape": [
+      64,
+      32,
+      3
+    ],
+    "elements": 6144,
+    "group": "later_conv"
+  },
+  {
+    "name": "blocks.1.bias",
+    "shape": [
+      64
+    ],
+    "elements": 64,
+    "group": "later_conv"
+  },
+  {
+    "name": "blocks.2.weight",
+    "shape": [
+      64,
+      64,
+      3
+    ],
+    "elements": 12288,
+    "group": "later_conv"
+  },
+  {
+    "name": "blocks.2.bias",
+    "shape": [
+      64
+    ],
+    "elements": 64,
+    "group": "later_conv"
+  },
+  {
+    "name": "head.weight",
+    "shape": [
+      20,
+      64
+    ],
+    "elements": 1280,
+    "group": "head"
+  },
+  {
+    "name": "head.bias",
+    "shape": [
+      20
+    ],
+    "elements": 20,
+    "group": "head"
+  },
+  {
+    "name": "size_embedding.weight",
+    "shape": [
+      1501,
+      8
+    ],
+    "elements": 12008,
+    "group": "embedding"
+  }
+]

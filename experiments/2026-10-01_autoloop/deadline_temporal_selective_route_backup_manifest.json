@@ -1,0 +1,34 @@
+{
+  "bytes": 61440,
+  "sha256": "604fee28e0be02dec03eb0cf0b5724ae02368eb6942e0cadc229834933af7ea5",
+  "files": {
+    "read_deadline_temporal_selective_route.py": {
+      "bytes": 9323,
+      "sha256": "0fcc0eebd52f1a5a163f163fe875d1f83cad89933081419e81a9d2f97269a4a8"
+    },
+    "deadline_temporal_selective_route_readout.log": {
+      "bytes": 1413,
+      "sha256": "909b6db15031824216109120c4576fec72ab777d9442ed432f482081d0d9282d"
+    },
+    "current_runtime_results/deadline_temporal_selective_route_readout/means.csv": {
+      "bytes": 2221,
+      "sha256": "eca8cf75d34f455cf8637d9d09562de6372eed0429235e2b7f43101a33017b4f"
+    },
+    "current_runtime_results/deadline_temporal_selective_route_readout/paired.csv": {
+      "bytes": 1972,
+      "sha256": "db3651d6f8372ea0cc89352d9711828a99da104fcc8582431494bc54d7d67fe8"
+    },
+    "current_runtime_results/deadline_temporal_selective_route_readout/plan.json": {
+      "bytes": 4511,
+      "sha256": "44faf460f282a8f4200a01379eccdd0db813150184f3a9f3761b5edc15212af8"
+    },
+    "current_runtime_results/deadline_temporal_selective_route_readout/seed_means.csv": {
+      "bytes": 5275,
+      "sha256": "4f05acf89eadcfab276b481f9626a889f8754239db3829c64b6672f67f799293"
+    },
+    "current_runtime_results/deadline_temporal_selective_route_readout/summary.json": {
+      "bytes": 772631,
+      "sha256": "eac05bd30f3aebf216578b74eeb18a8ffdd9af79e25cf6c5e68a511268723872"
+    }
+  }
+}

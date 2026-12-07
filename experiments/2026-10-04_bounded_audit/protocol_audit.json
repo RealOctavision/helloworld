@@ -1,0 +1,1698 @@
+{
+  "schema_version": 1,
+  "status": "completed_records_only",
+  "audit_date_local": "2026-10-04",
+  "scope": "기존 기록의 제한 감사. 새 학습·추론·데이터 수집 없음. SIZE 평가는 별도 부모 작업 결과. 기존 결과·실패·연구 중단 상태를 보존하며 연구 방향 변경은 확정하지 않음.",
+  "source_root": "~/Dev/캡스톤디자인",
+  "counts": {
+    "original_configurations": 84,
+    "original_core_model_budget_seed_combinations": 54,
+    "training_runs_launched": 0,
+    "inference_runs_launched_by_this_record_audit": 0
+  },
+  "classes": [
+    "google-ads",
+    "youtube",
+    "google-play",
+    "snapchat",
+    "apple-privaterelay",
+    "google-gstatic",
+    "facebook-graph",
+    "instagram",
+    "google-www",
+    "google-services",
+    "google-usercontent",
+    "google-calendar",
+    "google-fonts",
+    "spotify",
+    "microsoft-outlook",
+    "facebook-media",
+    "facebook-web",
+    "google-authentication",
+    "tiktok",
+    "google-safebrowsing"
+  ],
+  "budget_table": [
+    {
+      "per_class_training": 50,
+      "training_rows": 1000,
+      "validation_rows": 4000,
+      "training_plus_validation_label_uses_per_run": 5000
+    },
+    {
+      "per_class_training": 200,
+      "training_rows": 4000,
+      "validation_rows": 4000,
+      "training_plus_validation_label_uses_per_run": 8000
+    },
+    {
+      "per_class_training": 1000,
+      "training_rows": 20000,
+      "validation_rows": 4000,
+      "training_plus_validation_label_uses_per_run": 24000
+    }
+  ],
+  "configuration_table": [
+    {
+      "condition": "M1",
+      "budgets_per_class": [
+        50,
+        200,
+        1000
+      ],
+      "learning_rate": 0.0001,
+      "batch_size": 128,
+      "max_epochs": 120,
+      "patience": 20,
+      "optimizer": "AdamW",
+      "weight_decay": 0.0001,
+      "schedule": "constant",
+      "batch_norm": "학습 중 BN 통계 갱신; affine 학습",
+      "objective": "CE",
+      "kd_alpha": null,
+      "kd_tau": null,
+      "selection": "동일 2월 4000행 macro-F1 최대, 동률 시 CE 최소",
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/code/runner.py",
+          "line": 279
+        },
+        {
+          "path": "experiments/2026-09-30_a100/code/runner.py",
+          "line": 283
+        },
+        {
+          "path": "experiments/2026-09-30_a100/code/pilot_train.py",
+          "line": 57
+        },
+        {
+          "path": "experiments/2026-09-30_a100/code/pilot_train.py",
+          "line": 93
+        }
+      ]
+    },
+    {
+      "condition": "M2",
+      "budgets_per_class": [
+        50,
+        200,
+        1000
+      ],
+      "learning_rate": 0.0001,
+      "batch_size": 128,
+      "max_epochs": 120,
+      "patience": 20,
+      "optimizer": "AdamW",
+      "weight_decay": 0.0001,
+      "schedule": "constant",
+      "batch_norm": "학습 중 BN 통계 갱신; affine 학습",
+      "objective": "CE",
+      "kd_alpha": null,
+      "kd_tau": null,
+      "selection": "동일 2월 4000행 macro-F1 최대, 동률 시 CE 최소",
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/code/runner.py",
+          "line": 279
+        },
+        {
+          "path": "experiments/2026-09-30_a100/code/runner.py",
+          "line": 283
+        },
+        {
+          "path": "experiments/2026-09-30_a100/code/pilot_train.py",
+          "line": 57
+        },
+        {
+          "path": "experiments/2026-09-30_a100/code/pilot_train.py",
+          "line": 93
+        }
+      ]
+    },
+    {
+      "condition": "M3",
+      "budgets_per_class": [
+        50,
+        200,
+        1000
+      ],
+      "learning_rate": 0.001,
+      "batch_size": 128,
+      "max_epochs": 120,
+      "patience": 20,
+      "optimizer": "AdamW",
+      "weight_decay": 0.0001,
+      "schedule": "constant",
+      "batch_norm": "학생 구조에 BN 없음",
+      "objective": "CE",
+      "kd_alpha": null,
+      "kd_tau": null,
+      "selection": "동일 2월 4000행 macro-F1 최대, 동률 시 CE 최소",
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/code/runner.py",
+          "line": 279
+        },
+        {
+          "path": "experiments/2026-09-30_a100/code/runner.py",
+          "line": 283
+        },
+        {
+          "path": "experiments/2026-09-30_a100/code/pilot_train.py",
+          "line": 57
+        },
+        {
+          "path": "experiments/2026-09-30_a100/code/pilot_train.py",
+          "line": 93
+        }
+      ]
+    },
+    {
+      "condition": "M4",
+      "budgets_per_class": [
+        50,
+        200,
+        1000
+      ],
+      "learning_rate": 0.001,
+      "batch_size": 128,
+      "max_epochs": 120,
+      "patience": 20,
+      "optimizer": "AdamW",
+      "weight_decay": 0.0001,
+      "schedule": "constant",
+      "batch_norm": "학생 구조에 BN 없음",
+      "objective": "동일 표본으로 학습한 M1 출력 KD",
+      "kd_alpha": 0.5,
+      "kd_tau": 2,
+      "selection": "동일 2월 4000행 macro-F1 최대, 동률 시 CE 최소",
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/code/runner.py",
+          "line": 279
+        },
+        {
+          "path": "experiments/2026-09-30_a100/code/runner.py",
+          "line": 283
+        },
+        {
+          "path": "experiments/2026-09-30_a100/code/pilot_train.py",
+          "line": 57
+        },
+        {
+          "path": "experiments/2026-09-30_a100/code/pilot_train.py",
+          "line": 93
+        }
+      ]
+    },
+    {
+      "condition": "M5",
+      "budgets_per_class": [
+        50,
+        200,
+        1000
+      ],
+      "learning_rate": 0.001,
+      "batch_size": 128,
+      "max_epochs": 120,
+      "patience": 20,
+      "optimizer": "AdamW",
+      "weight_decay": 0.0001,
+      "schedule": "constant",
+      "batch_norm": "학생 구조에 BN 없음",
+      "objective": "동일 표본으로 학습한 M2 출력 KD",
+      "kd_alpha": 0.5,
+      "kd_tau": 2,
+      "selection": "동일 2월 4000행 macro-F1 최대, 동률 시 CE 최소",
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/code/runner.py",
+          "line": 279
+        },
+        {
+          "path": "experiments/2026-09-30_a100/code/runner.py",
+          "line": 283
+        },
+        {
+          "path": "experiments/2026-09-30_a100/code/pilot_train.py",
+          "line": 57
+        },
+        {
+          "path": "experiments/2026-09-30_a100/code/pilot_train.py",
+          "line": 93
+        }
+      ]
+    },
+    {
+      "condition": "M3_lr0.003",
+      "budgets_per_class": [
+        200
+      ],
+      "learning_rate": 0.003,
+      "batch_size": 128,
+      "max_epochs": 120,
+      "patience": 20,
+      "optimizer": "AdamW",
+      "weight_decay": 0.0001,
+      "schedule": "constant",
+      "batch_norm": "학생 구조에 BN 없음",
+      "objective": "CE",
+      "kd_alpha": null,
+      "kd_tau": null,
+      "selection": "동일 2월 4000행 macro-F1 최대, 동률 시 CE 최소",
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/code/runner.py",
+          "line": 279
+        },
+        {
+          "path": "experiments/2026-09-30_a100/code/runner.py",
+          "line": 283
+        },
+        {
+          "path": "experiments/2026-09-30_a100/code/pilot_train.py",
+          "line": 57
+        },
+        {
+          "path": "experiments/2026-09-30_a100/code/pilot_train.py",
+          "line": 93
+        }
+      ]
+    },
+    {
+      "condition": "M5_lr0.003",
+      "budgets_per_class": [
+        200
+      ],
+      "learning_rate": 0.003,
+      "batch_size": 128,
+      "max_epochs": 120,
+      "patience": 20,
+      "optimizer": "AdamW",
+      "weight_decay": 0.0001,
+      "schedule": "constant",
+      "batch_norm": "학생 구조에 BN 없음",
+      "objective": "동일 표본으로 학습한 M2 출력 KD",
+      "kd_alpha": 0.5,
+      "kd_tau": 2,
+      "selection": "동일 2월 4000행 macro-F1 최대, 동률 시 CE 최소",
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/code/runner.py",
+          "line": 279
+        },
+        {
+          "path": "experiments/2026-09-30_a100/code/runner.py",
+          "line": 283
+        },
+        {
+          "path": "experiments/2026-09-30_a100/code/pilot_train.py",
+          "line": 57
+        },
+        {
+          "path": "experiments/2026-09-30_a100/code/pilot_train.py",
+          "line": 93
+        }
+      ]
+    }
+  ],
+  "original_results_table": [
+    {
+      "condition": "M0",
+      "training_labels_per_class": 50,
+      "training_rows": 1000,
+      "validation_rows": 4000,
+      "training_plus_validation_label_uses_per_run": 5000,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "validation_macro_f1_percent": [
+        52.44185766683837,
+        50.646090469761006,
+        51.900735185769484
+      ],
+      "mean_validation_macro_f1_percent": 51.66289444078962,
+      "sd_validation_macro_f1_percent": 0.9212063403517167,
+      "selected_epoch": [
+        58,
+        65,
+        65
+      ],
+      "epochs_run": [
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed42_n50/M0/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed43_n50/M0/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed44_n50/M0/metrics.json"
+        }
+      ]
+    },
+    {
+      "condition": "M1",
+      "training_labels_per_class": 50,
+      "training_rows": 1000,
+      "validation_rows": 4000,
+      "training_plus_validation_label_uses_per_run": 5000,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "validation_macro_f1_percent": [
+        59.97505308527479,
+        57.5241739058167,
+        61.287731860855544
+      ],
+      "mean_validation_macro_f1_percent": 59.59565295064901,
+      "sd_validation_macro_f1_percent": 1.9102487971072195,
+      "selected_epoch": [
+        85,
+        56,
+        114
+      ],
+      "epochs_run": [
+        105,
+        76,
+        120
+      ],
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed42_n50/M1/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed43_n50/M1/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed44_n50/M1/metrics.json"
+        }
+      ]
+    },
+    {
+      "condition": "M2",
+      "training_labels_per_class": 50,
+      "training_rows": 1000,
+      "validation_rows": 4000,
+      "training_plus_validation_label_uses_per_run": 5000,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "validation_macro_f1_percent": [
+        72.49479846586969,
+        74.12160625606923,
+        73.43887514565944
+      ],
+      "mean_validation_macro_f1_percent": 73.35175995586611,
+      "sd_validation_macro_f1_percent": 0.8168951516461695,
+      "selected_epoch": [
+        109,
+        116,
+        99
+      ],
+      "epochs_run": [
+        120,
+        120,
+        119
+      ],
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed42_n50/M2/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed43_n50/M2/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed44_n50/M2/metrics.json"
+        }
+      ]
+    },
+    {
+      "condition": "M3",
+      "training_labels_per_class": 50,
+      "training_rows": 1000,
+      "validation_rows": 4000,
+      "training_plus_validation_label_uses_per_run": 5000,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "validation_macro_f1_percent": [
+        40.86192969830725,
+        40.95440429241163,
+        39.94146509307374
+      ],
+      "mean_validation_macro_f1_percent": 40.58593302793087,
+      "sd_validation_macro_f1_percent": 0.5600375674300412,
+      "selected_epoch": [
+        116,
+        113,
+        119
+      ],
+      "epochs_run": [
+        120,
+        120,
+        120
+      ],
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed42_n50/M3/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed43_n50/M3/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed44_n50/M3/metrics.json"
+        }
+      ]
+    },
+    {
+      "condition": "M4",
+      "training_labels_per_class": 50,
+      "training_rows": 1000,
+      "validation_rows": 4000,
+      "training_plus_validation_label_uses_per_run": 5000,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "validation_macro_f1_percent": [
+        40.910194056166816,
+        42.27172872042212,
+        39.42865026248016
+      ],
+      "mean_validation_macro_f1_percent": 40.87019101302303,
+      "sd_validation_macro_f1_percent": 1.4219613082285243,
+      "selected_epoch": [
+        112,
+        119,
+        119
+      ],
+      "epochs_run": [
+        120,
+        120,
+        120
+      ],
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed42_n50/M4/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed43_n50/M4/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed44_n50/M4/metrics.json"
+        }
+      ]
+    },
+    {
+      "condition": "M5",
+      "training_labels_per_class": 50,
+      "training_rows": 1000,
+      "validation_rows": 4000,
+      "training_plus_validation_label_uses_per_run": 5000,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "validation_macro_f1_percent": [
+        40.921641109571965,
+        42.32214802708572,
+        40.79513823225197
+      ],
+      "mean_validation_macro_f1_percent": 41.346309122969885,
+      "sd_validation_macro_f1_percent": 0.8474649960806941,
+      "selected_epoch": [
+        112,
+        119,
+        99
+      ],
+      "epochs_run": [
+        120,
+        120,
+        119
+      ],
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed42_n50/M5/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed43_n50/M5/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed44_n50/M5/metrics.json"
+        }
+      ]
+    },
+    {
+      "condition": "FrozenLinear",
+      "training_labels_per_class": 50,
+      "training_rows": 1000,
+      "validation_rows": 4000,
+      "training_plus_validation_label_uses_per_run": 5000,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "validation_macro_f1_percent": [
+        71.95264868137137,
+        72.00465657564196,
+        71.97294883499681
+      ],
+      "mean_validation_macro_f1_percent": 71.97675136400338,
+      "sd_validation_macro_f1_percent": 0.026211632660891365,
+      "selected_epoch": [
+        63,
+        72,
+        75
+      ],
+      "epochs_run": [
+        83,
+        92,
+        95
+      ],
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed42_n50/FrozenLinear/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed43_n50/FrozenLinear/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed44_n50/FrozenLinear/metrics.json"
+        }
+      ]
+    },
+    {
+      "condition": "M0",
+      "training_labels_per_class": 200,
+      "training_rows": 4000,
+      "validation_rows": 4000,
+      "training_plus_validation_label_uses_per_run": 8000,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "validation_macro_f1_percent": [
+        59.63897798596841,
+        59.02863954210075,
+        58.840874981473156
+      ],
+      "mean_validation_macro_f1_percent": 59.16949750318077,
+      "sd_validation_macro_f1_percent": 0.41728027193458783,
+      "selected_epoch": [
+        103,
+        104,
+        95
+      ],
+      "epochs_run": [
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed42_n200/M0/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed43_n200/M0/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed44_n200/M0/metrics.json"
+        }
+      ]
+    },
+    {
+      "condition": "M1",
+      "training_labels_per_class": 200,
+      "training_rows": 4000,
+      "validation_rows": 4000,
+      "training_plus_validation_label_uses_per_run": 8000,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "validation_macro_f1_percent": [
+        71.68979611865862,
+        71.77208714447974,
+        69.87290787669242
+      ],
+      "mean_validation_macro_f1_percent": 71.11159704661026,
+      "sd_validation_macro_f1_percent": 1.0735250802782768,
+      "selected_epoch": [
+        75,
+        109,
+        56
+      ],
+      "epochs_run": [
+        95,
+        120,
+        76
+      ],
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed42_n200/M1/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed43_n200/M1/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed44_n200/M1/metrics.json"
+        }
+      ]
+    },
+    {
+      "condition": "M2",
+      "training_labels_per_class": 200,
+      "training_rows": 4000,
+      "validation_rows": 4000,
+      "training_plus_validation_label_uses_per_run": 8000,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "validation_macro_f1_percent": [
+        80.56774618245723,
+        80.46522993611939,
+        80.09885399768042
+      ],
+      "mean_validation_macro_f1_percent": 80.377276705419,
+      "sd_validation_macro_f1_percent": 0.24650922564716804,
+      "selected_epoch": [
+        35,
+        62,
+        119
+      ],
+      "epochs_run": [
+        55,
+        82,
+        120
+      ],
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed42_n200/M2/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed43_n200/M2/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed44_n200/M2/metrics.json"
+        }
+      ]
+    },
+    {
+      "condition": "M3",
+      "training_labels_per_class": 200,
+      "training_rows": 4000,
+      "validation_rows": 4000,
+      "training_plus_validation_label_uses_per_run": 8000,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "validation_macro_f1_percent": [
+        56.40532158329379,
+        57.61489026590175,
+        56.9165995221742
+      ],
+      "mean_validation_macro_f1_percent": 56.97893712378991,
+      "sd_validation_macro_f1_percent": 0.6071890825088075,
+      "selected_epoch": [
+        119,
+        119,
+        120
+      ],
+      "epochs_run": [
+        120,
+        120,
+        120
+      ],
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed42_n200/M3/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed43_n200/M3/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed44_n200/M3/metrics.json"
+        }
+      ]
+    },
+    {
+      "condition": "M4",
+      "training_labels_per_class": 200,
+      "training_rows": 4000,
+      "validation_rows": 4000,
+      "training_plus_validation_label_uses_per_run": 8000,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "validation_macro_f1_percent": [
+        54.405332461326196,
+        55.64968376698791,
+        56.193876737961254
+      ],
+      "mean_validation_macro_f1_percent": 55.41629765542512,
+      "sd_validation_macro_f1_percent": 0.9168284818731394,
+      "selected_epoch": [
+        119,
+        119,
+        116
+      ],
+      "epochs_run": [
+        120,
+        120,
+        120
+      ],
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed42_n200/M4/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed43_n200/M4/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed44_n200/M4/metrics.json"
+        }
+      ]
+    },
+    {
+      "condition": "M5",
+      "training_labels_per_class": 200,
+      "training_rows": 4000,
+      "validation_rows": 4000,
+      "training_plus_validation_label_uses_per_run": 8000,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "validation_macro_f1_percent": [
+        54.88669220479694,
+        55.980155763366504,
+        55.43036992770799
+      ],
+      "mean_validation_macro_f1_percent": 55.43240596529048,
+      "sd_validation_macro_f1_percent": 0.5467346226156556,
+      "selected_epoch": [
+        112,
+        119,
+        120
+      ],
+      "epochs_run": [
+        120,
+        120,
+        120
+      ],
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed42_n200/M5/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed43_n200/M5/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed44_n200/M5/metrics.json"
+        }
+      ]
+    },
+    {
+      "condition": "FrozenLinear",
+      "training_labels_per_class": 200,
+      "training_rows": 4000,
+      "validation_rows": 4000,
+      "training_plus_validation_label_uses_per_run": 8000,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "validation_macro_f1_percent": [
+        77.13360011142171,
+        77.95073962844853,
+        77.44581204588789
+      ],
+      "mean_validation_macro_f1_percent": 77.51005059525271,
+      "sd_validation_macro_f1_percent": 0.41233989740270993,
+      "selected_epoch": [
+        33,
+        26,
+        36
+      ],
+      "epochs_run": [
+        53,
+        46,
+        56
+      ],
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed42_n200/FrozenLinear/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed43_n200/FrozenLinear/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed44_n200/FrozenLinear/metrics.json"
+        }
+      ]
+    },
+    {
+      "condition": "M3_lr0.003",
+      "training_labels_per_class": 200,
+      "training_rows": 4000,
+      "validation_rows": 4000,
+      "training_plus_validation_label_uses_per_run": 8000,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "validation_macro_f1_percent": [
+        60.15741335123109,
+        62.26349521661136,
+        63.067757363801334
+      ],
+      "mean_validation_macro_f1_percent": 61.82955531054793,
+      "sd_validation_macro_f1_percent": 1.5029149840997724,
+      "selected_epoch": [
+        61,
+        106,
+        120
+      ],
+      "epochs_run": [
+        81,
+        120,
+        120
+      ],
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed42_n200/M3_lr0.003/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed43_n200/M3_lr0.003/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed44_n200/M3_lr0.003/metrics.json"
+        }
+      ]
+    },
+    {
+      "condition": "M5_lr0.003",
+      "training_labels_per_class": 200,
+      "training_rows": 4000,
+      "validation_rows": 4000,
+      "training_plus_validation_label_uses_per_run": 8000,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "validation_macro_f1_percent": [
+        63.415212996214485,
+        63.68641758452589,
+        63.37042947995349
+      ],
+      "mean_validation_macro_f1_percent": 63.49068668689796,
+      "sd_validation_macro_f1_percent": 0.17098049317642167,
+      "selected_epoch": [
+        112,
+        117,
+        110
+      ],
+      "epochs_run": [
+        120,
+        120,
+        120
+      ],
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed42_n200/M5_lr0.003/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed43_n200/M5_lr0.003/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed44_n200/M5_lr0.003/metrics.json"
+        }
+      ]
+    },
+    {
+      "condition": "M0",
+      "training_labels_per_class": 1000,
+      "training_rows": 20000,
+      "validation_rows": 4000,
+      "training_plus_validation_label_uses_per_run": 24000,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "validation_macro_f1_percent": [
+        65.81626693932023,
+        65.05503447467495,
+        64.85826397906665
+      ],
+      "mean_validation_macro_f1_percent": 65.24318846435395,
+      "sd_validation_macro_f1_percent": 0.505958358798179,
+      "selected_epoch": [
+        288,
+        357,
+        241
+      ],
+      "epochs_run": [
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed42_n1000/M0/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed43_n1000/M0/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed44_n1000/M0/metrics.json"
+        }
+      ]
+    },
+    {
+      "condition": "M1",
+      "training_labels_per_class": 1000,
+      "training_rows": 20000,
+      "validation_rows": 4000,
+      "training_plus_validation_label_uses_per_run": 24000,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "validation_macro_f1_percent": [
+        81.81571638083798,
+        81.34977585415672,
+        80.54511116882065
+      ],
+      "mean_validation_macro_f1_percent": 81.23686780127179,
+      "sd_validation_macro_f1_percent": 0.6427834569325045,
+      "selected_epoch": [
+        68,
+        48,
+        52
+      ],
+      "epochs_run": [
+        88,
+        68,
+        72
+      ],
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed42_n1000/M1/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed43_n1000/M1/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed44_n1000/M1/metrics.json"
+        }
+      ]
+    },
+    {
+      "condition": "M2",
+      "training_labels_per_class": 1000,
+      "training_rows": 20000,
+      "validation_rows": 4000,
+      "training_plus_validation_label_uses_per_run": 24000,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "validation_macro_f1_percent": [
+        85.26292512317698,
+        85.39155345376217,
+        83.57022723472534
+      ],
+      "mean_validation_macro_f1_percent": 84.74156860388817,
+      "sd_validation_macro_f1_percent": 1.0164481119031448,
+      "selected_epoch": [
+        13,
+        47,
+        29
+      ],
+      "epochs_run": [
+        33,
+        67,
+        49
+      ],
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed42_n1000/M2/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed43_n1000/M2/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed44_n1000/M2/metrics.json"
+        }
+      ]
+    },
+    {
+      "condition": "M3",
+      "training_labels_per_class": 1000,
+      "training_rows": 20000,
+      "validation_rows": 4000,
+      "training_plus_validation_label_uses_per_run": 24000,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "validation_macro_f1_percent": [
+        68.80455662601095,
+        67.76596896881199,
+        67.80598879966622
+      ],
+      "mean_validation_macro_f1_percent": 68.12550479816305,
+      "sd_validation_macro_f1_percent": 0.5884164642437156,
+      "selected_epoch": [
+        120,
+        120,
+        113
+      ],
+      "epochs_run": [
+        120,
+        120,
+        120
+      ],
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed42_n1000/M3/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed43_n1000/M3/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed44_n1000/M3/metrics.json"
+        }
+      ]
+    },
+    {
+      "condition": "M4",
+      "training_labels_per_class": 1000,
+      "training_rows": 20000,
+      "validation_rows": 4000,
+      "training_plus_validation_label_uses_per_run": 24000,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "validation_macro_f1_percent": [
+        67.92043911957776,
+        67.98635439610553,
+        67.60176658848869
+      ],
+      "mean_validation_macro_f1_percent": 67.83618670139066,
+      "sd_validation_macro_f1_percent": 0.2056715778119643,
+      "selected_epoch": [
+        120,
+        117,
+        114
+      ],
+      "epochs_run": [
+        120,
+        120,
+        120
+      ],
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed42_n1000/M4/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed43_n1000/M4/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed44_n1000/M4/metrics.json"
+        }
+      ]
+    },
+    {
+      "condition": "M5",
+      "training_labels_per_class": 1000,
+      "training_rows": 20000,
+      "validation_rows": 4000,
+      "training_plus_validation_label_uses_per_run": 24000,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "validation_macro_f1_percent": [
+        68.16861872582723,
+        67.07557990512652,
+        67.44109810419471
+      ],
+      "mean_validation_macro_f1_percent": 67.56176557838282,
+      "sd_validation_macro_f1_percent": 0.5564206550667443,
+      "selected_epoch": [
+        119,
+        117,
+        111
+      ],
+      "epochs_run": [
+        120,
+        120,
+        120
+      ],
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed42_n1000/M5/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed43_n1000/M5/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed44_n1000/M5/metrics.json"
+        }
+      ]
+    },
+    {
+      "condition": "FrozenLinear",
+      "training_labels_per_class": 1000,
+      "training_rows": 20000,
+      "validation_rows": 4000,
+      "training_plus_validation_label_uses_per_run": 24000,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "validation_macro_f1_percent": [
+        80.96794983090477,
+        80.13513214794969,
+        79.40728450972036
+      ],
+      "mean_validation_macro_f1_percent": 80.17012216285828,
+      "sd_validation_macro_f1_percent": 0.780920794347539,
+      "selected_epoch": [
+        19,
+        19,
+        18
+      ],
+      "epochs_run": [
+        39,
+        39,
+        38
+      ],
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed42_n1000/FrozenLinear/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed43_n1000/FrozenLinear/metrics.json"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/results/runs/seed44_n1000/FrozenLinear/metrics.json"
+        }
+      ]
+    }
+  ],
+  "matched_students": [
+    {
+      "ce": "M3",
+      "kd": "M5",
+      "budget_per_class": 200,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "paired_delta_pp": [
+        -1.5186293784968496,
+        -1.634734502535251,
+        -1.4862295944662152
+      ],
+      "mean_delta_pp": -1.5465311584994386,
+      "same_initial_parameters_per_seed": true,
+      "same_training_rows_and_validation": true,
+      "fairness_note": "같은 구조·LR·batch·최대epoch·선택자료의 저장된 대응 비교. 독립 테스트 결과가 아닌 2월 개발 지표."
+    },
+    {
+      "ce": "M3_lr0.003",
+      "kd": "M5_lr0.003",
+      "budget_per_class": 200,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "paired_delta_pp": [
+        3.2577996449833946,
+        1.4229223679145253,
+        0.3026721161521584
+      ],
+      "mean_delta_pp": 1.6611313763500262,
+      "same_initial_parameters_per_seed": true,
+      "same_training_rows_and_validation": true,
+      "fairness_note": "같은 구조·LR·batch·최대epoch·선택자료의 저장된 대응 비교. 독립 테스트 결과가 아닌 2월 개발 지표."
+    }
+  ],
+  "width2_matched_students": [
+    {
+      "role": "CE",
+      "name": "S_width2_M3_p30_dNone_f0p0_a0p5_t2p0",
+      "config_seed42": {
+        "model": "M3",
+        "seed": 42,
+        "budget": 200,
+        "lr": 0.003,
+        "architecture": "width2",
+        "packets": 30,
+        "drop": null,
+        "alpha": 0.5,
+        "tau": 2.0,
+        "feature_weight": 0.0,
+        "max_epochs": 120,
+        "patience": 20,
+        "batch": 256,
+        "weight_decay": 0.0001,
+        "name": "S_width2_M3_p30_dNone_f0p0_a0p5_t2p0"
+      },
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "validation_macro_f1_percent": [
+        63.693256394440354,
+        63.95157476524387,
+        64.55904629904687
+      ],
+      "mean_validation_macro_f1_percent": 64.06795915291036,
+      "sources": [
+        {
+          "path": "experiments/2026-10-01_autoloop/expanded_results/runs/seed42_n200/S_width2_M3_p30_dNone_f0p0_a0p5_t2p0/metrics.json"
+        },
+        {
+          "path": "experiments/2026-10-01_autoloop/expanded_results/runs/seed43_n200/S_width2_M3_p30_dNone_f0p0_a0p5_t2p0/metrics.json"
+        },
+        {
+          "path": "experiments/2026-10-01_autoloop/expanded_results/runs/seed44_n200/S_width2_M3_p30_dNone_f0p0_a0p5_t2p0/metrics.json"
+        }
+      ]
+    },
+    {
+      "role": "KD",
+      "name": "S_width2_M5_p30_dNone_f0p0_a0p25_t2p0",
+      "config_seed42": {
+        "model": "M5",
+        "seed": 42,
+        "budget": 200,
+        "lr": 0.003,
+        "architecture": "width2",
+        "packets": 30,
+        "drop": null,
+        "alpha": 0.25,
+        "tau": 2.0,
+        "feature_weight": 0.0,
+        "max_epochs": 120,
+        "patience": 20,
+        "batch": 256,
+        "weight_decay": 0.0001,
+        "name": "S_width2_M5_p30_dNone_f0p0_a0p25_t2p0",
+        "teacher_path": "/content/quic_autoloop_20261001/expanded/runs/seed42_n200/Transfer_P_domain_public/best.pt",
+        "teacher_config": {
+          "model": "M2",
+          "seed": 42,
+          "budget": 200,
+          "lr": 0.001,
+          "alpha": 0.5,
+          "tau": 2.0,
+          "drop": null,
+          "tap": "pooled",
+          "bn_freeze": true,
+          "bn_affine_freeze": false,
+          "schedule": "cosine",
+          "max_epochs": 120,
+          "patience": 20,
+          "batch": 256,
+          "freeze": "none",
+          "lr_mult": 1.0,
+          "l2sp": 0.0,
+          "ldifs": 0.0,
+          "weight_decay": 0.0001,
+          "warmup_epochs": 5.0,
+          "name": "Transfer_P_domain_public",
+          "encoder_path": "/content/quic_autoloop_20261001/expanded/pretraining/P_domain_public/encoder.pt"
+        },
+        "teacher_sha256": "80904a4d62bec12c7641bc0f3443ac393f7b6b0d0ed27e03f41f94d5929cbd4f",
+        "teacher_label_budget": 200,
+        "teacher_seed_policy": "matched downstream seed"
+      },
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "validation_macro_f1_percent": [
+        64.21449165769562,
+        63.46402857915508,
+        64.54756756990629
+      ],
+      "mean_validation_macro_f1_percent": 64.07536260225233,
+      "sources": [
+        {
+          "path": "experiments/2026-10-01_autoloop/expanded_results/runs/seed42_n200/S_width2_M5_p30_dNone_f0p0_a0p25_t2p0/metrics.json"
+        },
+        {
+          "path": "experiments/2026-10-01_autoloop/expanded_results/runs/seed43_n200/S_width2_M5_p30_dNone_f0p0_a0p25_t2p0/metrics.json"
+        },
+        {
+          "path": "experiments/2026-10-01_autoloop/expanded_results/runs/seed44_n200/S_width2_M5_p30_dNone_f0p0_a0p25_t2p0/metrics.json"
+        }
+      ]
+    }
+  ],
+  "scratch_bn_followup": {
+    "scope": "seed42 pooled + stable GeM numerical variant; original84와 다름",
+    "effect": [
+      {
+        "budget": 200,
+        "update_minus_frozen": 0.06623909935178507
+      },
+      {
+        "budget": 1000,
+        "update_minus_frozen": 0.03134767843881514
+      }
+    ],
+    "sources": [
+      {
+        "path": "experiments/2026-10-01_autoloop/current_runtime_results/stable_pretraining/summary.json",
+        "section": "scratch_bn_effect"
+      }
+    ]
+  },
+  "cpu_table": [
+    {
+      "reported_ms": 0.562,
+      "exact_ms": 0.5621665,
+      "model": "Scale_T_refined_bn1_cosine_lr0.001 (seed42 n5000 teacher)",
+      "statistic": "전처리+추론 total p50",
+      "hardware": "로컬 Mac arm64",
+      "torch": "2.14.0",
+      "batch": 1,
+      "threads": 1,
+      "precision": "FP32",
+      "warmups": 100,
+      "samples": 500,
+      "nnpack": "결과 JSON에 설정 미기록; 비활성으로 추정하지 않음",
+      "input": "최대 30패킷, 최초 2월 64행 반복",
+      "excludes": "패킷 수집·flow 조립·외부 앱 오버헤드",
+      "sources": [
+        {
+          "path": "experiments/2026-10-01_autoloop/student_scale_stress/local_cpu_benchmarks.json"
+        }
+      ]
+    },
+    {
+      "reported_ms": 0.667,
+      "exact_ms": 0.6670395,
+      "model": "Deadline_student_KD_new (mean pooling student, 302612 params)",
+      "statistic": "3개 새 프로세스의 순수 inference p50 중앙값",
+      "hardware": "Colab Linux x86_64 CPU; 구체 CPU 모델은 해당 JSON에 미기록",
+      "torch": "2.11.0+cu128",
+      "batch": 1,
+      "threads": 1,
+      "precision": "FP32",
+      "warmups_per_repeat": 100,
+      "samples_per_repeat": 500,
+      "repeats": 3,
+      "nnpack": "결과 JSON에 설정 미기록",
+      "input": "1초 관측 입력",
+      "excludes": "외부 전처리 시간·패킷 수집 대기",
+      "correction": "교사 시간이나 전처리 포함 total로 사용하면 안 됨. total p50의 3회 중앙값은 0.7492995ms.",
+      "sources": [
+        {
+          "path": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_meanmax_student/cpu_comparison.json"
+        }
+      ]
+    },
+    {
+      "reported_ms": 0.396,
+      "exact_ms": 0.39575,
+      "model": "Deadline_teacher_1000ms",
+      "statistic": "crop+clip+온도보정+MSP 정책 포함 total p50",
+      "hardware": "로컬 Mac CPU",
+      "batch": 1,
+      "threads": 1,
+      "precision": "FP32",
+      "nnpack": false,
+      "input": "1초 crop, 20클래스 각25개 총500개",
+      "excludes": "실제 패킷 수집·대기·통신",
+      "sources": [
+        {
+          "path": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_current_cpu_cost/readout.json"
+        }
+      ]
+    },
+    {
+      "reported_ms": 0.42,
+      "exact_ms": 0.41989673632812496,
+      "model": "Deadline_teacher_1000ms, original 단독 경로 (가중치는 유지, 입력만 500ms)",
+      "statistic": "5월 known512, total 산술평균",
+      "hardware": "로컬 Mac arm64",
+      "torch": "2.14.0",
+      "batch": 1,
+      "threads": 1,
+      "precision": "FP32",
+      "warmups": 64,
+      "samples": 512,
+      "nnpack": false,
+      "input": "500ms crop+clip+텐서화+entropy 정책",
+      "excludes": "관측 대기·캡처·I/O·모델 로딩·직렬화",
+      "sources": [
+        {
+          "path": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_selective_cpu_cost/summary.json",
+          "section": "rows[role=original,batch=1,case=202505_known]"
+        }
+      ]
+    }
+  ],
+  "input_overlap_diagnostic_example": {
+    "planned_rows": 512,
+    "overlapping_development_rows": 58,
+    "overlapping_known_rows": 10,
+    "overlapping_outside_rows": 48,
+    "identity_matches": 0,
+    "capture_session_matches": 0,
+    "raw500_matches": 58,
+    "normalized_matches": 58,
+    "distinct_overlapping_raw500_patterns": 13,
+    "valid_packet_count_distribution": {
+      "1": 4,
+      "2": 45,
+      "3": 2,
+      "4": 7
+    },
+    "valid_packet_count_definition": "Count of nonzero direction values in the frozen int32 raw500 (3,30) tensor; padding excluded.",
+    "DEV_rows_with_any_different_TRAIN_label": 11,
+    "DEV_rows_with_known_outside_TRAIN_disagreement": 11,
+    "ordered_DEV_input_reference": {
+      "readiness_location": "development_inputs_by_cohort.202505",
+      "input_path": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_gate_cpu_cost/202505_half_pool.npz",
+      "input_sha256": "3e99b9102ddcbd91e550ef233d72f1afa230de384386367f6be0906ea98533cd",
+      "raw500_array_sha256": "e7e5e65cfbabde2fad34ba1ed7e79dd84a3a6917ac1a79db8a43adab555268cc",
+      "normalized_array_sha256": "ad3986201c5b8f934c2fc6639a1098659e490142c1513d0ed92addeb83bb477f"
+    },
+    "matching_TRAIN_reference": {
+      "manifest_path": "experiments/2026-10-04_matched_instagram_support/runs/seed42/input_manifest.json",
+      "readiness_location": "overlap_summary.42.202505"
+    }
+  },
+  "findings": [
+    {
+      "id": "label_budget",
+      "status": "limit",
+      "claim": "클래스당 50/200/1000개만의 총 라벨 예산 연구",
+      "allowed": "1월 학습 1000/4000/20000개 + 공통 2월 검증4000개. 한 조건의 목표 데이터 정답 사용은 5000/8000/24000개이며 공개 사전학습 라벨은 별도. 연구 전체 서로 다른 표본 수와 반복 사용 횟수를 혼동하지 않는다.",
+      "reason": "9월29일 계획에 이미 학습 표본 수와 별도 검증을 명시했다. 80/20 재분할은 버그 수정이 아닌 프로토콜 변경.",
+      "sources": [
+        {
+          "path": "kickoff/2026-09-29/redesign/source/artifact.md",
+          "line": 178
+        },
+        {
+          "path": "kickoff/2026-09-29/redesign/source/artifact.md",
+          "line": 180
+        },
+        {
+          "path": "experiments/2026-09-30_a100/code/runner.py",
+          "line": 147
+        },
+        {
+          "path": "experiments/2026-09-30_a100/code/runner.py",
+          "line": 218
+        }
+      ]
+    },
+    {
+      "id": "pretraining",
+      "status": "maintain_with_scope",
+      "claim": "공개 사전학습 교사가 직접 학습 교사보다 좋았다",
+      "allowed": "원래 84회에서 동일 구조·LR·BN 업데이트·학습 표본으로 비교한 M2가 M1보다 2월 개발 F1이 높았다. n200 80.3773 vs71.1116%, +9.2657pp. 이 설정과 선택자료에서의 이득이며 모든 환경/최적 튜닝의 우월성은 미확정.",
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/code/runner.py",
+          "line": 201
+        },
+        {
+          "path": "experiments/2026-09-30_a100/code/runner.py",
+          "line": 279
+        },
+        {
+          "path": "experiments/2026-09-30_a100/code/pilot_train.py",
+          "line": 93
+        }
+      ]
+    },
+    {
+      "id": "kd",
+      "status": "limit",
+      "claim": "현재 KD는 실패했다 / 같은 표본 KD는 소용없다",
+      "allowed": "KD 효과는 설정 의존적이다. 원래 n200 LR.001은 -1.5465pp, 동일 학생 LR.003 대응 비교는 +1.6611pp(3시드 모두 양수). 별도 width2 batch256 튜닝쌍은 +0.0074pp로 사실상 차이가 작았다. 특정 표 하나로 KD 전체 성공/실패를 단정하지 않는다.",
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/code/runner.py",
+          "line": 177
+        },
+        {
+          "path": "experiments/2026-10-01_autoloop/student_lab.py",
+          "line": 174
+        }
+      ]
+    },
+    {
+      "id": "bn",
+      "status": "maintain_with_scope",
+      "claim": "원래 직접 학습 교사가 BN 고정 때문에 불리했다",
+      "allowed": "원래 84회 M1/M2는 둘 다 BN 업데이트였으므로 이 설명은 맞지 않는다. 후속 pooled/GeM 수치변형 seed42 실험에서는 scratch BN 업데이트가 고정보다 개선됐지만 원래 84회 조건과 구분해야 한다.",
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/code/pilot_train.py",
+          "line": 93
+        },
+        {
+          "path": "experiments/2026-09-30_a100/code/runner.py",
+          "line": 284
+        },
+        {
+          "path": "experiments/2026-10-01_autoloop/current_runtime_results/stable_pretraining/summary.json",
+          "section": "scratch_bn_effect"
+        }
+      ]
+    },
+    {
+      "id": "selection_reuse",
+      "status": "limit",
+      "claim": "반복 비교한 CESNET 월별·QUIC22 성능이 최종 독립 일반화 성능이다",
+      "allowed": "2월은 체크포인트와 설정 선택자료다. 초기4·5월 결과 뒤 후속 변경에 반복 사용된 월별자료·QUIC22·이미 관찰한 현장자료는 개발/진단 평가로 표시한다. 현재 감사를 통해 새 독립 테스트로 복원되지 않는다.",
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/code/runner.py",
+          "line": 298
+        },
+        {
+          "path": "experiments/2026-09-30_a100/code/runner.py",
+          "line": 336
+        },
+        {
+          "path": "reports/2026-10-03_experiment_review/history_late.json",
+          "line": 428
+        },
+        {
+          "path": "experiments/2026-10-01_autoloop/research_state.json"
+        }
+      ]
+    },
+    {
+      "id": "feature_collision",
+      "status": "limit",
+      "claim": "같은 PPI가 있으므로 데이터 누수가 확정됐다 / 모두 제거하면 무조건 공정해진다",
+      "allowed": "원래 manifest는 source ID 분리와 PPI 충돌 유지 정책이다. 원래1000/class pool-2월 val에는 seed별223/223/228 val행 충돌(현재 n200 충돌 수로 바꿔 쓰지 않음). 후속500ms May512 진단은58입력 충돌이나 ID/세션 일치0; 짧은 입력의 비식별성도 존재한다. 전체 결과와 정확입력 제외 민감도 결과를 함께 보고, 입력 동일만으로 누수를 확정하지 않는다.",
+      "sources": [
+        {
+          "path": "experiments/2026-09-30_a100/results/data_manifest.json",
+          "section": "feature_collision_report"
+        },
+        {
+          "path": "experiments/2026-09-30_a100/code/runner.py",
+          "line": 152
+        },
+        {
+          "path": "experiments/2026-10-04_domain_selector/input_overlap_diagnosis.json"
+        }
+      ]
+    },
+    {
+      "id": "adaptation",
+      "status": "limit",
+      "claim": "소량 현장 라벨로 실제 환경 일반화 문제가 해결됐다",
+      "allowed": "관찰한 제한 현장/개발 자료에서 적응의 가능성을 확인했다. 현재 감사에서 새 현장 세션·서비스·장치 일반화나 최종 연구 방향을 확정하지 않는다.",
+      "sources": [
+        {
+          "path": "experiments/2026-10-04_head_only_adaptation/runs/summary.json"
+        },
+        {
+          "path": "experiments/2026-10-04_matched_instagram_support/runs/summary.json"
+        }
+      ]
+    },
+    {
+      "id": "cpu",
+      "status": "limit",
+      "claim": ".562/.667/.396/.420ms는 같은 교사의 시간 변화다",
+      "allowed": "모델·장비·측정 범위·통계가 서로 다르다. .667은 Colab 학생 inference p50이고 .420은 Mac 교사 정책 total 평균이다. 같은 세션의 대응 모델끼리 비교한다. 목표 장치의 실제 지연/용량은 미확인.",
+      "sources": [
+        {
+          "path": "experiments/2026-10-01_autoloop/student_scale_stress/local_cpu_benchmarks.json"
+        },
+        {
+          "path": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_meanmax_student/cpu_comparison.json"
+        },
+        {
+          "path": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_current_cpu_cost/readout.json"
+        },
+        {
+          "path": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_selective_cpu_cost/summary.json"
+        }
+      ]
+    }
+  ],
+  "retraining_assessment": "같은 학생 LR.003 대응 결과가 이미 존재하며 원래 M1은 BN 갱신이었다. 이 기록 감사에서는 99조건 재학습을 요구할 결함을 확인하지 않았다. 모든 설정의 최적화 수렴을 검증했다는 뜻은 아니며 일부 학생은120epoch 상한에 도달했다.",
+  "limitations": [
+    "저장된 결과와 코드의 감사이며 모든 학습을 다시 재현하지 않았다.",
+    "3시드는 같은 개발 코호트에 대한 학습·추출 변동이며 독립 환경 3개가 아니다.",
+    "초기84회의 표와 후속 개선모델의 표는 합쳐 하나의 동일 프로토콜 실험으로 해석하지 않는다."
+  ]
+}

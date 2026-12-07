@@ -1,0 +1,113 @@
+{
+  "status": "complete",
+  "frozen_selection_sha256": "5d657ce7bc310010361526fee52849d120874e25348f5d8876fbe4c7b666e043",
+  "source_sha256": "2b22377899293554574d99917760d144a34e1a9e87d0211022f094409335dd4f",
+  "rows": [
+    {
+      "name": "full30_n50_extra_inputs",
+      "section": "semi",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "baseline": "embedded_supervised_KD",
+      "candidate": "embedded_pseudo_KD",
+      "flows": 1200,
+      "prediction_artifact_sha256": {
+        "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed42_n50_student_embedded_supervised_KD/test_march_predictions.npz": "2bb552244e30fbef8f48c51a0b03108c371496cbe12a904bdfed40fb6aa9a4b5",
+        "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed42_n50_student_embedded_pseudo_KD/test_march_predictions.npz": "06ce30b4dadbd5038c662fd81f2b0562f5bea58748e902fb53c518ee4f003068",
+        "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed43_n50_student_embedded_supervised_KD/test_march_predictions.npz": "55e50c9abe7c9dfda0a0447f0ff5ea10576f275a6cd50905ac4259a44233ed5d",
+        "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed43_n50_student_embedded_pseudo_KD/test_march_predictions.npz": "d08a42f22527e6864d824ba98dd50f337ca7d0c5f2150186bc85cd8a72ae6c1a",
+        "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed44_n50_student_embedded_supervised_KD/test_march_predictions.npz": "6eb30506ea0ff0159b5073f4feae524b09b58c9dbd124f881fbd9fd6e064b4b5",
+        "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/semi_seed44_n50_student_embedded_pseudo_KD/test_march_predictions.npz": "2241f802455cead7b66d960700943835c10225c1fcc4d9c48d7e1bcd25b23d50"
+      },
+      "mean_difference_pp": 7.270256550720182,
+      "conditional_95pct_interval_pp": [
+        6.224817762175221,
+        8.446462664021809
+      ],
+      "repetitions": 2000
+    },
+    {
+      "name": "prefix5_n50_new_seeds_extra_inputs",
+      "section": "robustness",
+      "seeds": [
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "baseline": "robust_embedded_supervised_KD",
+      "candidate": "robust_embedded_pseudo_KD",
+      "flows": 1200,
+      "prediction_artifact_sha256": {
+        "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed45_n50_student_robust_embedded_supervised_KD/test_march_predictions.npz": "203a5c08a6a04e6805361fbf1af3eaef27b23b7131eb8e9dedc8e007eb333de2",
+        "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed45_n50_student_robust_embedded_pseudo_KD/test_march_predictions.npz": "372e17b9fba9a203615138aee67632c97eee66e9e143514373e3a64a651404b9",
+        "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed46_n50_student_robust_embedded_supervised_KD/test_march_predictions.npz": "2e8d86864d5daf2632519386c20aa2ec86a436d777c5969b987d162ee0ac6683",
+        "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed46_n50_student_robust_embedded_pseudo_KD/test_march_predictions.npz": "4285d72041b108a24f1e03774d014fe244cc915da41a9e0e1a095ceccdfb0e27",
+        "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed47_n50_student_robust_embedded_supervised_KD/test_march_predictions.npz": "ef6f584c57788d45670bb9ffd420d16404e69187c0bd3ab63b804fe85aa4f4c5",
+        "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed47_n50_student_robust_embedded_pseudo_KD/test_march_predictions.npz": "b4a5d7d43e0e7ea3e30ceab6b426043cdb8341c63f32a047d1a068bd21090b56",
+        "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed48_n50_student_robust_embedded_supervised_KD/test_march_predictions.npz": "96492016fd584105e3c80de68e78386ef70cecdef99c9aa4ba3cb37c62a5c304",
+        "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed48_n50_student_robust_embedded_pseudo_KD/test_march_predictions.npz": "446bd52aa376af58d0f29dc24a22100cd1bd30b2d36ca368586390f64a1fdccb",
+        "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed49_n50_student_robust_embedded_supervised_KD/test_march_predictions.npz": "a64bd9b580e2a8aa052b9c5327f99e746c50eb4c65c2d5294ceb8b549b71e7f4",
+        "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed49_n50_student_robust_embedded_pseudo_KD/test_march_predictions.npz": "110712ae73b5c710bd79c072a3e2128b8c5ed8afb5864e7fe7c293ca097f6939",
+        "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed50_n50_student_robust_embedded_supervised_KD/test_march_predictions.npz": "edfffece9447d886dd47b88426addc6348f6a9c78efd5118766ac7accd9404c0",
+        "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed50_n50_student_robust_embedded_pseudo_KD/test_march_predictions.npz": "f24c3492dc3525766178b7d6fdcd18752a759ab19d2c178a8ae7fcb50a2827df",
+        "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed51_n50_student_robust_embedded_supervised_KD/test_march_predictions.npz": "0c79eeb59a7a9553de84d48cd4ca406081ef685d7951a878aef1ed0520e0617f",
+        "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed51_n50_student_robust_embedded_pseudo_KD/test_march_predictions.npz": "3bfce5ed2f6d9349031f089c4a8af32cd595dd5166f433d7a82132f0aa224dc3",
+        "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed52_n50_student_robust_embedded_supervised_KD/test_march_predictions.npz": "a10bc5fee591c276c886d1c370c06a228d4d029d899330804ae8bc4adfd7c3d1",
+        "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed52_n50_student_robust_embedded_pseudo_KD/test_march_predictions.npz": "70851e2e3e91f8d4dc1c0c55a1a62ccdbab094057e4d1bdc092cd9dd5db25f5d",
+        "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed53_n50_student_robust_embedded_supervised_KD/test_march_predictions.npz": "caf127d9cd8de16e84d05c5b17051d6a997e5616355126806ee1fdae01fb3c9f",
+        "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed53_n50_student_robust_embedded_pseudo_KD/test_march_predictions.npz": "cb50f323431374a2299426a72020edb805094c8005d527918b4ec70bdd5e56e9",
+        "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed54_n50_student_robust_embedded_supervised_KD/test_march_predictions.npz": "a9d84d33cf8bc48bb039b9ac03857a9378efed0b499d06c15a59e3f1f01028be",
+        "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed54_n50_student_robust_embedded_pseudo_KD/test_march_predictions.npz": "2a5661e3f6b94bf358a819a8d51d7496edd19dd9ab55bff3df739e86333bc9df"
+      },
+      "mean_difference_pp": 10.977110493762973,
+      "conditional_95pct_interval_pp": [
+        10.019339288282797,
+        11.943944558459215
+      ],
+      "repetitions": 2000
+    },
+    {
+      "name": "full30_n50_residual_output_KD",
+      "section": "followups",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "baseline": "residual_CE",
+      "candidate": "residual_KD",
+      "flows": 1200,
+      "prediction_artifact_sha256": {
+        "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/seed42_n50_student_residual_CE/test_march_predictions.npz": "fc38674223a91b65a7ce74ac180365780fabfc92799d58167156ed6efdbfe333",
+        "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/seed42_n50_student_residual_KD/test_march_predictions.npz": "8fdb01c50615d63f1fa58cf840d33fc9464486e20b604beb43e4f78db3d94582",
+        "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/seed43_n50_student_residual_CE/test_march_predictions.npz": "8b62dc4465b4ce48ed20db598bc2eaf7dc4101f4fe658a4c314dd86fb492d8fe",
+        "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/seed43_n50_student_residual_KD/test_march_predictions.npz": "a62ffb669fce3dadbb075ee76ec3c6fdde59c16f23b881d10231ee77ffa85ff4",
+        "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/seed44_n50_student_residual_CE/test_march_predictions.npz": "ee4f857ef964619bb69af373b5dee4d19438601f62642a924113645ce42617fc",
+        "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/seed44_n50_student_residual_KD/test_march_predictions.npz": "31eef9762b7dfec4522f2330df6a744bb0a05704bbc26289014195602b781425"
+      },
+      "mean_difference_pp": 0.6313388548471226,
+      "conditional_95pct_interval_pp": [
+        -0.1358783814372542,
+        1.396345735385409
+      ],
+      "repetitions": 2000
+    }
+  ],
+  "updated_utc": "2026-10-04T22:00:49.841897+00:00",
+  "limitations": [
+    "Within-class resampling of the same temporal flow IDs, paired across every fixed model and seed",
+    "Intervals condition on trained models and this sampled month; they do not include retraining, independent-period, or operating-class-mix uncertainty",
+    "Three comparison families chosen before March from development evidence; intervals are descriptive and not multiplicity-adjusted hypothesis tests",
+    "No fitting, model selection, threshold tuning, or new inference in this analysis"
+  ]
+}

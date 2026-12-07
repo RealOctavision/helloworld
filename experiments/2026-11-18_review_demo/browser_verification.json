@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "flows": 24,
+  "review_candidates": 12,
+  "reviewed": 1,
+  "page_errors": [],
+  "desktop_viewport": [
+    1440,
+    1100
+  ],
+  "mobile_viewport": [
+    390,
+    844
+  ],
+  "checked": [
+    "pause/resume",
+    "queue filter",
+    "detail and chart",
+    "unsaved draft retained across selection",
+    "review saved in server audit",
+    "truth comparison",
+    "evaluation panel",
+    "JSON download",
+    "no mobile horizontal overflow"
+  ],
+  "runner": "playwright-cli",
+  "script": "browser_check.js"
+}

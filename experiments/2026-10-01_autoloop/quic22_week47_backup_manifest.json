@@ -1,0 +1,186 @@
+{
+  "bytes": 41510716,
+  "sha256": "453893b56211c5f5a62a64f5af7fa57e9f0e1360c4a7b4fe00df0937480d87bb",
+  "files": {
+    "code/download_quic22_week47.py": {
+      "bytes": 5037,
+      "sha256": "11adecbd29a0cfa1ac84505c94cee2eb77e4399949c9d20f63832f3519c93ad2"
+    },
+    "code/prepare_quic22_week47.py": {
+      "bytes": 9303,
+      "sha256": "259cb71d5539b7ee0fff2fbe059e32cd23aadd63a9437e9c77a659a395a0bf01"
+    },
+    "code/run_quic22_week47.py": {
+      "bytes": 9332,
+      "sha256": "9962ee05609c0bb219794524ece574871d90d8cba10008bd0a85948b0ce36bd9"
+    },
+    "cross_period_quic22/README.md": {
+      "bytes": 10530,
+      "sha256": "0b2b95c25ce248cae9997d25b9c2f50bbb278c04950a3d692582bf46e4f4df82"
+    },
+    "cross_period_quic22/access_probe.json": {
+      "bytes": 1275,
+      "sha256": "4df7839d41dcbd917d07b437de3e7de06df6d223e808aefab98a56713d765b47"
+    },
+    "cross_period_quic22/archive_members.json": {
+      "bytes": 18229,
+      "sha256": "2c87f7c122c30931bd69c73dcb3ffbdf226310ed5b641857bfc9ccce0b75df8b"
+    },
+    "cross_period_quic22/archive_tail.bin": {
+      "bytes": 65536,
+      "sha256": "b248c0a84fad46c114b24404fa2391f0f7dea403765b7141374f12b893e08a3a"
+    },
+    "cross_period_quic22/clean_frozen/calibration.json": {
+      "bytes": 297,
+      "sha256": "d2941ecfc51fe3c58a803e3672a35a426d1d392003b05e1ef6128cdbda2a9625"
+    },
+    "cross_period_quic22/clean_frozen/metrics.json": {
+      "bytes": 59185,
+      "sha256": "267a899286373b2ffed2b8566a9abcd35a1b2ab653c5cb117997f471984028ac"
+    },
+    "cross_period_quic22/clean_frozen/scores.npz": {
+      "bytes": 4949824,
+      "sha256": "cc98024babf77656cc330e3d207f55f4cbcecb314dd930343111442ba930464c"
+    },
+    "cross_period_quic22/clean_frozen/validation_scores.npz": {
+      "bytes": 57211,
+      "sha256": "2b5ad97a6a1feb7d0392fcd7a1d329c76e110798b21478b858c3a52f03704e57"
+    },
+    "cross_period_quic22/clean_trainable/calibration.json": {
+      "bytes": 302,
+      "sha256": "adbcbbbccc53c6a0a2b5fe54823a153ffb188564d1854815cf7375d0d1d301ce"
+    },
+    "cross_period_quic22/clean_trainable/metrics.json": {
+      "bytes": 59187,
+      "sha256": "f6deb2951f14aa53e4b5e3b44a76245715986f321cd01811e35011fb4093fcb3"
+    },
+    "cross_period_quic22/clean_trainable/scores.npz": {
+      "bytes": 4950223,
+      "sha256": "0895c240e4e53218340dba9fe3d32609955473071e6af4f552f164632f43f3ef"
+    },
+    "cross_period_quic22/clean_trainable/validation_scores.npz": {
+      "bytes": 56920,
+      "sha256": "e2c4c76d5b731c9c0d117fa5c1c247df8bd81f401a6ab2c52a5e89a7240447fd"
+    },
+    "cross_period_quic22/cohort_manifest.json": {
+      "bytes": 14742,
+      "sha256": "d3995641d0ec34930ca8d5ccfd32e1facb89e928135376c800c2e2124d2d50b2"
+    },
+    "cross_period_quic22/cohort_raw.npz": {
+      "bytes": 16781957,
+      "sha256": "f4af54208f9ae66f169e33487860e4ba622d4d105360827628b23d8a516cc232"
+    },
+    "cross_period_quic22/download.log": {
+      "bytes": 6274,
+      "sha256": "f9593b1c1c8be0907b18534a4bb513fcf7f6228211bd29df30f5783fafff34bc"
+    },
+    "cross_period_quic22/download_queue.json": {
+      "bytes": 58,
+      "sha256": "ec877edef04d1a665cd9437714caee3713e1adc083a006afa42f7e55cdcd282d"
+    },
+    "cross_period_quic22/download_receipts.json": {
+      "bytes": 2092,
+      "sha256": "8384b7ff051a963e2bb26ecc85ff36be47460ea610e8868bdc62baebcb1faf34"
+    },
+    "cross_period_quic22/evaluation_plan.json": {
+      "bytes": 9233,
+      "sha256": "221abe86597826bf52334cbbeca5a0d2d56dfb4aa3421779d244589db2784c9b"
+    },
+    "cross_period_quic22/evaluation_progress.json": {
+      "bytes": 85,
+      "sha256": "3c2ad971928a75f08ce8ab2a87046ceee3de3712ca6a661516712c071c19958e"
+    },
+    "cross_period_quic22/evaluation_recovery.log": {
+      "bytes": 2894,
+      "sha256": "a284ac674e583985094cae1782df979fd20f0fcc182b5871d73a518b817b9ee9"
+    },
+    "cross_period_quic22/joint_frozen/calibration.json": {
+      "bytes": 302,
+      "sha256": "d3ab0685f11b780b61332aca9a37bd3104fc6845de3961498fa97c24fce0a5c1"
+    },
+    "cross_period_quic22/joint_frozen/metrics.json": {
+      "bytes": 59130,
+      "sha256": "9357e985b2f65df2dafcc911cabfbbfd0032993bf3d83eafbbd90b6a45f6af53"
+    },
+    "cross_period_quic22/joint_frozen/scores.npz": {
+      "bytes": 4949968,
+      "sha256": "23db24afb3ff80920c3354edd9c6bc83a26fe854d127467f7993d1cc6770c50b"
+    },
+    "cross_period_quic22/joint_frozen/validation_scores.npz": {
+      "bytes": 57332,
+      "sha256": "c7629ac0d2433ec8fef550a350d5d0a1583e05faa70da7dc7a06ccbb21087a20"
+    },
+    "cross_period_quic22/joint_trainable/calibration.json": {
+      "bytes": 303,
+      "sha256": "e524a2ca6e417fe9383ec996127532af783386091a8ddba5b132d1a56b1beca9"
+    },
+    "cross_period_quic22/joint_trainable/metrics.json": {
+      "bytes": 59198,
+      "sha256": "2248950b7da3d9eaa30d9ba06a73c7c03f66d7220fcf0a4e39ec1efefb64b88d"
+    },
+    "cross_period_quic22/joint_trainable/scores.npz": {
+      "bytes": 4949637,
+      "sha256": "8c3ffe28d4d68b6a6917ca68bb482cfba943dab3a3a359fe555e8f6e7623fca4"
+    },
+    "cross_period_quic22/joint_trainable/validation_scores.npz": {
+      "bytes": 57110,
+      "sha256": "dff41fb4f5ea9ee525b9e14962ec41540543de2327f627c655bf5be241b66aef"
+    },
+    "cross_period_quic22/pipeline.log": {
+      "bytes": 8465,
+      "sha256": "085e6a4c47c357b434fa1893e32c528c6914c4eb0eede4f028076bb1e5be36b4"
+    },
+    "cross_period_quic22/pipeline_queue.json": {
+      "bytes": 91,
+      "sha256": "3ee3cdff36be0d3f8d9f194f3818d1589c29dbec5a049e4666b803b9f0ae12bc"
+    },
+    "cross_period_quic22/policy.json": {
+      "bytes": 4996,
+      "sha256": "948c3581bb192c7a42a38c7364e47ca670b88b48e423efd2d6652b2be86f9c2a"
+    },
+    "cross_period_quic22/references.json": {
+      "bytes": 6731,
+      "sha256": "448948acebc2861ae3c197a274bbc048d89eff0cbbf369907fe807903a529bcf"
+    },
+    "cross_period_quic22/schema_probe.json": {
+      "bytes": 2333,
+      "sha256": "c87ba47548df3b88cd647762c1db6a77bb325ce0ac8ad50245172971b5f63609"
+    },
+    "cross_period_quic22/servicemap.csv": {
+      "bytes": 9519,
+      "sha256": "90041edb9cb760265ca8fcdaaa3b1ed6138c7a4c44d3f07b2f063b75776cc5c3"
+    },
+    "cross_period_quic22/stats-week.json": {
+      "bytes": 9811,
+      "sha256": "5eefad940418c25a89b80e9efb39b281dbeccb98b311c2f47b2e97a43bd2b4a1"
+    },
+    "cross_period_quic22/summary.json": {
+      "bytes": 350739,
+      "sha256": "f1dc22f134c0e89494eee2b2ad193feaf19e126d81e59f2ee3cd7f8ced3755c6"
+    },
+    "cross_period_quic22/teacher_1000ms/calibration.json": {
+      "bytes": 301,
+      "sha256": "5c176cf3adb06564da5ddad91e68169943e8c9f44d7ceb7a950cb40149fc0c7e"
+    },
+    "cross_period_quic22/teacher_1000ms/metrics.json": {
+      "bytes": 59061,
+      "sha256": "708702f7bbd21160369813953b7fa715e57294152a184b121b72270d1314515b"
+    },
+    "cross_period_quic22/teacher_1000ms/scores.npz": {
+      "bytes": 4940155,
+      "sha256": "3b9f102862db5a4e08a9e6c8d8364abf8896c2d01c0c76f05362955262fa8fe9"
+    },
+    "cross_period_quic22/teacher_1000ms/validation_scores.npz": {
+      "bytes": 55339,
+      "sha256": "25815c5ed00af3f8bb4fba9e1d27713f4cade923e6da0c3c76fc4f2edbbb99e7"
+    },
+    "cross_period_quic22/validation_recovery.json": {
+      "bytes": 1632,
+      "sha256": "16bbce414c3f5fa012a66d072719db0c03ebb63b654f9277c11cc9dd39f05818"
+    },
+    "cross_period_quic22/zenodo_record.json": {
+      "bytes": 14851,
+      "sha256": "a3e5fe322a3604df889830f5fdb747d5dcc8a6c496b05f1283ca5716a13ffec0"
+    }
+  }
+}

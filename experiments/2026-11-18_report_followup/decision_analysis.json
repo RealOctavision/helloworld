@@ -1,0 +1,117 @@
+{
+  "rows": 3988457,
+  "days": 361,
+  "bootstrap_samples": 2000,
+  "unit": "collection day",
+  "contrasts": {
+    "update_always minus update_initial": {
+      "delta": 0.02782039646133061,
+      "ci95": [
+        0.02642556110186106,
+        0.029412542230742137
+      ]
+    },
+    "update_selected minus update_always": {
+      "delta": 0.0009837854021745862,
+      "ci95": [
+        0.0005429631871267992,
+        0.0014444120192011881
+      ]
+    },
+    "update_cautious minus update_always": {
+      "delta": 0.00016977792532768543,
+      "ci95": [
+        -0.0007056947216749516,
+        0.001007356771868675
+      ]
+    },
+    "fusion_temperature minus fusion_raw": {
+      "delta": 0.0031996240151693778,
+      "ci95": [
+        0.002113282201299219,
+        0.004314817403301971
+      ]
+    },
+    "fusion_probability minus fusion_raw": {
+      "delta": -0.0032188353592537133,
+      "ci95": [
+        -0.004329721580784154,
+        -0.0020298686407576186
+      ]
+    }
+  },
+  "operations": {
+    "fusion_probability": {
+      "flow_share_error": 0.010309249917950724,
+      "byte_share_error": 0.012593592926834976,
+      "byte_weighted_accuracy": 0.9671246055695772
+    },
+    "fusion_raw": {
+      "flow_share_error": 0.023673565993064503,
+      "byte_share_error": 0.01473628635024789,
+      "byte_weighted_accuracy": 0.9679475591104895
+    },
+    "fusion_temperature": {
+      "flow_share_error": 0.01644671109654687,
+      "byte_share_error": 0.013741364037655695,
+      "byte_weighted_accuracy": 0.9686504361012204
+    },
+    "order_frequent_first": {
+      "flow_share_error": 0.011548576304069476,
+      "byte_share_error": 0.013135263360666177,
+      "byte_weighted_accuracy": 0.968482956517301
+    },
+    "order_random_1801": {
+      "flow_share_error": 0.0107427508933906,
+      "byte_share_error": 0.01278472714180338,
+      "byte_weighted_accuracy": 0.9688200957511707
+    },
+    "order_random_1802": {
+      "flow_share_error": 0.010207456166632857,
+      "byte_share_error": 0.01310536132832988,
+      "byte_weighted_accuracy": 0.9691132078175224
+    },
+    "order_random_1803": {
+      "flow_share_error": 0.014208251461655478,
+      "byte_share_error": 0.01398410122562965,
+      "byte_weighted_accuracy": 0.968004322030178
+    },
+    "order_rare_first": {
+      "flow_share_error": 0.008025910772010321,
+      "byte_share_error": 0.01245306158603007,
+      "byte_weighted_accuracy": 0.9686890251522304
+    },
+    "update_always": {
+      "flow_share_error": 0.009226375011689986,
+      "byte_share_error": 0.009633692240219672,
+      "byte_weighted_accuracy": 0.9705286311989128
+    },
+    "update_cautious": {
+      "flow_share_error": 0.010040474298707512,
+      "byte_share_error": 0.010864239294485364,
+      "byte_weighted_accuracy": 0.9674759376965756
+    },
+    "update_initial": {
+      "flow_share_error": 0.01624487865858904,
+      "byte_share_error": 0.040993524270158774,
+      "byte_weighted_accuracy": 0.9232328169761922
+    },
+    "update_selected": {
+      "flow_share_error": 0.00930685726334772,
+      "byte_share_error": 0.009425415421571192,
+      "byte_weighted_accuracy": 0.9705383924800822
+    }
+  },
+  "transitions": {
+    "selected": {
+      "harmful_prevented": 3708,
+      "beneficial_lost": 1842,
+      "changes_avoided": 6318
+    },
+    "cautious": {
+      "harmful_prevented": 18767,
+      "beneficial_lost": 15635,
+      "changes_avoided": 42203
+    }
+  }
+}

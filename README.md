@@ -2,12 +2,18 @@
 
 암호화된 내용을 읽지 않고 **첫 최대 30패킷의 간격(IPT)·방향(DIR)·크기(SIZE)**로 서비스를 분류하고, 사전학습 교사의 지식을 작은 학생 모델로 옮기는 캡스톤 실험입니다.
 
-**2026년 10월 30~31일 중간발표 기록**과 **11월 M3 채널 확대 실험**을 보관합니다. 후속 실험은 증류 없이 학습 4회와 보관 모델의 4·5월 평가 8회를 완료했습니다. [최종 평가 보고서](reports/2026-11-08_m3_width_final/README.md)에서 같은 seed·학습량의 기존 M3와 비교할 수 있습니다.
+**최종 모델**은 53개 범주(서비스 50 + 배경 3), 12개월 자료에서 **Macro-F1 92.25%**(주 평가 2,371,448건, 별도 확인 92.33%)입니다. 3.68MB 경량판은 90.88%입니다. 정리본은 [`final/`](final/README.md)에 있고, 9월 말부터 12월까지의 모든 실험 코드는 [`experiments/INDEX.md`](experiments/INDEX.md)에 날짜·단계별로 정리했습니다.
+
+아래쪽에는 **2026년 10월 30~31일 중간발표 기록**과 **11월 M3 채널 확대 실험**이 그대로 남아 있습니다.
 
 ## 어디부터 보면 되나요?
 
 | 목적 | 자료 |
 |---|---|
+| **최종 모델 구조·결과·코드 지도** | [final/README.md](final/README.md) · [모델 그림](final/model_figures) · [서비스별 F1](final/results/per_service_f1.csv) |
+| 최종 결과 확정 기록 (92.34 / 92.25) | [결과.md](experiments/2026-11-23_final_result/결과.md) · [도메인 분해 CNN](experiments/2026-11-22_domain_cnn/결과.md) · [재판정기 v2](experiments/2026-11-22_reranker_v2/결과.md) · [경량판 증류](experiments/2026-11-24_distill53/결과.md) |
+| 데이터 추출·분할 | [DATA.md](final/data/DATA.md) · [추출 코드](final/data/code) |
+| 전체 실험 목록 (123개 폴더) | [experiments/INDEX.md](experiments/INDEX.md) |
 | M3 채널 확대의 4·5월 최종 결과 | [보고서](reports/2026-11-08_m3_width_final/README.md) · [수치 JSON](reports/2026-11-08_m3_width_final/results.json) · [CSV](reports/2026-11-08_m3_width_final/final_summary.csv) |
 | M3 채널 64→128→128 실험 실행 | [실행 안내](experiments/2026-11-05_m3_width/README.md) · [학습 노트북](experiments/2026-11-05_m3_width/M3_width_200_1000.ipynb) · [평가 전용 노트북](experiments/2026-11-05_m3_width/M3_width_final_evaluation.ipynb) |
 | 발표 흐름과 핵심 결론 | [중간발표 설명·Q&A](reports/2026-10-30_midterm_research_record/midterm_handoff.md) |

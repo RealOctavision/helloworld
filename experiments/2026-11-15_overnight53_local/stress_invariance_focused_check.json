@@ -1,0 +1,22 @@
+{
+  "rows": 128,
+  "conditions": [
+    "clean",
+    "scale0.25",
+    "scale0.5",
+    "scale2",
+    "scale4",
+    "flow_lognormal0.5",
+    "packet_lognormal0.5",
+    "packet_lognormal1",
+    "clean",
+    "scale0.25_roundms",
+    "scale4_roundms",
+    "additive_ms0.5",
+    "additive_ms2",
+    "additive_ms10"
+  ],
+  "checkpoint": "scratch30_graph_no_s815",
+  "all_logits_bitwise_equal": true,
+  "scope": "CPU selection rows; final test branch will separately verify full feature identity and 4096 actual forwards per perturbation"
+}

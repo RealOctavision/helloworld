@@ -1,0 +1,15 @@
+{
+  "status": "collection_finished_admission_pending",
+  "sessions_recorded": 6,
+  "capture_quality_pass": 6,
+  "admitted_sessions": null,
+  "new_model_forwards": 0,
+  "all_preflight_excluded_from": [
+    "train",
+    "development",
+    "finaltest"
+  ],
+  "zip": "/content/quic_independent_probe_20261004/Q_browser_preflight_capture.zip",
+  "zip_sha256": "21427297a9d15678901c6be22d91d8bac2b242cddd7bd27d7c5fb7eeb09f878f",
+  "zip_bytes": 9524385
+}

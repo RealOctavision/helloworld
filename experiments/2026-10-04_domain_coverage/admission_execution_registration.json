@@ -1,0 +1,13 @@
+{
+  "status": "registered_before_any_AE_offline_admission",
+  "registered_utc": "2026-10-04T04:03:34.606099+00:00",
+  "design_path": "experiments/2026-10-04_domain_coverage/design.json",
+  "design_sha256": "ffad32e6e32cd9cd7e75323a09a05eee8e0dadc835a15127075b59550ea46c65",
+  "preparer_path": "experiments/2026-10-04_domain_coverage/prepare_cloud_sessions.py",
+  "preparer_sha256": "619b3749eb9f4595dfea67b9c3239b2f456fe60042737f4c5e1f93b1d57ee5b7",
+  "training_capture_plan_sha256": "a07b7a5bbb6cb4478c12f61fd4cfb4cea00319ac2e5b2e12bbfdcfeb1f4a07ec",
+  "runtime_preparation_only": true,
+  "new_model_forwards": 0,
+  "new_fits": 0,
+  "registry_wording_clarification": "historical source arrays were not reconstructed; existing native admitted arrays G/S/U/AC were reopened for exact fingerprints. Frozen registry historical_arrays_reopened:false refers narrowly to source arrays; source paths and hashes remain authoritative."
+}

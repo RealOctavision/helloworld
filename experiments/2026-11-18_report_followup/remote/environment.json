@@ -1,0 +1,16 @@
+{
+  "recorded_utc": "2026-11-17T17:48:47.692357+00:00",
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "machine": "x86_64",
+  "packages": {
+    "numpy": "2.4.6",
+    "torch": "2.14.1+cu130",
+    "xgboost": "3.4.1",
+    "scipy": "1.16.3",
+    "tables": "3.10.2",
+    "cesnet-models": "0.4.1",
+    "scikit-learn": "1.6.1"
+  },
+  "gpu": "NVIDIA L4, 580.82.07, 23034 MiB"
+}

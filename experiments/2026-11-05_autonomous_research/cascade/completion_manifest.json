@@ -1,0 +1,37 @@
+{
+  "completed_utc": "2026-11-04T16:08:39.242018+00:00",
+  "files": {
+    "experiments/2026-11-05_autonomous_research/cascade/diagnostic_control_contract.json": "948aea3f3ccb04a3780f3d231ceb75b9569117bba1a18dcb44d52d78576c4788",
+    "experiments/2026-11-05_autonomous_research/cascade/model_residency.csv": "3ac2ec6edaf99bba8698b20fd8cf686f90534b0c8235e1d48cf4fa0c18200422",
+    "experiments/2026-11-05_autonomous_research/cascade/random_routing_control.csv": "fb521eb5ae8720be18ccca7b11ec704cc1b4ab2f24adda1a340972211b4b0d98",
+    "experiments/2026-11-05_autonomous_research/cascade/cpu_environment.json": "9a81fc98ec9a35d542b0124f30b669fdd8c5bd05c2b5276560bfba3649edeba2",
+    "experiments/2026-11-05_autonomous_research/cascade/quality.csv": "a903f225249cec011603482b54ef2cc2b06643b3e4c6eb825fdf3ec9342dbc5a",
+    "experiments/2026-11-05_autonomous_research/cascade/daily_deference.csv": "bcf827fd5d8259c98ba82df9cf1fdaf5b1aa748dbb90b568c1e7adbe7ccccf57",
+    "experiments/2026-11-05_autonomous_research/cascade/cpu_cost.csv": "7d2d4272766ff1193110fda71b1865b5fae29f290fde7395aac2ff6d79254643",
+    "experiments/2026-11-05_autonomous_research/cascade/cpu_standalone_baselines.csv": "98d94176e42f5e2f171297c407308df7ebd49ac34ea5c7ba1524622323d12112",
+    "experiments/2026-11-05_autonomous_research/cascade/quality_verification.json": "81380b3623afc91590acd8449a1b96d68cd0d08fe7bc526453578059ba3ea362",
+    "experiments/2026-11-05_autonomous_research/cascade/readout_diagnostics.py": "674efb931f066e3fb66cd06fc66b822ab628560697d712e7410b6c44f4810a1a",
+    "experiments/2026-11-05_autonomous_research/cascade/protocol.json": "8c12bc3139d6438215ca9873503db55f62b4a4ac6a3b273ea8c37ad90e768fd7",
+    "experiments/2026-11-05_autonomous_research/cascade/per_class.csv": "f201195d6c8a3e7ba5ab614f6f4f31e63d820c06f28ddd14a4a8f68c47e0de4e",
+    "experiments/2026-11-05_autonomous_research/cascade/oracle_accuracy_bound.csv": "31bd84b0857651fabf474c849b0cbd092e3a1d23fbcfa8fa6ef671e4e1ef0712",
+    "experiments/2026-11-05_autonomous_research/cascade/write_report.py": "16198141e81ad2ee17843b768bd67426594a872fd915c27baf2c2eaa3d5445e4",
+    "experiments/2026-11-05_autonomous_research/cascade.py": "0ca8b91e2c2180c75244de6a7a57967695b3fc85d008125d905a6003bd8db813",
+    "reports/2026-11-05_autonomous_research/cascade.md": "49503ef10e5f88c7c73be6f6769935169a53845070d9a70edc88447ad7035b9d"
+  },
+  "quality_conditions": 120,
+  "per_class_rows": 2400,
+  "cost_conditions": 48,
+  "standalone_conditions": 12,
+  "query_rows": 1000,
+  "unique_split_rows": {
+    "202504": 234763,
+    "existing_validation": 3933,
+    "202505": 231584,
+    "202501": 14344,
+    "calibration_holdout": 16223
+  },
+  "sum_distinct_split_rows": 500847,
+  "optimizer_steps": 0,
+  "protocol_and_code_unchanged": true,
+  "checkpoint_and_input_and_cache_hash_checks_passed": true
+}

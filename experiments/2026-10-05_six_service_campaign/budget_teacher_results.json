@@ -1,0 +1,56 @@
+{
+  "seed42_n50": {
+    "teacher_budget_candidate0": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/budget_teacher_seed42_n50_candidate0",
+    "teacher_budget_candidate1": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/budget_teacher_seed42_n50_candidate1",
+    "teacher_budget_candidate2": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/budget_teacher_seed42_n50_candidate2",
+    "teacher_budget_candidate3": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/seed42_n50_teacher_pretrained",
+    "teacher_budgetselected": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/seed42_n50_teacher_pretrained",
+    "embedded_public_selectedteacherKD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/representation_seed42_n50_student_embedded_public_KD",
+    "residual_selectedteacherKD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/seed42_n50_student_residual_KD"
+  },
+  "seed43_n50": {
+    "teacher_budget_candidate0": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/budget_teacher_seed43_n50_candidate0",
+    "teacher_budget_candidate1": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/budget_teacher_seed43_n50_candidate1",
+    "teacher_budget_candidate2": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/budget_teacher_seed43_n50_candidate2",
+    "teacher_budget_candidate3": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/seed43_n50_teacher_pretrained",
+    "teacher_budgetselected": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/budget_teacher_seed43_n50_candidate2",
+    "embedded_public_selectedteacherKD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/budget_teacher_seed43_n50_student_embedded_public_KD",
+    "residual_selectedteacherKD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/budget_teacher_seed43_n50_student_residual_KD"
+  },
+  "seed44_n50": {
+    "teacher_budget_candidate0": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/budget_teacher_seed44_n50_candidate0",
+    "teacher_budget_candidate1": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/budget_teacher_seed44_n50_candidate1",
+    "teacher_budget_candidate2": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/budget_teacher_seed44_n50_candidate2",
+    "teacher_budget_candidate3": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/seed44_n50_teacher_pretrained",
+    "teacher_budgetselected": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/budget_teacher_seed44_n50_candidate2",
+    "embedded_public_selectedteacherKD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/budget_teacher_seed44_n50_student_embedded_public_KD",
+    "residual_selectedteacherKD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/budget_teacher_seed44_n50_student_residual_KD"
+  },
+  "seed42_n200": {
+    "teacher_budget_candidate0": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/budget_teacher_seed42_n200_candidate0",
+    "teacher_budget_candidate1": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/budget_teacher_seed42_n200_candidate1",
+    "teacher_budget_candidate2": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/budget_teacher_seed42_n200_candidate2",
+    "teacher_budget_candidate3": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/seed42_n200_teacher_pretrained",
+    "teacher_budgetselected": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/budget_teacher_seed42_n200_candidate1",
+    "embedded_public_selectedteacherKD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/budget_teacher_seed42_n200_student_embedded_public_KD",
+    "residual_selectedteacherKD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/budget_teacher_seed42_n200_student_residual_KD"
+  },
+  "seed43_n200": {
+    "teacher_budget_candidate0": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/budget_teacher_seed43_n200_candidate0",
+    "teacher_budget_candidate1": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/budget_teacher_seed43_n200_candidate1",
+    "teacher_budget_candidate2": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/budget_teacher_seed43_n200_candidate2",
+    "teacher_budget_candidate3": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/seed43_n200_teacher_pretrained",
+    "teacher_budgetselected": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/budget_teacher_seed43_n200_candidate1",
+    "embedded_public_selectedteacherKD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/budget_teacher_seed43_n200_student_embedded_public_KD",
+    "residual_selectedteacherKD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/budget_teacher_seed43_n200_student_residual_KD"
+  },
+  "seed44_n200": {
+    "teacher_budget_candidate0": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/budget_teacher_seed44_n200_candidate0",
+    "teacher_budget_candidate1": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/budget_teacher_seed44_n200_candidate1",
+    "teacher_budget_candidate2": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/budget_teacher_seed44_n200_candidate2",
+    "teacher_budget_candidate3": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/seed44_n200_teacher_pretrained",
+    "teacher_budgetselected": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/seed44_n200_teacher_pretrained",
+    "embedded_public_selectedteacherKD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/representation_seed44_n200_student_embedded_public_KD",
+    "residual_selectedteacherKD": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/seed44_n200_student_residual_KD"
+  }
+}

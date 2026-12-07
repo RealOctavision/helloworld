@@ -1,0 +1,510 @@
+{
+  "status": "diagnostic_complete",
+  "created_utc": "2026-10-03T13:18:00.818934+00:00",
+  "new_inference": 0,
+  "new_fits": 0,
+  "policy_adopted": false,
+  "rule": "Counterfactual comparison only: for an original-rejected input, inspect the independent temporal model at its own frozen acceptance gate.",
+  "rows": [
+    {
+      "seed": "42",
+      "role": "main_document",
+      "connections": 7,
+      "additional_accepts": 2,
+      "additional_correct": 0,
+      "additional_wrong": 2
+    },
+    {
+      "seed": "42",
+      "role": "media_endpoint",
+      "connections": 9,
+      "additional_accepts": 2,
+      "additional_correct": 2,
+      "additional_wrong": 0
+    },
+    {
+      "seed": "43",
+      "role": "main_document",
+      "connections": 7,
+      "additional_accepts": 0,
+      "additional_correct": 0,
+      "additional_wrong": 0
+    },
+    {
+      "seed": "43",
+      "role": "media_endpoint",
+      "connections": 9,
+      "additional_accepts": 2,
+      "additional_correct": 2,
+      "additional_wrong": 0
+    },
+    {
+      "seed": "44",
+      "role": "main_document",
+      "connections": 7,
+      "additional_accepts": 1,
+      "additional_correct": 1,
+      "additional_wrong": 0
+    },
+    {
+      "seed": "44",
+      "role": "media_endpoint",
+      "connections": 9,
+      "additional_accepts": 0,
+      "additional_correct": 0,
+      "additional_wrong": 0
+    }
+  ],
+  "cases": [
+    {
+      "seed": "42",
+      "experiment": "2026-10-03_video_diversity",
+      "folder": "nasa_landing_1_fullpage",
+      "role": "main_document",
+      "session_id": 80,
+      "original": {
+        "true_index": 1,
+        "true_class": "youtube",
+        "true_class_rank": 2,
+        "argmax_index": 3,
+        "argmax": "snapchat",
+        "argmax_correct": false,
+        "true_class_probability": 0.07808950543403625,
+        "top1_top2_probability_margin": 0.37544840574264526,
+        "entropy_score": 0.3094454754558953,
+        "normalized_entropy": 0.6905545245441047,
+        "accepted_at_saved_gate": false,
+        "post_rejection_prediction": "REJECT",
+        "top3": [
+          {
+            "label": "snapchat",
+            "probability": 0.4535379111766815
+          },
+          {
+            "label": "youtube",
+            "probability": 0.07808950543403625
+          },
+          {
+            "label": "facebook-graph",
+            "probability": 0.06494064629077911
+          }
+        ]
+      },
+      "temporal": {
+        "true_index": 1,
+        "true_class": "youtube",
+        "true_class_rank": 2,
+        "argmax_index": 3,
+        "argmax": "snapchat",
+        "argmax_correct": false,
+        "true_class_probability": 0.09227913618087769,
+        "top1_top2_probability_margin": 0.5833427309989929,
+        "entropy_score": 0.5508346007624909,
+        "normalized_entropy": 0.4491653992375091,
+        "accepted_at_saved_gate": true,
+        "post_rejection_prediction": "snapchat",
+        "top3": [
+          {
+            "label": "snapchat",
+            "probability": 0.6756218671798706
+          },
+          {
+            "label": "youtube",
+            "probability": 0.09227913618087769
+          },
+          {
+            "label": "google-services",
+            "probability": 0.05609216168522835
+          }
+        ]
+      }
+    },
+    {
+      "seed": "42",
+      "experiment": "2026-10-03_video_diversity",
+      "folder": "nasa_flight_1_fullpage",
+      "role": "main_document",
+      "session_id": 90,
+      "original": {
+        "true_index": 1,
+        "true_class": "youtube",
+        "true_class_rank": 5,
+        "argmax_index": 3,
+        "argmax": "snapchat",
+        "argmax_correct": false,
+        "true_class_probability": 0.047228023409843445,
+        "top1_top2_probability_margin": 0.4849950969219208,
+        "entropy_score": 0.4025149073755131,
+        "normalized_entropy": 0.5974850926244869,
+        "accepted_at_saved_gate": false,
+        "post_rejection_prediction": "REJECT",
+        "top3": [
+          {
+            "label": "snapchat",
+            "probability": 0.5520849227905273
+          },
+          {
+            "label": "google-play",
+            "probability": 0.06708981841802597
+          },
+          {
+            "label": "spotify",
+            "probability": 0.06693879514932632
+          }
+        ]
+      },
+      "temporal": {
+        "true_index": 1,
+        "true_class": "youtube",
+        "true_class_rank": 2,
+        "argmax_index": 3,
+        "argmax": "snapchat",
+        "argmax_correct": false,
+        "true_class_probability": 0.09872299432754517,
+        "top1_top2_probability_margin": 0.5334324836730957,
+        "entropy_score": 0.5206131441556369,
+        "normalized_entropy": 0.47938685584436314,
+        "accepted_at_saved_gate": true,
+        "post_rejection_prediction": "snapchat",
+        "top3": [
+          {
+            "label": "snapchat",
+            "probability": 0.6321554780006409
+          },
+          {
+            "label": "youtube",
+            "probability": 0.09872299432754517
+          },
+          {
+            "label": "google-play",
+            "probability": 0.07608149945735931
+          }
+        ]
+      }
+    },
+    {
+      "seed": "42",
+      "experiment": "2026-10-03_video_ready_probe",
+      "folder": "youtube_fullpage",
+      "role": "media_endpoint",
+      "session_id": 340,
+      "original": {
+        "true_index": 1,
+        "true_class": "youtube",
+        "true_class_rank": 1,
+        "argmax_index": 1,
+        "argmax": "youtube",
+        "argmax_correct": true,
+        "true_class_probability": 0.4208122491836548,
+        "top1_top2_probability_margin": 0.2898285388946533,
+        "entropy_score": 0.29305400694762274,
+        "normalized_entropy": 0.7069459930523773,
+        "accepted_at_saved_gate": false,
+        "post_rejection_prediction": "REJECT",
+        "top3": [
+          {
+            "label": "youtube",
+            "probability": 0.4208122491836548
+          },
+          {
+            "label": "google-gstatic",
+            "probability": 0.13098372519016266
+          },
+          {
+            "label": "spotify",
+            "probability": 0.09816209226846695
+          }
+        ]
+      },
+      "temporal": {
+        "true_index": 1,
+        "true_class": "youtube",
+        "true_class_rank": 1,
+        "argmax_index": 1,
+        "argmax": "youtube",
+        "argmax_correct": true,
+        "true_class_probability": 0.6632367968559265,
+        "top1_top2_probability_margin": 0.5577399730682373,
+        "entropy_score": 0.5244696239766119,
+        "normalized_entropy": 0.4755303760233881,
+        "accepted_at_saved_gate": true,
+        "post_rejection_prediction": "youtube",
+        "top3": [
+          {
+            "label": "youtube",
+            "probability": 0.6632367968559265
+          },
+          {
+            "label": "spotify",
+            "probability": 0.1054968535900116
+          },
+          {
+            "label": "google-gstatic",
+            "probability": 0.06605474650859833
+          }
+        ]
+      }
+    },
+    {
+      "seed": "42",
+      "experiment": "2026-10-03_video_diversity",
+      "folder": "nasa_flight_2_fullpage",
+      "role": "media_endpoint",
+      "session_id": 262,
+      "original": {
+        "true_index": 1,
+        "true_class": "youtube",
+        "true_class_rank": 1,
+        "argmax_index": 1,
+        "argmax": "youtube",
+        "argmax_correct": true,
+        "true_class_probability": 0.4963058531284332,
+        "top1_top2_probability_margin": 0.4445836544036865,
+        "entropy_score": 0.2971516146487403,
+        "normalized_entropy": 0.7028483853512597,
+        "accepted_at_saved_gate": false,
+        "post_rejection_prediction": "REJECT",
+        "top3": [
+          {
+            "label": "youtube",
+            "probability": 0.4963058531284332
+          },
+          {
+            "label": "google-safebrowsing",
+            "probability": 0.0517222099006176
+          },
+          {
+            "label": "apple-privaterelay",
+            "probability": 0.04565373435616493
+          }
+        ]
+      },
+      "temporal": {
+        "true_index": 1,
+        "true_class": "youtube",
+        "true_class_rank": 1,
+        "argmax_index": 1,
+        "argmax": "youtube",
+        "argmax_correct": true,
+        "true_class_probability": 0.7386292815208435,
+        "top1_top2_probability_margin": 0.7006930112838745,
+        "entropy_score": 0.5677501140952129,
+        "normalized_entropy": 0.4322498859047871,
+        "accepted_at_saved_gate": true,
+        "post_rejection_prediction": "youtube",
+        "top3": [
+          {
+            "label": "youtube",
+            "probability": 0.7386292815208435
+          },
+          {
+            "label": "spotify",
+            "probability": 0.037936240434646606
+          },
+          {
+            "label": "tiktok",
+            "probability": 0.022345934063196182
+          }
+        ]
+      }
+    },
+    {
+      "seed": "43",
+      "experiment": "2026-10-03_video_repeats",
+      "folder": "youtube_repeat2_fullpage",
+      "role": "media_endpoint",
+      "session_id": 263,
+      "original": {
+        "true_index": 1,
+        "true_class": "youtube",
+        "true_class_rank": 1,
+        "argmax_index": 1,
+        "argmax": "youtube",
+        "argmax_correct": true,
+        "true_class_probability": 0.49721649289131165,
+        "top1_top2_probability_margin": 0.4394727647304535,
+        "entropy_score": 0.3033323660547921,
+        "normalized_entropy": 0.6966676339452079,
+        "accepted_at_saved_gate": false,
+        "post_rejection_prediction": "REJECT",
+        "top3": [
+          {
+            "label": "youtube",
+            "probability": 0.49721649289131165
+          },
+          {
+            "label": "google-calendar",
+            "probability": 0.05774373933672905
+          },
+          {
+            "label": "google-usercontent",
+            "probability": 0.052697692066431046
+          }
+        ]
+      },
+      "temporal": {
+        "true_index": 1,
+        "true_class": "youtube",
+        "true_class_rank": 1,
+        "argmax_index": 1,
+        "argmax": "youtube",
+        "argmax_correct": true,
+        "true_class_probability": 0.7423149943351746,
+        "top1_top2_probability_margin": 0.691706120967865,
+        "entropy_score": 0.5840817746228916,
+        "normalized_entropy": 0.41591822537710843,
+        "accepted_at_saved_gate": true,
+        "post_rejection_prediction": "youtube",
+        "top3": [
+          {
+            "label": "youtube",
+            "probability": 0.7423149943351746
+          },
+          {
+            "label": "google-usercontent",
+            "probability": 0.05060886964201927
+          },
+          {
+            "label": "google-services",
+            "probability": 0.031917739659547806
+          }
+        ]
+      }
+    },
+    {
+      "seed": "43",
+      "experiment": "2026-10-03_video_diversity",
+      "folder": "nasa_flight_1_fullpage",
+      "role": "media_endpoint",
+      "session_id": 477,
+      "original": {
+        "true_index": 1,
+        "true_class": "youtube",
+        "true_class_rank": 2,
+        "argmax_index": 17,
+        "argmax": "google-authentication",
+        "argmax_correct": false,
+        "true_class_probability": 0.2962813675403595,
+        "top1_top2_probability_margin": 0.06024521589279175,
+        "entropy_score": 0.33400237956864565,
+        "normalized_entropy": 0.6659976204313544,
+        "accepted_at_saved_gate": false,
+        "post_rejection_prediction": "REJECT",
+        "top3": [
+          {
+            "label": "google-authentication",
+            "probability": 0.35652658343315125
+          },
+          {
+            "label": "youtube",
+            "probability": 0.2962813675403595
+          },
+          {
+            "label": "google-calendar",
+            "probability": 0.055075179785490036
+          }
+        ]
+      },
+      "temporal": {
+        "true_index": 1,
+        "true_class": "youtube",
+        "true_class_rank": 1,
+        "argmax_index": 1,
+        "argmax": "youtube",
+        "argmax_correct": true,
+        "true_class_probability": 0.6642387509346008,
+        "top1_top2_probability_margin": 0.4760403335094452,
+        "entropy_score": 0.5851156012409329,
+        "normalized_entropy": 0.41488439875906713,
+        "accepted_at_saved_gate": true,
+        "post_rejection_prediction": "youtube",
+        "top3": [
+          {
+            "label": "youtube",
+            "probability": 0.6642387509346008
+          },
+          {
+            "label": "google-authentication",
+            "probability": 0.18819841742515564
+          },
+          {
+            "label": "google-calendar",
+            "probability": 0.030064944177865982
+          }
+        ]
+      }
+    },
+    {
+      "seed": "44",
+      "experiment": "2026-10-03_video_repeats",
+      "folder": "youtube_repeat2_fullpage",
+      "role": "main_document",
+      "session_id": 90,
+      "original": {
+        "true_index": 1,
+        "true_class": "youtube",
+        "true_class_rank": 1,
+        "argmax_index": 1,
+        "argmax": "youtube",
+        "argmax_correct": true,
+        "true_class_probability": 0.5648081302642822,
+        "top1_top2_probability_margin": 0.43156594038009644,
+        "entropy_score": 0.43705360685074335,
+        "normalized_entropy": 0.5629463931492567,
+        "accepted_at_saved_gate": false,
+        "post_rejection_prediction": "REJECT",
+        "top3": [
+          {
+            "label": "youtube",
+            "probability": 0.5648081302642822
+          },
+          {
+            "label": "google-authentication",
+            "probability": 0.1332421749830246
+          },
+          {
+            "label": "google-usercontent",
+            "probability": 0.0722867026925087
+          }
+        ]
+      },
+      "temporal": {
+        "true_index": 1,
+        "true_class": "youtube",
+        "true_class_rank": 1,
+        "argmax_index": 1,
+        "argmax": "youtube",
+        "argmax_correct": true,
+        "true_class_probability": 0.7534932494163513,
+        "top1_top2_probability_margin": 0.6310828924179077,
+        "entropy_score": 0.6546033933161366,
+        "normalized_entropy": 0.3453966066838634,
+        "accepted_at_saved_gate": true,
+        "post_rejection_prediction": "youtube",
+        "top3": [
+          {
+            "label": "youtube",
+            "probability": 0.7534932494163513
+          },
+          {
+            "label": "google-authentication",
+            "probability": 0.1224103569984436
+          },
+          {
+            "label": "google-usercontent",
+            "probability": 0.024250419810414314
+          }
+        ]
+      }
+    }
+  ],
+  "limitations": [
+    "This table counts added acceptance opportunities, not a complete replacement-policy evaluation.",
+    "Only verified YouTube endpoints are included; unknown false acceptance remains unmeasured here. No gate or model selected.",
+    "A candidate rescuing original rejections can add mistakes: seed42 main-document subset contains two added wrong accepts."
+  ],
+  "source_sha256": {
+    "pre_gate_diagnostic.json": "6055a2bbcf8edf4206dbb69aa5a4c077a508fda9c00664a533acad9c96c342d6",
+    "routing_contrast.py": "88a6dff639183841bf20a90ebe2aadce0d069dcd57fc619d4b167d4702513b28"
+  }
+}

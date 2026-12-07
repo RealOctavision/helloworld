@@ -1,0 +1,32 @@
+{
+  "bundle": "e3_bundle.zip",
+  "bytes": 13347284,
+  "sha256": "c7e2852e8b505e616ec2630a144823a5dfafa9fb94d01897662ffb9446fcc89c",
+  "files": 15,
+  "file_sha256": {
+    "models.py": "0815313606e8d06d93b053a3358b6001e81046a73e050e9713af15cf33262680",
+    "train_campaign_e3.py": "d2797b37b5cb86d1ee5cf3ad4580c28076f4c2b04a42e8f43859b552814635f6",
+    "prepare_e3.py": "b59e8bf246115f39a6f921b5dd68d8cd4b0d998b3300b98fbad5bbb46599cab0",
+    "protocol_e3.json": "eea8643f4897a97c45d7e8801dfeb7bc86a4077a796bea2e802fbaa9a54648eb",
+    "protocol_e3_preflight.json": "7673b09dafccbb7f9f5d6e94c315e2cd170a2b45ae407c392a93edfbcae4ed17",
+    "e3_inputs/dependencies.json": "7e5fb1e24fb0810bd759c3df619708c9b5909b65e03ed375f8a41068767fa247",
+    "e3_inputs/manifest.json": "3ba1da63d5131a4c3a97754daebceb4ef316bfa1e695b9b3dd759437993a2e2d",
+    "e3_inputs/runner_compatibility.diff": "f5ca7aaab808a700a5fcdaf0b1799667ba1812efb48508d0be1613e9b654066a",
+    "e3_inputs/student_initial_s301.pt": "624fdb721d3dc3ddf5c58aa1e4addd1fe047c022f3001c03747eb4a494f5bc27",
+    "e3_inputs/student_initial_s302.pt": "d99d1297054fd7bec85a98ec700e9f3bff31487ac8402e03c9ddc855aee1bed0",
+    "e3_inputs/teacher_best_s301.pt": "6ffedde1cf8b8c0dbced7aec00874bef7237ae57d36521549d63000076cc15ec",
+    "e3_inputs/teacher_best_s302.pt": "9a308af285120f7fc7cb670f5820c9bc9d911d665790297bd202049aaed7d713",
+    "e3_inputs/train_q1_s301.npz": "4eec7dfd892e5f5c5346ec8a75672e5a4b2bf408a906b6f20fb45ca5eafe3911",
+    "e3_inputs/train_q1_s302.npz": "98023e94043c2c51023b05bf858f5e538e9ea456518ca04154e19c95f8bb2dff",
+    "e3_inputs/validation_february.npz": "def310a364ada3a558910706a33279bd7a4f5aa4040f3943c850b59930d5df61"
+  },
+  "optimizer_steps": 0,
+  "planned_fits": 10,
+  "preflight_fits": 2,
+  "formal_launch_authorized_by_this_script": false,
+  "original_sources_unchanged": true,
+  "frozen_shared_sources_unchanged": true,
+  "expected_2MiB_chunks": 7,
+  "cli_preflight": "python train_campaign_e3.py --protocol protocol_e3_preflight.json --device cuda --output results_e3_preflight",
+  "cli_formal": "python train_campaign_e3.py --protocol protocol_e3.json --device cuda --output results_e3"
+}

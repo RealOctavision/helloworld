@@ -1,0 +1,98 @@
+{
+  "bytes": 196766011,
+  "sha256": "2e419bdf7639d812583e34580bb2f273ffab0ec200a33b440aef939d834faf75",
+  "files": {
+    "code/run_deadline500_entropy_control.py": {
+      "bytes": 7457,
+      "sha256": "a45c11aaa4bdcfa6e4963705195d4fa0fcc7d6e1a1a7d430d760b797f4169a04"
+    },
+    "deadline500_entropy_control/plan.json": {
+      "bytes": 1831,
+      "sha256": "fa81860bf0aec5e7edcb3546685a5a06b04eba93666d7080eafe4f6f9b9e6dbf"
+    },
+    "deadline500_entropy_control/seed42/202503_predictions.npz": {
+      "bytes": 15397631,
+      "sha256": "6ed74e0e59d7c425ab62bb8128cc92314261f07ff45ff310485dcfb61ed1fe58"
+    },
+    "deadline500_entropy_control/seed42/202504_predictions.npz": {
+      "bytes": 15713387,
+      "sha256": "6e706d6def936ba1a642c05eabf383b3ab2af0be368664ebe9631efe46a1e00c"
+    },
+    "deadline500_entropy_control/seed42/202505_predictions.npz": {
+      "bytes": 15845621,
+      "sha256": "723349d134ebdad2d8ff6193f4b4762ceabf1c691813312094f7dae699412105"
+    },
+    "deadline500_entropy_control/seed42/QUIC22_Week47_predictions.npz": {
+      "bytes": 18529553,
+      "sha256": "34f4745b8baa896908fc8752e7e2cbf07867e5c022861be7147b164f1867376b"
+    },
+    "deadline500_entropy_control/seed42/summary.json": {
+      "bytes": 219018,
+      "sha256": "9f3d0a1c2cdcbc7cc6de37a0776d3bed68b27c3d6c7d87b37385d8b4597158ef"
+    },
+    "deadline500_entropy_control/seed42/validation_predictions.npz": {
+      "bytes": 322751,
+      "sha256": "dc441420027458447d5dc4103177d5837e82f2430982b019b94ce0355bda00f0"
+    },
+    "deadline500_entropy_control/seed43/202503_predictions.npz": {
+      "bytes": 15336754,
+      "sha256": "a5c3ec2e7e3d7b125e395db83a8f0cddace6c1ed5ee58a026094d4ffb9ae6791"
+    },
+    "deadline500_entropy_control/seed43/202504_predictions.npz": {
+      "bytes": 15651598,
+      "sha256": "3789fb8cdaa3d9ea7a8ff7d71aacb0949ae80a7550be4edad842cb2b1c5f8085"
+    },
+    "deadline500_entropy_control/seed43/202505_predictions.npz": {
+      "bytes": 15786276,
+      "sha256": "02c63b271dc0e5bdf8b1f4ac158b268ba25d347841604b53a2f86aa8edeb8bca"
+    },
+    "deadline500_entropy_control/seed43/QUIC22_Week47_predictions.npz": {
+      "bytes": 18488359,
+      "sha256": "c46db44a4fc2db3fde30ccf1892a9727b720ddc9770c53b2fa742b5a0bf37f87"
+    },
+    "deadline500_entropy_control/seed43/summary.json": {
+      "bytes": 219039,
+      "sha256": "e7e39cf9cc91999ea4674fb183e849ae7d009bfab2ac768a641fd3ddc294e233"
+    },
+    "deadline500_entropy_control/seed43/validation_predictions.npz": {
+      "bytes": 322022,
+      "sha256": "5e148f4ea7a2f629a1bde838b34bf8a6dcce9340ad0556ec5035123361baf645"
+    },
+    "deadline500_entropy_control/seed44/202503_predictions.npz": {
+      "bytes": 15301282,
+      "sha256": "7d8826eb9f88df6c0be783cf2ddfefd9481b96796532815e036d26dc3ee5e115"
+    },
+    "deadline500_entropy_control/seed44/202504_predictions.npz": {
+      "bytes": 15616269,
+      "sha256": "aebf70b3cfee420171bb4c1ca9f0be2b6246176db99803f6d27c0fa17e867b6a"
+    },
+    "deadline500_entropy_control/seed44/202505_predictions.npz": {
+      "bytes": 15747614,
+      "sha256": "a2e123c70dd86f75a03b0ecffd6e5641e65e0390a64d837e1737a562d73fa2b7"
+    },
+    "deadline500_entropy_control/seed44/QUIC22_Week47_predictions.npz": {
+      "bytes": 18446322,
+      "sha256": "b2d9db96cde5a4a558098dbb6b249dc0463ff29b79a9d88250fbb1ccbfe5e780"
+    },
+    "deadline500_entropy_control/seed44/summary.json": {
+      "bytes": 218830,
+      "sha256": "8664bee67a36ad9dc3fc03eb0b930bf8697745f3c945a698c980bb6bebada4de"
+    },
+    "deadline500_entropy_control/seed44/validation_predictions.npz": {
+      "bytes": 322392,
+      "sha256": "b6eceffee32ceba07798c356e1ff49b50d945d00a3702df85bad01b4de364418"
+    },
+    "deadline500_entropy_control/summary.json": {
+      "bytes": 748682,
+      "sha256": "cc97845e6377e0ce936593308829c9cd7b43c21138b0647c427b6e8d2b4c5af9"
+    },
+    "deadline500_entropy_control.log": {
+      "bytes": 2336,
+      "sha256": "7839f2909fe8b280eb0456668b5049def00ca3196d0e61b27be544e480128f6f"
+    },
+    "deadline500_entropy_control_process.json": {
+      "bytes": 59,
+      "sha256": "29c05fdc822450f68e0060f3624f8f4fe3c6ab4d9250d4dd79044c534c16b77e"
+    }
+  }
+}
