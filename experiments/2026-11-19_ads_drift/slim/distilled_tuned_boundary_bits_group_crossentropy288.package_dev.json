@@ -1,0 +1,8 @@
+{
+  "model": "slim_distilled_tuned_boundary_bits_group_crossentropy288",
+  "rows": 240000,
+  "sha256": "f588d58fe9bf386b72b8c3a94ce5122558e6dc3d74878dd7b7905c291c44d517",
+  "bytes": 841376,
+  "acc": 0.9276583333333334,
+  "f1": 0.8542763274725469
+}

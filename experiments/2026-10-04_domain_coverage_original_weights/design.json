@@ -1,0 +1,111 @@
+{
+  "status": "registered_before_any_AG_gate_fit",
+  "stage": "AG_new_support_original_cell_mass_control",
+  "created_utc": "2026-10-04T04:54:42.340933+00:00",
+  "question": "At fixed AE expanded within-cell feature support and relative weights, does restoring original AD cell totals change retained native and source performance?",
+  "trigger": "AF reweight-only kept all AD final decisions and did not reproduce AE gains. Complete the missing controlled comparison rather than tune individual error thresholds.",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "training": {
+    "old_native_rows": 70,
+    "old_native_capture_sessions": 68,
+    "AE_new_known_rows": 12,
+    "AE_new_outside_rows": 11,
+    "new_native_input_rows": 23,
+    "formula": "For each native cell c: AG_m_i = AE_m_i * (sum original AD m in c)/(sum actual AE m in c). This preserves AE within-cell relative weights while restoring AD cell totals. Source multiplicities stay exactly unchanged; four role totals remain0.25.",
+    "all_new_cells_must_have_old_support": true,
+    "role_total_weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "native_role_multiplicity_sum": 1600,
+    "standardization": "Recompute TRAIN-only weighted FP64 population mean/std on the frozen old+new A feature bank with AG q; zero std ->1.",
+    "initialization": "449 affine gate parameters all zero, original A448D feature bank fixed.",
+    "L2_coefficient": 0.001,
+    "gate_cut": 0.5,
+    "selection": "logit>=0 -> U; otherwise B",
+    "optimizer": {
+      "lr": 1.0,
+      "max_iter": 500,
+      "max_eval": 1000,
+      "tolerance_grad": 1e-06,
+      "tolerance_change": 1e-10,
+      "history_size": 20,
+      "line_search_fn": "strong_wolfe"
+    },
+    "runtime": "CPU1 FP64 deterministic; use existing frozen-A feature arrays only.",
+    "model_selection": "Sole terminal LBFGS iterate; caps do not prove convergence.",
+    "total_native_rows": 93,
+    "total_native_capture_sessions": 91,
+    "preserve_AE_within_cell_relative_weights": true,
+    "source_multiplicities_unchanged": true
+  },
+  "scope": {
+    "gate_fits": 3,
+    "new_encoder_forwards": 0,
+    "new_captures": 0,
+    "new_expert_fits": 0,
+    "new_calibrations": 0,
+    "DEV_weight_threshold_or_model_tuning": false,
+    "reserved_finaltest_opened": false,
+    "policy_adopted": false
+  },
+  "evaluation": {
+    "cohorts": "Same 10 already-observed AD/AE cohorts, actual admitted denominators including AE23/24 and AC21/24. Frozen B/U outputs and A features reused; no new encoder inference.",
+    "primary_source_guards": "Unchanged AD/AE per-seed May/QUIC protection: correct accepts>=B and outside accepts<=B. Report known wrong accepts and their delta vs B separately; a CA/OA pass is not preservation of every error type.",
+    "primary_native_guards": "Per seed/cohort: raw correct>=U, correct accepts>=U, wrong accepts<=U, outside accepts<=U. No aggregate cancellation.",
+    "comparisons": "Paired AD→AG at original cell masses and AG→AE at fixed expanded feature support; include AF for all four conditions, CA/raw/WA/OA and exact R3 rows. No new threshold/weight choice from observed scores.",
+    "source_overlap_limit": "Keep all512 source reference rows. Existing May58 andQUIC1 perseed exact TRAIN-input overlaps remain disclosed; IDs are disjoint but input representations are not. Any nonoverlap subset is descriptive, not a leakage cure or new holdout.",
+    "no_finaltest_or_adoption": true
+  },
+  "contrasts": {
+    "AD_vs_AG": "Added within-cell empirical support at original cell masses",
+    "AF_vs_AE": "Added within-cell empirical support at AE cell masses (already observed)",
+    "AG_vs_AE": "Cell mass change at fixed expanded93-row support and fixed within-cell ratios"
+  },
+  "factorial_conditions": [
+    {
+      "name": "AD",
+      "native_support": "old70",
+      "cell_totals": "originalAD"
+    },
+    {
+      "name": "AF",
+      "native_support": "old70",
+      "cell_totals": "actualAE"
+    },
+    {
+      "name": "AG",
+      "native_support": "AE93",
+      "cell_totals": "originalAD",
+      "status": "not_executed"
+    },
+    {
+      "name": "AE",
+      "native_support": "AE93",
+      "cell_totals": "actualAE"
+    }
+  ],
+  "reuse": "Reuse original frozen U/AE TRAIN feature arrays, AD solver, and AF cached readout logic; no encoder or expert fitting. New implementation and execution identities must be pinned before fits.",
+  "sources_sha256": {
+    "experiments/2026-10-04_domain_weight_control/design.json": "924a6e156fcf4c21b3a2b1c66ad891651b820f521b1b6dca9ce266cb5eb24c6f",
+    "experiments/2026-10-04_domain_weight_control/training_plan.json": "02d09a7146ff7766296c50ca372c612100926ea4630e4e6062dee8f47ed5c0c8",
+    "experiments/2026-10-04_domain_weight_control/readout.json": "271679c1fd682fda0cc5e80aea7316fbdeae4c0bc5ca1afd03a19c9501071b65",
+    "experiments/2026-10-04_domain_weight_control/decision.json": "979d59f586f1401c09b06d3ce8f86e5edb3a74b698e9d37eecd8b4bf5eba90e2",
+    "experiments/2026-10-04_domain_weight_control/next_direction.json": "692b3c8c88b93995e20ebc11b9ddca663241107b65a93821b2b91f9ee93af964",
+    "experiments/2026-10-04_domain_coverage_original_weights/prepare_training.py": "6311d4c12fdf11ccc726899f33a8d00251c6a892d531d9a54cdbcab510ee6e69",
+    "experiments/2026-10-04_domain_coverage_original_weights/fit_gate.py": "6d6875d3a316e563e9d4dd90836eeaf40cd4d8f9c34848ed5a4f8a04c3b5240e",
+    "experiments/2026-10-04_domain_coverage_original_weights/evaluate_selector.py": "b84605ef864e6f3af6a9f7e2200e71f1f18d94800a575149f6c6cf528f802477"
+  },
+  "policy_adopted": false,
+  "reserved_finaltest_opened": false,
+  "draft_basis_sha256": "8b1238874c416fa30c433b96b83e3f0d69e3505478157afd305fce3570825841",
+  "registered_utc": "2026-10-04T05:04:46.477725+00:00",
+  "registration_boundary": "Design and execution sources frozen before three TRAIN-only fits; concrete training/evaluation plans are separately registered before their corresponding executions.",
+  "closeout_instruction": "Finish only AG and the existing report, then stop automatic research as explicitly requested by the user. No subsequent experiment is authorized."
+}

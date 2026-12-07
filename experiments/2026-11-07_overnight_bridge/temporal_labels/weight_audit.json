@@ -1,0 +1,16 @@
+{
+  "sha256_public": "dc4b3333388239ac25b8c028c922965e2333cc151dd5fad951950099e86fabc4",
+  "models_checked": 48,
+  "parameters_each": 443528,
+  "changed_value_count_min": 440107,
+  "changed_value_count_max": 441318,
+  "any_constant_whole_parameter_tensors": [],
+  "equal_bn_buffer_comparisons": 1728,
+  "n_parameter_movements": 2400,
+  "n_stage_comparisons": 168,
+  "note": "A parameter change includes optimizer and AdamW decay. Distance/cosine describe training, and do not establish which weights caused higher F1.",
+  "files": {
+    "weight_movements.csv": "d5dbda1850d773f786a0b976d3ade26b88e942fa9be93778813fbbc932dd764b",
+    "weight_pair_movements.csv": "cfa21d95c84bc658660578c6eaff2cf80fcc3830b05b5d35c7f46f297da1c2bf"
+  }
+}

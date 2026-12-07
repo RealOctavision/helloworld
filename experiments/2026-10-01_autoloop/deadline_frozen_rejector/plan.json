@@ -1,0 +1,138 @@
+{
+  "candidates": [
+    {
+      "name": "Deadline_teacher_1000ms",
+      "checkpoint_sha256": "150dfa7755058ae3fbaa80c6d429f61580c617ea290dbd3eaf77ffe2cb85075e",
+      "run_dir": "/content/quic_autoloop_20261001/scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_1000ms",
+      "calibration": {
+        "before_nll": 0.42845850687161807,
+        "after_nll": 0.42746994217411055,
+        "bounds": [
+          0.05,
+          20.0
+        ],
+        "fit_split": "OriginalFebruaryknownvalidation withinputmode 1000ms",
+        "temperature": 1.056908265349567,
+        "rejection_threshold": 0.5022705793380737,
+        "target_known_coverage": 0.9
+      }
+    },
+    {
+      "name": "Deadline_student_KD_new",
+      "checkpoint_sha256": "14668d9ce362132999aca5a6e0b871692f90cca4227c87f310e6f02c780d3fdd",
+      "run_dir": "/content/quic_autoloop_20261001/deadline_student_distillation/work/runs/seed42_n5000/Deadline_student_KD_new",
+      "calibration": {
+        "before_nll": 0.7401148781689255,
+        "after_nll": 0.7034326276753411,
+        "bounds": [
+          0.05,
+          20.0
+        ],
+        "fit_split": "validation only",
+        "temperature": 1.3142289831003882,
+        "ece_before": 0.06189414629526435,
+        "ece_after": 0.01827115900442005,
+        "rejection_threshold": 0.37095651030540466,
+        "target_known_coverage": 0.9,
+        "note": "Calibration fit and diagnostics share validation; ECE is in-sample"
+      }
+    }
+  ],
+  "references": [
+    {
+      "label": "Deadline_teacher_1000ms",
+      "month": "202503",
+      "path": "current_runtime_results/deadline_teacher_adaptation/Deadline_teacher_1000ms/1000ms/202503/predictions.npz",
+      "predictions_sha256": "dd3365cf3dbad7b40f429860a28779dc94ed21608a451b54ea5108161be47d7a",
+      "cohort_sha256": "69029b5d76ae117997e84a22fd20763802be5f7bd5f30421d301f8cc09545203"
+    },
+    {
+      "label": "Deadline_teacher_1000ms",
+      "month": "202504",
+      "path": "current_runtime_results/deadline_teacher_adaptation/Deadline_teacher_1000ms/1000ms/202504/predictions.npz",
+      "predictions_sha256": "7882934104db77eb288a58e4b4fe331fbf6b2f626017afbf6f50134ce582c66e",
+      "cohort_sha256": "7bd5d913edf14d36706c0d97e8c72ea911ee6aa4913613a03dc6dd198b93f448"
+    },
+    {
+      "label": "Deadline_teacher_1000ms",
+      "month": "202505",
+      "path": "current_runtime_results/deadline_teacher_adaptation/Deadline_teacher_1000ms/1000ms/202505/predictions.npz",
+      "predictions_sha256": "54c802691178c27c0ffab53985fb3ecc763861b33e70b895b5d27a6d9bbc369a",
+      "cohort_sha256": "9f7001ca5308429def7c4663c3ac59b594154f0c27d0fb9ad1fff1c7b73160ae"
+    },
+    {
+      "label": "Deadline_student_KD_new",
+      "month": "202503",
+      "path": "current_runtime_results/deadline_student_distillation/work/runs/seed42_n5000/Deadline_student_KD_new/generalization/open_set_202503_1000ms/baseline_predictions.npz",
+      "predictions_sha256": "64a308fce8c689a72c9526d2346a790d1b39e5b73f2e61e1f19473571e69abc9",
+      "cohort_sha256": "69029b5d76ae117997e84a22fd20763802be5f7bd5f30421d301f8cc09545203"
+    },
+    {
+      "label": "Deadline_student_KD_new",
+      "month": "202504",
+      "path": "current_runtime_results/deadline_student_distillation/work/runs/seed42_n5000/Deadline_student_KD_new/generalization/open_set_202504_1000ms/baseline_predictions.npz",
+      "predictions_sha256": "d0452cd2426a213dc94d093ac827a71b8023715e60701d0053aeaf29bf7efe04",
+      "cohort_sha256": "7bd5d913edf14d36706c0d97e8c72ea911ee6aa4913613a03dc6dd198b93f448"
+    },
+    {
+      "label": "Deadline_student_KD_new",
+      "month": "202505",
+      "path": "current_runtime_results/deadline_student_distillation/work/runs/seed42_n5000/Deadline_student_KD_new/generalization/open_set_202505_1000ms/baseline_predictions.npz",
+      "predictions_sha256": "b4d601c6569e767f77f1d784d7d04425e68da6668092971ed72734bf4db0678f",
+      "cohort_sha256": "9f7001ca5308429def7c4663c3ac59b594154f0c27d0fb9ad1fff1c7b73160ae"
+    },
+    {
+      "label": "Deadline_teacher_1000ms",
+      "month": "202410",
+      "path": "historical_open_set/Deadline_teacher_1000ms/predictions.npz",
+      "predictions_sha256": "69bec967a258a348dc13686ec97120e09abb0341454196d7636e1f6aa561fee8",
+      "cohort_sha256": "8985f76ecefb1df47c998fe2c949af9134f4d1971cfb824b1de9efcc02d22c16"
+    },
+    {
+      "label": "Deadline_student_KD_new",
+      "month": "202410",
+      "path": "historical_open_set/Deadline_student_KD_new/predictions.npz",
+      "predictions_sha256": "7f78c987cc0e60dd17f567fe08c481bcfcbf991a7416d06da34c70a0dcdc575a",
+      "cohort_sha256": "8985f76ecefb1df47c998fe2c949af9134f4d1971cfb824b1de9efcc02d22c16"
+    }
+  ],
+  "train_sha256": "34afcb804469b51fff4a37eb0ccc7db31cea218873b6ad4eb3223e89aca74e37",
+  "validation_sha256": "4b271a7d9f62b0439094f1a1fd889bf37d0aef93a735054fd7a24b31f1c2e844",
+  "detector": {
+    "model": "StandardScaler + LogisticRegression",
+    "C": 1.0,
+    "solver": "lbfgs",
+    "max_iter": 1000,
+    "seed": 20261008
+  },
+  "rules": [
+    "detector",
+    "detector_times_msp"
+  ],
+  "calibration": "February4000 known samples,10th quantile(method=lower); no monthly fitting or selection.",
+  "protocol": "Freeze improved teacher/student seed42; fit two linear heads on fixedJanuary20k; same1000ms inputs. Reuse saved classifier predictions/MSP and compare both fixed rejection rules.",
+  "execution": {
+    "device": "cpu",
+    "threads": 1,
+    "inference_batch": 8,
+    "feature_chunk": 4096
+  },
+  "source_sha256": {
+    "run_deadline_frozen_rejector.py": "b2d6da7b888e9fc8c7afdb0a9c23432f199d5468bc462353dae6c07db3993e06",
+    "runner.py": "1628dce4089efd67b3f6fa9bf6b749e90dc04183d8388b7ede8549a39448f9b6",
+    "teacher_lab.py": "7d4e140fb36c69dedc82f1fcacd0325a59844bc1a9559a93674952fec3c6be90",
+    "generalization_lab.py": "46d088e6cba4d48dc9e00446dd51e3c924f6d6ea75ef138ab057f2f7390d707f",
+    "student_width4.py": "04611bc2546d03ad0cfac66b856ff23bf9a818605353f2b0f4cf611b1ff5f7e7",
+    "run_frozen_rejector.py": "b2bc28b97fdbd213f87dc4a30914cdc249ca789c3ec811dab29c330c3ea27171",
+    "run_joint_rejection.py": "603d4fe27fed977f83b3aa09664164bbdd3ca2ef4292c2e6542fbb34ab039232",
+    "run_one_second_input.py": "933d8d9731d1463c95a05279c0b21c08d255a47aab0e623496da17c31760fe79",
+    "run_monthly_open_set.py": "bbd863bdbb23a61fc71aa1572bcf6504bd218e8f64d1f0fbb443a7d4c75916fa",
+    "analyze_matched_coverage.py": "9d304587fead3af73e72ecbe6fd5d059cd6ee72c437731cf2a4f08db030b23b0"
+  },
+  "limitations": [
+    "SameCESNETnetwork, already observed cohorts, seed42 only; not independent validation.",
+    "January training exposes all outside categories; not unseen-class detection.",
+    "Detector times MSP is a ranking heuristic, not calibrated joint probability.",
+    "Exact-input exclusion changes composition and does not remove near duplicates."
+  ]
+}

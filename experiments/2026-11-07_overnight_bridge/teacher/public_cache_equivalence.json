@@ -1,0 +1,17 @@
+{
+  "n": 8192,
+  "metrics": [
+    "single",
+    "global_raw",
+    "global_raw_temporal"
+  ],
+  "source": "823691d5abe5bfd9f509801ac3051b49be169b39838fd5371f481a43e03eb69e",
+  "cell": {
+    "single": "28789c3ecb364ffaffdf9cff2d7d1cc9ed515d0444b7976602ff154c368804bc",
+    "global_raw": "8bf9e9008b0a06c3e31935fd594a3988a1aa9d686e5a72e1a8a3a95a5ceef336",
+    "global_raw_temporal": "8928f95e6388b3cec3a5f3c7675d5ba5872b97a86779fead8eb7f1650ce8cce7"
+  },
+  "max_hard_disagreements": 0,
+  "cache_script": "93c27ffdf569097cee4f21c05c22fa20b40ca4ac3e1fc504235adb50d124c8ee",
+  "reference": "7029b98d6e9cfc710810b053fff8ab6b29dc34d38fe281fc18e928453faeeceb"
+}

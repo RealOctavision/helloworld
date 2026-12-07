@@ -1,0 +1,84 @@
+{
+  "date": "2026-11-15",
+  "dataset": "UC Davis QUIC",
+  "classes": [
+    "Google Doc",
+    "Google Drive",
+    "Google Music",
+    "Google Search",
+    "Youtube"
+  ],
+  "seeds": [
+    701,
+    702
+  ],
+  "arms": [
+    "no_ipt",
+    "with_ipt"
+  ],
+  "study": "Independent dataset feature-utility replication; scripted-to-human behavior shift, NOT isolated network-location robustness",
+  "train_per_class": 400,
+  "train_available": [
+    1181,
+    1404,
+    419,
+    962,
+    695
+  ],
+  "validation_counts": [
+    37,
+    228,
+    169,
+    953,
+    373
+  ],
+  "test_counts": [
+    15,
+    18,
+    15,
+    15,
+    20
+  ],
+  "validation_days": {
+    "Google Doc": "2018-06-05",
+    "Google Drive": "2018-04-05",
+    "Google Music": "2018-06-22",
+    "Google Search": "2018-04-03",
+    "Youtube": "2018-04-06"
+  },
+  "split": "Author pretraining files: last UTC capture day per app to validation, earlier app-days to train. Author human-triggered archive exclusively test. Author script-triggered archive audited but not used.",
+  "input": "One first-up-to-30 sequence per original flow file; released packet length (not assumed UDP payload length), direction 1=>+1,0=>-1; IPT=diff(relative_time_seconds)*1000. No absolute timestamps or labels as input.",
+  "label_source": "Original class folders; no packet content/decryption",
+  "updates": 2000,
+  "warmup_updates": 200,
+  "validation_interval": 40,
+  "batch_size": 64,
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "backbone": "Same CESNET public 30pktTCNET_256 backbone; new 448-to-5 head, stable GeM and frozen pretrained BN running statistics",
+  "selection": "Source validation macro-F1, then CE, then earlier update; human test not uploaded to training runtime",
+  "limitations": [
+    "2018 legacy QUIC dataset; exact protocol versions/raw PCAP absent in released text",
+    "Behavior and capture-day differences; geography/ISP metadata unavailable",
+    "83 target flows and only 15-20 per service; not current 20-service external deployment proof",
+    "Service-specific capture dates can confound timing; validation uses unseen app-days but not globally disjoint dates across all classes",
+    "First observed packets need not be transport connection start; released packet-length convention retained"
+  ],
+  "artifacts": {
+    "train_s701.npz": "bea829ade167e133be84105834e043767793adfb424405f0c957b8fdab3310fe",
+    "train_s702.npz": "4b7523b50e0c32ece2c3d7d1e445cd40ec16542b1c7ef621d87752f43311cfb1",
+    "validation.npz": "61bf5f994ce477ebd8893baebfe55afdae640781a21e8634e0862d1e4a544092",
+    "public_checkpoint.pth": "dc4b3333388239ac25b8c028c922965e2333cc151dd5fad951950099e86fabc4"
+  },
+  "test_sha256": "69b537ba238b26e2345b0084789ab09625bf9ed78644a778d242fd5c4aef62e9",
+  "source_hashes": {
+    "~/Dev/캡스톤디자인/experiments/2026-11-15_external_datasets/discovery/ucd_pretraining.zip": "0c87e7fb41e30144607e878822fe710e91e280f5750d85f5be1c468fda57f88e",
+    "~/Dev/캡스톤디자인/experiments/2026-11-14_main/external_ipt/discovery/ucd_human.zip": "752ef08a4d6ad5ee75396bcdb73371cce6286317ebcbabfd0bea5b29f4f33262",
+    "~/Dev/캡스톤디자인/experiments/2026-11-14_main/external_ipt/discovery/ucd_script.zip": "ca032ebbb51f9ed1f4b1422c0641790cdd809fe98e5b32aa333a571155128a61"
+  },
+  "code_hashes": {
+    "run.py": "cd67b55f6f93b826dd0a4e523bfcdd5fd05ecad5dea2bb41d55533268a658590",
+    "cnn_comparison.py": "49442957d24fd3d6f44969e85e54869d1dd52f1cc5dc74afb98a3ae182676ec6",
+    "prepare.py": "9a8f1825a55a03e55f102fee196ee02ca47c3a5af9aad5374b1505e0a588107a"
+  }
+}

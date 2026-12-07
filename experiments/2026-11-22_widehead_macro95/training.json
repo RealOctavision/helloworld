@@ -1,0 +1,376 @@
+{
+  "source_rows": 2181110,
+  "services": [
+    {
+      "service": "default-background",
+      "eligible_positive": 323310,
+      "eligible_negative": 1635658,
+      "sampled_positive": 22000,
+      "sampled_negative": 28000
+    },
+    {
+      "service": "google-www",
+      "eligible_positive": 85276,
+      "eligible_negative": 889388,
+      "sampled_positive": 22000,
+      "sampled_negative": 28000
+    },
+    {
+      "service": "google-play",
+      "eligible_positive": 142634,
+      "eligible_negative": 529729,
+      "sampled_positive": 22000,
+      "sampled_negative": 28000
+    },
+    {
+      "service": "google-services",
+      "eligible_positive": 69265,
+      "eligible_negative": 529904,
+      "sampled_positive": 22000,
+      "sampled_negative": 28000
+    },
+    {
+      "service": "google-gstatic",
+      "eligible_positive": 64515,
+      "eligible_negative": 246832,
+      "sampled_positive": 22000,
+      "sampled_negative": 28000
+    },
+    {
+      "service": "google-usercontent",
+      "eligible_positive": 47416,
+      "eligible_negative": 295867,
+      "sampled_positive": 22000,
+      "sampled_negative": 28000
+    },
+    {
+      "service": "google-authentication",
+      "eligible_positive": 26626,
+      "eligible_negative": 208593,
+      "sampled_positive": 21987,
+      "sampled_negative": 28000
+    },
+    {
+      "service": "google-conncheck",
+      "eligible_positive": 0,
+      "eligible_negative": 561,
+      "sampled_positive": 0,
+      "sampled_negative": 561
+    },
+    {
+      "service": "google-fonts",
+      "eligible_positive": 31103,
+      "eligible_negative": 135616,
+      "sampled_positive": 22000,
+      "sampled_negative": 28000
+    },
+    {
+      "service": "google-drive",
+      "eligible_positive": 1233,
+      "eligible_negative": 49114,
+      "sampled_positive": 1233,
+      "sampled_negative": 28000
+    },
+    {
+      "service": "google-docs",
+      "eligible_positive": 2024,
+      "eligible_negative": 36884,
+      "sampled_positive": 2024,
+      "sampled_negative": 28000
+    },
+    {
+      "service": "google-photos",
+      "eligible_positive": 2737,
+      "eligible_negative": 25188,
+      "sampled_positive": 2737,
+      "sampled_negative": 24151
+    },
+    {
+      "service": "google-colab",
+      "eligible_positive": 0,
+      "eligible_negative": 3450,
+      "sampled_positive": 0,
+      "sampled_negative": 3450
+    },
+    {
+      "service": "google-translate",
+      "eligible_positive": 2745,
+      "eligible_negative": 134832,
+      "sampled_positive": 2745,
+      "sampled_negative": 28000
+    },
+    {
+      "service": "youtube",
+      "eligible_positive": 188300,
+      "eligible_negative": 1002754,
+      "sampled_positive": 22000,
+      "sampled_negative": 28000
+    },
+    {
+      "service": "google-hangouts",
+      "eligible_positive": 1258,
+      "eligible_negative": 40727,
+      "sampled_positive": 1258,
+      "sampled_negative": 28000
+    },
+    {
+      "service": "google-ads",
+      "eligible_positive": 217104,
+      "eligible_negative": 1105584,
+      "sampled_positive": 22000,
+      "sampled_negative": 28000
+    },
+    {
+      "service": "google-safebrowsing",
+      "eligible_positive": 11041,
+      "eligible_negative": 16230,
+      "sampled_positive": 11041,
+      "sampled_negative": 16230
+    },
+    {
+      "service": "google-recaptcha",
+      "eligible_positive": 1839,
+      "eligible_negative": 14062,
+      "sampled_positive": 1839,
+      "sampled_negative": 14062
+    },
+    {
+      "service": "google-pay",
+      "eligible_positive": 782,
+      "eligible_negative": 9146,
+      "sampled_positive": 782,
+      "sampled_negative": 9146
+    },
+    {
+      "service": "google-imasdk",
+      "eligible_positive": 1711,
+      "eligible_negative": 32776,
+      "sampled_positive": 1711,
+      "sampled_negative": 26911
+    },
+    {
+      "service": "google-calendar",
+      "eligible_positive": 47384,
+      "eligible_negative": 239486,
+      "sampled_positive": 22000,
+      "sampled_negative": 28000
+    },
+    {
+      "service": "google-autofill",
+      "eligible_positive": 3705,
+      "eligible_negative": 26587,
+      "sampled_positive": 3705,
+      "sampled_negative": 24808
+    },
+    {
+      "service": "firebase-crashlytics",
+      "eligible_positive": 3364,
+      "eligible_negative": 1614,
+      "sampled_positive": 3364,
+      "sampled_negative": 1614
+    },
+    {
+      "service": "chrome-remotedesktop",
+      "eligible_positive": 0,
+      "eligible_negative": 1163,
+      "sampled_positive": 0,
+      "sampled_negative": 1163
+    },
+    {
+      "service": "facebook-graph",
+      "eligible_positive": 96562,
+      "eligible_negative": 196802,
+      "sampled_positive": 22000,
+      "sampled_negative": 28000
+    },
+    {
+      "service": "facebook-media",
+      "eligible_positive": 32330,
+      "eligible_negative": 212617,
+      "sampled_positive": 22000,
+      "sampled_negative": 28000
+    },
+    {
+      "service": "facebook-web",
+      "eligible_positive": 33155,
+      "eligible_negative": 223839,
+      "sampled_positive": 22000,
+      "sampled_negative": 28000
+    },
+    {
+      "service": "facebook-connect",
+      "eligible_positive": 2454,
+      "eligible_negative": 19798,
+      "sampled_positive": 2454,
+      "sampled_negative": 19798
+    },
+    {
+      "service": "facebook-rupload",
+      "eligible_positive": 2207,
+      "eligible_negative": 35481,
+      "sampled_positive": 2207,
+      "sampled_negative": 28000
+    },
+    {
+      "service": "facebook-messenger",
+      "eligible_positive": 0,
+      "eligible_negative": 7681,
+      "sampled_positive": 0,
+      "sampled_negative": 7681
+    },
+    {
+      "service": "instagram",
+      "eligible_positive": 101020,
+      "eligible_negative": 233409,
+      "sampled_positive": 22000,
+      "sampled_negative": 28000
+    },
+    {
+      "service": "whatsapp",
+      "eligible_positive": 6210,
+      "eligible_negative": 40323,
+      "sampled_positive": 6210,
+      "sampled_negative": 28000
+    },
+    {
+      "service": "microsoft-outlook",
+      "eligible_positive": 1342,
+      "eligible_negative": 5600,
+      "sampled_positive": 1342,
+      "sampled_negative": 5600
+    },
+    {
+      "service": "microsoft-substrate",
+      "eligible_positive": 608,
+      "eligible_negative": 6027,
+      "sampled_positive": 608,
+      "sampled_negative": 6027
+    },
+    {
+      "service": "tiktok",
+      "eligible_positive": 38569,
+      "eligible_negative": 54470,
+      "sampled_positive": 22000,
+      "sampled_negative": 28000
+    },
+    {
+      "service": "snapchat",
+      "eligible_positive": 101570,
+      "eligible_negative": 244109,
+      "sampled_positive": 22000,
+      "sampled_negative": 28000
+    },
+    {
+      "service": "unitygames",
+      "eligible_positive": 7409,
+      "eligible_negative": 122372,
+      "sampled_positive": 7409,
+      "sampled_negative": 28000
+    },
+    {
+      "service": "jsdelivr",
+      "eligible_positive": 827,
+      "eligible_negative": 24254,
+      "sampled_positive": 827,
+      "sampled_negative": 23615
+    },
+    {
+      "service": "cloudflare-cdnjs",
+      "eligible_positive": 275,
+      "eligible_negative": 18261,
+      "sampled_positive": 275,
+      "sampled_negative": 18261
+    },
+    {
+      "service": "apple-privaterelay",
+      "eligible_positive": 24702,
+      "eligible_negative": 19705,
+      "sampled_positive": 20625,
+      "sampled_negative": 19705
+    },
+    {
+      "service": "dns-doh",
+      "eligible_positive": 17041,
+      "eligible_negative": 32109,
+      "sampled_positive": 17041,
+      "sampled_negative": 26568
+    },
+    {
+      "service": "uber",
+      "eligible_positive": 0,
+      "eligible_negative": 10197,
+      "sampled_positive": 0,
+      "sampled_negative": 10197
+    },
+    {
+      "service": "openx",
+      "eligible_positive": 3570,
+      "eligible_negative": 88284,
+      "sampled_positive": 3570,
+      "sampled_negative": 28000
+    },
+    {
+      "service": "connectad",
+      "eligible_positive": 688,
+      "eligible_negative": 21903,
+      "sampled_positive": 688,
+      "sampled_negative": 21903
+    },
+    {
+      "service": "joinhoney",
+      "eligible_positive": 0,
+      "eligible_negative": 3150,
+      "sampled_positive": 0,
+      "sampled_negative": 3150
+    },
+    {
+      "service": "dm-de",
+      "eligible_positive": 0,
+      "eligible_negative": 4366,
+      "sampled_positive": 0,
+      "sampled_negative": 4366
+    },
+    {
+      "service": "revolut",
+      "eligible_positive": 0,
+      "eligible_negative": 16126,
+      "sampled_positive": 0,
+      "sampled_negative": 16126
+    },
+    {
+      "service": "spotify",
+      "eligible_positive": 36951,
+      "eligible_negative": 283623,
+      "sampled_positive": 22000,
+      "sampled_negative": 28000
+    },
+    {
+      "service": "usercentrics",
+      "eligible_positive": 19,
+      "eligible_negative": 49365,
+      "sampled_positive": 19,
+      "sampled_negative": 28000
+    },
+    {
+      "service": "discord",
+      "eligible_positive": 12413,
+      "eligible_negative": 161229,
+      "sampled_positive": 12413,
+      "sampled_negative": 28000
+    },
+    {
+      "service": "google-background",
+      "eligible_positive": 351091,
+      "eligible_negative": 1305007,
+      "sampled_positive": 22000,
+      "sampled_negative": 28000
+    },
+    {
+      "service": "facebook-background",
+      "eligible_positive": 30308,
+      "eligible_negative": 258115,
+      "sampled_positive": 22000,
+      "sampled_negative": 28000
+    }
+  ]
+}

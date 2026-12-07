@@ -1,0 +1,18 @@
+{
+  "legacy_student_initial_exact": true,
+  "legacy_student_forward_exact": true,
+  "paired_jitter_and_padding": true,
+  "weighted_kd_formula_and_alpha_zero": true,
+  "two_pass_80_examples_four_updates": true,
+  "exact_resume_weights_logits_and_selection": true,
+  "legacy_stable_teacher_exact_four_row_forward": true,
+  "passed": true,
+  "formal_fits": 0,
+  "scope": "Synthetic bounded CPU validation only; no research quality claim",
+  "torch": "2.14.0",
+  "source_sha256": {
+    "models.py": "0815313606e8d06d93b053a3358b6001e81046a73e050e9713af15cf33262680",
+    "train_campaign.py": "520c4d69e030d53f0fffdf02af6f73fbe98bca0bd6268d6149d2010efb3f6610",
+    "tests_or_smoke.py": "0eef42fcae4b37df996dab007321b9bd69828e6a34e8145367d65fd933ed7ab3"
+  }
+}

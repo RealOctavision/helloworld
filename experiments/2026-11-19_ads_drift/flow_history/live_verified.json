@@ -1,0 +1,24 @@
+{
+  "date": "2024-11-30",
+  "actual_raw_flows": 393,
+  "state_bytes": 141012,
+  "snapshot_bytes": 51980,
+  "median_day_update_ms": 0.3774168435484171,
+  "latency": {
+    "1": {
+      "median_ms": 2.5758125,
+      "p95_ms": 3.6778722999999993,
+      "counter_query_ms": 0.194104,
+      "rounds": 100
+    },
+    "128": {
+      "median_ms": 46.700916,
+      "p95_ms": 69.4432714,
+      "counter_query_ms": 0.23025,
+      "rounds": 35
+    }
+  },
+  "threads": 2,
+  "hardware": "arm64",
+  "zip_sha256": "f18ec267a7616aca9e146a98418f69d346f722ebaca6712b600eee6af0fd9069"
+}

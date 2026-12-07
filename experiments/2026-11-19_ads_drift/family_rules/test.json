@@ -1,0 +1,777 @@
+{
+  "ads_default": {
+    "all": {
+      "first_label": 24309,
+      "second_label": 43705,
+      "methods": {
+        "basic": {
+          "auc": 0.560565049662407,
+          "balanced_accuracy": 0.5438051253404188,
+          "recalls": [
+            0.19519519519519518,
+            0.8924150554856424
+          ],
+          "leaves": [
+            {
+              "n": 994,
+              "first_label": 749,
+              "second_label": 245
+            },
+            {
+              "n": 17411,
+              "first_label": 5288,
+              "second_label": 12123
+            }
+          ]
+        },
+        "landmark": {
+          "auc": 0.6643364199563688,
+          "balanced_accuracy": 0.6117401598416121,
+          "recalls": [
+            0.4998560204039656,
+            0.7236242992792586
+          ],
+          "leaves": [
+            {
+              "n": 4292,
+              "first_label": 3064,
+              "second_label": 1228
+            },
+            {
+              "n": 14354,
+              "first_label": 2299,
+              "second_label": 12055
+            }
+          ]
+        }
+      },
+      "balanced_gain_pp": 6.793503450119331,
+      "day95_pp": [
+        6.1834266260405855,
+        7.457693104765376
+      ]
+    },
+    "20_29": {
+      "first_label": 12066,
+      "second_label": 23577,
+      "methods": {
+        "basic": {
+          "auc": 0.5421014800607376,
+          "balanced_accuracy": 0.5147822088999539,
+          "recalls": [
+            0.11884634510193934,
+            0.9107180726979683
+          ],
+          "leaves": [
+            {
+              "n": 0,
+              "first_label": 0,
+              "second_label": 0
+            },
+            {
+              "n": 11998,
+              "first_label": 3496,
+              "second_label": 8502
+            }
+          ]
+        },
+        "landmark": {
+          "auc": 0.6975183995482678,
+          "balanced_accuracy": 0.6422270189025043,
+          "recalls": [
+            0.5791480192275816,
+            0.7053060185774271
+          ],
+          "leaves": [
+            {
+              "n": 3325,
+              "first_label": 2375,
+              "second_label": 950
+            },
+            {
+              "n": 10466,
+              "first_label": 1626,
+              "second_label": 8840
+            }
+          ]
+        }
+      },
+      "balanced_gain_pp": 12.744481000255048,
+      "day95_pp": [
+        11.941543994853614,
+        13.605424859934523
+      ]
+    },
+    "30": {
+      "first_label": 10089,
+      "second_label": 17581,
+      "methods": {
+        "basic": {
+          "auc": 0.5513398756301836,
+          "balanced_accuracy": 0.5501615058322661,
+          "recalls": [
+            0.1568044404797304,
+            0.9435185711848018
+          ],
+          "leaves": [
+            {
+              "n": 994,
+              "first_label": 749,
+              "second_label": 245
+            },
+            {
+              "n": 4195,
+              "first_label": 1420,
+              "second_label": 2775
+            }
+          ]
+        },
+        "landmark": {
+          "auc": 0.6269834866931339,
+          "balanced_accuracy": 0.5851927514649228,
+          "recalls": [
+            0.37060164535632867,
+            0.7997838575735169
+          ],
+          "leaves": [
+            {
+              "n": 953,
+              "first_label": 683,
+              "second_label": 270
+            },
+            {
+              "n": 3758,
+              "first_label": 628,
+              "second_label": 3130
+            }
+          ]
+        }
+      },
+      "balanced_gain_pp": 3.5031245632656693,
+      "day95_pp": [
+        2.769947588381554,
+        4.2047342714810645
+      ]
+    }
+  },
+  "ads_google_bg": {
+    "all": {
+      "first_label": 21977,
+      "second_label": 14207,
+      "methods": {
+        "basic": {
+          "auc": 0.5407866384136971,
+          "balanced_accuracy": 0.5306179292063624,
+          "recalls": [
+            0.23410838603995085,
+            0.827127472372774
+          ],
+          "leaves": [
+            {
+              "n": 341,
+              "first_label": 267,
+              "second_label": 74
+            },
+            {
+              "n": 610,
+              "first_label": 282,
+              "second_label": 328
+            }
+          ]
+        },
+        "landmark": {
+          "auc": 0.5535067201487824,
+          "balanced_accuracy": 0.5409061827562073,
+          "recalls": [
+            0.2708740956454475,
+            0.810938269866967
+          ],
+          "leaves": [
+            {
+              "n": 5234,
+              "first_label": 3704,
+              "second_label": 1530
+            },
+            {
+              "n": 347,
+              "first_label": 64,
+              "second_label": 283
+            }
+          ]
+        }
+      },
+      "balanced_gain_pp": 1.0288253549844861,
+      "day95_pp": [
+        0.5164956787701741,
+        1.6326280285065387
+      ]
+    },
+    "20_29": {
+      "first_label": 6193,
+      "second_label": 3573,
+      "methods": {
+        "basic": {
+          "auc": 0.5182588125620012,
+          "balanced_accuracy": 0.5181751387374377,
+          "recalls": [
+            0.2893589536573551,
+            0.7469913238175203
+          ],
+          "leaves": [
+            {
+              "n": 4,
+              "first_label": 1,
+              "second_label": 3
+            },
+            {
+              "n": 0,
+              "first_label": 0,
+              "second_label": 0
+            }
+          ]
+        },
+        "landmark": {
+          "auc": 0.5455264466454072,
+          "balanced_accuracy": 0.5349363638306912,
+          "recalls": [
+            0.34555142903277897,
+            0.7243212986286034
+          ],
+          "leaves": [
+            {
+              "n": 2336,
+              "first_label": 1638,
+              "second_label": 698
+            },
+            {
+              "n": 80,
+              "first_label": 11,
+              "second_label": 69
+            }
+          ]
+        }
+      },
+      "balanced_gain_pp": 1.6761225093253507,
+      "day95_pp": [
+        0.4941869555021017,
+        2.970435454574301
+      ]
+    },
+    "30": {
+      "first_label": 10196,
+      "second_label": 6916,
+      "methods": {
+        "basic": {
+          "auc": 0.5530816783410679,
+          "balanced_accuracy": 0.5388269898423519,
+          "recalls": [
+            0.25608081600627697,
+            0.8215731636784268
+          ],
+          "leaves": [
+            {
+              "n": 333,
+              "first_label": 263,
+              "second_label": 70
+            },
+            {
+              "n": 610,
+              "first_label": 282,
+              "second_label": 328
+            }
+          ]
+        },
+        "landmark": {
+          "auc": 0.5500043919399549,
+          "balanced_accuracy": 0.5346814069455559,
+          "recalls": [
+            0.2503923107100824,
+            0.8189705031810295
+          ],
+          "leaves": [
+            {
+              "n": 1415,
+              "first_label": 947,
+              "second_label": 468
+            },
+            {
+              "n": 163,
+              "first_label": 24,
+              "second_label": 139
+            }
+          ]
+        }
+      },
+      "balanced_gain_pp": -0.41455828967960073,
+      "day95_pp": [
+        -1.2309097656759451,
+        0.5428444971631007
+      ]
+    }
+  },
+  "measurement_analytics": {
+    "all": {
+      "first_label": 42491,
+      "second_label": 8591,
+      "methods": {
+        "basic": {
+          "auc": 0.8672628205824826,
+          "balanced_accuracy": 0.8059137125510027,
+          "recalls": [
+            0.834153114777247,
+            0.7776743103247584
+          ],
+          "leaves": [
+            {
+              "n": 32254,
+              "first_label": 31056,
+              "second_label": 1198
+            },
+            {
+              "n": 4712,
+              "first_label": 1005,
+              "second_label": 3707
+            }
+          ]
+        },
+        "landmark": {
+          "auc": 0.9569214696943185,
+          "balanced_accuracy": 0.9077175534273582,
+          "recalls": [
+            0.8750323597938386,
+            0.9404027470608777
+          ],
+          "leaves": [
+            {
+              "n": 29177,
+              "first_label": 29036,
+              "second_label": 141
+            },
+            {
+              "n": 7615,
+              "first_label": 1123,
+              "second_label": 6492
+            }
+          ]
+        }
+      },
+      "balanced_gain_pp": 10.180384087635542,
+      "day95_pp": [
+        8.974755194856836,
+        11.266844814992231
+      ]
+    },
+    "20_29": {
+      "first_label": 18028,
+      "second_label": 2357,
+      "methods": {
+        "basic": {
+          "auc": 0.8336223838484782,
+          "balanced_accuracy": 0.8180447324714989,
+          "recalls": [
+            0.9216219214555137,
+            0.7144675434874841
+          ],
+          "leaves": [
+            {
+              "n": 16858,
+              "first_label": 16214,
+              "second_label": 644
+            },
+            {
+              "n": 1344,
+              "first_label": 387,
+              "second_label": 957
+            }
+          ]
+        },
+        "landmark": {
+          "auc": 0.9679322195172945,
+          "balanced_accuracy": 0.9312185287789259,
+          "recalls": [
+            0.9494120257377413,
+            0.9130250318201103
+          ],
+          "leaves": [
+            {
+              "n": 13456,
+              "first_label": 13399,
+              "second_label": 57
+            },
+            {
+              "n": 2312,
+              "first_label": 270,
+              "second_label": 2042
+            }
+          ]
+        }
+      },
+      "balanced_gain_pp": 11.317379630742696,
+      "day95_pp": [
+        10.20839212729913,
+        12.389013770195263
+      ]
+    },
+    "30": {
+      "first_label": 10295,
+      "second_label": 4215,
+      "methods": {
+        "basic": {
+          "auc": 0.8875557184066482,
+          "balanced_accuracy": 0.8501115664412293,
+          "recalls": [
+            0.9158814958717825,
+            0.7843416370106762
+          ],
+          "leaves": [
+            {
+              "n": 5723,
+              "first_label": 5492,
+              "second_label": 231
+            },
+            {
+              "n": 3021,
+              "first_label": 530,
+              "second_label": 2491
+            }
+          ]
+        },
+        "landmark": {
+          "auc": 0.9231892965351317,
+          "balanced_accuracy": 0.8259925898912105,
+          "recalls": [
+            0.6878096163186013,
+            0.9641755634638197
+          ],
+          "leaves": [
+            {
+              "n": 4943,
+              "first_label": 4891,
+              "second_label": 52
+            },
+            {
+              "n": 2913,
+              "first_label": 192,
+              "second_label": 2721
+            }
+          ]
+        }
+      },
+      "balanced_gain_pp": -2.4118976550018822,
+      "day95_pp": [
+        -3.361382290001333,
+        -1.4470590015958966
+      ]
+    }
+  },
+  "measurement_app_analytics": {
+    "all": {
+      "first_label": 42491,
+      "second_label": 60492,
+      "methods": {
+        "basic": {
+          "auc": 0.7707680222928227,
+          "balanced_accuracy": 0.7259790161086082,
+          "recalls": [
+            0.49596385116848274,
+            0.9559941810487337
+          ],
+          "leaves": [
+            {
+              "n": 16150,
+              "first_label": 15737,
+              "second_label": 413
+            },
+            {
+              "n": 37734,
+              "first_label": 7771,
+              "second_label": 29963
+            }
+          ]
+        },
+        "landmark": {
+          "auc": 0.8436470536028484,
+          "balanced_accuracy": 0.8010206532209185,
+          "recalls": [
+            0.6700007060318656,
+            0.9320406004099716
+          ],
+          "leaves": [
+            {
+              "n": 20779,
+              "first_label": 20779,
+              "second_label": 0
+            },
+            {
+              "n": 57218,
+              "first_label": 9575,
+              "second_label": 47643
+            }
+          ]
+        }
+      },
+      "balanced_gain_pp": 7.504163711231038,
+      "day95_pp": [
+        7.228566376399072,
+        7.806268032278962
+      ]
+    },
+    "20_29": {
+      "first_label": 18028,
+      "second_label": 36585,
+      "methods": {
+        "basic": {
+          "auc": 0.7037630513499129,
+          "balanced_accuracy": 0.65862447308742,
+          "recalls": [
+            0.3621033947193255,
+            0.9551455514555146
+          ],
+          "leaves": [
+            {
+              "n": 3803,
+              "first_label": 3590,
+              "second_label": 213
+            },
+            {
+              "n": 26529,
+              "first_label": 5392,
+              "second_label": 21137
+            }
+          ]
+        },
+        "landmark": {
+          "auc": 0.804806078310025,
+          "balanced_accuracy": 0.7488994304002651,
+          "recalls": [
+            0.570834257821167,
+            0.9269646029793631
+          ],
+          "leaves": [
+            {
+              "n": 6354,
+              "first_label": 6354,
+              "second_label": 0
+            },
+            {
+              "n": 32581,
+              "first_label": 4664,
+              "second_label": 27917
+            }
+          ]
+        }
+      },
+      "balanced_gain_pp": 9.027495731284507,
+      "day95_pp": [
+        8.529785129813078,
+        9.619307676813776
+      ]
+    },
+    "30": {
+      "first_label": 10295,
+      "second_label": 22560,
+      "methods": {
+        "basic": {
+          "auc": 0.5972307293873291,
+          "balanced_accuracy": 0.5264727119134469,
+          "recalls": [
+            0.060126274890723655,
+            0.9928191489361702
+          ],
+          "leaves": [
+            {
+              "n": 5,
+              "first_label": 5,
+              "second_label": 0
+            },
+            {
+              "n": 11141,
+              "first_label": 2341,
+              "second_label": 8800
+            }
+          ]
+        },
+        "landmark": {
+          "auc": 0.7204040469276899,
+          "balanced_accuracy": 0.6901036015555303,
+          "recalls": [
+            0.4261291889266634,
+            0.9540780141843972
+          ],
+          "leaves": [
+            {
+              "n": 881,
+              "first_label": 881,
+              "second_label": 0
+            },
+            {
+              "n": 23978,
+              "first_label": 4739,
+              "second_label": 19239
+            }
+          ]
+        }
+      },
+      "balanced_gain_pp": 16.363088964208337,
+      "day95_pp": [
+        14.939802924852374,
+        17.67169948760318
+      ]
+    }
+  },
+  "measurement_ad_quality": {
+    "all": {
+      "first_label": 42491,
+      "second_label": 7976,
+      "methods": {
+        "basic": {
+          "auc": 0.873882164898593,
+          "balanced_accuracy": 0.815053282744848,
+          "recalls": [
+            0.7599962344967169,
+            0.870110330992979
+          ],
+          "leaves": [
+            {
+              "n": 33329,
+              "first_label": 32293,
+              "second_label": 1036
+            },
+            {
+              "n": 3350,
+              "first_label": 458,
+              "second_label": 2892
+            }
+          ]
+        },
+        "landmark": {
+          "auc": 0.959694932565459,
+          "balanced_accuracy": 0.938533324019504,
+          "recalls": [
+            0.9002612317902615,
+            0.9768054162487463
+          ],
+          "leaves": [
+            {
+              "n": 36619,
+              "first_label": 36501,
+              "second_label": 118
+            },
+            {
+              "n": 9317,
+              "first_label": 2315,
+              "second_label": 7002
+            }
+          ]
+        }
+      },
+      "balanced_gain_pp": 12.348004127465595,
+      "day95_pp": [
+        11.643490248686957,
+        13.022579681431353
+      ]
+    },
+    "20_29": {
+      "first_label": 18028,
+      "second_label": 1835,
+      "methods": {
+        "basic": {
+          "auc": 0.8115417041247978,
+          "balanced_accuracy": 0.792415597535532,
+          "recalls": [
+            0.8840137563789661,
+            0.7008174386920981
+          ],
+          "leaves": [
+            {
+              "n": 16486,
+              "first_label": 15937,
+              "second_label": 549
+            },
+            {
+              "n": 377,
+              "first_label": 38,
+              "second_label": 339
+            }
+          ]
+        },
+        "landmark": {
+          "auc": 0.9656919239765692,
+          "balanced_accuracy": 0.9456878461539391,
+          "recalls": [
+            0.9153538939427557,
+            0.9760217983651226
+          ],
+          "leaves": [
+            {
+              "n": 16277,
+              "first_label": 16244,
+              "second_label": 33
+            },
+            {
+              "n": 2349,
+              "first_label": 740,
+              "second_label": 1609
+            }
+          ]
+        }
+      },
+      "balanced_gain_pp": 15.327224861840705,
+      "day95_pp": [
+        14.164524716117372,
+        16.525316570244275
+      ]
+    },
+    "30": {
+      "first_label": 10295,
+      "second_label": 4856,
+      "methods": {
+        "basic": {
+          "auc": 0.8712653612980501,
+          "balanced_accuracy": 0.7062179702083431,
+          "recalls": [
+            0.45526954832442934,
+            0.957166392092257
+          ],
+          "leaves": [
+            {
+              "n": 4895,
+              "first_label": 4687,
+              "second_label": 208
+            },
+            {
+              "n": 2968,
+              "first_label": 415,
+              "second_label": 2553
+            }
+          ]
+        },
+        "landmark": {
+          "auc": 0.950851377366054,
+          "balanced_accuracy": 0.9266164318182,
+          "recalls": [
+            0.8806216610004857,
+            0.9726112026359144
+          ],
+          "leaves": [
+            {
+              "n": 7699,
+              "first_label": 7617,
+              "second_label": 82
+            },
+            {
+              "n": 4951,
+              "first_label": 672,
+              "second_label": 4279
+            }
+          ]
+        }
+      },
+      "balanced_gain_pp": 22.03984616098569,
+      "day95_pp": [
+        20.919807719890713,
+        23.018682569627277
+      ]
+    }
+  }
+}

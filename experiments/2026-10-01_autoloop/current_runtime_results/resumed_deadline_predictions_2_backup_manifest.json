@@ -1,0 +1,64 @@
+{
+  "part": "deadline_predictions_2",
+  "bytes": 6292867,
+  "sha256": "a08d08fc110ae984473ce89d2d3b3cc2a2aade64058bf8f91e716c2108260de3",
+  "files": {
+    "code/run_deadline_teacher_adaptation.py": {
+      "bytes": 11380,
+      "sha256": "f55d827688c19980c89dbe1600df41e952c06e2289b6d602b77aed379a486975"
+    },
+    "deadline_teacher_adaptation/Deadline_teacher_1000ms/full/202503/metrics.json": {
+      "bytes": 36105,
+      "sha256": "81e6866a1e144182a668744eb1ca82b8fed0a718f4ed2af87d74b9d88e7991d5"
+    },
+    "deadline_teacher_adaptation/Deadline_teacher_1000ms/full/202503/predictions.npz": {
+      "bytes": 1542540,
+      "sha256": "924fdcc151271b6c813c19a79af23f72589f6417b13722c144d323f00398fdea"
+    },
+    "deadline_teacher_adaptation/Deadline_teacher_1000ms/full/202504/metrics.json": {
+      "bytes": 36263,
+      "sha256": "daa97abb148e4904c078e80105276ef561264324409ceb0ac4c172788bcaab81"
+    },
+    "deadline_teacher_adaptation/Deadline_teacher_1000ms/full/202504/predictions.npz": {
+      "bytes": 1555446,
+      "sha256": "302a27f85d6d00a82b810ab94a1ce1e74ae7d899a8a161cb9690fd9ac5efe7ab"
+    },
+    "deadline_teacher_adaptation/Deadline_teacher_full/1000ms/202504/metrics.json": {
+      "bytes": 36276,
+      "sha256": "66c8f6519c204a21e46edc0b381b671a812c6ba2776faa8ff9bf39439bbb6ea6"
+    },
+    "deadline_teacher_adaptation/Deadline_teacher_full/1000ms/202504/predictions.npz": {
+      "bytes": 1554344,
+      "sha256": "71da0161b65f2906c28ceea692092d5cb8875c2c77056e0811bd9faef4606495"
+    },
+    "deadline_teacher_adaptation/Deadline_teacher_full/1000ms/202505/metrics.json": {
+      "bytes": 36285,
+      "sha256": "5e3441700d11826d46677490bcc984bc74a33bd77ed3336b6ad5bd83dac71189"
+    },
+    "deadline_teacher_adaptation/Deadline_teacher_full/1000ms/202505/predictions.npz": {
+      "bytes": 1559116,
+      "sha256": "87b95faa8bcb8c68af2dbd95624c530f4fe95924088496158431396d217ed850"
+    },
+    "deadline_teacher_adaptation/inputs.json": {
+      "bytes": 214,
+      "sha256": "0e6d3d973958636acaf6166177b7b209826c232c004953688b1a604e787e7731"
+    },
+    "deadline_teacher_adaptation/plan.json": {
+      "bytes": 4806,
+      "sha256": "f15aa8187317a9036004dce052af9de637cc259ff6589af4c2c9b30cadf7dcf8"
+    },
+    "deadline_teacher_adaptation/progress.json": {
+      "bytes": 89,
+      "sha256": "d1b0bcbb42149d83e4b73137ca6e7abadcaf5cf7430fd05f083d60d49b0b2879"
+    },
+    "deadline_teacher_adaptation/summary.json": {
+      "bytes": 676375,
+      "sha256": "6b129dfb3ca423eb9000d204d22a919093f30902ae5d77784c9e7d7c7affcb53"
+    }
+  },
+  "local_verification": {
+    "all_member_hashes": true,
+    "files": 13,
+    "verified_utc": "2026-10-01T09:49:36.149431+00:00"
+  }
+}

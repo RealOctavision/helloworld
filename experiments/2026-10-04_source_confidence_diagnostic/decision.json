@@ -1,0 +1,114 @@
+{
+  "status": "TRAIN_diagnostic_complete_no_next_objective_selected",
+  "completed_utc": "2026-10-03T23:07:27.607004+00:00",
+  "readout_sha256": "1a85777772663643fe82a92823c78a894a919a6ccd748aa5c1aff8bdd0a9502a",
+  "seeds": {
+    "42": {
+      "matched_unique_rows": 3832,
+      "U_exceeds_B_mean_confidence": false,
+      "U_accepts_B_rejected_rows": 15,
+      "B_nonuniform_T2_rows": 3832
+    },
+    "43": {
+      "matched_unique_rows": 3801,
+      "U_exceeds_B_mean_confidence": false,
+      "U_accepts_B_rejected_rows": 9,
+      "B_nonuniform_T2_rows": 3801
+    },
+    "44": {
+      "matched_unique_rows": 3818,
+      "U_exceeds_B_mean_confidence": false,
+      "U_accepts_B_rejected_rows": 10,
+      "B_nonuniform_T2_rows": 3818
+    }
+  },
+  "justified": [
+    "Exact TRAIN input/feature/index pairing supports a descriptive B-versus-U confidence comparison on the declared intersection.",
+    "A nonuniform B distribution and a uniform OE target have different optima; preserving B also preserves its existing TRAIN-negative class preferences.",
+    "Separately report U-only accepts and B-only accepts rather than treating all consistency as uniformly beneficial or harmful."
+  ],
+  "not_justified": [
+    "No evidence of held-out generalization, restored source guards, or policy adoption is created by this TRAIN analysis.",
+    "No proposed new loss has been trained or selected; E/F differences cannot be transferred unchanged to a frozen-head regime.",
+    "Head-only FP64 and cached B batch96 diagnostics do not establish exact FP32 end-to-end score equivalence."
+  ],
+  "prior_EF_context": {
+    "E_F_parameter_count": 897641,
+    "U_parameter_count": 8980,
+    "E_F_optimizer": "AdamW100 with training dropout",
+    "U_optimizer": "LBFGS500 frozen encoder",
+    "source_known_correct_accepts": {
+      "D": 933,
+      "E": 949,
+      "F": 948,
+      "denominator": 1536
+    },
+    "source_outside_accepts": {
+      "D": 333,
+      "E": 342,
+      "F": 342,
+      "denominator": 1536
+    },
+    "all_global_guards_passed": {
+      "E": false,
+      "F": false
+    },
+    "outside_KL_removal": "Mixed per-seed/cohort effects; not uniform evidence for or against every outside-consistency loss",
+    "B_targets": "Full source-only B last100 checkpoint with its own encoder; F reused E target cache bytes but omitted outside half",
+    "counting": "Historical source numbers pool2cohorts×3seeds; shared rows are not independent1536 observations"
+  },
+  "next_objective_chosen": false,
+  "new_fits": 0,
+  "policy_adopted": false,
+  "final_test_opened": false,
+  "observed_summary": [
+    {
+      "seed": 42,
+      "unique_rows": 3832,
+      "training_weight": 4800.0,
+      "B_accept_unique": 239,
+      "U_accept_unique": 197,
+      "B_accept_weight": 290.0,
+      "U_accept_weight": 236.0,
+      "U_only_accept_unique": 15,
+      "B_only_accept_unique": 57,
+      "B_uniform_OE": 3.4492518733220336,
+      "U_uniform_OE": 3.4205461758859146
+    },
+    {
+      "seed": 43,
+      "unique_rows": 3801,
+      "training_weight": 4800.0,
+      "B_accept_unique": 103,
+      "U_accept_unique": 85,
+      "B_accept_weight": 125.0,
+      "U_accept_weight": 101.0,
+      "U_only_accept_unique": 9,
+      "B_only_accept_unique": 27,
+      "B_uniform_OE": 3.3618258808847274,
+      "U_uniform_OE": 3.3592675123775555
+    },
+    {
+      "seed": 44,
+      "unique_rows": 3818,
+      "training_weight": 4800.0,
+      "B_accept_unique": 207,
+      "U_accept_unique": 164,
+      "B_accept_weight": 264.0,
+      "U_accept_weight": 199.0,
+      "U_only_accept_unique": 10,
+      "B_only_accept_unique": 53,
+      "B_uniform_OE": 3.472508135763285,
+      "U_uniform_OE": 3.4463414023327505
+    }
+  ],
+  "interpretation_ko": [
+    "U는 선언된 TRAIN 교집합에서 세 seed 모두 B보다 평균 확신도와 고정정책 수락수가 낮다. source-reference의 실패를 TRAIN negatives 전반의 B 대비 과신으로 설명할 근거는 이 결과에서 나오지 않는다.",
+    "U training multiplicity로 가중한 uniform-OE 손실은 세 seed 모두 더 낮다. 고유행 무가중 손실은 seed43에서 3.360637→3.362338로 소폭 증가하므로 모든 평균에서 개선됐다고 표현하지 않는다.",
+    "B 거부·U 수락은 seed42/43/44에서15/9/10개, 반대는57/27/53개다. 일부 입력에서 U의 확신이 커진 현상과 전체 분포의 평균을 구분해야 한다.",
+    "B가 거부한 행 중 U 확신도가 더 높은 행은1665/2139/1685개지만, 이들 대부분은 U도 거부한다. 작은 확신 증가를 모두 실제 오수락으로 계산하면 안 된다.",
+    "B의 T2 분포는 모든 매칭 TRAIN 행에서 uniform과 다르다. 완전한 B 분포 모방은 uniform OE와 목표가 다르고, B가 TRAIN outside에서 이미 수락하던 행도 보존할 수 있다.",
+    "E/F의 전신학습 결과는 혼재하며, 이 TRAIN-only 진단은 새로운 loss의 효과나 개발 성능 회복을 검증하지 않는다. 다음 목적함수·정책은 선택하지 않았다."
+  ],
+  "interpretation_added_utc": "2026-10-03T23:09:03.629249+00:00"
+}

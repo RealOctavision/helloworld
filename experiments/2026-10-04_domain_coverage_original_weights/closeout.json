@@ -1,0 +1,704 @@
+{
+  "status": "AG_experiment_complete_user_requested_closeout_no_successor",
+  "completed_utc": "2026-10-04T05:08:49.711199+00:00",
+  "user_instruction": "일단 이번 실험만 하고 마무리 해줘봐.",
+  "scope_completed": "AG three fixed TRAIN-only gate fits, cached ten-cohort evaluation, four-condition comparison and existing HTML update. No next experiment.",
+  "sources_sha256": {
+    "experiments/2026-10-04_domain_coverage_original_weights/design.json": "0c1ea500373e1e6f01b6ba55de783dedc390c63761dbd0a9226114fd63a35e74",
+    "experiments/2026-10-04_domain_coverage_original_weights/training_plan.json": "32525139401960174d9512d40b64ff26a58f40fe5f2c5cdc157b095e5ea42b17",
+    "experiments/2026-10-04_domain_coverage_original_weights/runs/summary.json": "3789199f3fceb29cc922990a63d85f32ec0c743ecefc96b821da6e98b79e6f1e",
+    "experiments/2026-10-04_domain_coverage_original_weights/evaluation_plan.json": "aeac5736d5daa432615cade74801b140bcd6d17c7f7a775bf5ae6b99511aa6e6",
+    "experiments/2026-10-04_domain_coverage_original_weights/readout.json": "5cd48735a73f5dc8a21da8edb4dbe2b8c108b7ad6139276f240c7d3897f2b630",
+    "experiments/2026-10-04_domain_coverage_original_weights/decision.json": "5db1f9d2afe5fe0d410d034d853cb4362bf713cf59fc5aa2934145d14555d392"
+  },
+  "summary": {
+    "source": {
+      "B": {
+        "n": 3072,
+        "known": 1536,
+        "unknown": 1536,
+        "argmax_correct": 1084,
+        "correct_accepts": 935,
+        "wrong_accepts": 258,
+        "unknown_accepts": 329
+      },
+      "U": {
+        "n": 3072,
+        "known": 1536,
+        "unknown": 1536,
+        "argmax_correct": 1073,
+        "correct_accepts": 940,
+        "wrong_accepts": 248,
+        "unknown_accepts": 339
+      },
+      "AD": {
+        "n": 3072,
+        "known": 1536,
+        "unknown": 1536,
+        "argmax_correct": 1084,
+        "correct_accepts": 935,
+        "wrong_accepts": 260,
+        "unknown_accepts": 329
+      },
+      "AF": {
+        "n": 3072,
+        "known": 1536,
+        "unknown": 1536,
+        "argmax_correct": 1084,
+        "correct_accepts": 935,
+        "wrong_accepts": 260,
+        "unknown_accepts": 329
+      },
+      "AE": {
+        "n": 3072,
+        "known": 1536,
+        "unknown": 1536,
+        "argmax_correct": 1084,
+        "correct_accepts": 935,
+        "wrong_accepts": 260,
+        "unknown_accepts": 329
+      },
+      "AG": {
+        "n": 3072,
+        "known": 1536,
+        "unknown": 1536,
+        "argmax_correct": 1084,
+        "correct_accepts": 935,
+        "wrong_accepts": 260,
+        "unknown_accepts": 330
+      }
+    },
+    "old_native": {
+      "B": {
+        "n": 648,
+        "known": 369,
+        "unknown": 279,
+        "argmax_correct": 97,
+        "correct_accepts": 54,
+        "wrong_accepts": 85,
+        "unknown_accepts": 32
+      },
+      "U": {
+        "n": 648,
+        "known": 369,
+        "unknown": 279,
+        "argmax_correct": 346,
+        "correct_accepts": 335,
+        "wrong_accepts": 15,
+        "unknown_accepts": 8
+      },
+      "AD": {
+        "n": 648,
+        "known": 369,
+        "unknown": 279,
+        "argmax_correct": 330,
+        "correct_accepts": 319,
+        "wrong_accepts": 14,
+        "unknown_accepts": 9
+      },
+      "AF": {
+        "n": 648,
+        "known": 369,
+        "unknown": 279,
+        "argmax_correct": 330,
+        "correct_accepts": 319,
+        "wrong_accepts": 14,
+        "unknown_accepts": 9
+      },
+      "AE": {
+        "n": 648,
+        "known": 369,
+        "unknown": 279,
+        "argmax_correct": 343,
+        "correct_accepts": 332,
+        "wrong_accepts": 14,
+        "unknown_accepts": 8
+      },
+      "AG": {
+        "n": 648,
+        "known": 369,
+        "unknown": 279,
+        "argmax_correct": 344,
+        "correct_accepts": 333,
+        "wrong_accepts": 15,
+        "unknown_accepts": 8
+      }
+    },
+    "AE_previous_prospective": {
+      "B": {
+        "n": 69,
+        "known": 36,
+        "unknown": 33,
+        "argmax_correct": 4,
+        "correct_accepts": 1,
+        "wrong_accepts": 8,
+        "unknown_accepts": 7
+      },
+      "U": {
+        "n": 69,
+        "known": 36,
+        "unknown": 33,
+        "argmax_correct": 31,
+        "correct_accepts": 29,
+        "wrong_accepts": 5,
+        "unknown_accepts": 2
+      },
+      "AD": {
+        "n": 69,
+        "known": 36,
+        "unknown": 33,
+        "argmax_correct": 27,
+        "correct_accepts": 26,
+        "wrong_accepts": 5,
+        "unknown_accepts": 2
+      },
+      "AF": {
+        "n": 69,
+        "known": 36,
+        "unknown": 33,
+        "argmax_correct": 27,
+        "correct_accepts": 26,
+        "wrong_accepts": 5,
+        "unknown_accepts": 2
+      },
+      "AE": {
+        "n": 69,
+        "known": 36,
+        "unknown": 33,
+        "argmax_correct": 31,
+        "correct_accepts": 29,
+        "wrong_accepts": 5,
+        "unknown_accepts": 2
+      },
+      "AG": {
+        "n": 69,
+        "known": 36,
+        "unknown": 33,
+        "argmax_correct": 31,
+        "correct_accepts": 29,
+        "wrong_accepts": 5,
+        "unknown_accepts": 2
+      }
+    }
+  },
+  "paired_counts": {
+    "source": {
+      "AD_to_AG": {
+        "argmax_gains": 0,
+        "argmax_losses": 0,
+        "correct_accept_gains": 0,
+        "correct_accept_losses": 0,
+        "new_unknown_accepts": 1,
+        "removed_unknown_accepts": 0
+      },
+      "AF_to_AE": {
+        "argmax_gains": 0,
+        "argmax_losses": 0,
+        "correct_accept_gains": 0,
+        "correct_accept_losses": 0,
+        "new_unknown_accepts": 0,
+        "removed_unknown_accepts": 0
+      },
+      "AG_to_AE": {
+        "argmax_gains": 0,
+        "argmax_losses": 0,
+        "correct_accept_gains": 0,
+        "correct_accept_losses": 0,
+        "new_unknown_accepts": 0,
+        "removed_unknown_accepts": 1
+      },
+      "U_to_AG": {
+        "argmax_gains": 35,
+        "argmax_losses": 24,
+        "correct_accept_gains": 24,
+        "correct_accept_losses": 29,
+        "new_unknown_accepts": 32,
+        "removed_unknown_accepts": 41
+      },
+      "B_to_AG": {
+        "argmax_gains": 0,
+        "argmax_losses": 0,
+        "correct_accept_gains": 0,
+        "correct_accept_losses": 0,
+        "new_unknown_accepts": 1,
+        "removed_unknown_accepts": 0
+      }
+    },
+    "old_native": {
+      "AD_to_AG": {
+        "argmax_gains": 15,
+        "argmax_losses": 1,
+        "correct_accept_gains": 15,
+        "correct_accept_losses": 1,
+        "new_unknown_accepts": 0,
+        "removed_unknown_accepts": 1
+      },
+      "AF_to_AE": {
+        "argmax_gains": 15,
+        "argmax_losses": 2,
+        "correct_accept_gains": 15,
+        "correct_accept_losses": 2,
+        "new_unknown_accepts": 0,
+        "removed_unknown_accepts": 1
+      },
+      "AG_to_AE": {
+        "argmax_gains": 0,
+        "argmax_losses": 1,
+        "correct_accept_gains": 0,
+        "correct_accept_losses": 1,
+        "new_unknown_accepts": 0,
+        "removed_unknown_accepts": 0
+      },
+      "U_to_AG": {
+        "argmax_gains": 0,
+        "argmax_losses": 2,
+        "correct_accept_gains": 0,
+        "correct_accept_losses": 2,
+        "new_unknown_accepts": 0,
+        "removed_unknown_accepts": 0
+      },
+      "B_to_AG": {
+        "argmax_gains": 247,
+        "argmax_losses": 0,
+        "correct_accept_gains": 279,
+        "correct_accept_losses": 0,
+        "new_unknown_accepts": 0,
+        "removed_unknown_accepts": 24
+      }
+    },
+    "AE_previous_prospective": {
+      "AD_to_AG": {
+        "argmax_gains": 4,
+        "argmax_losses": 0,
+        "correct_accept_gains": 3,
+        "correct_accept_losses": 0,
+        "new_unknown_accepts": 0,
+        "removed_unknown_accepts": 0
+      },
+      "AF_to_AE": {
+        "argmax_gains": 4,
+        "argmax_losses": 0,
+        "correct_accept_gains": 3,
+        "correct_accept_losses": 0,
+        "new_unknown_accepts": 0,
+        "removed_unknown_accepts": 0
+      },
+      "AG_to_AE": {
+        "argmax_gains": 0,
+        "argmax_losses": 0,
+        "correct_accept_gains": 0,
+        "correct_accept_losses": 0,
+        "new_unknown_accepts": 0,
+        "removed_unknown_accepts": 0
+      },
+      "U_to_AG": {
+        "argmax_gains": 0,
+        "argmax_losses": 0,
+        "correct_accept_gains": 0,
+        "correct_accept_losses": 0,
+        "new_unknown_accepts": 0,
+        "removed_unknown_accepts": 0
+      },
+      "B_to_AG": {
+        "argmax_gains": 27,
+        "argmax_losses": 0,
+        "correct_accept_gains": 28,
+        "correct_accept_losses": 0,
+        "new_unknown_accepts": 0,
+        "removed_unknown_accepts": 5
+      }
+    }
+  },
+  "protection": {
+    "source_CA_OA": {
+      "passed": 5,
+      "total": 6
+    },
+    "old_native_U_retention": {
+      "passed": 19,
+      "total": 21
+    },
+    "AE_partial_U_retention": {
+      "passed": 3,
+      "total": 3
+    },
+    "source_WA_vs_B_delta": 2
+  },
+  "AE_to_AG_final_policy_changes": [
+    {
+      "seed": 42,
+      "cohort": "QUIC22_Week47",
+      "id": "QUIC22_Week47/CESNET-QUIC22:145435038",
+      "y": -1,
+      "service": "cached_unknown",
+      "mode": null,
+      "models": {
+        "B": {
+          "argmax_index": 8,
+          "argmax": "google-www",
+          "entropy_score": 0.24224471449447427,
+          "accepted": false,
+          "prediction_index": -1,
+          "prediction": "REJECT",
+          "true_rank": null
+        },
+        "U": {
+          "argmax_index": 8,
+          "argmax": "google-www",
+          "entropy_score": 0.5249371969244769,
+          "accepted": true,
+          "prediction_index": 8,
+          "prediction": "google-www",
+          "true_rank": null
+        },
+        "AE": {
+          "argmax_index": 8,
+          "argmax": "google-www",
+          "entropy_score": 0.24224471449447427,
+          "accepted": false,
+          "prediction_index": -1,
+          "prediction": "REJECT",
+          "true_rank": null
+        },
+        "AG": {
+          "argmax_index": 8,
+          "argmax": "google-www",
+          "entropy_score": 0.5249371969244769,
+          "accepted": true,
+          "prediction_index": 8,
+          "prediction": "google-www",
+          "true_rank": null
+        }
+      },
+      "routes": {
+        "AE": {
+          "expert": "B",
+          "logit": -0.18251160155521395,
+          "native_probability": 0.454498336416772
+        },
+        "AG": {
+          "expert": "U",
+          "logit": 0.03406984745647801,
+          "native_probability": 0.5085166380695554
+        }
+      }
+    },
+    {
+      "seed": 42,
+      "cohort": "R_known",
+      "id": "R_development_google-www_document_only_2:main_document:37",
+      "y": 8,
+      "service": "google-www",
+      "mode": "document_only",
+      "models": {
+        "B": {
+          "argmax_index": 9,
+          "argmax": "google-services",
+          "entropy_score": 0.4470395617458758,
+          "accepted": false,
+          "prediction_index": -1,
+          "prediction": "REJECT",
+          "true_rank": 4
+        },
+        "U": {
+          "argmax_index": 8,
+          "argmax": "google-www",
+          "entropy_score": 0.6171288477663355,
+          "accepted": true,
+          "prediction_index": 8,
+          "prediction": "google-www",
+          "true_rank": 1
+        },
+        "AE": {
+          "argmax_index": 9,
+          "argmax": "google-services",
+          "entropy_score": 0.4470395617458758,
+          "accepted": false,
+          "prediction_index": -1,
+          "prediction": "REJECT",
+          "true_rank": 4
+        },
+        "AG": {
+          "argmax_index": 8,
+          "argmax": "google-www",
+          "entropy_score": 0.6171288477663355,
+          "accepted": true,
+          "prediction_index": 8,
+          "prediction": "google-www",
+          "true_rank": 1
+        }
+      },
+      "routes": {
+        "AE": {
+          "expert": "B",
+          "logit": -0.2595036100299173,
+          "native_probability": 0.43548573575927185
+        },
+        "AG": {
+          "expert": "U",
+          "logit": 0.16909677348865593,
+          "native_probability": 0.5421737492031262
+        }
+      }
+    },
+    {
+      "seed": 44,
+      "cohort": "AB_fresh",
+      "id": "AB_development_instagram_fullpage_1:main_document:93",
+      "y": 7,
+      "service": "instagram",
+      "mode": "fullpage",
+      "models": {
+        "B": {
+          "argmax_index": 16,
+          "argmax": "facebook-web",
+          "entropy_score": 0.3576776826830551,
+          "accepted": false,
+          "prediction_index": -1,
+          "prediction": "REJECT",
+          "true_rank": 7
+        },
+        "U": {
+          "argmax_index": 16,
+          "argmax": "facebook-web",
+          "entropy_score": 0.4842279500739709,
+          "accepted": true,
+          "prediction_index": 16,
+          "prediction": "facebook-web",
+          "true_rank": 3
+        },
+        "AE": {
+          "argmax_index": 16,
+          "argmax": "facebook-web",
+          "entropy_score": 0.3576776826830551,
+          "accepted": false,
+          "prediction_index": -1,
+          "prediction": "REJECT",
+          "true_rank": 7
+        },
+        "AG": {
+          "argmax_index": 16,
+          "argmax": "facebook-web",
+          "entropy_score": 0.4842279500739709,
+          "accepted": true,
+          "prediction_index": 16,
+          "prediction": "facebook-web",
+          "true_rank": 3
+        }
+      },
+      "routes": {
+        "AE": {
+          "expert": "B",
+          "logit": -0.5159347303370281,
+          "native_probability": 0.37380331999619604
+        },
+        "AG": {
+          "expert": "U",
+          "logit": 0.06780496039654338,
+          "native_probability": 0.5169447486218458
+        }
+      }
+    }
+  ],
+  "remaining_U_correct_AG_lost_rows": [
+    {
+      "seed": 43,
+      "cohort": "R_known",
+      "id": "R_development_spotify_fullpage_2:main_document:96",
+      "y": 13,
+      "U": {
+        "argmax_index": 13,
+        "argmax": "spotify",
+        "entropy_score": 0.869974389296959,
+        "accepted": true,
+        "prediction_index": 13,
+        "prediction": "spotify",
+        "true_rank": 1
+      },
+      "AG": {
+        "argmax_index": 17,
+        "argmax": "google-authentication",
+        "entropy_score": 0.13017378109996558,
+        "accepted": false,
+        "prediction_index": -1,
+        "prediction": "REJECT",
+        "true_rank": 10
+      },
+      "AG_route": {
+        "expert": "B",
+        "logit": -0.4282166945613419,
+        "native_probability": 0.3945522487429976
+      }
+    },
+    {
+      "seed": 44,
+      "cohort": "R_known",
+      "id": "R_development_spotify_document_only_3:main_document:93",
+      "y": 13,
+      "U": {
+        "argmax_index": 13,
+        "argmax": "spotify",
+        "entropy_score": 0.5132622033761305,
+        "accepted": true,
+        "prediction_index": 13,
+        "prediction": "spotify",
+        "true_rank": 1
+      },
+      "AG": {
+        "argmax_index": 5,
+        "argmax": "google-gstatic",
+        "entropy_score": 0.16168052777366904,
+        "accepted": false,
+        "prediction_index": -1,
+        "prediction": "REJECT",
+        "true_rank": 13
+      },
+      "AG_route": {
+        "expert": "B",
+        "logit": -0.48038316043717044,
+        "native_probability": 0.3821616515560472
+      }
+    }
+  ],
+  "source_CA_OA_failures": [
+    {
+      "seed": 42,
+      "cohort": "QUIC22_Week47",
+      "checks": {
+        "known_CA_strict_no_loss": true,
+        "outside_no_increase": false,
+        "known_CA_historical_loss_le2": true
+      },
+      "before": {
+        "n": 512,
+        "known": 256,
+        "unknown": 256,
+        "argmax_correct": 155,
+        "correct_accepts": 132,
+        "wrong_accepts": 65,
+        "known_rejections": 59,
+        "unknown_accepts": 69,
+        "unknown_rejections": 187,
+        "argmax_incorrect": 101,
+        "correct_argmax_rejected": 23
+      },
+      "after": {
+        "n": 512,
+        "known": 256,
+        "unknown": 256,
+        "argmax_correct": 155,
+        "correct_accepts": 132,
+        "wrong_accepts": 65,
+        "known_rejections": 59,
+        "unknown_accepts": 70,
+        "unknown_rejections": 186,
+        "argmax_incorrect": 101,
+        "correct_argmax_rejected": 23
+      }
+    }
+  ],
+  "actual_work": {
+    "new_gate_fits": 3,
+    "new_expert_fits": 0,
+    "new_captures": 0,
+    "new_encoder_forwards": 0,
+    "new_head_forwards": 0,
+    "new_calibrations": 0,
+    "cached_feature_rows_evaluated": 3789,
+    "same_rows_per_seed": 1263,
+    "fitted_gate_parameters_each": 449,
+    "reused_native_TRAIN_rows": 93,
+    "reused_native_TRAIN_capture_sessions": 91
+  },
+  "fit_stopping_evidence": {
+    "42": {
+      "gate_sha256": "f9a0cdd01c14e6949eeedfbc07173c0cac79dad395f41eab0c8be8855d723822",
+      "iterations": 30,
+      "closure_evaluations": 32,
+      "final_gradient_infinity_norm": 7.150380169686107e-07,
+      "flags": {
+        "iteration_cap_reached": false,
+        "evaluation_cap_reached": false,
+        "gradient_tolerance_met": true,
+        "step_tolerance_met": false,
+        "objective_change_tolerance_met": false,
+        "directional_tolerance_met": false
+      }
+    },
+    "43": {
+      "gate_sha256": "1f7ece7cc0b4cdca480992b15417dadac0c2a500bc942b59e6cec0c4af9923f7",
+      "iterations": 36,
+      "closure_evaluations": 37,
+      "final_gradient_infinity_norm": 4.7322980189884423e-07,
+      "flags": {
+        "iteration_cap_reached": false,
+        "evaluation_cap_reached": false,
+        "gradient_tolerance_met": true,
+        "step_tolerance_met": false,
+        "objective_change_tolerance_met": false,
+        "directional_tolerance_met": false
+      }
+    },
+    "44": {
+      "gate_sha256": "60384f7677bb8987e8f98c5e9449582c300151650019abe25e77dd7a6623d475",
+      "iterations": 32,
+      "closure_evaluations": 35,
+      "final_gradient_infinity_norm": 8.684882665759128e-07,
+      "flags": {
+        "iteration_cap_reached": false,
+        "evaluation_cap_reached": false,
+        "gradient_tolerance_met": true,
+        "step_tolerance_met": false,
+        "objective_change_tolerance_met": false,
+        "directional_tolerance_met": false
+      }
+    }
+  },
+  "factorial_result": {
+    "AD_old_support_original_mass": 319,
+    "AF_old_support_AE_mass": 319,
+    "AG_expanded_support_original_mass": 333,
+    "AE_expanded_support_AE_mass": 332,
+    "metric": "old-native correct accepts among369 known seed-row decisions; same123 rows perseed",
+    "AD_to_AG": "15 correct-accept gains minus1 loss =14 net; no claim all14are independent samples",
+    "AF_to_AE": "15 gains minus2 losses=13net; totalcellmassesmatched",
+    "AE_to_AG": "Google42 correct acceptance restored, plus one known Instagram44 wrongacceptance and one QUIC42 outside acceptance; no CA loss."
+  },
+  "interpretation_ko": [
+    "원래 비중과 AE 비중 양쪽에서 새 현장 입력을 추가한 조건의 정답 수락이 개선되었다. 이 고정된 특징·학습법에서 입력 범위 확장이 회복과 관련된다는 근거이며, 표본 수나 지리의 보편적인 인과 효과를 입증하지 않는다.",
+    "서비스별 비중을 복원한 AG는 AE보다 Google 정답 수락1개를 회복했지만 Instagram 오답 수락1개와 source 외부 오수락1개가 늘었다. AG는 모든 보호 조건을 충족하지 못해 채택하지 않는다.",
+    "U가 맞히던 Spotify 두 세션의 선택 손실이 남는다. source의 알려진 오답 수락도B258개 대비260개로 남아 CA/OA 보호와 모든 오류 보존을 구별한다.",
+    "추가 실험을 준비하거나 실행하지 않고 사용자가 요청한 범위에서 마무리한다."
+  ],
+  "limitations": [
+    "All ten cohorts have already been observed, including AE23. This is adaptive development analysis, not independent validation.",
+    "Three seed gates share sessions. AC21/24 and AE23/24 remain partial; missing sessions are not model successes or failures.",
+    "Source full512 guards retain May58 and QUIC1 exact TRAIN-input overlaps perseed. The nonoverlap subset is descriptive only.",
+    "Primary source CA/OA protection does not guarantee known wrong-accept preservation; WA and paired changes are explicit separate diagnostics.",
+    "Fixed cell-mass contrasts still change fitted standardization and/or within-cell support. No unqualified causal/generalization claim.",
+    "No new latency benchmark was run. This bounded task finishes AG without scheduling or designing a further experiment."
+  ],
+  "partial_denominators": {
+    "AC": {
+      "admitted": 21,
+      "planned": 24
+    },
+    "AE_development": {
+      "admitted": 23,
+      "planned": 24,
+      "status": "previously observed, no longer new prospective evidence for AG"
+    }
+  },
+  "source_train_input_overlap_per_seed": {
+    "202505": 58,
+    "QUIC22_Week47": 1,
+    "full_reference_rows_each": 512,
+    "nonoverlap_subset_descriptive_only": true
+  },
+  "policy_adopted": false,
+  "final_test_opened": false,
+  "next_experiment": null,
+  "automatic_research_resume_authorized": false,
+  "broader_goal_action_after_report": "pause_due_to_explicit_user_stop",
+  "report_path": "reports/2026-10-03_experiment_review/quic_experiment_review.html"
+}

@@ -1,0 +1,56 @@
+{
+  "status": "registered_before_capture",
+  "registered_utc": "2026-10-03T13:42:58.625990+00:00",
+  "purpose": "Verify endpoint HTTP3 capture admission for one missing known browser service and three outside-class candidates. No model inference; development only, excluded from future test.",
+  "image_id": "sha256:394c5c2679ea2a2092e90e6edb07263209d6988064fbb8f2623bf993a1fc57b3",
+  "max_capture_packets": 40000,
+  "controller_sha256": {
+    "experiments/2026-10-03_document_probe/controller.cjs": "75cf9a4b599762c1c750f4a1b343969e74fdd44c8ba97f0dab23341ecb22909d"
+  },
+  "sessions": [
+    {
+      "id": "preflight_snapchat",
+      "split": "preflight",
+      "service": "snapchat",
+      "known": true,
+      "workload": "homepage",
+      "url": "https://www.snapchat.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "observation_ms": 10000
+    },
+    {
+      "id": "preflight_discord",
+      "split": "preflight",
+      "service": "discord",
+      "known": false,
+      "workload": "homepage",
+      "url": "https://discord.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "observation_ms": 10000
+    },
+    {
+      "id": "preflight_cloudflare",
+      "split": "preflight",
+      "service": "cloudflare",
+      "known": false,
+      "workload": "homepage",
+      "url": "https://www.cloudflare.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "observation_ms": 10000
+    },
+    {
+      "id": "preflight_wikipedia",
+      "split": "preflight",
+      "service": "wikipedia",
+      "known": false,
+      "workload": "homepage",
+      "url": "https://www.wikipedia.org/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "observation_ms": 10000
+    }
+  ],
+  "outside_label_basis": "Controlled HTTPS endpoint identity absent from frozen20-class list; confirm certificate, HTTP3 success and unique tuple, not merely a missing service-map entry.",
+  "network": "Disposable isolated container, no user profile/login, one bounded public GET navigation per session; all data produced by this experiment.",
+  "new_fits": 0,
+  "inference_performed": false
+}

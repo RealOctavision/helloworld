@@ -1,0 +1,126 @@
+{
+  "status": "registered_before_O_model_scores",
+  "registered_utc": "2026-10-03T20:28:00.605573+00:00",
+  "stage": "O_frozen_q30_saved_output_supplement",
+  "scope": "Separate supplementary replay; unchanged O six-candidate standalone design and outputs.",
+  "paths": {
+    "replayer": "experiments/2026-10-04_independent_environment_development/replay_frozen_q30.py",
+    "protocol": "experiments/2026-10-03_input_contract/frozen_protocol.json",
+    "O_design": "experiments/2026-10-04_independent_environment_development/design.json",
+    "O_evaluator": "experiments/2026-10-04_independent_environment_development/evaluate_frozen_candidates.py",
+    "O_readout": "experiments/2026-10-04_independent_environment_development/readout.json",
+    "O_evaluation_plan": "experiments/2026-10-04_independent_environment_development/evaluation_plan.json",
+    "O_input_manifest": "experiments/2026-10-04_independent_environment_development/admitted_data/input_manifest.json",
+    "O_admission": "experiments/2026-10-04_independent_environment_development/admission.json"
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "primary_seed": 42,
+  "sensitivity_seeds": [
+    43,
+    44
+  ],
+  "comparison": [
+    "A_original",
+    "q30"
+  ],
+  "frozen_q30_definition": {
+    "acceptance": "original_score >= original_accept_threshold",
+    "handoff": "accepted AND original_score <= original_handoff_threshold",
+    "accepted_prediction": "temporal argmax on handoff rows, otherwise original argmax",
+    "second_model_rows": "handoff rows only"
+  },
+  "policies": {
+    "42": {
+      "score": "one_minus_normalized_entropy",
+      "temperature": 1.058585204378138,
+      "accept_threshold": 0.450607270898978,
+      "handoff_threshold": 0.8731788589862569,
+      "accept_operator": ">=",
+      "handoff_operator": "<=",
+      "handoff_quantile": 0.3,
+      "handoff_quantile_population": "all 4000 February known validation rows, not accepted rows",
+      "validation_handoff_fraction_of_all_known": 0.20025,
+      "validation_known_retention": 0.90025,
+      "source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline500_entropy_control/seed42/summary.json",
+      "handoff_source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_selective_route_readout/summary.json"
+    },
+    "43": {
+      "score": "one_minus_normalized_entropy",
+      "temperature": 1.0775446553270271,
+      "accept_threshold": 0.46732825782566656,
+      "handoff_threshold": 0.8762751175111243,
+      "accept_operator": ">=",
+      "handoff_operator": "<=",
+      "handoff_quantile": 0.3,
+      "handoff_quantile_population": "all 4000 February known validation rows, not accepted rows",
+      "validation_handoff_fraction_of_all_known": 0.20025,
+      "validation_known_retention": 0.90025,
+      "source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline500_entropy_control/seed43/summary.json",
+      "handoff_source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_selective_route_readout/summary.json"
+    },
+    "44": {
+      "score": "one_minus_normalized_entropy",
+      "temperature": 1.0316904564561242,
+      "accept_threshold": 0.48220280357484846,
+      "handoff_threshold": 0.8816454409419531,
+      "accept_operator": ">=",
+      "handoff_operator": "<=",
+      "handoff_quantile": 0.3,
+      "handoff_quantile_population": "all 4000 February known validation rows, not accepted rows",
+      "validation_handoff_fraction_of_all_known": 0.20025,
+      "validation_known_retention": 0.90025,
+      "source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline500_entropy_control/seed44/summary.json",
+      "handoff_source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_selective_route_readout/summary.json"
+    }
+  },
+  "result_dependent_execution_condition": false,
+  "score_selection": false,
+  "cohort": "Every admitted O row in original frozen order, including partial cohorts; never select rows or seeds by predictions.",
+  "registered_session_denominator": 48,
+  "partial_policy": "Keep admission cells and all missing/failed attempts visible. A partial48 cohort remains partial regardless of replay outcomes.",
+  "calculation": {
+    "acceptance": "A_score >= original_accept_threshold",
+    "handoff": "accepted AND A_score <= original_handoff_threshold",
+    "prediction": "T raw argmax on handoff; otherwise A raw argmax; rejected remains -1",
+    "temporal_gate": "Not used by the original q30 policy; T argmax is invariant to positive temperature scaling.",
+    "source": "Saved completed O JSON entropy scores/argmax indices. Do not import model/scoring modules or recompute forward outputs."
+  },
+  "readouts": [
+    "Known raw correct/incorrect",
+    "Known correct accept/wrong accept/reject",
+    "Outside accept/reject and identical A/q30 acceptance masks",
+    "Paired changed predictions and correct-accept gains/losses",
+    "Potential T-route counts/fractions, not measured runtime calls or speed",
+    "Every seed overall/known/outside/service/mode/service×mode with visible denominators"
+  ],
+  "sources_sha256": {
+    "experiments/2026-10-04_independent_environment_development/replay_frozen_q30.py": "815937668ef556cf3f0daaae5f1405fa1d2791ec2bf3ae9ae4937b958e3f3d98",
+    "experiments/2026-10-03_input_contract/frozen_protocol.json": "127d42aff765c0811c0e49ff65a637cfa31b227ef3194ed60273cdc1144521d2",
+    "experiments/2026-10-04_independent_environment_development/design.json": "37395112d95d2552615a697f36ce53d1bce42f7e5fd58e3bef35b100148f4e87",
+    "experiments/2026-10-04_independent_environment_development/evaluate_frozen_candidates.py": "0c8d663d234d6e151edfd4072e59f99c4b8cadf71444c3ee170a0a8270900885"
+  },
+  "future_output_binding": "After O readout completes, pin its readout/evaluation/admission/manifest hashes in q30_replay_input_register.json before replay. Completed O proves its original input/model identities.",
+  "O_readout_exists_at_registration": false,
+  "O_evaluation_plan_exists_at_registration": false,
+  "new_model_forwards": 0,
+  "new_fits": 0,
+  "new_calibrations": 0,
+  "new_capture_sessions": 0,
+  "threshold_sweeps": 0,
+  "quality_pass_defined": false,
+  "policy_adopted": false,
+  "final_test_opened": false,
+  "student_comparison": false,
+  "execution_authorization": "Root must explicitly authorize execution after O raw readout is complete; creating this plan does not execute replay.",
+  "limitations": [
+    "Potential route count is not actual model calls, latency or measured speedup.",
+    "Unknown accept/reject masks are exactly A by construction; this replay cannot repair A outside false accepts.",
+    "No student model comparison or student improvement claim.",
+    "Same independent-environment development cohort, not untouched final test; three model seeds do not multiply sample independence.",
+    "Prior K/L/M source and outside-retention failures remain unchanged."
+  ]
+}

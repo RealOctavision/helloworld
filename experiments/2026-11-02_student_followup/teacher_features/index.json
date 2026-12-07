@@ -1,0 +1,147 @@
+{
+  "completed": true,
+  "records": [
+    {
+      "file": "google_only20_s201.npz",
+      "file_sha256": "6144a016bcc70a071af47a842b48b7d82270cfed1653cc4294136c7834a2cc44",
+      "bytes": 7398057,
+      "source": "matched_finetuned_M2",
+      "checkpoint": "experiments/2026-10-30_midterm_restart/continuation_recovered/googleonly_n200/training_7e6253252c0ee856/extracted/continuation/googleonly_n200/training/fits/M2_s201_n200/best.pt",
+      "sha256": "9a2b3968ffd04a05fcd08d021109d0a098a06edf604df16ee15418e02ce35841",
+      "downstream_labels_used_to_fit_backbone": true,
+      "selected_epoch": 41,
+      "cohort": "google_only20",
+      "seed": 201,
+      "n": 4000,
+      "train_input_sha256": "7b5267b08334672473080d81327dc8cbf7bb7db8df60ad4f5420d08263d69a27",
+      "device": "mps",
+      "pooled_hook": "backbone.cnn_ppi_global_pool; before feature refinement; 448D; L2 norm",
+      "attention_hooks": [
+        "backbone.cnn_ppi.0 [N,192,30]",
+        "backbone.cnn_ppi.3 [N,448,30]"
+      ],
+      "attention_transform": "channel mean squared activation, original DIR!=0 mask, time L2 norm",
+      "errors": {
+        "cpu_gpu_logits": 6.67572021484375e-06,
+        "cpu_gpu_pooled": 1.341104507446289e-07,
+        "cpu_gpu_attentions": 2.980232238769531e-07,
+        "matched_cached_logits": 1.621246337890625e-05
+      },
+      "model_training": false
+    },
+    {
+      "file": "google_only20_s202.npz",
+      "file_sha256": "e9b7ea55acd250d7db352abbad3ff427d4e206537db83119f196aeecd6016a22",
+      "bytes": 7427479,
+      "source": "matched_finetuned_M2",
+      "checkpoint": "experiments/2026-10-30_midterm_restart/continuation_recovered/googleonly_n200/training_7e6253252c0ee856/extracted/continuation/googleonly_n200/training/fits/M2_s202_n200/best.pt",
+      "sha256": "b7c479867af6ab7c196d8cabc25a4887352c9efcfbd63198f2dc775ddb4b8e3b",
+      "downstream_labels_used_to_fit_backbone": true,
+      "selected_epoch": 37,
+      "cohort": "google_only20",
+      "seed": 202,
+      "n": 4000,
+      "train_input_sha256": "9d63eb89448bff7b93170e9768c9c20206d9d114d59cf88a070815d529d4631c",
+      "device": "mps",
+      "pooled_hook": "backbone.cnn_ppi_global_pool; before feature refinement; 448D; L2 norm",
+      "attention_hooks": [
+        "backbone.cnn_ppi.0 [N,192,30]",
+        "backbone.cnn_ppi.3 [N,448,30]"
+      ],
+      "attention_transform": "channel mean squared activation, original DIR!=0 mask, time L2 norm",
+      "errors": {
+        "cpu_gpu_logits": 7.62939453125e-06,
+        "cpu_gpu_pooled": 1.1920928955078125e-07,
+        "cpu_gpu_attentions": 2.682209014892578e-07,
+        "matched_cached_logits": 1.71661376953125e-05
+      },
+      "model_training": false
+    },
+    {
+      "file": "google_only20_s203.npz",
+      "file_sha256": "07238cab4a1970e6c78804928af3b37d52a8118c77200e039d75356036660502",
+      "bytes": 7403606,
+      "source": "matched_finetuned_M2",
+      "checkpoint": "experiments/2026-10-30_midterm_restart/continuation_recovered/googleonly_n200/training_7e6253252c0ee856/extracted/continuation/googleonly_n200/training/fits/M2_s203_n200/best.pt",
+      "sha256": "3ddd81e6c59f803fd1028f22e1423abd776b59faa518c109047bb30215416d32",
+      "downstream_labels_used_to_fit_backbone": true,
+      "selected_epoch": 44,
+      "cohort": "google_only20",
+      "seed": 203,
+      "n": 4000,
+      "train_input_sha256": "f55fb852a03a43633735d0aa97a06096256ba2d7d29dccf5ec46efb116ad06d7",
+      "device": "mps",
+      "pooled_hook": "backbone.cnn_ppi_global_pool; before feature refinement; 448D; L2 norm",
+      "attention_hooks": [
+        "backbone.cnn_ppi.0 [N,192,30]",
+        "backbone.cnn_ppi.3 [N,448,30]"
+      ],
+      "attention_transform": "channel mean squared activation, original DIR!=0 mask, time L2 norm",
+      "errors": {
+        "cpu_gpu_logits": 8.106231689453125e-06,
+        "cpu_gpu_pooled": 1.341104507446289e-07,
+        "cpu_gpu_attentions": 3.5762786865234375e-07,
+        "matched_cached_logits": 1.52587890625e-05
+      },
+      "model_training": false
+    },
+    {
+      "file": "google_only20_s204.npz",
+      "file_sha256": "2caa2588a4a2a62cb039d5b9363371d6a6fb2c310ee3363802e840bdb1fdc330",
+      "bytes": 7410667,
+      "source": "matched_finetuned_M2",
+      "checkpoint": "experiments/2026-10-30_midterm_restart/continuation_recovered/googleonly_n200/training_7e6253252c0ee856/extracted/continuation/googleonly_n200/training/fits/M2_s204_n200/best.pt",
+      "sha256": "bb5cf95c49beeed8b305a9eb6acf66f4ff232d6bdd2dc4caf03af00c74f64bd9",
+      "downstream_labels_used_to_fit_backbone": true,
+      "selected_epoch": 35,
+      "cohort": "google_only20",
+      "seed": 204,
+      "n": 4000,
+      "train_input_sha256": "a2a51601b9880f3564face8e28ebad61a5734e1497ecf96be9b534d951d0bb6f",
+      "device": "mps",
+      "pooled_hook": "backbone.cnn_ppi_global_pool; before feature refinement; 448D; L2 norm",
+      "attention_hooks": [
+        "backbone.cnn_ppi.0 [N,192,30]",
+        "backbone.cnn_ppi.3 [N,448,30]"
+      ],
+      "attention_transform": "channel mean squared activation, original DIR!=0 mask, time L2 norm",
+      "errors": {
+        "cpu_gpu_logits": 9.5367431640625e-06,
+        "cpu_gpu_pooled": 1.043081283569336e-07,
+        "cpu_gpu_attentions": 2.384185791015625e-07,
+        "matched_cached_logits": 1.52587890625e-05
+      },
+      "model_training": false
+    },
+    {
+      "file": "google_only20_s205.npz",
+      "file_sha256": "f0c3df5c930dc171c99d3c15c93fab392961cbe30fdd51a2da1fbc2f30726632",
+      "bytes": 7417547,
+      "source": "matched_finetuned_M2",
+      "checkpoint": "experiments/2026-10-30_midterm_restart/continuation_recovered/googleonly_n200/training_7e6253252c0ee856/extracted/continuation/googleonly_n200/training/fits/M2_s205_n200/best.pt",
+      "sha256": "30f6e9825f17afa20183e098288b00da8a811769334a21da2b03407d31392801",
+      "downstream_labels_used_to_fit_backbone": true,
+      "selected_epoch": 37,
+      "cohort": "google_only20",
+      "seed": 205,
+      "n": 4000,
+      "train_input_sha256": "ede9992cf8fc11f8f8a66f7992168d44c356ab25905bcba0cf2708461aeeea60",
+      "device": "mps",
+      "pooled_hook": "backbone.cnn_ppi_global_pool; before feature refinement; 448D; L2 norm",
+      "attention_hooks": [
+        "backbone.cnn_ppi.0 [N,192,30]",
+        "backbone.cnn_ppi.3 [N,448,30]"
+      ],
+      "attention_transform": "channel mean squared activation, original DIR!=0 mask, time L2 norm",
+      "errors": {
+        "cpu_gpu_logits": 8.58306884765625e-06,
+        "cpu_gpu_pooled": 1.341104507446289e-07,
+        "cpu_gpu_attentions": 2.980232238769531e-07,
+        "matched_cached_logits": 1.811981201171875e-05
+      },
+      "model_training": false
+    }
+  ],
+  "elapsed_seconds": 4.028182029724121,
+  "inference_only": true
+}

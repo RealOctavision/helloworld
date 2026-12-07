@@ -1,0 +1,7 @@
+{
+  "status": "registered_before_cloud_execution",
+  "registered_utc": "2026-10-03T18:59:41.705341+00:00",
+  "scope": "Try ephemeral child user namespace as currentuid and uid65534; no global securitysetting changes, packets or browser launch",
+  "probe_path": "experiments/2026-10-04_independent_environment_probe/probe_namespace.py",
+  "probe_sha256": "4435743d4d54789391e883937df7ce043c7802fb92390330384b37133c06ee10"
+}

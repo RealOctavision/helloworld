@@ -1,0 +1,16 @@
+{
+  "utc": "2026-11-06T20:06:18.584939+00:00",
+  "files": {
+    "assess_compact.py": "a80400e3700be3715a342e9bb8f7635b89c2e7f9363482f9870e22d1edeb8f0b",
+    "benchmark.py": "29d00db484a56a0e9d10115f7e75ba9a27d49f75ac54fd285373a8cc8500aab8",
+    "report_compact.py": "0e7a6ab7277683a1283478733f9dd0e693baaaa9f0a13e09b0a858deb37d99c7",
+    "design_lock.json": "e20f1f26041e54d45971d2b0119f080c7d346914d994799aeaf9e7d48318bcff",
+    "../paired_five/assess_students.py": "6fe9b0ab6c2bbd1c2ebf62a8e59b0c1df7ea928f01062dc012f0d4cc8a2fcfec",
+    "../teacher/evaluate.py": "63c68400d06bfea10f7cb065f358918c2be17bf0ec3fc85f73593cba17d8f614"
+  },
+  "primary": "rank72_KD",
+  "infer_only_after_weights_lock": true,
+  "unseen_only_after_final_family_lock": true,
+  "previous": "53ba866bd705cf1160eb1b477b9c24f702cf51a45163806bee694ef48fa2ea37",
+  "amendment": "Before any compact evaluation. Use upstream absolute matrix evaluator binding; the former namespace import was unused. Record both shared dependency hashes."
+}

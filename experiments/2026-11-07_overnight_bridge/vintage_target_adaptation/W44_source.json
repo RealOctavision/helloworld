@@ -1,0 +1,23 @@
+{
+  "record": 10728760,
+  "url": "https://zenodo.org/api/records/10728760/files/cesnet-quic22.zip/content",
+  "csv_gz": "flows-20221106.csv.gz",
+  "range": [
+    19074178053,
+    19475015002
+  ],
+  "http_body_bytes": 400836950,
+  "range_sha256": "08244e001b19027f717e5937d6cc38f2ba8fa52f444eee515ed7b83a26aa53a7",
+  "member": {
+    "name": "cesnet-quic22/W-2022-44/7_Sun/flows-20221106.csv.gz",
+    "size": 400778388,
+    "compressed": 400836841,
+    "method": 8,
+    "crc32": "26eaa4bf",
+    "offset": 19074178053
+  },
+  "gzip_sha256": "ef4c6446640e500f196e0467e87545153bdbb837809c02b5c2bc0c242943d71c",
+  "whole_zip_md5_record_only": "md5:2d52ad44ddb22645a3464634fc54bb9c",
+  "prior_seal": "953fa1d84f41d60955d68fd41925efb7110c91398d233bfe5f7be8d6eaa3ce70",
+  "utc": "2026-11-07T00:37:54.055668+00:00"
+}

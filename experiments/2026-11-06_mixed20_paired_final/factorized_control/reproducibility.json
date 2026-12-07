@@ -1,0 +1,125 @@
+{
+  "full_retraining": [
+    {
+      "seed": 201,
+      "arm": "D0",
+      "trained_states": 55,
+      "max_abs_tensor_error": 0.0,
+      "selected_epoch": 0,
+      "ranks_identical": true,
+      "artifact_bytes_identical": false
+    },
+    {
+      "seed": 201,
+      "arm": "D_CE",
+      "trained_states": 55,
+      "max_abs_tensor_error": 0.0,
+      "selected_epoch": 10,
+      "ranks_identical": true,
+      "artifact_bytes_identical": false
+    },
+    {
+      "seed": 201,
+      "arm": "D_KD",
+      "trained_states": 55,
+      "max_abs_tensor_error": 0.0,
+      "selected_epoch": 16,
+      "ranks_identical": true,
+      "artifact_bytes_identical": false
+    }
+  ],
+  "all_15_february_score_replay": [
+    {
+      "seed": 201,
+      "arm": "D0",
+      "checkpoint": "6e2b352b0840baf033a63fa3765ae9c8a331202de48cecf1cc60a1bf1b5fafff",
+      "metric_max_abs_error": 0.0
+    },
+    {
+      "seed": 201,
+      "arm": "D_CE",
+      "checkpoint": "98bf537a02ba86a760b270a5f63a338b618adae67678304ed552cef9b5181d32",
+      "metric_max_abs_error": 0.0
+    },
+    {
+      "seed": 201,
+      "arm": "D_KD",
+      "checkpoint": "c38b4d7208f4aa0e8c7294b431442723ade20eb062a762c6b42a06eefd357055",
+      "metric_max_abs_error": 0.0
+    },
+    {
+      "seed": 202,
+      "arm": "D0",
+      "checkpoint": "21e98088d1b0204668658a7c729af49130c08f0f01fdf1dcde9ab15f7aac8fa0",
+      "metric_max_abs_error": 0.0
+    },
+    {
+      "seed": 202,
+      "arm": "D_CE",
+      "checkpoint": "419abe84554f1a2910cdc5d07337c89739f473bc0b2b89fd20635fb42b490608",
+      "metric_max_abs_error": 0.0
+    },
+    {
+      "seed": 202,
+      "arm": "D_KD",
+      "checkpoint": "6016a8fdb08197af6b3f15d18921e2533820791ef4dcde97cd2ace2cf02fd599",
+      "metric_max_abs_error": 0.0
+    },
+    {
+      "seed": 203,
+      "arm": "D0",
+      "checkpoint": "df0c818c6e8679fe7399a9b1854df5c88e00812caf4ada50f3e51db44a5ee7d5",
+      "metric_max_abs_error": 0.0
+    },
+    {
+      "seed": 203,
+      "arm": "D_CE",
+      "checkpoint": "f9f74450cfe4765aefa8916a679d301e356150a2a119b4c4a8df29bb88e3f80f",
+      "metric_max_abs_error": 0.0
+    },
+    {
+      "seed": 203,
+      "arm": "D_KD",
+      "checkpoint": "cba5ad6c5af63411437583491dee1fc2c1e0492ca9a7b8aeb650f0f62d6e374b",
+      "metric_max_abs_error": 0.0
+    },
+    {
+      "seed": 204,
+      "arm": "D0",
+      "checkpoint": "9aae560318de04df646547c755be81de8d3c6b3ea9cca6a6297ef3203f150e7a",
+      "metric_max_abs_error": 0.0
+    },
+    {
+      "seed": 204,
+      "arm": "D_CE",
+      "checkpoint": "d72b123a68372fab4fdafc08ebf884e48074c59a47fb073b149d588114fb22b8",
+      "metric_max_abs_error": 0.0
+    },
+    {
+      "seed": 204,
+      "arm": "D_KD",
+      "checkpoint": "4d98ab619f3c57e5dda7f1d32ddfb0adb53ceb537cd59173b5bd84130dcf1147",
+      "metric_max_abs_error": 0.0
+    },
+    {
+      "seed": 205,
+      "arm": "D0",
+      "checkpoint": "4bfd2ddcf1d2740ad0deb68a387bea3a80175758c0bac28af96e8e9ec1896c3d",
+      "metric_max_abs_error": 0.0
+    },
+    {
+      "seed": 205,
+      "arm": "D_CE",
+      "checkpoint": "6764e3897d1aff3a8cb07966dad9f1dfa357ffa40af112af42a4979ea649c2fd",
+      "metric_max_abs_error": 0.0
+    },
+    {
+      "seed": 205,
+      "arm": "D_KD",
+      "checkpoint": "c3a123d815f12ff44e12ec989ca6a3143769feebdeaa44d637afb9e5cb392d07",
+      "metric_max_abs_error": 0.0
+    }
+  ],
+  "rows_february": 4000,
+  "note": "Same machine & software; full from-January retraining is seed 201 only."
+}

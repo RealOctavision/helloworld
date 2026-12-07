@@ -1,0 +1,144 @@
+{
+  "provenance": {
+    "prepared_npz_hashes_verified": 20,
+    "checkpoint_hashes_verified": 30
+  },
+  "202501->202504": {
+    "seed": 801,
+    "models": {
+      "raw": {
+        "stored_matches_fresh_rounded_eval": true,
+        "stored_matches_fresh_rounded_val": true,
+        "max_quantization_error": 0.0078105926513671875,
+        "raw_argmax_changed_by_quantization": 61,
+        "temperatures": {
+          "fp32": 1.0871072132797417,
+          "quantized": 1.0871072132797417,
+          "stored": 1.0871072132797417
+        }
+      },
+      "drop_long": {
+        "stored_matches_fresh_rounded_eval": true,
+        "stored_matches_fresh_rounded_val": true,
+        "max_quantization_error": 0.0077342987060546875,
+        "raw_argmax_changed_by_quantization": 59,
+        "temperatures": {
+          "fp32": 1.0871072132797417,
+          "quantized": 1.0871072132797417,
+          "stored": 1.0871072132797417
+        }
+      }
+    },
+    "metrics": {
+      "fp32": {
+        "raw_f1": 52.184334669093516,
+        "ensemble_f1": 55.913454385895925,
+        "method_f1": 58.664802354657866
+      },
+      "quantized": {
+        "raw_f1": 52.188022188512285,
+        "ensemble_f1": 55.91486057045601,
+        "method_f1": 58.66399101271056
+      },
+      "stored": {
+        "raw_f1": 52.188022188512285,
+        "ensemble_f1": 55.91486057045601,
+        "method_f1": 58.66399101271056
+      }
+    },
+    "method_predictions_changed_by_quantization": 19,
+    "seconds": 105.29023920791224
+  },
+  "202407->202410": {
+    "seed": 801,
+    "models": {
+      "raw": {
+        "stored_matches_fresh_rounded_eval": true,
+        "stored_matches_fresh_rounded_val": true,
+        "max_quantization_error": 0.0078125,
+        "raw_argmax_changed_by_quantization": 109,
+        "temperatures": {
+          "fp32": 1.0871072132797417,
+          "quantized": 1.0871072132797417,
+          "stored": 1.0871072132797417
+        }
+      },
+      "drop_long": {
+        "stored_matches_fresh_rounded_eval": true,
+        "stored_matches_fresh_rounded_val": true,
+        "max_quantization_error": 0.00780487060546875,
+        "raw_argmax_changed_by_quantization": 121,
+        "temperatures": {
+          "fp32": 1.1402016844582339,
+          "quantized": 1.1402016844582339,
+          "stored": 1.1402016844582339
+        }
+      }
+    },
+    "metrics": {
+      "fp32": {
+        "raw_f1": 55.458161127893014,
+        "ensemble_f1": 56.917502132122245,
+        "method_f1": 59.09128591263476
+      },
+      "quantized": {
+        "raw_f1": 55.45851075692192,
+        "ensemble_f1": 56.91762932313972,
+        "method_f1": 59.091800317803546
+      },
+      "stored": {
+        "raw_f1": 55.45851075692192,
+        "ensemble_f1": 56.91762932313972,
+        "method_f1": 59.091800317803546
+      }
+    },
+    "method_predictions_changed_by_quantization": 42,
+    "seconds": 122.21218695899006
+  },
+  "202503->202504": {
+    "seed": 801,
+    "models": {
+      "raw": {
+        "stored_matches_fresh_rounded_eval": true,
+        "stored_matches_fresh_rounded_val": true,
+        "max_quantization_error": 0.007808685302734375,
+        "raw_argmax_changed_by_quantization": 50,
+        "temperatures": {
+          "fp32": 1.0871072132797417,
+          "quantized": 1.0871072132797417,
+          "stored": 1.0871072132797417
+        }
+      },
+      "drop_long": {
+        "stored_matches_fresh_rounded_eval": true,
+        "stored_matches_fresh_rounded_val": true,
+        "max_quantization_error": 0.0078125,
+        "raw_argmax_changed_by_quantization": 74,
+        "temperatures": {
+          "fp32": 1.1958892971735384,
+          "quantized": 1.1958892971735384,
+          "stored": 1.1958892971735384
+        }
+      }
+    },
+    "metrics": {
+      "fp32": {
+        "raw_f1": 66.81021525540454,
+        "ensemble_f1": 67.07593505120151,
+        "method_f1": 69.10120252038354
+      },
+      "quantized": {
+        "raw_f1": 66.80593401733182,
+        "ensemble_f1": 67.07664191995647,
+        "method_f1": 69.10073075552832
+      },
+      "stored": {
+        "raw_f1": 66.80593401733182,
+        "ensemble_f1": 67.07664191995647,
+        "method_f1": 69.10073075552832
+      }
+    },
+    "method_predictions_changed_by_quantization": 15,
+    "seconds": 55.10771066695452
+  }
+}

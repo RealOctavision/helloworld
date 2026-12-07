@@ -1,0 +1,1242 @@
+{
+  "no_ipt": {
+    "split": "full selection only",
+    "macro_f1": 0.8514594902878794,
+    "services": {
+      "google-drive": {
+        "support": 820,
+        "precision": 0.6590509666080844,
+        "recall": 0.4573170731707317,
+        "f1": 0.5399568034557235,
+        "median_length": 30.0,
+        "short_fraction": 0.024390243902439025,
+        "false_negative_targets": [
+          {
+            "service": "google-www",
+            "rows": 106
+          },
+          {
+            "service": "youtube",
+            "rows": 106
+          },
+          {
+            "service": "google-background",
+            "rows": 81
+          },
+          {
+            "service": "google-ads",
+            "rows": 51
+          },
+          {
+            "service": "google-play",
+            "rows": 47
+          }
+        ],
+        "false_positive_sources": [
+          {
+            "service": "google-play",
+            "rows": 51
+          },
+          {
+            "service": "youtube",
+            "rows": 43
+          },
+          {
+            "service": "google-background",
+            "rows": 29
+          },
+          {
+            "service": "google-calendar",
+            "rows": 22
+          },
+          {
+            "service": "google-services",
+            "rows": 16
+          }
+        ],
+        "length_groups": [
+          {
+            "group": 0,
+            "support": 20,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "group": 1,
+            "support": 44,
+            "precision": 0.5454545454545454,
+            "recall": 0.13636363636363635,
+            "f1": 0.21818181818181817
+          },
+          {
+            "group": 2,
+            "support": 246,
+            "precision": 0.87248322147651,
+            "recall": 0.5284552845528455,
+            "f1": 0.6582278481012658
+          },
+          {
+            "group": 3,
+            "support": 510,
+            "precision": 0.5843520782396088,
+            "recall": 0.46862745098039216,
+            "f1": 0.5201305767138193
+          }
+        ]
+      },
+      "google-docs": {
+        "support": 1068,
+        "precision": 0.8728414442700158,
+        "recall": 0.5205992509363296,
+        "f1": 0.6521994134897361,
+        "median_length": 30.0,
+        "short_fraction": 0.0018726591760299626,
+        "false_negative_targets": [
+          {
+            "service": "youtube",
+            "rows": 180
+          },
+          {
+            "service": "google-www",
+            "rows": 144
+          },
+          {
+            "service": "google-background",
+            "rows": 90
+          },
+          {
+            "service": "google-ads",
+            "rows": 30
+          },
+          {
+            "service": "google-play",
+            "rows": 18
+          }
+        ],
+        "false_positive_sources": [
+          {
+            "service": "youtube",
+            "rows": 26
+          },
+          {
+            "service": "google-background",
+            "rows": 17
+          },
+          {
+            "service": "google-www",
+            "rows": 10
+          },
+          {
+            "service": "google-play",
+            "rows": 8
+          },
+          {
+            "service": "google-services",
+            "rows": 8
+          }
+        ],
+        "length_groups": [
+          {
+            "group": 0,
+            "support": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "group": 1,
+            "support": 37,
+            "precision": 0.9090909090909091,
+            "recall": 0.2702702702702703,
+            "f1": 0.4166666666666667
+          },
+          {
+            "group": 2,
+            "support": 339,
+            "precision": 0.9780701754385965,
+            "recall": 0.6578171091445427,
+            "f1": 0.7865961199294532
+          },
+          {
+            "group": 3,
+            "support": 690,
+            "precision": 0.8115577889447236,
+            "recall": 0.4681159420289855,
+            "f1": 0.59375
+          }
+        ]
+      },
+      "google-translate": {
+        "support": 1448,
+        "precision": 0.6879139072847682,
+        "recall": 0.5738950276243094,
+        "f1": 0.6257530120481928,
+        "median_length": 25.0,
+        "short_fraction": 0.008287292817679558,
+        "false_negative_targets": [
+          {
+            "service": "google-background",
+            "rows": 205
+          },
+          {
+            "service": "google-ads",
+            "rows": 159
+          },
+          {
+            "service": "google-www",
+            "rows": 69
+          },
+          {
+            "service": "default-background",
+            "rows": 38
+          },
+          {
+            "service": "youtube",
+            "rows": 35
+          }
+        ],
+        "false_positive_sources": [
+          {
+            "service": "default-background",
+            "rows": 208
+          },
+          {
+            "service": "google-background",
+            "rows": 79
+          },
+          {
+            "service": "google-ads",
+            "rows": 25
+          },
+          {
+            "service": "google-www",
+            "rows": 22
+          },
+          {
+            "service": "google-authentication",
+            "rows": 11
+          }
+        ],
+        "length_groups": [
+          {
+            "group": 0,
+            "support": 12,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "group": 1,
+            "support": 385,
+            "precision": 0.6706443914081146,
+            "recall": 0.7298701298701299,
+            "f1": 0.6990049751243781
+          },
+          {
+            "group": 2,
+            "support": 451,
+            "precision": 0.6889460154241646,
+            "recall": 0.5942350332594235,
+            "f1": 0.638095238095238
+          },
+          {
+            "group": 3,
+            "support": 600,
+            "precision": 0.706766917293233,
+            "recall": 0.47,
+            "f1": 0.5645645645645646
+          }
+        ]
+      },
+      "google-imasdk": {
+        "support": 1064,
+        "precision": 0.4844144903117102,
+        "recall": 0.5404135338345865,
+        "f1": 0.5108840515326522,
+        "median_length": 25.0,
+        "short_fraction": 0.08176691729323309,
+        "false_negative_targets": [
+          {
+            "service": "google-fonts",
+            "rows": 165
+          },
+          {
+            "service": "google-ads",
+            "rows": 154
+          },
+          {
+            "service": "google-background",
+            "rows": 137
+          },
+          {
+            "service": "youtube",
+            "rows": 18
+          },
+          {
+            "service": "google-www",
+            "rows": 6
+          }
+        ],
+        "false_positive_sources": [
+          {
+            "service": "google-background",
+            "rows": 336
+          },
+          {
+            "service": "google-fonts",
+            "rows": 112
+          },
+          {
+            "service": "google-www",
+            "rows": 66
+          },
+          {
+            "service": "google-ads",
+            "rows": 40
+          },
+          {
+            "service": "google-translate",
+            "rows": 21
+          }
+        ],
+        "length_groups": [
+          {
+            "group": 0,
+            "support": 87,
+            "precision": 1.0,
+            "recall": 0.04597701149425287,
+            "f1": 0.08791208791208792
+          },
+          {
+            "group": 1,
+            "support": 211,
+            "precision": 0.5405405405405406,
+            "recall": 0.5687203791469194,
+            "f1": 0.5542725173210161
+          },
+          {
+            "group": 2,
+            "support": 293,
+            "precision": 0.40168539325842695,
+            "recall": 0.4880546075085324,
+            "f1": 0.4406779661016949
+          },
+          {
+            "group": 3,
+            "support": 473,
+            "precision": 0.509090909090909,
+            "recall": 0.6511627906976745,
+            "f1": 0.5714285714285714
+          }
+        ]
+      },
+      "usercentrics": {
+        "support": 273,
+        "precision": 0.37349397590361444,
+        "recall": 0.5677655677655677,
+        "f1": 0.45058139534883723,
+        "median_length": 21.0,
+        "short_fraction": 0.18315018315018314,
+        "false_negative_targets": [
+          {
+            "service": "default-background",
+            "rows": 106
+          },
+          {
+            "service": "spotify",
+            "rows": 7
+          },
+          {
+            "service": "google-www",
+            "rows": 2
+          },
+          {
+            "service": "openx",
+            "rows": 1
+          },
+          {
+            "service": "tiktok",
+            "rows": 1
+          }
+        ],
+        "false_positive_sources": [
+          {
+            "service": "default-background",
+            "rows": 242
+          },
+          {
+            "service": "google-play",
+            "rows": 16
+          },
+          {
+            "service": "spotify",
+            "rows": 1
+          },
+          {
+            "service": "google-background",
+            "rows": 1
+          }
+        ],
+        "length_groups": [
+          {
+            "group": 0,
+            "support": 50,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "group": 1,
+            "support": 54,
+            "precision": 0.25,
+            "recall": 0.5185185185185185,
+            "f1": 0.3373493975903614
+          },
+          {
+            "group": 2,
+            "support": 72,
+            "precision": 0.4,
+            "recall": 0.6944444444444444,
+            "f1": 0.5076142131979695
+          },
+          {
+            "group": 3,
+            "support": 97,
+            "precision": 0.4350282485875706,
+            "recall": 0.7938144329896907,
+            "f1": 0.5620437956204379
+          }
+        ]
+      },
+      "facebook-messenger": {
+        "support": 145,
+        "precision": 0.6459627329192547,
+        "recall": 0.7172413793103448,
+        "f1": 0.6797385620915033,
+        "median_length": 30.0,
+        "short_fraction": 0.0,
+        "false_negative_targets": [
+          {
+            "service": "facebook-web",
+            "rows": 22
+          },
+          {
+            "service": "instagram",
+            "rows": 6
+          },
+          {
+            "service": "default-background",
+            "rows": 5
+          },
+          {
+            "service": "facebook-connect",
+            "rows": 3
+          },
+          {
+            "service": "facebook-graph",
+            "rows": 2
+          }
+        ],
+        "false_positive_sources": [
+          {
+            "service": "facebook-web",
+            "rows": 42
+          },
+          {
+            "service": "instagram",
+            "rows": 12
+          },
+          {
+            "service": "default-background",
+            "rows": 2
+          },
+          {
+            "service": "facebook-graph",
+            "rows": 1
+          }
+        ],
+        "length_groups": [
+          {
+            "group": 0,
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "group": 1,
+            "support": 2,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666
+          },
+          {
+            "group": 2,
+            "support": 63,
+            "precision": 0.6712328767123288,
+            "recall": 0.7777777777777778,
+            "f1": 0.7205882352941176
+          },
+          {
+            "group": 3,
+            "support": 80,
+            "precision": 0.6206896551724138,
+            "recall": 0.675,
+            "f1": 0.6467065868263473
+          }
+        ]
+      },
+      "dm-de": {
+        "support": 80,
+        "precision": 0.8596491228070176,
+        "recall": 0.6125,
+        "f1": 0.7153284671532847,
+        "median_length": 24.0,
+        "short_fraction": 0.0625,
+        "false_negative_targets": [
+          {
+            "service": "default-background",
+            "rows": 30
+          },
+          {
+            "service": "spotify",
+            "rows": 1
+          }
+        ],
+        "false_positive_sources": [
+          {
+            "service": "default-background",
+            "rows": 8
+          }
+        ],
+        "length_groups": [
+          {
+            "group": 0,
+            "support": 5,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "group": 1,
+            "support": 24,
+            "precision": 1.0,
+            "recall": 0.8333333333333334,
+            "f1": 0.9090909090909091
+          },
+          {
+            "group": 2,
+            "support": 21,
+            "precision": 0.9166666666666666,
+            "recall": 0.5238095238095238,
+            "f1": 0.6666666666666666
+          },
+          {
+            "group": 3,
+            "support": 30,
+            "precision": 0.72,
+            "recall": 0.6,
+            "f1": 0.6545454545454545
+          }
+        ]
+      },
+      "google-fonts": {
+        "support": 15212,
+        "precision": 0.6987951807228916,
+        "recall": 0.78161977386274,
+        "f1": 0.7378905886368573,
+        "median_length": 21.0,
+        "short_fraction": 0.048119905337891136,
+        "false_negative_targets": [
+          {
+            "service": "google-ads",
+            "rows": 1207
+          },
+          {
+            "service": "google-gstatic",
+            "rows": 974
+          },
+          {
+            "service": "google-background",
+            "rows": 505
+          },
+          {
+            "service": "google-www",
+            "rows": 164
+          },
+          {
+            "service": "default-background",
+            "rows": 159
+          }
+        ],
+        "false_positive_sources": [
+          {
+            "service": "google-gstatic",
+            "rows": 2094
+          },
+          {
+            "service": "google-background",
+            "rows": 1159
+          },
+          {
+            "service": "google-ads",
+            "rows": 508
+          },
+          {
+            "service": "google-play",
+            "rows": 299
+          },
+          {
+            "service": "youtube",
+            "rows": 219
+          }
+        ],
+        "length_groups": [
+          {
+            "group": 0,
+            "support": 732,
+            "precision": 0.5400696864111498,
+            "recall": 0.21174863387978143,
+            "f1": 0.3042198233562316
+          },
+          {
+            "group": 1,
+            "support": 4836,
+            "precision": 0.7347087821800256,
+            "recall": 0.8320926385442514,
+            "f1": 0.7803742848831572
+          },
+          {
+            "group": 2,
+            "support": 3853,
+            "precision": 0.6540244416350611,
+            "recall": 0.8056060212821178,
+            "f1": 0.7219444121409466
+          },
+          {
+            "group": 3,
+            "support": 5791,
+            "precision": 0.7082244427363567,
+            "recall": 0.7955448109134865,
+            "f1": 0.7493493819128172
+          }
+        ]
+      }
+    }
+  },
+  "with_ipt": {
+    "split": "full selection only",
+    "macro_f1": 0.8639385281396227,
+    "services": {
+      "google-drive": {
+        "support": 820,
+        "precision": 0.694300518134715,
+        "recall": 0.4902439024390244,
+        "f1": 0.5746962115796997,
+        "median_length": 30.0,
+        "short_fraction": 0.024390243902439025,
+        "false_negative_targets": [
+          {
+            "service": "youtube",
+            "rows": 106
+          },
+          {
+            "service": "google-background",
+            "rows": 91
+          },
+          {
+            "service": "google-www",
+            "rows": 70
+          },
+          {
+            "service": "google-ads",
+            "rows": 60
+          },
+          {
+            "service": "google-play",
+            "rows": 40
+          }
+        ],
+        "false_positive_sources": [
+          {
+            "service": "google-background",
+            "rows": 52
+          },
+          {
+            "service": "google-play",
+            "rows": 48
+          },
+          {
+            "service": "youtube",
+            "rows": 25
+          },
+          {
+            "service": "google-calendar",
+            "rows": 16
+          },
+          {
+            "service": "google-docs",
+            "rows": 12
+          }
+        ],
+        "length_groups": [
+          {
+            "group": 0,
+            "support": 20,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "group": 1,
+            "support": 44,
+            "precision": 0.625,
+            "recall": 0.22727272727272727,
+            "f1": 0.3333333333333333
+          },
+          {
+            "group": 2,
+            "support": 246,
+            "precision": 0.8782051282051282,
+            "recall": 0.556910569105691,
+            "f1": 0.681592039800995
+          },
+          {
+            "group": 3,
+            "support": 510,
+            "precision": 0.6265356265356266,
+            "recall": 0.5,
+            "f1": 0.5561613958560524
+          }
+        ]
+      },
+      "google-docs": {
+        "support": 1068,
+        "precision": 0.8346774193548387,
+        "recall": 0.5814606741573034,
+        "f1": 0.6854304635761589,
+        "median_length": 30.0,
+        "short_fraction": 0.0018726591760299626,
+        "false_negative_targets": [
+          {
+            "service": "youtube",
+            "rows": 155
+          },
+          {
+            "service": "google-background",
+            "rows": 114
+          },
+          {
+            "service": "google-www",
+            "rows": 100
+          },
+          {
+            "service": "google-ads",
+            "rows": 23
+          },
+          {
+            "service": "google-play",
+            "rows": 13
+          }
+        ],
+        "false_positive_sources": [
+          {
+            "service": "google-background",
+            "rows": 35
+          },
+          {
+            "service": "youtube",
+            "rows": 27
+          },
+          {
+            "service": "google-services",
+            "rows": 13
+          },
+          {
+            "service": "google-www",
+            "rows": 10
+          },
+          {
+            "service": "google-play",
+            "rows": 10
+          }
+        ],
+        "length_groups": [
+          {
+            "group": 0,
+            "support": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "group": 1,
+            "support": 37,
+            "precision": 1.0,
+            "recall": 0.2702702702702703,
+            "f1": 0.425531914893617
+          },
+          {
+            "group": 2,
+            "support": 339,
+            "precision": 0.9578059071729957,
+            "recall": 0.6696165191740413,
+            "f1": 0.7881944444444444
+          },
+          {
+            "group": 3,
+            "support": 690,
+            "precision": 0.772635814889336,
+            "recall": 0.5565217391304348,
+            "f1": 0.6470092670598147
+          }
+        ]
+      },
+      "google-translate": {
+        "support": 1448,
+        "precision": 0.7154088050314465,
+        "recall": 0.6284530386740331,
+        "f1": 0.6691176470588235,
+        "median_length": 25.0,
+        "short_fraction": 0.008287292817679558,
+        "false_negative_targets": [
+          {
+            "service": "google-background",
+            "rows": 187
+          },
+          {
+            "service": "google-ads",
+            "rows": 137
+          },
+          {
+            "service": "youtube",
+            "rows": 46
+          },
+          {
+            "service": "default-background",
+            "rows": 44
+          },
+          {
+            "service": "google-www",
+            "rows": 36
+          }
+        ],
+        "false_positive_sources": [
+          {
+            "service": "default-background",
+            "rows": 208
+          },
+          {
+            "service": "google-background",
+            "rows": 72
+          },
+          {
+            "service": "google-ads",
+            "rows": 26
+          },
+          {
+            "service": "google-www",
+            "rows": 21
+          },
+          {
+            "service": "google-play",
+            "rows": 8
+          }
+        ],
+        "length_groups": [
+          {
+            "group": 0,
+            "support": 12,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "group": 1,
+            "support": 385,
+            "precision": 0.6635294117647059,
+            "recall": 0.7324675324675325,
+            "f1": 0.6962962962962963
+          },
+          {
+            "group": 2,
+            "support": 451,
+            "precision": 0.7344913151364765,
+            "recall": 0.656319290465632,
+            "f1": 0.6932084309133489
+          },
+          {
+            "group": 3,
+            "support": 600,
+            "precision": 0.7477477477477478,
+            "recall": 0.5533333333333333,
+            "f1": 0.6360153256704981
+          }
+        ]
+      },
+      "google-imasdk": {
+        "support": 1064,
+        "precision": 0.533197139938713,
+        "recall": 0.4906015037593985,
+        "f1": 0.5110132158590308,
+        "median_length": 25.0,
+        "short_fraction": 0.08176691729323309,
+        "false_negative_targets": [
+          {
+            "service": "google-background",
+            "rows": 181
+          },
+          {
+            "service": "google-ads",
+            "rows": 174
+          },
+          {
+            "service": "google-fonts",
+            "rows": 154
+          },
+          {
+            "service": "youtube",
+            "rows": 22
+          },
+          {
+            "service": "google-gstatic",
+            "rows": 6
+          }
+        ],
+        "false_positive_sources": [
+          {
+            "service": "google-background",
+            "rows": 236
+          },
+          {
+            "service": "google-fonts",
+            "rows": 95
+          },
+          {
+            "service": "google-www",
+            "rows": 60
+          },
+          {
+            "service": "google-ads",
+            "rows": 26
+          },
+          {
+            "service": "google-translate",
+            "rows": 15
+          }
+        ],
+        "length_groups": [
+          {
+            "group": 0,
+            "support": 87,
+            "precision": 1.0,
+            "recall": 0.011494252873563218,
+            "f1": 0.022727272727272728
+          },
+          {
+            "group": 1,
+            "support": 211,
+            "precision": 0.6052631578947368,
+            "recall": 0.43601895734597157,
+            "f1": 0.5068870523415978
+          },
+          {
+            "group": 2,
+            "support": 293,
+            "precision": 0.41739130434782606,
+            "recall": 0.49146757679180886,
+            "f1": 0.45141065830721006
+          },
+          {
+            "group": 3,
+            "support": 473,
+            "precision": 0.5925155925155925,
+            "recall": 0.6025369978858351,
+            "f1": 0.5974842767295597
+          }
+        ]
+      },
+      "usercentrics": {
+        "support": 273,
+        "precision": 0.46779661016949153,
+        "recall": 0.5054945054945055,
+        "f1": 0.4859154929577465,
+        "median_length": 21.0,
+        "short_fraction": 0.18315018315018314,
+        "false_negative_targets": [
+          {
+            "service": "default-background",
+            "rows": 118
+          },
+          {
+            "service": "spotify",
+            "rows": 10
+          },
+          {
+            "service": "google-ads",
+            "rows": 3
+          },
+          {
+            "service": "google-play",
+            "rows": 2
+          },
+          {
+            "service": "openx",
+            "rows": 1
+          }
+        ],
+        "false_positive_sources": [
+          {
+            "service": "default-background",
+            "rows": 152
+          },
+          {
+            "service": "google-play",
+            "rows": 5
+          }
+        ],
+        "length_groups": [
+          {
+            "group": 0,
+            "support": 50,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "group": 1,
+            "support": 54,
+            "precision": 0.4444444444444444,
+            "recall": 0.2962962962962963,
+            "f1": 0.35555555555555557
+          },
+          {
+            "group": 2,
+            "support": 72,
+            "precision": 0.5454545454545454,
+            "recall": 0.6666666666666666,
+            "f1": 0.6
+          },
+          {
+            "group": 3,
+            "support": 97,
+            "precision": 0.43529411764705883,
+            "recall": 0.7628865979381443,
+            "f1": 0.5543071161048689
+          }
+        ]
+      },
+      "facebook-messenger": {
+        "support": 145,
+        "precision": 0.782608695652174,
+        "recall": 0.6206896551724138,
+        "f1": 0.6923076923076923,
+        "median_length": 30.0,
+        "short_fraction": 0.0,
+        "false_negative_targets": [
+          {
+            "service": "facebook-web",
+            "rows": 44
+          },
+          {
+            "service": "instagram",
+            "rows": 4
+          },
+          {
+            "service": "facebook-graph",
+            "rows": 3
+          },
+          {
+            "service": "facebook-connect",
+            "rows": 2
+          },
+          {
+            "service": "facebook-media",
+            "rows": 2
+          }
+        ],
+        "false_positive_sources": [
+          {
+            "service": "facebook-web",
+            "rows": 20
+          },
+          {
+            "service": "instagram",
+            "rows": 3
+          },
+          {
+            "service": "facebook-graph",
+            "rows": 2
+          }
+        ],
+        "length_groups": [
+          {
+            "group": 0,
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "group": 1,
+            "support": 2,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666
+          },
+          {
+            "group": 2,
+            "support": 63,
+            "precision": 0.8070175438596491,
+            "recall": 0.7301587301587301,
+            "f1": 0.7666666666666667
+          },
+          {
+            "group": 3,
+            "support": 80,
+            "precision": 0.7543859649122807,
+            "recall": 0.5375,
+            "f1": 0.6277372262773723
+          }
+        ]
+      },
+      "dm-de": {
+        "support": 80,
+        "precision": 0.890625,
+        "recall": 0.7125,
+        "f1": 0.7916666666666666,
+        "median_length": 24.0,
+        "short_fraction": 0.0625,
+        "false_negative_targets": [
+          {
+            "service": "default-background",
+            "rows": 22
+          },
+          {
+            "service": "spotify",
+            "rows": 1
+          }
+        ],
+        "false_positive_sources": [
+          {
+            "service": "default-background",
+            "rows": 7
+          }
+        ],
+        "length_groups": [
+          {
+            "group": 0,
+            "support": 5,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          {
+            "group": 1,
+            "support": 24,
+            "precision": 1.0,
+            "recall": 0.9583333333333334,
+            "f1": 0.9787234042553191
+          },
+          {
+            "group": 2,
+            "support": 21,
+            "precision": 0.8823529411764706,
+            "recall": 0.7142857142857143,
+            "f1": 0.7894736842105263
+          },
+          {
+            "group": 3,
+            "support": 30,
+            "precision": 0.7916666666666666,
+            "recall": 0.6333333333333333,
+            "f1": 0.7037037037037037
+          }
+        ]
+      },
+      "google-fonts": {
+        "support": 15212,
+        "precision": 0.7267964994453346,
+        "recall": 0.7752432290297134,
+        "f1": 0.7502385647941981,
+        "median_length": 21.0,
+        "short_fraction": 0.048119905337891136,
+        "false_negative_targets": [
+          {
+            "service": "google-ads",
+            "rows": 1390
+          },
+          {
+            "service": "google-gstatic",
+            "rows": 849
+          },
+          {
+            "service": "google-background",
+            "rows": 611
+          },
+          {
+            "service": "youtube",
+            "rows": 173
+          },
+          {
+            "service": "default-background",
+            "rows": 115
+          }
+        ],
+        "false_positive_sources": [
+          {
+            "service": "google-gstatic",
+            "rows": 2036
+          },
+          {
+            "service": "google-background",
+            "rows": 991
+          },
+          {
+            "service": "google-ads",
+            "rows": 360
+          },
+          {
+            "service": "google-play",
+            "rows": 209
+          },
+          {
+            "service": "youtube",
+            "rows": 177
+          }
+        ],
+        "length_groups": [
+          {
+            "group": 0,
+            "support": 732,
+            "precision": 0.5576923076923077,
+            "recall": 0.19808743169398907,
+            "f1": 0.2923387096774194
+          },
+          {
+            "group": 1,
+            "support": 4836,
+            "precision": 0.8142334981724361,
+            "recall": 0.7830851943755169,
+            "f1": 0.7983556445662485
+          },
+          {
+            "group": 2,
+            "support": 3853,
+            "precision": 0.6499490316004077,
+            "recall": 0.8274072151570205,
+            "f1": 0.7280200959123088
+          },
+          {
+            "group": 3,
+            "support": 5791,
+            "precision": 0.7290171606864274,
+            "recall": 0.8069418062510793,
+            "f1": 0.7660027866568314
+          }
+        ]
+      }
+    }
+  }
+}

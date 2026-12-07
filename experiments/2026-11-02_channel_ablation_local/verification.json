@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "completed_fits": 20,
+  "monthly_evaluations": 60,
+  "artifacts_checked": 222,
+  "same_initial_state_per_seed": true,
+  "same_eval_ids_all_conditions": true,
+  "january_train_eval_disjoint": true,
+  "predictions_recomputed": true,
+  "report_sha256": "5022de88ea599c48c35a0dfde25085767bdb325af715237d7382ecaab187a59f"
+}

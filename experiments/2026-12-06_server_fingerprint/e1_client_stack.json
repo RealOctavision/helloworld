@@ -1,0 +1,1146 @@
+{
+ "n_rows": {
+  "source": 43416,
+  "target": 25073
+ },
+ "stacks": {
+  "0": {
+   "alps": false,
+   "ech": false,
+   "first": 1200,
+   "qver": "v1",
+   "share_src": 0.4174,
+   "share_tgt": 0.7431
+  },
+  "3": {
+   "alps": false,
+   "ech": false,
+   "first": 1252,
+   "qver": "v1",
+   "share_src": 0.0942,
+   "share_tgt": 0.0091
+  },
+  "5": {
+   "alps": false,
+   "ech": false,
+   "first": 1232,
+   "qver": "v1",
+   "share_src": 0.0113,
+   "share_tgt": 0.0014
+  },
+  "7": {
+   "alps": false,
+   "ech": false,
+   "first": 1357,
+   "qver": "v1",
+   "share_src": 0.0169,
+   "share_tgt": 0.0238
+  },
+  "11": {
+   "alps": false,
+   "ech": true,
+   "first": 1252,
+   "qver": "v1",
+   "share_src": 0.0529,
+   "share_tgt": 0.0044
+  },
+  "15": {
+   "alps": true,
+   "ech": false,
+   "first": 1250,
+   "qver": "v1",
+   "share_src": 0.0842,
+   "share_tgt": 0.1228
+  },
+  "22": {
+   "alps": true,
+   "ech": true,
+   "first": 1250,
+   "qver": "v1",
+   "share_src": 0.2686,
+   "share_tgt": 0.0588
+  },
+  "23": {
+   "alps": true,
+   "ech": true,
+   "first": 1230,
+   "qver": "v1",
+   "share_src": 0.0208,
+   "share_tgt": 0.0056
+  },
+  "24": {
+   "alps": true,
+   "ech": true,
+   "first": "other",
+   "qver": "v1",
+   "share_src": 0.0105,
+   "share_tgt": 0.0016
+  }
+ },
+ "runs": {
+  "pw815": {
+   "D1_stack": {
+    "acc_src": 91.4,
+    "acc_tgt": 73.2,
+    "change": -18.2,
+    "composition": -1.71,
+    "within": -16.49,
+    "composition_share": 0.094,
+    "composition_ci": [
+     -2.17,
+     -1.26
+    ],
+    "within_ci": [
+     -17.3,
+     -15.74
+    ],
+    "unmatched_tgt_mass": 0.0,
+    "unmatched_src_mass": 0.0
+   },
+   "D2_stack_x_service": {
+    "acc_src": 91.4,
+    "acc_tgt": 73.2,
+    "change": -18.2,
+    "composition": -0.86,
+    "within": -17.35,
+    "composition_share": 0.047,
+    "composition_ci": [
+     -1.44,
+     -0.22
+    ],
+    "within_ci": [
+     -18.05,
+     -16.56
+    ],
+    "unmatched_tgt_mass": 0.0039,
+    "unmatched_src_mass": 0.0056
+   },
+   "acc_by_stack": {
+    "0": [
+     91.3,
+     67.6
+    ],
+    "3": [
+     78.0,
+     73.1
+    ],
+    "5": [
+     76.5,
+     81.4
+    ],
+    "7": [
+     71.4,
+     75.8
+    ],
+    "11": [
+     80.4,
+     46.0
+    ],
+    "15": [
+     97.8,
+     97.0
+    ],
+    "22": [
+     98.4,
+     90.6
+    ],
+    "23": [
+     97.5,
+     94.8
+    ],
+    "24": [
+     96.2,
+     95.1
+    ]
+   }
+  },
+  "pw816": {
+   "D1_stack": {
+    "acc_src": 91.41,
+    "acc_tgt": 74.17,
+    "change": -17.23,
+    "composition": -1.25,
+    "within": -15.99,
+    "composition_share": 0.072,
+    "composition_ci": [
+     -1.68,
+     -0.8
+    ],
+    "within_ci": [
+     -16.83,
+     -15.18
+    ],
+    "unmatched_tgt_mass": 0.0,
+    "unmatched_src_mass": 0.0
+   },
+   "D2_stack_x_service": {
+    "acc_src": 91.41,
+    "acc_tgt": 74.17,
+    "change": -17.23,
+    "composition": -0.34,
+    "within": -16.9,
+    "composition_share": 0.02,
+    "composition_ci": [
+     -0.95,
+     0.2
+    ],
+    "within_ci": [
+     -17.75,
+     -16.01
+    ],
+    "unmatched_tgt_mass": 0.0039,
+    "unmatched_src_mass": 0.0056
+   },
+   "acc_by_stack": {
+    "0": [
+     91.5,
+     69.1
+    ],
+    "3": [
+     77.7,
+     73.9
+    ],
+    "5": [
+     76.0,
+     81.4
+    ],
+    "7": [
+     71.1,
+     76.6
+    ],
+    "11": [
+     79.6,
+     47.1
+    ],
+    "15": [
+     97.9,
+     96.9
+    ],
+    "22": [
+     98.3,
+     89.2
+    ],
+    "23": [
+     97.3,
+     90.1
+    ],
+    "24": [
+     96.5,
+     94.8
+    ]
+   }
+  },
+  "pw817": {
+   "D1_stack": {
+    "acc_src": 91.51,
+    "acc_tgt": 72.83,
+    "change": -18.68,
+    "composition": -1.9,
+    "within": -16.78,
+    "composition_share": 0.102,
+    "composition_ci": [
+     -2.32,
+     -1.46
+    ],
+    "within_ci": [
+     -17.54,
+     -16.06
+    ],
+    "unmatched_tgt_mass": 0.0,
+    "unmatched_src_mass": 0.0
+   },
+   "D2_stack_x_service": {
+    "acc_src": 91.51,
+    "acc_tgt": 72.83,
+    "change": -18.68,
+    "composition": -0.99,
+    "within": -17.69,
+    "composition_share": 0.053,
+    "composition_ci": [
+     -1.72,
+     -0.4
+    ],
+    "within_ci": [
+     -18.47,
+     -16.79
+    ],
+    "unmatched_tgt_mass": 0.0039,
+    "unmatched_src_mass": 0.0056
+   },
+   "acc_by_stack": {
+    "0": [
+     91.2,
+     67.2
+    ],
+    "3": [
+     79.1,
+     74.4
+    ],
+    "5": [
+     77.5,
+     76.9
+    ],
+    "7": [
+     72.5,
+     77.0
+    ],
+    "11": [
+     79.9,
+     50.9
+    ],
+    "15": [
+     97.7,
+     96.3
+    ],
+    "22": [
+     98.4,
+     90.4
+    ],
+    "23": [
+     97.7,
+     92.1
+    ],
+    "24": [
+     98.2,
+     94.9
+    ]
+   }
+  },
+  "pg815": {
+   "D1_stack": {
+    "acc_src": 91.66,
+    "acc_tgt": 73.92,
+    "change": -17.74,
+    "composition": -1.57,
+    "within": -16.16,
+    "composition_share": 0.089,
+    "composition_ci": [
+     -2.03,
+     -1.09
+    ],
+    "within_ci": [
+     -16.91,
+     -15.35
+    ],
+    "unmatched_tgt_mass": 0.0,
+    "unmatched_src_mass": 0.0
+   },
+   "D2_stack_x_service": {
+    "acc_src": 91.66,
+    "acc_tgt": 73.92,
+    "change": -17.74,
+    "composition": -0.83,
+    "within": -16.91,
+    "composition_share": 0.047,
+    "composition_ci": [
+     -1.42,
+     -0.27
+    ],
+    "within_ci": [
+     -17.7,
+     -15.88
+    ],
+    "unmatched_tgt_mass": 0.0039,
+    "unmatched_src_mass": 0.0056
+   },
+   "acc_by_stack": {
+    "0": [
+     91.4,
+     68.6
+    ],
+    "3": [
+     78.3,
+     73.8
+    ],
+    "5": [
+     76.5,
+     81.2
+    ],
+    "7": [
+     72.3,
+     76.9
+    ],
+    "11": [
+     80.9,
+     48.2
+    ],
+    "15": [
+     98.3,
+     96.8
+    ],
+    "22": [
+     98.5,
+     90.7
+    ],
+    "23": [
+     97.8,
+     92.7
+    ],
+    "24": [
+     98.1,
+     95.1
+    ]
+   }
+  },
+  "pg816": {
+   "D1_stack": {
+    "acc_src": 91.88,
+    "acc_tgt": 76.33,
+    "change": -15.55,
+    "composition": -1.11,
+    "within": -14.44,
+    "composition_share": 0.071,
+    "composition_ci": [
+     -1.53,
+     -0.65
+    ],
+    "within_ci": [
+     -14.96,
+     -13.93
+    ],
+    "unmatched_tgt_mass": 0.0,
+    "unmatched_src_mass": 0.0
+   },
+   "D2_stack_x_service": {
+    "acc_src": 91.88,
+    "acc_tgt": 76.33,
+    "change": -15.55,
+    "composition": -0.48,
+    "within": -15.07,
+    "composition_share": 0.031,
+    "composition_ci": [
+     -1.08,
+     0.01
+    ],
+    "within_ci": [
+     -15.58,
+     -14.42
+    ],
+    "unmatched_tgt_mass": 0.0039,
+    "unmatched_src_mass": 0.0056
+   },
+   "acc_by_stack": {
+    "0": [
+     91.8,
+     71.7
+    ],
+    "3": [
+     79.0,
+     76.3
+    ],
+    "5": [
+     77.5,
+     81.6
+    ],
+    "7": [
+     73.0,
+     78.2
+    ],
+    "11": [
+     80.9,
+     43.2
+    ],
+    "15": [
+     98.1,
+     97.0
+    ],
+    "22": [
+     98.5,
+     91.2
+    ],
+    "23": [
+     97.1,
+     92.4
+    ],
+    "24": [
+     97.9,
+     95.1
+    ]
+   }
+  },
+  "pg817": {
+   "D1_stack": {
+    "acc_src": 92.09,
+    "acc_tgt": 76.83,
+    "change": -15.25,
+    "composition": -1.02,
+    "within": -14.23,
+    "composition_share": 0.067,
+    "composition_ci": [
+     -1.57,
+     -0.55
+    ],
+    "within_ci": [
+     -14.92,
+     -13.46
+    ],
+    "unmatched_tgt_mass": 0.0,
+    "unmatched_src_mass": 0.0
+   },
+   "D2_stack_x_service": {
+    "acc_src": 92.09,
+    "acc_tgt": 76.83,
+    "change": -15.25,
+    "composition": -0.34,
+    "within": -14.91,
+    "composition_share": 0.022,
+    "composition_ci": [
+     -1.0,
+     0.25
+    ],
+    "within_ci": [
+     -15.6,
+     -14.13
+    ],
+    "unmatched_tgt_mass": 0.0039,
+    "unmatched_src_mass": 0.0056
+   },
+   "acc_by_stack": {
+    "0": [
+     91.8,
+     72.3
+    ],
+    "3": [
+     79.4,
+     73.4
+    ],
+    "5": [
+     77.2,
+     77.1
+    ],
+    "7": [
+     73.6,
+     78.6
+    ],
+    "11": [
+     81.8,
+     48.3
+    ],
+    "15": [
+     98.2,
+     97.1
+    ],
+    "22": [
+     98.7,
+     91.1
+    ],
+    "23": [
+     98.0,
+     92.4
+    ],
+    "24": [
+     99.0,
+     94.8
+    ]
+   }
+  },
+  "pw815w9": {
+   "D1_stack": {
+    "acc_src": 84.61,
+    "acc_tgt": 66.74,
+    "change": -17.87,
+    "composition": -1.28,
+    "within": -16.59,
+    "composition_share": 0.072,
+    "composition_ci": [
+     -1.86,
+     -0.7
+    ],
+    "within_ci": [
+     -17.61,
+     -15.59
+    ],
+    "unmatched_tgt_mass": 0.0,
+    "unmatched_src_mass": 0.0
+   },
+   "D2_stack_x_service": {
+    "acc_src": 84.61,
+    "acc_tgt": 66.74,
+    "change": -17.87,
+    "composition": -0.39,
+    "within": -17.48,
+    "composition_share": 0.022,
+    "composition_ci": [
+     -1.09,
+     0.17
+    ],
+    "within_ci": [
+     -18.46,
+     -16.45
+    ],
+    "unmatched_tgt_mass": 0.0039,
+    "unmatched_src_mass": 0.0056
+   },
+   "acc_by_stack": {
+    "0": [
+     85.4,
+     59.8
+    ],
+    "3": [
+     65.2,
+     64.2
+    ],
+    "5": [
+     65.2,
+     54.9
+    ],
+    "7": [
+     67.6,
+     73.6
+    ],
+    "11": [
+     51.1,
+     35.0
+    ],
+    "15": [
+     96.3,
+     95.0
+    ],
+    "22": [
+     94.9,
+     89.3
+    ],
+    "23": [
+     93.0,
+     92.0
+    ],
+    "24": [
+     92.6,
+     95.8
+    ]
+   }
+  },
+  "pw816w9": {
+   "D1_stack": {
+    "acc_src": 84.27,
+    "acc_tgt": 68.43,
+    "change": -15.84,
+    "composition": -0.6,
+    "within": -15.24,
+    "composition_share": 0.038,
+    "composition_ci": [
+     -1.16,
+     -0.0
+    ],
+    "within_ci": [
+     -16.09,
+     -14.43
+    ],
+    "unmatched_tgt_mass": 0.0,
+    "unmatched_src_mass": 0.0
+   },
+   "D2_stack_x_service": {
+    "acc_src": 84.27,
+    "acc_tgt": 68.43,
+    "change": -15.84,
+    "composition": 0.1,
+    "within": -15.94,
+    "composition_share": -0.007,
+    "composition_ci": [
+     -0.47,
+     0.8
+    ],
+    "within_ci": [
+     -16.81,
+     -15.13
+    ],
+    "unmatched_tgt_mass": 0.0039,
+    "unmatched_src_mass": 0.0056
+   },
+   "acc_by_stack": {
+    "0": [
+     84.8,
+     62.4
+    ],
+    "3": [
+     66.2,
+     62.8
+    ],
+    "5": [
+     64.2,
+     60.4
+    ],
+    "7": [
+     67.4,
+     72.5
+    ],
+    "11": [
+     51.2,
+     37.2
+    ],
+    "15": [
+     96.1,
+     95.1
+    ],
+    "22": [
+     94.3,
+     85.8
+    ],
+    "23": [
+     92.5,
+     89.0
+    ],
+    "24": [
+     93.2,
+     97.9
+    ]
+   }
+  },
+  "pw817w9": {
+   "D1_stack": {
+    "acc_src": 84.53,
+    "acc_tgt": 67.76,
+    "change": -16.77,
+    "composition": -0.79,
+    "within": -15.97,
+    "composition_share": 0.047,
+    "composition_ci": [
+     -1.36,
+     -0.19
+    ],
+    "within_ci": [
+     -16.74,
+     -15.24
+    ],
+    "unmatched_tgt_mass": 0.0,
+    "unmatched_src_mass": 0.0
+   },
+   "D2_stack_x_service": {
+    "acc_src": 84.53,
+    "acc_tgt": 67.76,
+    "change": -16.77,
+    "composition": -0.08,
+    "within": -16.69,
+    "composition_share": 0.004,
+    "composition_ci": [
+     -0.73,
+     0.45
+    ],
+    "within_ci": [
+     -17.39,
+     -15.89
+    ],
+    "unmatched_tgt_mass": 0.0039,
+    "unmatched_src_mass": 0.0056
+   },
+   "acc_by_stack": {
+    "0": [
+     85.2,
+     61.2
+    ],
+    "3": [
+     64.6,
+     63.1
+    ],
+    "5": [
+     68.2,
+     64.8
+    ],
+    "7": [
+     68.6,
+     72.2
+    ],
+    "11": [
+     52.3,
+     27.6
+    ],
+    "15": [
+     96.3,
+     95.3
+    ],
+    "22": [
+     94.3,
+     89.2
+    ],
+    "23": [
+     93.3,
+     87.5
+    ],
+    "24": [
+     94.7,
+     99.1
+    ]
+   }
+  },
+  "pg815w9": {
+   "D1_stack": {
+    "acc_src": 85.02,
+    "acc_tgt": 67.43,
+    "change": -17.59,
+    "composition": -0.49,
+    "within": -17.09,
+    "composition_share": 0.028,
+    "composition_ci": [
+     -1.2,
+     0.21
+    ],
+    "within_ci": [
+     -17.94,
+     -16.17
+    ],
+    "unmatched_tgt_mass": 0.0,
+    "unmatched_src_mass": 0.0
+   },
+   "D2_stack_x_service": {
+    "acc_src": 85.02,
+    "acc_tgt": 67.43,
+    "change": -17.59,
+    "composition": -0.07,
+    "within": -17.52,
+    "composition_share": 0.004,
+    "composition_ci": [
+     -0.75,
+     0.68
+    ],
+    "within_ci": [
+     -18.43,
+     -16.56
+    ],
+    "unmatched_tgt_mass": 0.0039,
+    "unmatched_src_mass": 0.0056
+   },
+   "acc_by_stack": {
+    "0": [
+     87.1,
+     60.4
+    ],
+    "3": [
+     61.8,
+     58.9
+    ],
+    "5": [
+     65.2,
+     61.0
+    ],
+    "7": [
+     68.7,
+     74.6
+    ],
+    "11": [
+     44.9,
+     31.1
+    ],
+    "15": [
+     96.8,
+     96.3
+    ],
+    "22": [
+     95.7,
+     90.7
+    ],
+    "23": [
+     94.8,
+     89.2
+    ],
+    "24": [
+     94.5,
+     96.2
+    ]
+   }
+  },
+  "pg816w9": {
+   "D1_stack": {
+    "acc_src": 85.15,
+    "acc_tgt": 67.2,
+    "change": -17.95,
+    "composition": -1.22,
+    "within": -16.72,
+    "composition_share": 0.068,
+    "composition_ci": [
+     -1.87,
+     -0.56
+    ],
+    "within_ci": [
+     -17.47,
+     -15.87
+    ],
+    "unmatched_tgt_mass": 0.0,
+    "unmatched_src_mass": 0.0
+   },
+   "D2_stack_x_service": {
+    "acc_src": 85.15,
+    "acc_tgt": 67.2,
+    "change": -17.95,
+    "composition": -0.79,
+    "within": -17.15,
+    "composition_share": 0.044,
+    "composition_ci": [
+     -1.56,
+     -0.05
+    ],
+    "within_ci": [
+     -18.04,
+     -16.3
+    ],
+    "unmatched_tgt_mass": 0.0039,
+    "unmatched_src_mass": 0.0056
+   },
+   "acc_by_stack": {
+    "0": [
+     85.9,
+     60.0
+    ],
+    "3": [
+     64.9,
+     62.9
+    ],
+    "5": [
+     67.1,
+     64.3
+    ],
+    "7": [
+     68.8,
+     75.3
+    ],
+    "11": [
+     47.8,
+     31.9
+    ],
+    "15": [
+     97.3,
+     96.2
+    ],
+    "22": [
+     95.9,
+     90.7
+    ],
+    "23": [
+     95.2,
+     89.7
+    ],
+    "24": [
+     96.0,
+     94.3
+    ]
+   }
+  },
+  "pg817w9": {
+   "D1_stack": {
+    "acc_src": 85.76,
+    "acc_tgt": 66.81,
+    "change": -18.95,
+    "composition": -1.09,
+    "within": -17.86,
+    "composition_share": 0.058,
+    "composition_ci": [
+     -1.73,
+     -0.47
+    ],
+    "within_ci": [
+     -18.64,
+     -17.05
+    ],
+    "unmatched_tgt_mass": 0.0,
+    "unmatched_src_mass": 0.0
+   },
+   "D2_stack_x_service": {
+    "acc_src": 85.76,
+    "acc_tgt": 66.81,
+    "change": -18.95,
+    "composition": -0.54,
+    "within": -18.4,
+    "composition_share": 0.029,
+    "composition_ci": [
+     -1.31,
+     0.23
+    ],
+    "within_ci": [
+     -19.31,
+     -17.55
+    ],
+    "unmatched_tgt_mass": 0.0039,
+    "unmatched_src_mass": 0.0056
+   },
+   "acc_by_stack": {
+    "0": [
+     87.1,
+     59.5
+    ],
+    "3": [
+     67.3,
+     64.3
+    ],
+    "5": [
+     67.2,
+     62.6
+    ],
+    "7": [
+     69.2,
+     74.2
+    ],
+    "11": [
+     51.6,
+     31.2
+    ],
+    "15": [
+     97.0,
+     96.5
+    ],
+    "22": [
+     94.9,
+     90.1
+    ],
+    "23": [
+     93.8,
+     90.3
+    ],
+    "24": [
+     92.7,
+     99.6
+    ]
+   }
+  },
+  "pw815w6": {
+   "D1_stack": {
+    "acc_src": 91.36,
+    "acc_tgt": 71.44,
+    "change": -19.92,
+    "composition": -2.07,
+    "within": -17.85,
+    "composition_share": 0.104,
+    "composition_ci": [
+     -2.57,
+     -1.59
+    ],
+    "within_ci": [
+     -18.62,
+     -16.99
+    ],
+    "unmatched_tgt_mass": 0.0,
+    "unmatched_src_mass": 0.0
+   },
+   "D2_stack_x_service": {
+    "acc_src": 91.36,
+    "acc_tgt": 71.44,
+    "change": -19.92,
+    "composition": -1.3,
+    "within": -18.62,
+    "composition_share": 0.065,
+    "composition_ci": [
+     -1.88,
+     -0.64
+    ],
+    "within_ci": [
+     -19.31,
+     -17.76
+    ],
+    "unmatched_tgt_mass": 0.0039,
+    "unmatched_src_mass": 0.0056
+   },
+   "acc_by_stack": {
+    "0": [
+     91.5,
+     65.4
+    ],
+    "3": [
+     77.5,
+     76.2
+    ],
+    "5": [
+     75.7,
+     76.9
+    ],
+    "7": [
+     69.9,
+     74.9
+    ],
+    "11": [
+     80.0,
+     50.8
+    ],
+    "15": [
+     98.0,
+     96.9
+    ],
+    "22": [
+     98.2,
+     89.4
+    ],
+    "23": [
+     97.4,
+     91.6
+    ],
+    "24": [
+     98.3,
+     95.1
+    ]
+   }
+  },
+  "pg815w6": {
+   "D1_stack": {
+    "acc_src": 91.79,
+    "acc_tgt": 73.75,
+    "change": -18.04,
+    "composition": -1.16,
+    "within": -16.88,
+    "composition_share": 0.064,
+    "composition_ci": [
+     -1.64,
+     -0.7
+    ],
+    "within_ci": [
+     -17.51,
+     -16.14
+    ],
+    "unmatched_tgt_mass": 0.0,
+    "unmatched_src_mass": 0.0
+   },
+   "D2_stack_x_service": {
+    "acc_src": 91.79,
+    "acc_tgt": 73.75,
+    "change": -18.04,
+    "composition": -0.44,
+    "within": -17.6,
+    "composition_share": 0.024,
+    "composition_ci": [
+     -1.04,
+     0.16
+    ],
+    "within_ci": [
+     -18.26,
+     -16.72
+    ],
+    "unmatched_tgt_mass": 0.0039,
+    "unmatched_src_mass": 0.0056
+   },
+   "acc_by_stack": {
+    "0": [
+     91.6,
+     68.5
+    ],
+    "3": [
+     78.6,
+     71.8
+    ],
+    "5": [
+     77.8,
+     76.9
+    ],
+    "7": [
+     73.0,
+     75.1
+    ],
+    "11": [
+     81.0,
+     41.6
+    ],
+    "15": [
+     98.1,
+     97.1
+    ],
+    "22": [
+     98.5,
+     89.1
+    ],
+    "23": [
+     97.6,
+     91.3
+    ],
+    "24": [
+     98.2,
+     94.9
+    ]
+   }
+  }
+ }
+}

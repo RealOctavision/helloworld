@@ -1,0 +1,20 @@
+{
+  "status": "complete",
+  "pid": 13058,
+  "started_utc": "2026-10-04T21:59:26.230784+00:00",
+  "phase": "complete",
+  "versions": {
+    "torch": "2.14.0",
+    "numpy": "2.5.3",
+    "cesnet-models": "0.4.1",
+    "scikit-learn": "1.9.1"
+  },
+  "official_optimizer_source_sha256": "aaf92f49e984f3c237c8efb7ead4820a0e50a373fccbeb4e1520cbf0bfdbd5e0",
+  "official_commit": "5a8aa0fc022668a991148ce0576354eaa2a775f7",
+  "updated_utc": "2026-10-04T22:00:21.805000+00:00",
+  "deadline_utc": "2026-10-05T02:05:29+00:00",
+  "current_stage": null,
+  "current_result": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/robust_packet5_seed54_n50_student_robust_embedded_pseudo_KD",
+  "finished_phase_utc": "2026-10-04T21:57:57.712292+00:00",
+  "finished_utc": "2026-10-04T22:00:21.804939+00:00"
+}

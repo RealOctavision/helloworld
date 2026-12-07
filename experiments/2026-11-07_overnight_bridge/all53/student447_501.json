@@ -1,0 +1,114 @@
+{
+  "design": "b8b69e64493787a1d6231852ba319153e8b5eef2bfd44bfa1f13435f1b60a886",
+  "seed": 501,
+  "name": "student447",
+  "base": {
+    "path": "~/Dev/캡스톤디자인/side_experiments/2026-11-06_drift_followup/march_refresh/students/march_student447/s501.pt",
+    "sha256": "6acd3dbc21e7dc403464ab04a60b687793aa4a3bc1aca54045355137d7768adb",
+    "base_path": "~/Dev/캡스톤디자인/side_experiments/2026-11-06_overnight53/students/deploy/m_student447_ce6k/student_s501.pt",
+    "base_sha256": "2a53f53f863448bda48b1fab0dea1c7d4fdf5627f2da739805237394c2873a74",
+    "parameters": 446729,
+    "bytes": 1847131,
+    "step": 1200,
+    "train_draw_sha256": "f7104d12defd7bfe8ae025f80b8bdb9efd052281b3e455f16861dfede9f727ad",
+    "export_probe_rows": 106,
+    "maximum_probe_logit_error": 0.0,
+    "seconds": 59.94551437499467,
+    "training_log": [
+      {
+        "step": 400,
+        "ce": 0.6096964478492737,
+        "anchor_kl": 0.05108357593417168,
+        "grad": 3.973048210144043,
+        "seconds": 19.85463991703
+      },
+      {
+        "step": 800,
+        "ce": 0.45638343691825867,
+        "anchor_kl": 0.041273485869169235,
+        "grad": 2.813166618347168,
+        "seconds": 39.0669245000463
+      },
+      {
+        "step": 1200,
+        "ce": 0.5733680129051208,
+        "anchor_kl": 0.037521276623010635,
+        "grad": 3.550731658935547,
+        "seconds": 59.89990666694939
+      }
+    ]
+  },
+  "batches": "0c50eb534417d1625e4bdbcef1883f9fd5987a43a728003a8be77f6ae9e1dfc9",
+  "source_parameters": 446729,
+  "extra": 148405,
+  "arms": {
+    "ce": {
+      "file": "student447_501_ce.pt",
+      "sha256": "80b4cc1e278fa588f4a16a39f808a9bba006b4107dc0584f4e751f41de5f1c1a",
+      "validation": {
+        "202409": {
+          "uniform": 0.8786973322028346,
+          "natural": 0.5931532210618451,
+          "accuracy": 0.7821314900190032
+        },
+        "202411": {
+          "uniform": 0.8644358866256006,
+          "natural": 0.5424205785595935,
+          "accuracy": 0.7659874407551447
+        }
+      },
+      "old_replay": {}
+    },
+    "march": {
+      "file": "student447_501_march.pt",
+      "sha256": "daa0b8df93cbee2f8a66a9ba0c1b2f953700dfa6577046598d78d941a5e926ba",
+      "validation": {
+        "202409": {
+          "uniform": 0.8803610442545124,
+          "natural": 0.59284402085728,
+          "accuracy": 0.7832262969998816
+        },
+        "202411": {
+          "uniform": 0.8647116267271326,
+          "natural": 0.5448143720729505,
+          "accuracy": 0.7672002194102572
+        }
+      },
+      "old_replay": {
+        "202409": {
+          "agreement": 0.9696696400642395,
+          "archived": {
+            "uniform": 0.8815677933274233,
+            "natural": 0.5928927788953511,
+            "accuracy": 0.7832929766483485
+          }
+        },
+        "202411": {
+          "agreement": 0.9640113115310669,
+          "archived": {
+            "uniform": 0.8652880708380353,
+            "natural": 0.5445941869943294,
+            "accuracy": 0.762456619697292
+          }
+        }
+      }
+    },
+    "fusion": {
+      "file": "student447_501_fusion.pt",
+      "sha256": "5bc6310e72ba636a3de70674d206c200f8c79bb041d77e6e6754f121981f8e46",
+      "validation": {
+        "202409": {
+          "uniform": 0.8809872614044849,
+          "natural": 0.593471284670882,
+          "accuracy": 0.78284995500239
+        },
+        "202411": {
+          "uniform": 0.8646501240423502,
+          "natural": 0.5440860914908946,
+          "accuracy": 0.7641612673121837
+        }
+      },
+      "old_replay": {}
+    }
+  }
+}

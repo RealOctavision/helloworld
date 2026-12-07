@@ -1,0 +1,322 @@
+[
+  {
+    "member": "MIRAGE2020_video_public/1567779973_com.facebook.orca_mirage2020dataset_labeled_biflows_all_packets.json",
+    "sha256": "44d8e945ba3cadf00b0ff5d223cf24b15f1130dd1be57fedd21598fc49b07467",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 26
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE2020_video_public/1570005071_us.zoom.videomeetings_mirage2020dataset_labeled_biflows_all_packets.json",
+    "sha256": "b8747eea47dd7ade854c57772893d7f0487a0266bbb8a52e75dc5e49e3e5e453",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 9
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE2020_video_public/1570020936_com.google.android.gms.persistent_mirage2020dataset_labeled_biflows_all_packets.json",
+    "sha256": "dd861eb23d4a1c539b8cf8513b79ef305af56539dd9e457253059ac79cc574d1",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 1
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE2020_video_public/1570022422_com.facebook.orca_mirage2020dataset_labeled_biflows_all_packets.json",
+    "sha256": "9f3a6aa2023fe29e7e19008ed24dc7bcb369c309e6dd0ce098bf6f49c9612ff2",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 16,
+      "quic_marked_flows": 1,
+      "quic_short": 1
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE2020_video_public/1570124959_us.zoom.videomeetings_mirage2020dataset_labeled_biflows_all_packets.json",
+    "sha256": "991a12d2e954bbad2138b19be85dd28641f4ab9b1fd5c0c1dc37c5a4ca7e6bfe",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 2,
+      "quic_marked_flows": 2,
+      "quic_short": 2
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE2020_video_public/1570439348_com.skype.raider_mirage2020dataset_labeled_biflows_all_packets.json",
+    "sha256": "0cd5e25c4fc07ac291920237abdce043b004a39e25c8c3963a18f83f8722a2dd",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 24
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE2020_video_public/1570441315_com.skype.raider_mirage2020dataset_labeled_biflows_all_packets.json",
+    "sha256": "7dec9fa914211b66fdccc5a7aecbcbc531da2b7d7112dc1c2eab88f31fee3e42",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 20,
+      "quic_marked_flows": 1,
+      "quic_short": 1
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE2020_video_public/1570444512_in.fulldive.shell_mirage2020dataset_labeled_biflows_all_packets.json",
+    "sha256": "194508d5b338552eed01c382e8aebcd8c56cf6b1353837243154ca85aa1e907b",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 1
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE2020_video_public/1570460156_com.google.android.youtube.player_mirage2020dataset_labeled_biflows_all_packets.json",
+    "sha256": "0cec43a3d7832163866396d2f4ef8ff95004d4d05e99208de3c2de45a364d4f8",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 5,
+      "quic_marked_flows": 4,
+      "quic_short": 4
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE2020_video_public/1570460659_com.google.android.youtube.player_mirage2020dataset_labeled_biflows_all_packets.json",
+    "sha256": "793babc62eaca7eb35da878f70c6b235be0fbcc42420787a9607847e039b3a49",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 2,
+      "quic_marked_flows": 2,
+      "quic_short": 2
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE2020_video_public/1570461640_com.google.android.youtube.player_mirage2020dataset_labeled_biflows_all_packets.json",
+    "sha256": "c679d796505904853ce009caac3ab5769252aa7d83440f9db6d71defd9065a87",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 3,
+      "quic_marked_flows": 3,
+      "quic_short": 3
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE2020_video_public/1570462588_com.google.android.youtube.player_mirage2020dataset_labeled_biflows_all_packets.json",
+    "sha256": "43d461444a5faed32040b6815bc0da21cfe0ce063b4cbb5ae9f183b06a520957",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 3,
+      "quic_marked_flows": 3,
+      "quic_short": 3
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE2020_video_public/1570463053_com.google.android.youtube.player_mirage2020dataset_labeled_biflows_all_packets.json",
+    "sha256": "65cf7480c9a4a8c854c5be460b0dc556d66ead49cf06fd492f5ab8ff028296d9",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 2
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE2020_video_public/1570464535_in.fulldive.shell_mirage2020dataset_labeled_biflows_all_packets.json",
+    "sha256": "6a3bf0f4524fae8394c45575259d006df01f068b59c5c0e64b09e1800030a23e",
+    "kept": 0,
+    "counts": {},
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE2020_video_public/1570525801_in.fulldive.shell_mirage2020dataset_labeled_biflows_all_packets.json",
+    "sha256": "8688af1c789b79d77b308d723e3f5e07b8ea75906211fc47e3907b6366a12736",
+    "kept": 0,
+    "counts": {},
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE2020_video_public/1570620887_com.whatsapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "sha256": "d70972df21b58794ec97b2981f9350c2a196af4646b7185c463749f006f56910",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 9
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE2020_video_public/1571044457_com.vimeo.android.videoapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "sha256": "d505ab1e85c403810a072a21f5d0b7dcc57edafca1519c08f731a66feafa1789",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 7,
+      "quic_marked_flows": 4,
+      "quic_short": 4
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE2020_video_public/1571048509_com.vimeo.android.videoapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "sha256": "8ea6bc62496904ecfa50b2cd108d6c92158cf218d533d84e183947e4702e81f2",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 3
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE2020_video_public/1571057576_com.vimeo.android.videoapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "sha256": "6abe4491f0cfcebd9d3e7d98268d77705e454d66640ea7ed71e9e4e9a9512e3a",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 3
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE2020_video_public/1571061403_com.whatsapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "sha256": "e64615b4ce1a48db370f31134785958388671f6d87f179efaf0f8cddb88fb686",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 27,
+      "quic_marked_flows": 3,
+      "quic_short": 3
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE2020_video_public/1571065404_com.facebook.orca_mirage2020dataset_labeled_biflows_all_packets.json",
+    "sha256": "8fb4af0978650aedc734260d870626aa46e3a1147f0b1d24d332569ebfa0b805",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 17
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE2020_video_public/1571219194_com.whatsapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "sha256": "007d934c0e623fa5aa41255f603e7a48c105cc791e07084862c9ba0878def47f",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 69
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE2020_video_public/1571220008_com.whatsapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "sha256": "7ea18244b4a0555bce1d7ed7d709df337ee0825d6f14ad78a3f5baba90b3f8c4",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 8
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE2020_video_public/1571223945_com.skype.raider_mirage2020dataset_labeled_biflows_all_packets.json",
+    "sha256": "2280cc4c1080604617bc26b326c88b2cadc292633f69a63bada1d6a8e31d4f84",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 16
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE2020_video_public/1571304380_com.amazon.avod.thirdpartyclient_mirage2020dataset_labeled_biflows_all_packets.json",
+    "sha256": "c8180fc9a93c512437f40f7b667121adf597a08b8939009fa3fe391ceb17ad9d",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 3,
+      "quic_marked_flows": 1,
+      "quic_short": 1
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE2020_video_public/1572264726_com.netflix.mediaclient_mirage2020dataset_labeled_biflows_all_packets.json",
+    "sha256": "3899f5941336c0cf380400bca45b9d41e7fa1c4ef4474b1adec836ef9c9b25c3",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 6,
+      "quic_marked_flows": 1,
+      "quic_short": 1
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE2020_video_public/1579791311_com.perfectfreeapps.vrrollercoaster.app_mirage2020dataset_labeled_biflows_all_packets.json",
+    "sha256": "f4342b31f20a307640cc4e6b79986257f495b4b101eb45deba8539de77b38b15",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 10,
+      "quic_marked_flows": 10,
+      "quic_short": 9,
+      "nonexact_quic": 1
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE2020_video_public/1580468578_com.shakingearthdigital.vrsecardboard_mirage2020dataset_labeled_biflows_all_packets.json",
+    "sha256": "fae2d1f643c91907b5c33b3580e0fc0c710b5309ae7738dd99a9d97374f57d79",
+    "kept": 0,
+    "counts": {
+      "udp_flows": 1
+    },
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE2020_video_public/1580725954_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "sha256": "0a6fb697d429f70e7bd413e026ed8e736608dbee48fc854451eced97c8b3d65b",
+    "kept": 0,
+    "counts": {},
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE2020_video_public/1580726183_com.android.vending_mirage2020dataset_labeled_biflows_all_packets.json",
+    "sha256": "3d8e19503a79c572bfd7d3924d72ec982da6f861191156165ad67c7ba415788f",
+    "kept": 0,
+    "counts": {},
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE2020_video_public/1583242510_com.google.android.youtube_mirage2020dataset_labeled_biflows_all_packets.json",
+    "sha256": "d2f4b4c605729d76530ddac3077230f2a9fae8e458bb089ed33043385b2cef5d",
+    "kept": 0,
+    "counts": {},
+    "labels": {}
+  },
+  {
+    "member": "MIRAGE2020_video_public/1583312122_com.google.android.youtube.player_mirage2020dataset_labeled_biflows_all_packets.json",
+    "sha256": "214c949b3e69f705071f3ebf702aee0a7b7f0a631a62d4019079365ea4e4d9b4",
+    "kept": 3,
+    "counts": {
+      "udp_flows": 3,
+      "quic_marked_flows": 3
+    },
+    "labels": {
+      "com.google.android.youtube.player": 1,
+      "com.google.android.youtube": 1,
+      "com.android.vending:instant_app_installer": 1
+    }
+  },
+  {
+    "member": "MIRAGE2020_video_public/1583418387_com.snapchat.android_mirage2020dataset_labeled_biflows_all_packets.json",
+    "sha256": "b1af8a44e2fb60317d56e9447a9aa06505292dfc4e0a74fc3e912e2e19a90374",
+    "kept": 8,
+    "counts": {
+      "udp_flows": 10,
+      "quic_marked_flows": 8
+    },
+    "labels": {
+      "com.snapchat.android": 8
+    }
+  }
+]

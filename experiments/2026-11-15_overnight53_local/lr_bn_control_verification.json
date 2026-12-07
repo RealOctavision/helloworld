@@ -1,0 +1,66 @@
+{
+  "comparisons": [
+    {
+      "arm": "with_ipt",
+      "runs": [
+        "medium10k_with_ipt_s815",
+        "public_frozenbn_lr5_medium10k_with_ipt_s815",
+        "public_trainbn_medium10k_with_ipt_s815"
+      ],
+      "matching": [
+        "train_indices_sha256",
+        "train_manifest_sha256",
+        "initial_state_sha256",
+        "parameters",
+        "steps",
+        "batch",
+        "seed",
+        "device",
+        "threads",
+        "initial",
+        "complete_batch_order_sha256"
+      ],
+      "learning_rates": [
+        0.0001,
+        0.0005,
+        0.0005
+      ],
+      "bn_modes": [
+        "auto",
+        "frozen",
+        "train"
+      ]
+    },
+    {
+      "arm": "no_ipt",
+      "runs": [
+        "medium10k_no_ipt_s815",
+        "public_frozenbn_lr5_medium10k_no_ipt_s815",
+        "public_trainbn_medium10k_no_ipt_s815"
+      ],
+      "matching": [
+        "train_indices_sha256",
+        "train_manifest_sha256",
+        "initial_state_sha256",
+        "parameters",
+        "steps",
+        "batch",
+        "seed",
+        "device",
+        "threads",
+        "initial",
+        "complete_batch_order_sha256"
+      ],
+      "learning_rates": [
+        0.0001,
+        0.0005,
+        0.0005
+      ],
+      "bn_modes": [
+        "auto",
+        "frozen",
+        "train"
+      ]
+    }
+  ]
+}

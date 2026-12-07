@@ -1,0 +1,192 @@
+{
+  "classes": [
+    "youtube",
+    "instagram",
+    "tiktok",
+    "snapchat",
+    "spotify",
+    "discord",
+    "google-www",
+    "google-play",
+    "google-services",
+    "google-gstatic",
+    "google-usercontent",
+    "google-authentication",
+    "google-fonts",
+    "google-drive",
+    "google-docs",
+    "google-translate",
+    "google-ads",
+    "google-safebrowsing",
+    "google-imasdk",
+    "google-calendar"
+  ],
+  "seeds": [
+    701,
+    702
+  ],
+  "arms": [
+    "no_ipt",
+    "with_ipt"
+  ],
+  "train_per_class": 1000,
+  "validation_per_class": 200,
+  "months": {
+    "train": [
+      "202501",
+      "202502",
+      "202503",
+      "202504",
+      "202505"
+    ],
+    "validation": [
+      "202501",
+      "202502",
+      "202503",
+      "202504",
+      "202505"
+    ],
+    "test": [
+      "mixed"
+    ]
+  },
+  "parameters": 695593,
+  "updates": 15650,
+  "examples_seen": 2000000,
+  "warmup_updates": 1565,
+  "validation_interval_updates": 313,
+  "validation_checks": 50,
+  "data_passes": 100,
+  "optimizer": "AdamW",
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "batch_schedule": "Two independently shuffled full 20000-row passes per 40000-row block; 312x128 + 64 per block; 50 blocks",
+  "schedules": {
+    "701": {
+      "batch_order_sha256": "239f7ed936cb1799193b946dcbde6be772bbaf3ca1b690717e19f158a8753380",
+      "batch_sizes_sha256": "c3c2b659e36dcd9d135cfa5245a5a5638c78f8aae648b8f18b08feb1b59be5c8",
+      "lr_multipliers_sha256": "618ffd57dd27a8c174cc122f63d904bdb2b36967bb142da2582169ec0c0fde14",
+      "updates": 15650,
+      "examples_seen": 2000000,
+      "passes_per_example": 100,
+      "validation_checks": 50
+    },
+    "702": {
+      "batch_order_sha256": "51bab3ed1b1954650deef4b3a5adb51514e9bd20d0e62d4321acc0e115c8a781",
+      "batch_sizes_sha256": "c3c2b659e36dcd9d135cfa5245a5a5638c78f8aae648b8f18b08feb1b59be5c8",
+      "lr_multipliers_sha256": "618ffd57dd27a8c174cc122f63d904bdb2b36967bb142da2582169ec0c0fde14",
+      "updates": 15650,
+      "examples_seen": 2000000,
+      "passes_per_example": 100,
+      "validation_checks": 50
+    }
+  },
+  "initial_hashes": {
+    "701": "e4a7091756cdf2cb70301beb1a4b5069224a27e48c7cb949fc200dd676dc7bdd",
+    "702": "d8f62bc7c8c77d3fb5710883392f3ce214972f636a05242f456c160ddc093626"
+  },
+  "environment": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "numpy": "2.4.6",
+    "cesnet_models": "0.4.1",
+    "device": "NVIDIA L4"
+  },
+  "precision": "FP32; TF32 disabled; deterministic algorithms",
+  "bn": "pretrained running mean/variance frozen; affine parameters trainable",
+  "pooling": "same stable log-space GeM in both arms",
+  "selection": "Fixed pooled balanced validation Macro-F1, lower CE, earlier update; no test selection",
+  "primary_test": "Original held-out pooled 302762 rows; all rows and original class frequencies; same predictions sliced by month",
+  "secondary_test": "Common SIZE/DIR-unseen subset excluding both training seeds and validation",
+  "test_gate": "Test archives remain local until all four models are selected and their SHA256 hashes frozen",
+  "curation": "Original exact3-input-group 70/15/15 split; partition-local curation; n1000 prior nested rows unchanged",
+  "source_hashes": {
+    "research/2026-09-22_plan_support/data/CESNET-QUICEXT-25-XS.h5": "6b323c4c53b7c9d0ec9011f895b3c5ba6b35247576e41ef19fe84ab8632810ab",
+    "research/2026-09-22_plan_support/models/30pktTCNET_256_CESNET_QUIC22_Week46_Domains.pth": "dc4b3333388239ac25b8c028c922965e2333cc151dd5fad951950099e86fabc4",
+    "experiments/2026-10-28_data_audit/ppi.npy": "7c034b37c2d4f4add4012d4cf73fbd6f2b4a0d82bf485bc0bf3ac32faf058349",
+    "experiments/2026-10-28_data_audit/meta.npy": "3495d0d25973926b7ed1161fc168f82521d5dbabe692ba2eb264b3eed52730e1"
+  },
+  "train_artifacts": {
+    "train_s701.npz": "91e3daee9855c6112dd48a8a7b58fbe528d32891b5c27e35de3fb289255f2a65",
+    "train_s702.npz": "bcfc3c50d8f1b5c36db7fb989a0227cdf151933d9e4fc04a48f1dfe2b7e89fb1",
+    "validation.npz": "ff5c814e435eb2541d614741d0faf5fc7e71653e53a7e5a9630ecd48bb914e73",
+    "public_checkpoint.pth": "dc4b3333388239ac25b8c028c922965e2333cc151dd5fad951950099e86fabc4"
+  },
+  "test_artifacts": {
+    "test_mixed.npz": "75622b6d29dab785a89e521a5482f734d3d8bb34dfdbbef4a0509c5b453b2647"
+  },
+  "prior_exposure": "Historical same corpus used for development and previous temporal test. Current model fits and selection exclude pooled test rows; not a study-wide unseen dataset.",
+  "code_hashes": {
+    "run.py": "2c2566df2df51f93c262e0e60ae88870d68c8b0432cb569a05cdb3ed757350d9",
+    "evaluate.py": "9da358f1d41e40965693ba7b875e16dc00159e95ea792adeff4496757d2c2dcf",
+    "fixed_schedule.py": "31ce101ad0fb044e7776d97bad63ce84e87c5e308e44a123e56d11e5db9fd3ee",
+    "sources/cnn_comparison.py": "49442957d24fd3d6f44969e85e54869d1dd52f1cc5dc74afb98a3ae182676ec6",
+    "colab_lr_multipliers.npy": "9874887f819eacaa141eb2d55d2d8f412f7a9cc13207066d85ff9640215b1bab"
+  },
+  "month_code_order": [
+    "202406",
+    "202407",
+    "202408",
+    "202409",
+    "202410",
+    "202411",
+    "202412",
+    "202501",
+    "202502",
+    "202503",
+    "202504",
+    "202505"
+  ],
+  "evaluation_months": [
+    "202501",
+    "202502",
+    "202503",
+    "202504",
+    "202505"
+  ],
+  "split_manifest_sha256": "2d695bed454873614998a0c152e464ab196e88ca35fecd04fc1b49ef9dddb2fe",
+  "reused_artifacts": {
+    "701": {
+      "metrics.json": "7639cf538d2b1c932c9127c13d062a07d22bc3b47741d01da3870d5be954822b",
+      "best.pt": "196af7631d07b22a7988e85574347bd77f58880cb5f54ca9874c6c459f781cbb",
+      "history.json": "507b44212a094af9448ca4f40c298b1269bc718a0df691be9198e9d432336325",
+      "original_metrics.json": "c5665fbd5f0bc2f28bc354a100fa395578041d8cc20566beb273248cdc8e15f3",
+      "start.json": "42d193764c4a6cb122f57259ac74c2630ad7efcb31e267e501fbe4a6d527210a",
+      "validation_predictions.npz": "4c9b748f2966a299dea45dfcaa6b7c69a357da5bebafc492ea1ad7ad5543becd"
+    },
+    "702": {
+      "metrics.json": "cc84e986c477ce9d997e9a12574a62bf9dcfde8489bafa4bec9703a2f2f4feac",
+      "best.pt": "4001960ef409480a9edfb48df6d93a381d2c0d55a1ac7906d624a38bbcdeaeea",
+      "history.json": "9692324b87e44a473d89e448949266e461e063a5d75ad54725a93e3640b197a2",
+      "original_metrics.json": "0870ea8808ad82ff4e1831949d9073040e76438b937c39dc7868f7863675a873",
+      "start.json": "ae6cf09e5fb628cb9ac18b7325d976282e0f81921382dade46251160d36f5424",
+      "validation_predictions.npz": "48094b57ace5d07127a585b534d7f9314826d2d3b95684037c49a2ca0bb80e92"
+    }
+  },
+  "new_fits": 2,
+  "reused_fits": 2,
+  "reused_environment": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "numpy": "2.4.6",
+    "cesnet_models": "0.4.1",
+    "device": "NVIDIA L4"
+  },
+  "evaluation_policy": "Score pooled test and each month once after selection; do not tune or select from these scores.",
+  "matched_temporal_comparison": "Reuse saved January-trained April/May predictions on exactly the current April/May test IDs; descriptive only, no new model selection.",
+  "data_checks": {
+    "source_ids_disjoint": true,
+    "exact3_test_inputs_absent_from_train_validation": true,
+    "test_rows": 302762,
+    "common_size_dir_unseen_rows": 291504,
+    "monthly_test_rows": {
+      "202501": 85251,
+      "202502": 55275,
+      "202503": 49447,
+      "202504": 57715,
+      "202505": 55074
+    }
+  }
+}

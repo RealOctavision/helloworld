@@ -1,0 +1,1433 @@
+{
+  "status": "cached_X_Y_paired_change_attribution_complete",
+  "created_utc": "2026-10-04T00:19:39.048767+00:00",
+  "source_comparison": "Fixed X to fixed Y on identical already-observed development/reference inputs, saved predictions only",
+  "per_seed": {
+    "42": {
+      "202505": {
+        "counts": {
+          "X": {
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 208,
+            "correct_accepts": 180,
+            "wrong_accepts": 24,
+            "known_rejections": 52,
+            "unknown_accepts": 29,
+            "unknown_rejections": 227
+          },
+          "Y": {
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 208,
+            "correct_accepts": 178,
+            "wrong_accepts": 24,
+            "known_rejections": 54,
+            "unknown_accepts": 31,
+            "unknown_rejections": 225
+          }
+        },
+        "delta": {
+          "known": 0,
+          "unknown": 0,
+          "argmax_correct": 0,
+          "correct_accepts": -2,
+          "wrong_accepts": 0,
+          "known_rejections": 2,
+          "unknown_accepts": 2,
+          "unknown_rejections": -2
+        },
+        "paired_known": {
+          "gains": 1,
+          "losses": 3,
+          "net": -2,
+          "losses_wrong_argmax": 0,
+          "losses_still_correct_argmax_but_rejected": 3,
+          "gains_from_wrong_X_argmax": 0,
+          "gains_from_correct_X_argmax_rejected": 1
+        },
+        "known_correct_accept_gains": [
+          {
+            "id": "202505/187295562",
+            "service": "google-ads",
+            "mode": null,
+            "capture_id": null,
+            "y": 0,
+            "accept_threshold": 0.450607270898978,
+            "models": {
+              "U": {
+                "argmax_index": 0,
+                "argmax": "google-ads",
+                "entropy_score": 0.46138849338745447,
+                "accepted": true,
+                "prediction_index": 0,
+                "prediction": "google-ads",
+                "true_rank": 1,
+                "score_minus_fixed_gate": 0.01078122248847646
+              },
+              "X": {
+                "argmax_index": 0,
+                "argmax": "google-ads",
+                "entropy_score": 0.4395133770632007,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": 1,
+                "score_minus_fixed_gate": -0.011093893835777302
+              },
+              "Y": {
+                "argmax_index": 0,
+                "argmax": "google-ads",
+                "entropy_score": 0.47692635254755655,
+                "accepted": true,
+                "prediction_index": 0,
+                "prediction": "google-ads",
+                "true_rank": 1,
+                "score_minus_fixed_gate": 0.026319081648578546
+              }
+            }
+          }
+        ],
+        "known_correct_accept_losses": [
+          {
+            "id": "202505/187237681",
+            "service": "instagram",
+            "mode": null,
+            "capture_id": null,
+            "y": 7,
+            "accept_threshold": 0.450607270898978,
+            "models": {
+              "U": {
+                "argmax_index": 7,
+                "argmax": "instagram",
+                "entropy_score": 0.47637857941295514,
+                "accepted": true,
+                "prediction_index": 7,
+                "prediction": "instagram",
+                "true_rank": 1,
+                "score_minus_fixed_gate": 0.02577130851397713
+              },
+              "X": {
+                "argmax_index": 7,
+                "argmax": "instagram",
+                "entropy_score": 0.4657574869417105,
+                "accepted": true,
+                "prediction_index": 7,
+                "prediction": "instagram",
+                "true_rank": 1,
+                "score_minus_fixed_gate": 0.015150216042732478
+              },
+              "Y": {
+                "argmax_index": 7,
+                "argmax": "instagram",
+                "entropy_score": 0.4251572479113819,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": 1,
+                "score_minus_fixed_gate": -0.025450022987596133
+              }
+            },
+            "loss_mechanism": "correct_argmax_but_rejected"
+          },
+          {
+            "id": "202505/187639333",
+            "service": "facebook-graph",
+            "mode": null,
+            "capture_id": null,
+            "y": 6,
+            "accept_threshold": 0.450607270898978,
+            "models": {
+              "U": {
+                "argmax_index": 6,
+                "argmax": "facebook-graph",
+                "entropy_score": 0.5061008831034635,
+                "accepted": true,
+                "prediction_index": 6,
+                "prediction": "facebook-graph",
+                "true_rank": 1,
+                "score_minus_fixed_gate": 0.055493612204485454
+              },
+              "X": {
+                "argmax_index": 6,
+                "argmax": "facebook-graph",
+                "entropy_score": 0.4526357457807393,
+                "accepted": true,
+                "prediction_index": 6,
+                "prediction": "facebook-graph",
+                "true_rank": 1,
+                "score_minus_fixed_gate": 0.0020284748817612774
+              },
+              "Y": {
+                "argmax_index": 6,
+                "argmax": "facebook-graph",
+                "entropy_score": 0.4338641563234277,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": 1,
+                "score_minus_fixed_gate": -0.016743114575550333
+              }
+            },
+            "loss_mechanism": "correct_argmax_but_rejected"
+          },
+          {
+            "id": "202505/181890194",
+            "service": "google-services",
+            "mode": null,
+            "capture_id": null,
+            "y": 9,
+            "accept_threshold": 0.450607270898978,
+            "models": {
+              "U": {
+                "argmax_index": 9,
+                "argmax": "google-services",
+                "entropy_score": 0.44056063873215556,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": 1,
+                "score_minus_fixed_gate": -0.010046632166822445
+              },
+              "X": {
+                "argmax_index": 9,
+                "argmax": "google-services",
+                "entropy_score": 0.4658329623035916,
+                "accepted": true,
+                "prediction_index": 9,
+                "prediction": "google-services",
+                "true_rank": 1,
+                "score_minus_fixed_gate": 0.015225691404613606
+              },
+              "Y": {
+                "argmax_index": 9,
+                "argmax": "google-services",
+                "entropy_score": 0.4325966983198266,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": 1,
+                "score_minus_fixed_gate": -0.018010572579151396
+              }
+            },
+            "loss_mechanism": "correct_argmax_but_rejected"
+          }
+        ],
+        "outside_kind": {
+          "background": {
+            "n": 235,
+            "X": 25,
+            "Y": 27,
+            "delta_Y_minus_X": 2,
+            "added": 2,
+            "removed": 0,
+            "added_ids": [
+              "202505/180422401",
+              "202505/189275204"
+            ],
+            "removed_ids": []
+          },
+          "named": {
+            "n": 21,
+            "X": 4,
+            "Y": 4,
+            "delta_Y_minus_X": 0,
+            "added": 0,
+            "removed": 0,
+            "added_ids": [],
+            "removed_ids": []
+          }
+        }
+      },
+      "QUIC22_Week47": {
+        "counts": {
+          "X": {
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 151,
+            "correct_accepts": 133,
+            "wrong_accepts": 61,
+            "known_rejections": 62,
+            "unknown_accepts": 73,
+            "unknown_rejections": 183
+          },
+          "Y": {
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 152,
+            "correct_accepts": 131,
+            "wrong_accepts": 59,
+            "known_rejections": 66,
+            "unknown_accepts": 67,
+            "unknown_rejections": 189
+          }
+        },
+        "delta": {
+          "known": 0,
+          "unknown": 0,
+          "argmax_correct": 1,
+          "correct_accepts": -2,
+          "wrong_accepts": -2,
+          "known_rejections": 4,
+          "unknown_accepts": -6,
+          "unknown_rejections": 6
+        },
+        "paired_known": {
+          "gains": 0,
+          "losses": 2,
+          "net": -2,
+          "losses_wrong_argmax": 0,
+          "losses_still_correct_argmax_but_rejected": 2,
+          "gains_from_wrong_X_argmax": 0,
+          "gains_from_correct_X_argmax_rejected": 0
+        },
+        "known_correct_accept_gains": [],
+        "known_correct_accept_losses": [
+          {
+            "id": "QUIC22_Week47/CESNET-QUIC22:113129369",
+            "service": "google-usercontent",
+            "mode": null,
+            "capture_id": null,
+            "y": 10,
+            "accept_threshold": 0.450607270898978,
+            "models": {
+              "U": {
+                "argmax_index": 10,
+                "argmax": "google-usercontent",
+                "entropy_score": 0.4629884110343392,
+                "accepted": true,
+                "prediction_index": 10,
+                "prediction": "google-usercontent",
+                "true_rank": 1,
+                "score_minus_fixed_gate": 0.01238114013536118
+              },
+              "X": {
+                "argmax_index": 10,
+                "argmax": "google-usercontent",
+                "entropy_score": 0.457905721033971,
+                "accepted": true,
+                "prediction_index": 10,
+                "prediction": "google-usercontent",
+                "true_rank": 1,
+                "score_minus_fixed_gate": 0.007298450134992973
+              },
+              "Y": {
+                "argmax_index": 10,
+                "argmax": "google-usercontent",
+                "entropy_score": 0.42842196050568015,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": 1,
+                "score_minus_fixed_gate": -0.022185310393297852
+              }
+            },
+            "loss_mechanism": "correct_argmax_but_rejected"
+          },
+          {
+            "id": "QUIC22_Week47/CESNET-QUIC22:113094070",
+            "service": "google-fonts",
+            "mode": null,
+            "capture_id": null,
+            "y": 12,
+            "accept_threshold": 0.450607270898978,
+            "models": {
+              "U": {
+                "argmax_index": 12,
+                "argmax": "google-fonts",
+                "entropy_score": 0.4687345667328574,
+                "accepted": true,
+                "prediction_index": 12,
+                "prediction": "google-fonts",
+                "true_rank": 1,
+                "score_minus_fixed_gate": 0.018127295833879398
+              },
+              "X": {
+                "argmax_index": 12,
+                "argmax": "google-fonts",
+                "entropy_score": 0.4657056256588308,
+                "accepted": true,
+                "prediction_index": 12,
+                "prediction": "google-fonts",
+                "true_rank": 1,
+                "score_minus_fixed_gate": 0.015098354759852772
+              },
+              "Y": {
+                "argmax_index": 12,
+                "argmax": "google-fonts",
+                "entropy_score": 0.4404010335832881,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": 1,
+                "score_minus_fixed_gate": -0.010206237315689926
+              }
+            },
+            "loss_mechanism": "correct_argmax_but_rejected"
+          }
+        ],
+        "outside_kind": {
+          "background": {
+            "n": 72,
+            "X": 19,
+            "Y": 18,
+            "delta_Y_minus_X": -1,
+            "added": 0,
+            "removed": 1,
+            "added_ids": [],
+            "removed_ids": [
+              "QUIC22_Week47/CESNET-QUIC22:125739521"
+            ]
+          },
+          "named": {
+            "n": 184,
+            "X": 54,
+            "Y": 49,
+            "delta_Y_minus_X": -5,
+            "added": 0,
+            "removed": 5,
+            "added_ids": [],
+            "removed_ids": [
+              "QUIC22_Week47/CESNET-QUIC22:151437701",
+              "QUIC22_Week47/CESNET-QUIC22:145435038",
+              "QUIC22_Week47/CESNET-QUIC22:142323728",
+              "QUIC22_Week47/CESNET-QUIC22:128135426",
+              "QUIC22_Week47/CESNET-QUIC22:124036515"
+            ]
+          }
+        }
+      }
+    },
+    "43": {
+      "202505": {
+        "counts": {
+          "X": {
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 199,
+            "correct_accepts": 185,
+            "wrong_accepts": 21,
+            "known_rejections": 50,
+            "unknown_accepts": 34,
+            "unknown_rejections": 222
+          },
+          "Y": {
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 201,
+            "correct_accepts": 185,
+            "wrong_accepts": 20,
+            "known_rejections": 51,
+            "unknown_accepts": 34,
+            "unknown_rejections": 222
+          }
+        },
+        "delta": {
+          "known": 0,
+          "unknown": 0,
+          "argmax_correct": 2,
+          "correct_accepts": 0,
+          "wrong_accepts": -1,
+          "known_rejections": 1,
+          "unknown_accepts": 0,
+          "unknown_rejections": 0
+        },
+        "paired_known": {
+          "gains": 1,
+          "losses": 1,
+          "net": 0,
+          "losses_wrong_argmax": 0,
+          "losses_still_correct_argmax_but_rejected": 1,
+          "gains_from_wrong_X_argmax": 0,
+          "gains_from_correct_X_argmax_rejected": 1
+        },
+        "known_correct_accept_gains": [
+          {
+            "id": "202505/193601411",
+            "service": "youtube",
+            "mode": null,
+            "capture_id": null,
+            "y": 1,
+            "accept_threshold": 0.46732825782566656,
+            "models": {
+              "U": {
+                "argmax_index": 1,
+                "argmax": "youtube",
+                "entropy_score": 0.46207309077809045,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": 1,
+                "score_minus_fixed_gate": -0.005255167047576115
+              },
+              "X": {
+                "argmax_index": 1,
+                "argmax": "youtube",
+                "entropy_score": 0.45490476433017013,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": 1,
+                "score_minus_fixed_gate": -0.01242349349549643
+              },
+              "Y": {
+                "argmax_index": 1,
+                "argmax": "youtube",
+                "entropy_score": 0.490451144535372,
+                "accepted": true,
+                "prediction_index": 1,
+                "prediction": "youtube",
+                "true_rank": 1,
+                "score_minus_fixed_gate": 0.023122886709705415
+              }
+            }
+          }
+        ],
+        "known_correct_accept_losses": [
+          {
+            "id": "202505/192910538",
+            "service": "facebook-graph",
+            "mode": null,
+            "capture_id": null,
+            "y": 6,
+            "accept_threshold": 0.46732825782566656,
+            "models": {
+              "U": {
+                "argmax_index": 6,
+                "argmax": "facebook-graph",
+                "entropy_score": 0.4859783076765597,
+                "accepted": true,
+                "prediction_index": 6,
+                "prediction": "facebook-graph",
+                "true_rank": 1,
+                "score_minus_fixed_gate": 0.018650049850893136
+              },
+              "X": {
+                "argmax_index": 6,
+                "argmax": "facebook-graph",
+                "entropy_score": 0.4752969302680706,
+                "accepted": true,
+                "prediction_index": 6,
+                "prediction": "facebook-graph",
+                "true_rank": 1,
+                "score_minus_fixed_gate": 0.007968672442404068
+              },
+              "Y": {
+                "argmax_index": 6,
+                "argmax": "facebook-graph",
+                "entropy_score": 0.46112650111316855,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": 1,
+                "score_minus_fixed_gate": -0.006201756712498008
+              }
+            },
+            "loss_mechanism": "correct_argmax_but_rejected"
+          }
+        ],
+        "outside_kind": {
+          "background": {
+            "n": 235,
+            "X": 28,
+            "Y": 28,
+            "delta_Y_minus_X": 0,
+            "added": 0,
+            "removed": 0,
+            "added_ids": [],
+            "removed_ids": []
+          },
+          "named": {
+            "n": 21,
+            "X": 6,
+            "Y": 6,
+            "delta_Y_minus_X": 0,
+            "added": 0,
+            "removed": 0,
+            "added_ids": [],
+            "removed_ids": []
+          }
+        }
+      },
+      "QUIC22_Week47": {
+        "counts": {
+          "X": {
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 160,
+            "correct_accepts": 128,
+            "wrong_accepts": 56,
+            "known_rejections": 72,
+            "unknown_accepts": 71,
+            "unknown_rejections": 185
+          },
+          "Y": {
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 162,
+            "correct_accepts": 128,
+            "wrong_accepts": 55,
+            "known_rejections": 73,
+            "unknown_accepts": 63,
+            "unknown_rejections": 193
+          }
+        },
+        "delta": {
+          "known": 0,
+          "unknown": 0,
+          "argmax_correct": 2,
+          "correct_accepts": 0,
+          "wrong_accepts": -1,
+          "known_rejections": 1,
+          "unknown_accepts": -8,
+          "unknown_rejections": 8
+        },
+        "paired_known": {
+          "gains": 1,
+          "losses": 1,
+          "net": 0,
+          "losses_wrong_argmax": 0,
+          "losses_still_correct_argmax_but_rejected": 1,
+          "gains_from_wrong_X_argmax": 1,
+          "gains_from_correct_X_argmax_rejected": 0
+        },
+        "known_correct_accept_gains": [
+          {
+            "id": "QUIC22_Week47/CESNET-QUIC22:109774688",
+            "service": "google-gstatic",
+            "mode": null,
+            "capture_id": null,
+            "y": 5,
+            "accept_threshold": 0.46732825782566656,
+            "models": {
+              "U": {
+                "argmax_index": 10,
+                "argmax": "google-usercontent",
+                "entropy_score": 0.6383649499954832,
+                "accepted": true,
+                "prediction_index": 10,
+                "prediction": "google-usercontent",
+                "true_rank": 2,
+                "score_minus_fixed_gate": 0.17103669216981665
+              },
+              "X": {
+                "argmax_index": 10,
+                "argmax": "google-usercontent",
+                "entropy_score": 0.625636638065348,
+                "accepted": true,
+                "prediction_index": 10,
+                "prediction": "google-usercontent",
+                "true_rank": 2,
+                "score_minus_fixed_gate": 0.1583083802396814
+              },
+              "Y": {
+                "argmax_index": 5,
+                "argmax": "google-gstatic",
+                "entropy_score": 0.5977577350918479,
+                "accepted": true,
+                "prediction_index": 5,
+                "prediction": "google-gstatic",
+                "true_rank": 1,
+                "score_minus_fixed_gate": 0.13042947726618137
+              }
+            }
+          }
+        ],
+        "known_correct_accept_losses": [
+          {
+            "id": "QUIC22_Week47/CESNET-QUIC22:113448975",
+            "service": "youtube",
+            "mode": null,
+            "capture_id": null,
+            "y": 1,
+            "accept_threshold": 0.46732825782566656,
+            "models": {
+              "U": {
+                "argmax_index": 1,
+                "argmax": "youtube",
+                "entropy_score": 0.46947339560279033,
+                "accepted": true,
+                "prediction_index": 1,
+                "prediction": "youtube",
+                "true_rank": 1,
+                "score_minus_fixed_gate": 0.0021451377771237734
+              },
+              "X": {
+                "argmax_index": 1,
+                "argmax": "youtube",
+                "entropy_score": 0.46933038618830825,
+                "accepted": true,
+                "prediction_index": 1,
+                "prediction": "youtube",
+                "true_rank": 1,
+                "score_minus_fixed_gate": 0.0020021283626416864
+              },
+              "Y": {
+                "argmax_index": 1,
+                "argmax": "youtube",
+                "entropy_score": 0.391880216186672,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": 1,
+                "score_minus_fixed_gate": -0.07544804163899455
+              }
+            },
+            "loss_mechanism": "correct_argmax_but_rejected"
+          }
+        ],
+        "outside_kind": {
+          "background": {
+            "n": 72,
+            "X": 19,
+            "Y": 17,
+            "delta_Y_minus_X": -2,
+            "added": 0,
+            "removed": 2,
+            "added_ids": [],
+            "removed_ids": [
+              "QUIC22_Week47/CESNET-QUIC22:146854200",
+              "QUIC22_Week47/CESNET-QUIC22:145438985"
+            ]
+          },
+          "named": {
+            "n": 184,
+            "X": 52,
+            "Y": 46,
+            "delta_Y_minus_X": -6,
+            "added": 0,
+            "removed": 6,
+            "added_ids": [],
+            "removed_ids": [
+              "QUIC22_Week47/CESNET-QUIC22:134225168",
+              "QUIC22_Week47/CESNET-QUIC22:125945506",
+              "QUIC22_Week47/CESNET-QUIC22:111292928",
+              "QUIC22_Week47/CESNET-QUIC22:117287900",
+              "QUIC22_Week47/CESNET-QUIC22:143437650",
+              "QUIC22_Week47/CESNET-QUIC22:146005529"
+            ]
+          }
+        }
+      }
+    },
+    "44": {
+      "202505": {
+        "counts": {
+          "X": {
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 203,
+            "correct_accepts": 182,
+            "wrong_accepts": 29,
+            "known_rejections": 45,
+            "unknown_accepts": 37,
+            "unknown_rejections": 219
+          },
+          "Y": {
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 203,
+            "correct_accepts": 182,
+            "wrong_accepts": 28,
+            "known_rejections": 46,
+            "unknown_accepts": 37,
+            "unknown_rejections": 219
+          }
+        },
+        "delta": {
+          "known": 0,
+          "unknown": 0,
+          "argmax_correct": 0,
+          "correct_accepts": 0,
+          "wrong_accepts": -1,
+          "known_rejections": 1,
+          "unknown_accepts": 0,
+          "unknown_rejections": 0
+        },
+        "paired_known": {
+          "gains": 1,
+          "losses": 1,
+          "net": 0,
+          "losses_wrong_argmax": 1,
+          "losses_still_correct_argmax_but_rejected": 0,
+          "gains_from_wrong_X_argmax": 1,
+          "gains_from_correct_X_argmax_rejected": 0
+        },
+        "known_correct_accept_gains": [
+          {
+            "id": "202505/191171259",
+            "service": "google-ads",
+            "mode": null,
+            "capture_id": null,
+            "y": 0,
+            "accept_threshold": 0.48220280357484846,
+            "models": {
+              "U": {
+                "argmax_index": 0,
+                "argmax": "google-ads",
+                "entropy_score": 0.683365706823046,
+                "accepted": true,
+                "prediction_index": 0,
+                "prediction": "google-ads",
+                "true_rank": 1,
+                "score_minus_fixed_gate": 0.20116290324819752
+              },
+              "X": {
+                "argmax_index": 8,
+                "argmax": "google-www",
+                "entropy_score": 0.6902254152401233,
+                "accepted": true,
+                "prediction_index": 8,
+                "prediction": "google-www",
+                "true_rank": 2,
+                "score_minus_fixed_gate": 0.2080226116652748
+              },
+              "Y": {
+                "argmax_index": 0,
+                "argmax": "google-ads",
+                "entropy_score": 0.7051964710472618,
+                "accepted": true,
+                "prediction_index": 0,
+                "prediction": "google-ads",
+                "true_rank": 1,
+                "score_minus_fixed_gate": 0.22299366747241334
+              }
+            }
+          }
+        ],
+        "known_correct_accept_losses": [
+          {
+            "id": "202505/187812416",
+            "service": "youtube",
+            "mode": null,
+            "capture_id": null,
+            "y": 1,
+            "accept_threshold": 0.48220280357484846,
+            "models": {
+              "U": {
+                "argmax_index": 1,
+                "argmax": "youtube",
+                "entropy_score": 0.7523860744321198,
+                "accepted": true,
+                "prediction_index": 1,
+                "prediction": "youtube",
+                "true_rank": 1,
+                "score_minus_fixed_gate": 0.27018327085727134
+              },
+              "X": {
+                "argmax_index": 1,
+                "argmax": "youtube",
+                "entropy_score": 0.7527460591518601,
+                "accepted": true,
+                "prediction_index": 1,
+                "prediction": "youtube",
+                "true_rank": 1,
+                "score_minus_fixed_gate": 0.27054325557701164
+              },
+              "Y": {
+                "argmax_index": 10,
+                "argmax": "google-usercontent",
+                "entropy_score": 0.74944275515982,
+                "accepted": true,
+                "prediction_index": 10,
+                "prediction": "google-usercontent",
+                "true_rank": 2,
+                "score_minus_fixed_gate": 0.2672399515849715
+              }
+            },
+            "loss_mechanism": "wrong_argmax"
+          }
+        ],
+        "outside_kind": {
+          "background": {
+            "n": 235,
+            "X": 33,
+            "Y": 33,
+            "delta_Y_minus_X": 0,
+            "added": 0,
+            "removed": 0,
+            "added_ids": [],
+            "removed_ids": []
+          },
+          "named": {
+            "n": 21,
+            "X": 4,
+            "Y": 4,
+            "delta_Y_minus_X": 0,
+            "added": 0,
+            "removed": 0,
+            "added_ids": [],
+            "removed_ids": []
+          }
+        }
+      },
+      "QUIC22_Week47": {
+        "counts": {
+          "X": {
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 155,
+            "correct_accepts": 129,
+            "wrong_accepts": 59,
+            "known_rejections": 68,
+            "unknown_accepts": 88,
+            "unknown_rejections": 168
+          },
+          "Y": {
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 155,
+            "correct_accepts": 127,
+            "wrong_accepts": 55,
+            "known_rejections": 74,
+            "unknown_accepts": 82,
+            "unknown_rejections": 174
+          }
+        },
+        "delta": {
+          "known": 0,
+          "unknown": 0,
+          "argmax_correct": 0,
+          "correct_accepts": -2,
+          "wrong_accepts": -4,
+          "known_rejections": 6,
+          "unknown_accepts": -6,
+          "unknown_rejections": 6
+        },
+        "paired_known": {
+          "gains": 1,
+          "losses": 3,
+          "net": -2,
+          "losses_wrong_argmax": 1,
+          "losses_still_correct_argmax_but_rejected": 2,
+          "gains_from_wrong_X_argmax": 1,
+          "gains_from_correct_X_argmax_rejected": 0
+        },
+        "known_correct_accept_gains": [
+          {
+            "id": "QUIC22_Week47/CESNET-QUIC22:137653617",
+            "service": "google-safebrowsing",
+            "mode": null,
+            "capture_id": null,
+            "y": 19,
+            "accept_threshold": 0.48220280357484846,
+            "models": {
+              "U": {
+                "argmax_index": 19,
+                "argmax": "google-safebrowsing",
+                "entropy_score": 0.6220078532840808,
+                "accepted": true,
+                "prediction_index": 19,
+                "prediction": "google-safebrowsing",
+                "true_rank": 1,
+                "score_minus_fixed_gate": 0.13980504970923235
+              },
+              "X": {
+                "argmax_index": 8,
+                "argmax": "google-www",
+                "entropy_score": 0.6217570227273588,
+                "accepted": true,
+                "prediction_index": 8,
+                "prediction": "google-www",
+                "true_rank": 2,
+                "score_minus_fixed_gate": 0.13955421915251032
+              },
+              "Y": {
+                "argmax_index": 19,
+                "argmax": "google-safebrowsing",
+                "entropy_score": 0.6023759607497692,
+                "accepted": true,
+                "prediction_index": 19,
+                "prediction": "google-safebrowsing",
+                "true_rank": 1,
+                "score_minus_fixed_gate": 0.12017315717492072
+              }
+            }
+          }
+        ],
+        "known_correct_accept_losses": [
+          {
+            "id": "QUIC22_Week47/CESNET-QUIC22:146402626",
+            "service": "facebook-media",
+            "mode": null,
+            "capture_id": null,
+            "y": 15,
+            "accept_threshold": 0.48220280357484846,
+            "models": {
+              "U": {
+                "argmax_index": 15,
+                "argmax": "facebook-media",
+                "entropy_score": 0.4940846198983462,
+                "accepted": true,
+                "prediction_index": 15,
+                "prediction": "facebook-media",
+                "true_rank": 1,
+                "score_minus_fixed_gate": 0.011881816323497718
+              },
+              "X": {
+                "argmax_index": 15,
+                "argmax": "facebook-media",
+                "entropy_score": 0.4952512659966425,
+                "accepted": true,
+                "prediction_index": 15,
+                "prediction": "facebook-media",
+                "true_rank": 1,
+                "score_minus_fixed_gate": 0.013048462421794027
+              },
+              "Y": {
+                "argmax_index": 15,
+                "argmax": "facebook-media",
+                "entropy_score": 0.44659191247103824,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": 1,
+                "score_minus_fixed_gate": -0.035610891103810216
+              }
+            },
+            "loss_mechanism": "correct_argmax_but_rejected"
+          },
+          {
+            "id": "QUIC22_Week47/CESNET-QUIC22:131441273",
+            "service": "google-gstatic",
+            "mode": null,
+            "capture_id": null,
+            "y": 5,
+            "accept_threshold": 0.48220280357484846,
+            "models": {
+              "U": {
+                "argmax_index": 8,
+                "argmax": "google-www",
+                "entropy_score": 0.5172158077255287,
+                "accepted": true,
+                "prediction_index": 8,
+                "prediction": "google-www",
+                "true_rank": 2,
+                "score_minus_fixed_gate": 0.035013004150680205
+              },
+              "X": {
+                "argmax_index": 5,
+                "argmax": "google-gstatic",
+                "entropy_score": 0.5063421886498289,
+                "accepted": true,
+                "prediction_index": 5,
+                "prediction": "google-gstatic",
+                "true_rank": 1,
+                "score_minus_fixed_gate": 0.02413938507498048
+              },
+              "Y": {
+                "argmax_index": 5,
+                "argmax": "google-gstatic",
+                "entropy_score": 0.47627479230886927,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": 1,
+                "score_minus_fixed_gate": -0.005928011265979194
+              }
+            },
+            "loss_mechanism": "correct_argmax_but_rejected"
+          },
+          {
+            "id": "QUIC22_Week47/CESNET-QUIC22:135112667",
+            "service": "instagram",
+            "mode": null,
+            "capture_id": null,
+            "y": 7,
+            "accept_threshold": 0.48220280357484846,
+            "models": {
+              "U": {
+                "argmax_index": 6,
+                "argmax": "facebook-graph",
+                "entropy_score": 0.6136866243722237,
+                "accepted": true,
+                "prediction_index": 6,
+                "prediction": "facebook-graph",
+                "true_rank": 2,
+                "score_minus_fixed_gate": 0.1314838207973752
+              },
+              "X": {
+                "argmax_index": 7,
+                "argmax": "instagram",
+                "entropy_score": 0.6116462803985334,
+                "accepted": true,
+                "prediction_index": 7,
+                "prediction": "instagram",
+                "true_rank": 1,
+                "score_minus_fixed_gate": 0.12944347682368496
+              },
+              "Y": {
+                "argmax_index": 6,
+                "argmax": "facebook-graph",
+                "entropy_score": 0.6163428488345197,
+                "accepted": true,
+                "prediction_index": 6,
+                "prediction": "facebook-graph",
+                "true_rank": 2,
+                "score_minus_fixed_gate": 0.13414004525967127
+              }
+            },
+            "loss_mechanism": "wrong_argmax"
+          }
+        ],
+        "outside_kind": {
+          "background": {
+            "n": 72,
+            "X": 23,
+            "Y": 20,
+            "delta_Y_minus_X": -3,
+            "added": 0,
+            "removed": 3,
+            "added_ids": [],
+            "removed_ids": [
+              "QUIC22_Week47/CESNET-QUIC22:124510894",
+              "QUIC22_Week47/CESNET-QUIC22:120336803",
+              "QUIC22_Week47/CESNET-QUIC22:130320874"
+            ]
+          },
+          "named": {
+            "n": 184,
+            "X": 65,
+            "Y": 62,
+            "delta_Y_minus_X": -3,
+            "added": 0,
+            "removed": 3,
+            "added_ids": [],
+            "removed_ids": [
+              "QUIC22_Week47/CESNET-QUIC22:113607516",
+              "QUIC22_Week47/CESNET-QUIC22:111966005",
+              "QUIC22_Week47/CESNET-QUIC22:125662492"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "compact_source_table": [
+    {
+      "seed": 42,
+      "cohort": "202505",
+      "known_n": 256,
+      "outside_n": 256,
+      "X_CA": 180,
+      "Y_CA": 178,
+      "CA_gains": 1,
+      "CA_losses": 3,
+      "losses_wrong_argmax": 0,
+      "losses_rejection_only": 3,
+      "X_OA": 29,
+      "Y_OA": 31
+    },
+    {
+      "seed": 42,
+      "cohort": "QUIC22_Week47",
+      "known_n": 256,
+      "outside_n": 256,
+      "X_CA": 133,
+      "Y_CA": 131,
+      "CA_gains": 0,
+      "CA_losses": 2,
+      "losses_wrong_argmax": 0,
+      "losses_rejection_only": 2,
+      "X_OA": 73,
+      "Y_OA": 67
+    },
+    {
+      "seed": 43,
+      "cohort": "202505",
+      "known_n": 256,
+      "outside_n": 256,
+      "X_CA": 185,
+      "Y_CA": 185,
+      "CA_gains": 1,
+      "CA_losses": 1,
+      "losses_wrong_argmax": 0,
+      "losses_rejection_only": 1,
+      "X_OA": 34,
+      "Y_OA": 34
+    },
+    {
+      "seed": 43,
+      "cohort": "QUIC22_Week47",
+      "known_n": 256,
+      "outside_n": 256,
+      "X_CA": 128,
+      "Y_CA": 128,
+      "CA_gains": 1,
+      "CA_losses": 1,
+      "losses_wrong_argmax": 0,
+      "losses_rejection_only": 1,
+      "X_OA": 71,
+      "Y_OA": 63
+    },
+    {
+      "seed": 44,
+      "cohort": "202505",
+      "known_n": 256,
+      "outside_n": 256,
+      "X_CA": 182,
+      "Y_CA": 182,
+      "CA_gains": 1,
+      "CA_losses": 1,
+      "losses_wrong_argmax": 1,
+      "losses_rejection_only": 0,
+      "X_OA": 37,
+      "Y_OA": 37
+    },
+    {
+      "seed": 44,
+      "cohort": "QUIC22_Week47",
+      "known_n": 256,
+      "outside_n": 256,
+      "X_CA": 129,
+      "Y_CA": 127,
+      "CA_gains": 1,
+      "CA_losses": 3,
+      "losses_wrong_argmax": 1,
+      "losses_rejection_only": 2,
+      "X_OA": 88,
+      "Y_OA": 82
+    }
+  ],
+  "aggregate": {
+    "counts": {
+      "X": {
+        "known": 1536,
+        "unknown": 1536,
+        "argmax_correct": 1076,
+        "correct_accepts": 937,
+        "wrong_accepts": 250,
+        "known_rejections": 349,
+        "unknown_accepts": 332,
+        "unknown_rejections": 1204
+      },
+      "Y": {
+        "known": 1536,
+        "unknown": 1536,
+        "argmax_correct": 1081,
+        "correct_accepts": 931,
+        "wrong_accepts": 241,
+        "known_rejections": 364,
+        "unknown_accepts": 314,
+        "unknown_rejections": 1222
+      }
+    },
+    "delta": {
+      "known": 0,
+      "unknown": 0,
+      "argmax_correct": 5,
+      "correct_accepts": -6,
+      "wrong_accepts": -9,
+      "known_rejections": 15,
+      "unknown_accepts": -18,
+      "unknown_rejections": 18
+    },
+    "paired_known_correct_accept_gains": 5,
+    "paired_known_correct_accept_losses": 11,
+    "losses_wrong_argmax": 2,
+    "losses_rejection_only": 9,
+    "unique_qualified_ids_in_losses": 11,
+    "outside_kind": {
+      "background": {
+        "X": 147,
+        "Y": 143,
+        "delta_Y_minus_X": -4
+      },
+      "named": {
+        "X": 185,
+        "Y": 171,
+        "delta_Y_minus_X": -14
+      }
+    },
+    "rejection_only_Y_below_gate_margin": {
+      "n": 9,
+      "min": 0.005928011265979194,
+      "median": 0.018010572579151396,
+      "max": 0.07544804163899455
+    },
+    "by_cohort": {
+      "202505": {
+        "X": 100,
+        "Y": 102
+      },
+      "QUIC22_Week47": {
+        "X": 232,
+        "Y": 212
+      }
+    }
+  },
+  "native_cases": {
+    "O_seed43_new_outside_accept": [
+      {
+        "id": "O_development_python_document_only_1:main_document:93",
+        "service": "python",
+        "mode": "document_only",
+        "capture_id": "O_development_python_document_only_1",
+        "y": -1,
+        "accept_threshold": 0.46732825782566656,
+        "models": {
+          "U": {
+            "argmax_index": 8,
+            "argmax": "google-www",
+            "entropy_score": 0.4391147751041019,
+            "accepted": false,
+            "prediction_index": -1,
+            "prediction": "REJECT",
+            "true_rank": null,
+            "score_minus_fixed_gate": -0.028213482721564653
+          },
+          "X": {
+            "argmax_index": 8,
+            "argmax": "google-www",
+            "entropy_score": 0.45660048727551206,
+            "accepted": false,
+            "prediction_index": -1,
+            "prediction": "REJECT",
+            "true_rank": null,
+            "score_minus_fixed_gate": -0.010727770550154503
+          },
+          "Y": {
+            "argmax_index": 8,
+            "argmax": "google-www",
+            "entropy_score": 0.47417544016862456,
+            "accepted": true,
+            "prediction_index": 8,
+            "prediction": "google-www",
+            "true_rank": null,
+            "score_minus_fixed_gate": 0.0068471823429580025
+          }
+        }
+      }
+    ],
+    "O_seed43_X_Snapchat_gain_lost": [
+      {
+        "id": "O_development_snapchat_fullpage_1:main_document:93",
+        "service": "snapchat",
+        "mode": "fullpage",
+        "capture_id": "O_development_snapchat_fullpage_1",
+        "y": 3,
+        "accept_threshold": 0.46732825782566656,
+        "models": {
+          "U": {
+            "argmax_index": 5,
+            "argmax": "google-gstatic",
+            "entropy_score": 0.5302290116083404,
+            "accepted": true,
+            "prediction_index": 5,
+            "prediction": "google-gstatic",
+            "true_rank": 2,
+            "score_minus_fixed_gate": 0.06290075378267379
+          },
+          "X": {
+            "argmax_index": 3,
+            "argmax": "snapchat",
+            "entropy_score": 0.5324475709061756,
+            "accepted": true,
+            "prediction_index": 3,
+            "prediction": "snapchat",
+            "true_rank": 1,
+            "score_minus_fixed_gate": 0.065119313080509
+          },
+          "Y": {
+            "argmax_index": 5,
+            "argmax": "google-gstatic",
+            "entropy_score": 0.5266917164899354,
+            "accepted": true,
+            "prediction_index": 5,
+            "prediction": "google-gstatic",
+            "true_rank": 2,
+            "score_minus_fixed_gate": 0.05936345866426884
+          }
+        }
+      }
+    ],
+    "R_seed44_X_Spotify_loss_recovered": [
+      {
+        "id": "R_development_spotify_document_only_3:main_document:93",
+        "service": "spotify",
+        "mode": "document_only",
+        "capture_id": "R_development_spotify_document_only_3",
+        "y": 13,
+        "accept_threshold": 0.48220280357484846,
+        "models": {
+          "U": {
+            "argmax_index": 13,
+            "argmax": "spotify",
+            "entropy_score": 0.5132622033761305,
+            "accepted": true,
+            "prediction_index": 13,
+            "prediction": "spotify",
+            "true_rank": 1,
+            "score_minus_fixed_gate": 0.031059399801282028
+          },
+          "X": {
+            "argmax_index": 13,
+            "argmax": "spotify",
+            "entropy_score": 0.47673964961072846,
+            "accepted": false,
+            "prediction_index": -1,
+            "prediction": "REJECT",
+            "true_rank": 1,
+            "score_minus_fixed_gate": -0.005463153964120004
+          },
+          "Y": {
+            "argmax_index": 13,
+            "argmax": "spotify",
+            "entropy_score": 0.497460150738541,
+            "accepted": true,
+            "prediction_index": 13,
+            "prediction": "spotify",
+            "true_rank": 1,
+            "score_minus_fixed_gate": 0.015257347163692536
+          }
+        }
+      }
+    ]
+  },
+  "optimizer_scope": {
+    "all_three_iteration_caps": true,
+    "convergence_established": false,
+    "note": "The nine rejection-only Y score deficits are approximately0.00593 to0.07545, not zero-margin flips. This observation does not prove optimizer convergence, causality, or bound sensitivity to a longer solve; no refit was run."
+  },
+  "interpretation_ko": [
+    "기존 참조 정답 수락937→931은 새정답5와 손실11의 합이다. 손실11 중9는 정답argmax를 유지한 추가거절,2는 다른클래스argmax로 바뀐 경우다. 거절 전 정답은1076→1081로 늘었으므로 총 정답수락손실을 분류능력의 일괄악화로 설명하지 않는다.",
+    "기존 외부오수락332→314의 감소18개는 배경147→143의4개와 이름있는외부185→171의14개다. 시기별로5월100→102는 악화,2022참조232→212는 개선이다. 이는 시기·범주구성이 섞인 이미관측한자료이며 과거TRAIN대체의 시기만의 인과효과를 입증하지 않는다.",
+    "O43 Python 문서만 입력은 google-www argmax를 유지하며 거절→수락으로 바뀌었다. O43 Snapchat 전체페이지의 X회복은 Y에서 google-gstatic 오답수락으로 되돌아갔다. R44 Spotify 문서만은 argmax정답을 유지한 채 X의거절이 Y의정답수락으로 회복됐다.",
+    "시드별예측을합친수치는 독립표본수가 아니다. 이전 보호조건·Y신규조건 실패,정책미채택,최종시험미사용을 그대로 유지한다."
+  ],
+  "one_next_contrast_proposal": {
+    "status": "recommendation_only_not_registered_or_executed",
+    "question": "Does balancing historical known-source support reduce the acceptance cost of historical outside support?",
+    "comparison": "Fixed Y as control versus one fixed-count, class-balanced substitution of admissible historical known20 TRAIN examples; freeze the exact Y outside pool and its APP counts/masses.",
+    "single_change": "Replace a prespecified equal count per known class within the100000 source-known TRAIN group with historical known TRAIN inputs, retaining class totals and group weight. Determine the one quota from TRAIN admission/support only, then register it before any new outputs; no count grid.",
+    "unchanged": [
+      "Exact Y source-outside rows/weights",
+      "Exact U native-known46 and native-outside24 rows/weights",
+      "Original A frozen encoder and head initialization",
+      "Existing objective coefficients and original A known-source target rule",
+      "Optimizer budget, three seeds, original temperatures and acceptance gates"
+    ],
+    "reason": "Most lost correct accepts retain the correct argmax while rejection rises. Y adds historical negative support with January source-known support fixed, so asymmetric temporal support is a directly testable data hypothesis. Adding matched historical positives may preserve confidence without relaxing acceptance gates, but success is not implied.",
+    "prerequisites": [
+      "Verify existing historical known20 TRAIN role and equal-class quota after raw/clipped-input duplicate admission",
+      "Keep all observed development/reference and validation/reserved rows excluded",
+      "Retain B/G/I/L and U guards and source-X correct-accept protection; preregister Y-paired outside and known comparisons"
+    ],
+    "interpretation_limit": "Substitution changes within-class traffic/domain distributions as well as historical period. The cached attribution cannot establish that this asymmetry caused the losses or that the proposed contrast will repair them. Root owns selection and registration."
+  },
+  "new_model_forwards": 0,
+  "new_head_forwards": 0,
+  "new_encoder_forwards": 0,
+  "new_fits": 0,
+  "new_calibrations": 0,
+  "new_captures": 0,
+  "new_thresholds": 0,
+  "policy_adopted": false,
+  "final_test_opened": false,
+  "sources_sha256": {
+    "experiments/2026-10-04_matched_historical_oe/readout.json": "a0af96fc52b4208dee1931671a1a20390f61b81b58797028dd159d0dbf57e1ba",
+    "experiments/2026-10-04_matched_historical_oe/decision.json": "8feb1a24fde86e4c544e5c8053fda1c727795110f79863d60340f6513085a85e",
+    "experiments/2026-10-04_matched_historical_oe/design.json": "77b98acac9b9d67af85ec65c330a680fa144bc3566b2f6983c2b98a2b955b207",
+    "experiments/2026-10-04_matched_historical_oe/runs/summary.json": "fb7905423f249ce952039c6f6579b4c10e79bd8eaed54c354c038b3f44d7edb2"
+  }
+}

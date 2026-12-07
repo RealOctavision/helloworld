@@ -1,0 +1,65 @@
+{
+  "original_bytes": 300558824,
+  "original_deflate_bytes": 125816871,
+  "original_component_bytes": {
+    "context_stats_with_ipt.pt": 6008791,
+    "model.ubj": 294544151,
+    "bias.json": 5882
+  },
+  "hardware": "arm64",
+  "threads": 2,
+  "latency": {
+    "1": {
+      "original": {
+        "median_ms": 4.0613125,
+        "p95_ms": 4.5195694,
+        "flows_per_second": 246.22581985503456,
+        "rounds": 120
+      },
+      "rerank": {
+        "median_ms": 5.3040210000000005,
+        "p95_ms": 8.5760643,
+        "flows_per_second": 188.53620677595356,
+        "rounds": 120
+      },
+      "accurate": {
+        "median_ms": 0.570229,
+        "p95_ms": 0.67235415,
+        "flows_per_second": 1753.6814157119334,
+        "rounds": 120
+      },
+      "compact": {
+        "median_ms": 0.3874165,
+        "p95_ms": 0.46224135,
+        "flows_per_second": 2581.2013685529655,
+        "rounds": 120
+      }
+    },
+    "128": {
+      "original": {
+        "median_ms": 56.9928125,
+        "p95_ms": 59.6022103,
+        "flows_per_second": 2245.8972348486927,
+        "rounds": 50
+      },
+      "rerank": {
+        "median_ms": 82.4339375,
+        "p95_ms": 89.4486628,
+        "flows_per_second": 1552.7585346751148,
+        "rounds": 50
+      },
+      "accurate": {
+        "median_ms": 16.921125,
+        "p95_ms": 17.3256712,
+        "flows_per_second": 7564.508860965214,
+        "rounds": 50
+      },
+      "compact": {
+        "median_ms": 7.595770999999999,
+        "p95_ms": 7.7672685999999995,
+        "flows_per_second": 16851.482226096603,
+        "rounds": 50
+      }
+    }
+  }
+}

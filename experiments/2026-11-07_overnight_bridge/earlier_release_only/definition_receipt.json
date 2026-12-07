@@ -1,0 +1,13 @@
+{
+  "ext25_scores_sha": "9485e4be3ce585a5149e01ad33c1894ddd8c129cc61e2f98af634d8c40d133f5",
+  "w47_scores_sha": "f43c2ec28a4078146aadae72f0dff3e58395ec6908d5ff589e609f91619c88b0",
+  "crosswalk_sha": "4855e3f5b0f534e79ca723afb3f273e4589e614af08936ec6071faf066a7a4a3",
+  "periods": [
+    "W47",
+    "202504",
+    "202505"
+  ],
+  "fit_or_query_change": false,
+  "summary_sha": "0ce42992cc9abed99bcdeb477f5817372b402a77c200839b8977a2d29bcb9ac6",
+  "note": "Full 53-output prior-appropriate per-service metrics; changed-class true rows and predicted alerts retained in precision denominators. Observed-label and class prior limits apply."
+}

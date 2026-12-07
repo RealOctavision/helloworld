@@ -1,0 +1,646 @@
+{
+  "status": "diagnostic_complete",
+  "rows": [
+    {
+      "experiment": "2026-10-03_document_probe",
+      "folder": "youtube_document_only",
+      "condition": "document_only",
+      "expected_endpoint_class": "youtube",
+      "verified_host": "www.youtube.com",
+      "policies": {
+        "original": {
+          "prediction": "REJECT",
+          "entropy_score": 0.3613128042554695,
+          "accepted": false,
+          "handoff": false,
+          "endpoint_outcome": "rejected"
+        },
+        "temporal": {
+          "prediction": "REJECT",
+          "entropy_score": 0.4210864973412022,
+          "accepted": false,
+          "handoff": false,
+          "endpoint_outcome": "rejected"
+        },
+        "cascade": {
+          "prediction": "REJECT",
+          "entropy_score": 0.3613128042554695,
+          "accepted": false,
+          "handoff": false,
+          "endpoint_outcome": "rejected"
+        },
+        "q30": {
+          "prediction": "REJECT",
+          "entropy_score": 0.3613128042554695,
+          "accepted": false,
+          "handoff": false,
+          "endpoint_outcome": "rejected"
+        }
+      },
+      "first_nonmain_action_minus_prefix_ms": -0.054,
+      "approximate_order": "within5ms_unresolved",
+      "netlog_pcap_first_prefix_incoming_size_sequence_exact": true,
+      "netlog_wall_minus_pcap_ms_range": [
+        -0.805908203125,
+        43.972900390625
+      ],
+      "raw_wait_ms": 238.339,
+      "main_connection_request_count": 1,
+      "sources": {
+        "client_sha256": "fe09d2e07e459d8e66df09d1a482eaa1fe9838387e3af5f2575bd4fa7bda1e35",
+        "pcap_sha256": "3bdf3e402a65f81829754db5cd3f6329b31501ced8e3ee2cb0c8a8b46c97aa1e",
+        "netlog_sha256": "286161531d8bec1536d4788ff0c202afff3a4d10eede73137975afeb5a95d975"
+      }
+    },
+    {
+      "experiment": "2026-10-03_document_probe",
+      "folder": "youtube_fullpage",
+      "condition": "fullpage",
+      "expected_endpoint_class": "youtube",
+      "verified_host": "www.youtube.com",
+      "policies": {
+        "original": {
+          "prediction": "REJECT",
+          "entropy_score": 0.3015358505289284,
+          "accepted": false,
+          "handoff": false,
+          "endpoint_outcome": "rejected"
+        },
+        "temporal": {
+          "prediction": "REJECT",
+          "entropy_score": 0.34547358791987426,
+          "accepted": false,
+          "handoff": false,
+          "endpoint_outcome": "rejected"
+        },
+        "cascade": {
+          "prediction": "REJECT",
+          "entropy_score": 0.3015358505289284,
+          "accepted": false,
+          "handoff": false,
+          "endpoint_outcome": "rejected"
+        },
+        "q30": {
+          "prediction": "REJECT",
+          "entropy_score": 0.3015358505289284,
+          "accepted": false,
+          "handoff": false,
+          "endpoint_outcome": "rejected"
+        }
+      },
+      "first_nonmain_action_minus_prefix_ms": 18.138,
+      "approximate_order": "action_after_prefix_over5ms",
+      "netlog_pcap_first_prefix_incoming_size_sequence_exact": true,
+      "netlog_wall_minus_pcap_ms_range": [
+        -0.89404296875,
+        0.091064453125
+      ],
+      "raw_wait_ms": 282.677,
+      "main_connection_request_count": 36,
+      "sources": {
+        "client_sha256": "4761208675d16afa479616121e1964664bff002f802423c2e25305cbcce08728",
+        "pcap_sha256": "35ee4e7465ead5e111ad44e823a3bd5d8fd6a75b2bbbe12b229061781fcaea4f",
+        "netlog_sha256": "835b74985cabecf587e3b38af654414c6bb2a8b44904ec96e559ee6702fdb377"
+      }
+    },
+    {
+      "experiment": "2026-10-03_document_probe",
+      "folder": "instagram_fullpage",
+      "condition": "fullpage",
+      "expected_endpoint_class": "instagram",
+      "verified_host": "www.instagram.com",
+      "policies": {
+        "original": {
+          "prediction": "instagram",
+          "entropy_score": 0.5406175860997715,
+          "accepted": true,
+          "handoff": false,
+          "endpoint_outcome": "accepted_expected_endpoint"
+        },
+        "temporal": {
+          "prediction": "instagram",
+          "entropy_score": 0.5065517537723967,
+          "accepted": true,
+          "handoff": false,
+          "endpoint_outcome": "accepted_expected_endpoint"
+        },
+        "cascade": {
+          "prediction": "instagram",
+          "entropy_score": 0.5406175860997715,
+          "accepted": true,
+          "handoff": true,
+          "endpoint_outcome": "accepted_expected_endpoint"
+        },
+        "q30": {
+          "prediction": "instagram",
+          "entropy_score": 0.5406175860997715,
+          "accepted": true,
+          "handoff": true,
+          "endpoint_outcome": "accepted_expected_endpoint"
+        }
+      },
+      "first_nonmain_action_minus_prefix_ms": 107.116,
+      "approximate_order": "action_after_prefix_over5ms",
+      "netlog_pcap_first_prefix_incoming_size_sequence_exact": true,
+      "netlog_wall_minus_pcap_ms_range": [
+        -0.575927734375,
+        56.9130859375
+      ],
+      "raw_wait_ms": 235.753,
+      "main_connection_request_count": 1,
+      "sources": {
+        "client_sha256": "cce9356605035949533c40deaf9ee6d6060a64c45ae24a4236f3d3577ef80626",
+        "pcap_sha256": "f529ea0ec80fe93451c552654727d563202a2406cd57e296aa6b286755412794",
+        "netlog_sha256": "b0d2aada6eec58200731155e85f17a9e9d09fdcef574bd436a74d1e805221c0a"
+      }
+    },
+    {
+      "experiment": "2026-10-03_document_probe",
+      "folder": "instagram_document_only",
+      "condition": "document_only",
+      "expected_endpoint_class": "instagram",
+      "verified_host": "www.instagram.com",
+      "policies": {
+        "original": {
+          "prediction": "instagram",
+          "entropy_score": 0.8803816728819821,
+          "accepted": true,
+          "handoff": false,
+          "endpoint_outcome": "accepted_expected_endpoint"
+        },
+        "temporal": {
+          "prediction": "instagram",
+          "entropy_score": 0.8637240435818897,
+          "accepted": true,
+          "handoff": false,
+          "endpoint_outcome": "accepted_expected_endpoint"
+        },
+        "cascade": {
+          "prediction": "instagram",
+          "entropy_score": 0.8803816728819821,
+          "accepted": true,
+          "handoff": true,
+          "endpoint_outcome": "accepted_expected_endpoint"
+        },
+        "q30": {
+          "prediction": "instagram",
+          "entropy_score": 0.8803816728819821,
+          "accepted": true,
+          "handoff": false,
+          "endpoint_outcome": "accepted_expected_endpoint"
+        }
+      },
+      "first_nonmain_action_minus_prefix_ms": 10.773,
+      "approximate_order": "action_after_prefix_over5ms",
+      "netlog_pcap_first_prefix_incoming_size_sequence_exact": true,
+      "netlog_wall_minus_pcap_ms_range": [
+        -0.825927734375,
+        61.756103515625
+      ],
+      "raw_wait_ms": 309.838,
+      "main_connection_request_count": 1,
+      "sources": {
+        "client_sha256": "8a3f76654d9066e2222fc58fa288d18a2164eed9e3540607fa807a71a66872b5",
+        "pcap_sha256": "85df52fdc20b23d52ca2a1aec51874d90e2372fd22cb0f778542268fd91b0620",
+        "netlog_sha256": "1a63c83239d1d9cbb635ad03f8977a87d05df377d22267d58d5f1c23edbba94a"
+      }
+    },
+    {
+      "experiment": "2026-10-03_document_probe",
+      "folder": "spotify_document_only",
+      "condition": "document_only",
+      "expected_endpoint_class": "spotify",
+      "verified_host": "open.spotify.com",
+      "policies": {
+        "original": {
+          "prediction": "google-usercontent",
+          "entropy_score": 0.5898421241336177,
+          "accepted": true,
+          "handoff": false,
+          "endpoint_outcome": "accepted_other_endpoint"
+        },
+        "temporal": {
+          "prediction": "google-usercontent",
+          "entropy_score": 0.712049587960446,
+          "accepted": true,
+          "handoff": false,
+          "endpoint_outcome": "accepted_other_endpoint"
+        },
+        "cascade": {
+          "prediction": "google-usercontent",
+          "entropy_score": 0.5898421241336177,
+          "accepted": true,
+          "handoff": true,
+          "endpoint_outcome": "accepted_other_endpoint"
+        },
+        "q30": {
+          "prediction": "google-usercontent",
+          "entropy_score": 0.5898421241336177,
+          "accepted": true,
+          "handoff": true,
+          "endpoint_outcome": "accepted_other_endpoint"
+        }
+      },
+      "first_nonmain_action_minus_prefix_ms": 7.644,
+      "approximate_order": "action_after_prefix_over5ms",
+      "netlog_pcap_first_prefix_incoming_size_sequence_exact": true,
+      "netlog_wall_minus_pcap_ms_range": [
+        -0.781982421875,
+        57.389892578125
+      ],
+      "raw_wait_ms": 105.854,
+      "main_connection_request_count": 1,
+      "sources": {
+        "client_sha256": "5391e214458f579fd7d650da86139ee738dbe8f9cfa8bf7aac29459433bdd9e9",
+        "pcap_sha256": "fe96e59c63138f400c13753f401f4b446cbae12f59ca67039307a6aed36abe39",
+        "netlog_sha256": "844103f8b9e493083e5511cdc70f9d4536de089081d29c7096a89fb6d8eb00a4"
+      }
+    },
+    {
+      "experiment": "2026-10-03_document_probe",
+      "folder": "spotify_fullpage",
+      "condition": "fullpage",
+      "expected_endpoint_class": "spotify",
+      "verified_host": "open.spotify.com",
+      "policies": {
+        "original": {
+          "prediction": "REJECT",
+          "entropy_score": 0.2900458267737033,
+          "accepted": false,
+          "handoff": false,
+          "endpoint_outcome": "rejected"
+        },
+        "temporal": {
+          "prediction": "REJECT",
+          "entropy_score": 0.20704078453548613,
+          "accepted": false,
+          "handoff": false,
+          "endpoint_outcome": "rejected"
+        },
+        "cascade": {
+          "prediction": "REJECT",
+          "entropy_score": 0.2900458267737033,
+          "accepted": false,
+          "handoff": false,
+          "endpoint_outcome": "rejected"
+        },
+        "q30": {
+          "prediction": "REJECT",
+          "entropy_score": 0.2900458267737033,
+          "accepted": false,
+          "handoff": false,
+          "endpoint_outcome": "rejected"
+        }
+      },
+      "first_nonmain_action_minus_prefix_ms": 7.309,
+      "approximate_order": "action_after_prefix_over5ms",
+      "netlog_pcap_first_prefix_incoming_size_sequence_exact": true,
+      "netlog_wall_minus_pcap_ms_range": [
+        -0.93310546875,
+        59.239013671875
+      ],
+      "raw_wait_ms": 187.894,
+      "main_connection_request_count": 1,
+      "sources": {
+        "client_sha256": "3c9c8e98423b33f0a0491b08927cdbebfa519c705d7835ed34669fe378551643",
+        "pcap_sha256": "811cf5e9fb03a927a4416087c2b6c193ab4df498b9cee91e5eba8354abf95a45",
+        "netlog_sha256": "ce884fb6e6b09d11dc983fc0459896bd1b97b206eb4025842f09b4ecccbecd10"
+      }
+    },
+    {
+      "experiment": "2026-10-03_spotify_repeats",
+      "folder": "spotify_block1_fullpage",
+      "condition": "fullpage",
+      "expected_endpoint_class": "spotify",
+      "verified_host": "open.spotify.com",
+      "policies": {
+        "original": {
+          "prediction": "REJECT",
+          "entropy_score": 0.29921749048806034,
+          "accepted": false,
+          "handoff": false,
+          "endpoint_outcome": "rejected"
+        },
+        "temporal": {
+          "prediction": "REJECT",
+          "entropy_score": 0.3025863047599451,
+          "accepted": false,
+          "handoff": false,
+          "endpoint_outcome": "rejected"
+        },
+        "cascade": {
+          "prediction": "REJECT",
+          "entropy_score": 0.29921749048806034,
+          "accepted": false,
+          "handoff": false,
+          "endpoint_outcome": "rejected"
+        },
+        "q30": {
+          "prediction": "REJECT",
+          "entropy_score": 0.29921749048806034,
+          "accepted": false,
+          "handoff": false,
+          "endpoint_outcome": "rejected"
+        }
+      },
+      "first_nonmain_action_minus_prefix_ms": 42.366,
+      "approximate_order": "action_after_prefix_over5ms",
+      "netlog_pcap_first_prefix_incoming_size_sequence_exact": true,
+      "netlog_wall_minus_pcap_ms_range": [
+        -1.237060546875,
+        57.18408203125
+      ],
+      "raw_wait_ms": 162.478,
+      "main_connection_request_count": 1,
+      "sources": {
+        "client_sha256": "2241c2bcdbafd5395999884c779b943687d4d2a91c390d2e8ae9048f7e27f466",
+        "pcap_sha256": "b8536de03b3b10d8d571e00c8a4bae0c3e80e4e107d40f845aadaa1fc5680c14",
+        "netlog_sha256": "89b596eca0eb1fc781c75f0b57fe3a9d0336fa15dfcf4ac2fb10af76d210e074"
+      }
+    },
+    {
+      "experiment": "2026-10-03_spotify_repeats",
+      "folder": "spotify_block1_document_only",
+      "condition": "document_only",
+      "expected_endpoint_class": "spotify",
+      "verified_host": "open.spotify.com",
+      "policies": {
+        "original": {
+          "prediction": "REJECT",
+          "entropy_score": 0.2981568017415759,
+          "accepted": false,
+          "handoff": false,
+          "endpoint_outcome": "rejected"
+        },
+        "temporal": {
+          "prediction": "REJECT",
+          "entropy_score": 0.3940957998648691,
+          "accepted": false,
+          "handoff": false,
+          "endpoint_outcome": "rejected"
+        },
+        "cascade": {
+          "prediction": "REJECT",
+          "entropy_score": 0.2981568017415759,
+          "accepted": false,
+          "handoff": false,
+          "endpoint_outcome": "rejected"
+        },
+        "q30": {
+          "prediction": "REJECT",
+          "entropy_score": 0.2981568017415759,
+          "accepted": false,
+          "handoff": false,
+          "endpoint_outcome": "rejected"
+        }
+      },
+      "first_nonmain_action_minus_prefix_ms": 11.244,
+      "approximate_order": "action_after_prefix_over5ms",
+      "netlog_pcap_first_prefix_incoming_size_sequence_exact": true,
+      "netlog_wall_minus_pcap_ms_range": [
+        -1.625,
+        0.00390625
+      ],
+      "raw_wait_ms": 182.019,
+      "main_connection_request_count": 1,
+      "sources": {
+        "client_sha256": "7d7b591aca4b5ee0db55d4cb6148f9ea70685081d9bf63920f6f3b4341f8a903",
+        "pcap_sha256": "05b46c36e4e0edc476baa021952a7e427e7ed8d84361ae0fdbe973ab00649ff2",
+        "netlog_sha256": "7706d230b6f6eac8f3e91eacfaedf2e5109af013f6fda63447e1dbfd919f9907"
+      }
+    },
+    {
+      "experiment": "2026-10-03_spotify_repeats",
+      "folder": "spotify_block2_document_only",
+      "condition": "document_only",
+      "expected_endpoint_class": "spotify",
+      "verified_host": "open.spotify.com",
+      "policies": {
+        "original": {
+          "prediction": "REJECT",
+          "entropy_score": 0.27351528383179835,
+          "accepted": false,
+          "handoff": false,
+          "endpoint_outcome": "rejected"
+        },
+        "temporal": {
+          "prediction": "REJECT",
+          "entropy_score": 0.2170631920219015,
+          "accepted": false,
+          "handoff": false,
+          "endpoint_outcome": "rejected"
+        },
+        "cascade": {
+          "prediction": "REJECT",
+          "entropy_score": 0.27351528383179835,
+          "accepted": false,
+          "handoff": false,
+          "endpoint_outcome": "rejected"
+        },
+        "q30": {
+          "prediction": "REJECT",
+          "entropy_score": 0.27351528383179835,
+          "accepted": false,
+          "handoff": false,
+          "endpoint_outcome": "rejected"
+        }
+      },
+      "first_nonmain_action_minus_prefix_ms": 7.072,
+      "approximate_order": "action_after_prefix_over5ms",
+      "netlog_pcap_first_prefix_incoming_size_sequence_exact": true,
+      "netlog_wall_minus_pcap_ms_range": [
+        -1.48193359375,
+        2.97900390625
+      ],
+      "raw_wait_ms": 206.429,
+      "main_connection_request_count": 1,
+      "sources": {
+        "client_sha256": "71d93712c2a0797a63317e697326b39077e5837183368d81a117b1e9e7134114",
+        "pcap_sha256": "0d263df658bdc63cb9e73b80c5f65df4f1b459cf0a6bc8435394a7c89afa1963",
+        "netlog_sha256": "c5d5a43e52fa44c3fa2e3b8dee17a7236f74fd8faff0a8d8467b8a433e58fcdb"
+      }
+    },
+    {
+      "experiment": "2026-10-03_spotify_repeats",
+      "folder": "spotify_block2_fullpage",
+      "condition": "fullpage",
+      "expected_endpoint_class": "spotify",
+      "verified_host": "open.spotify.com",
+      "policies": {
+        "original": {
+          "prediction": "REJECT",
+          "entropy_score": 0.3304512077134296,
+          "accepted": false,
+          "handoff": false,
+          "endpoint_outcome": "rejected"
+        },
+        "temporal": {
+          "prediction": "REJECT",
+          "entropy_score": 0.3061350950765953,
+          "accepted": false,
+          "handoff": false,
+          "endpoint_outcome": "rejected"
+        },
+        "cascade": {
+          "prediction": "REJECT",
+          "entropy_score": 0.3304512077134296,
+          "accepted": false,
+          "handoff": false,
+          "endpoint_outcome": "rejected"
+        },
+        "q30": {
+          "prediction": "REJECT",
+          "entropy_score": 0.3304512077134296,
+          "accepted": false,
+          "handoff": false,
+          "endpoint_outcome": "rejected"
+        }
+      },
+      "first_nonmain_action_minus_prefix_ms": 7.451,
+      "approximate_order": "action_after_prefix_over5ms",
+      "netlog_pcap_first_prefix_incoming_size_sequence_exact": true,
+      "netlog_wall_minus_pcap_ms_range": [
+        -2.385009765625,
+        41.9541015625
+      ],
+      "raw_wait_ms": 182.334,
+      "main_connection_request_count": 1,
+      "sources": {
+        "client_sha256": "af83e67e8398f8e2e384cfd63f153f89644b5f50b78fa82ef3d15d3c0a799cf7",
+        "pcap_sha256": "5ca9e4df7fce2a65a9667680c840e8d364158a90d085d1eba31f50f69d52e4f6",
+        "netlog_sha256": "28945e46d3f1ddc7db97e23157a96f70d0f62856a035ddd270ff9308d1948a78"
+      }
+    },
+    {
+      "experiment": "2026-10-03_spotify_repeats",
+      "folder": "spotify_block3_fullpage",
+      "condition": "fullpage",
+      "expected_endpoint_class": "spotify",
+      "verified_host": "open.spotify.com",
+      "policies": {
+        "original": {
+          "prediction": "REJECT",
+          "entropy_score": 0.11465014299173104,
+          "accepted": false,
+          "handoff": false,
+          "endpoint_outcome": "rejected"
+        },
+        "temporal": {
+          "prediction": "REJECT",
+          "entropy_score": 0.22402991018024476,
+          "accepted": false,
+          "handoff": false,
+          "endpoint_outcome": "rejected"
+        },
+        "cascade": {
+          "prediction": "REJECT",
+          "entropy_score": 0.11465014299173104,
+          "accepted": false,
+          "handoff": false,
+          "endpoint_outcome": "rejected"
+        },
+        "q30": {
+          "prediction": "REJECT",
+          "entropy_score": 0.11465014299173104,
+          "accepted": false,
+          "handoff": false,
+          "endpoint_outcome": "rejected"
+        }
+      },
+      "first_nonmain_action_minus_prefix_ms": 23.135,
+      "approximate_order": "action_after_prefix_over5ms",
+      "netlog_pcap_first_prefix_incoming_size_sequence_exact": true,
+      "netlog_wall_minus_pcap_ms_range": [
+        -1.4169921875,
+        35.208984375
+      ],
+      "raw_wait_ms": 167.756,
+      "main_connection_request_count": 1,
+      "sources": {
+        "client_sha256": "c703ef1a8162f80551859a67e7b3eb181d7efeee525fc19b9867fafba312ba13",
+        "pcap_sha256": "e3c62e478a9b7a1647a1e88e08cb4ab21d5fd4e9181e3a5c8e0ef12ffc4b989c",
+        "netlog_sha256": "138e97c532c09a103cbda8cdcc1a1a24ea32f4289d17580eee10f05b87e3efca"
+      }
+    },
+    {
+      "experiment": "2026-10-03_spotify_repeats",
+      "folder": "spotify_block3_document_only",
+      "condition": "document_only",
+      "expected_endpoint_class": "spotify",
+      "verified_host": "open.spotify.com",
+      "policies": {
+        "original": {
+          "prediction": "youtube",
+          "entropy_score": 0.7833728167768093,
+          "accepted": true,
+          "handoff": false,
+          "endpoint_outcome": "accepted_other_endpoint"
+        },
+        "temporal": {
+          "prediction": "youtube",
+          "entropy_score": 0.7002049145169535,
+          "accepted": true,
+          "handoff": false,
+          "endpoint_outcome": "accepted_other_endpoint"
+        },
+        "cascade": {
+          "prediction": "youtube",
+          "entropy_score": 0.7833728167768093,
+          "accepted": true,
+          "handoff": true,
+          "endpoint_outcome": "accepted_other_endpoint"
+        },
+        "q30": {
+          "prediction": "youtube",
+          "entropy_score": 0.7833728167768093,
+          "accepted": true,
+          "handoff": true,
+          "endpoint_outcome": "accepted_other_endpoint"
+        }
+      },
+      "first_nonmain_action_minus_prefix_ms": 8.57,
+      "approximate_order": "action_after_prefix_over5ms",
+      "netlog_pcap_first_prefix_incoming_size_sequence_exact": true,
+      "netlog_wall_minus_pcap_ms_range": [
+        -1.3310546875,
+        41.156005859375
+      ],
+      "raw_wait_ms": 252.468,
+      "main_connection_request_count": 1,
+      "sources": {
+        "client_sha256": "8988fd19376b787ca8001b3d3ad7ed46feb3b8a4b262f6a5efe525228bda546e",
+        "pcap_sha256": "4cf743569542c4173a913dcf53f7f0282a5831129eae74b9e64092d20a74cf0f",
+        "netlog_sha256": "f04177586bf60b569ec252d34280457f0a402fb9741d1f41509caad9fd331847"
+      }
+    }
+  ],
+  "spotify_replication": {
+    "document_only": {
+      "rejected": 2,
+      "accepted_expected_endpoint": 0,
+      "accepted_other_endpoint": 1
+    },
+    "fullpage": {
+      "rejected": 3,
+      "accepted_expected_endpoint": 0,
+      "accepted_other_endpoint": 0
+    }
+  },
+  "timing_order_counts": {
+    "action_after_prefix_over5ms": 11,
+    "within5ms_unresolved": 1
+  },
+  "new_fits": 0,
+  "scope": "Controlled public homepage endpoints with independent NetLog attribution and unique CESNET service-map domain match. Not aggregate actual-app accuracy.",
+  "timing_limitations": [
+    "Approximate wall/monotonic alignment uses controller start Date and elapsed performance.now. Five-ms band is a diagnostic margin, not a proven synchronization bound.",
+    "First-prefix incoming sizes/timeTickOffset are checked for clock-consistency evidence. This is not a clock-drift calibration or online execution latency measurement.",
+    "A post-prefix policy action cannot be used as evidence that policy caused the earlier input difference; single-session pairs also vary naturally."
+  ],
+  "source_sha256": {
+    "experiments/2026-10-03_document_probe/endpoint_readout.py": "84931bea2464f217ac96968ceada01fc6b1f1e05c23cfa6e70f6d592df33d802",
+    "research/2026-09-22_plan_support/data/servicemap.csv": "82ffb23c460865a499a96cfa5e0291f0878ed69acb7287b5260bc2132f984be6",
+    "experiments/2026-10-03_document_probe/readout.json": "786597239a331670b2a8cb558597bdec587cdcdd14f9f139e50632ca3202d63d",
+    "experiments/2026-10-03_spotify_repeats/readout.json": "6a8db42b5ed5a9ec882d43a046eaf4ad274a96f167f29895ef9d0154c71834dd"
+  }
+}

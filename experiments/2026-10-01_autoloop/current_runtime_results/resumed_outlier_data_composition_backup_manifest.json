@@ -1,0 +1,116 @@
+{
+  "part": "outlier_data_composition",
+  "bytes": 5470049,
+  "sha256": "e41acada4ab9e7dc290026b6cb12d1cfd19f4704751026a90383baaf3d9bb94f",
+  "files": {
+    "code/run_outlier_data_composition.py": {
+      "bytes": 9907,
+      "sha256": "cdba21a94570e045a09efc2238f3096b3268f674d0fdd779d1126c8d3527d320"
+    },
+    "expanded/runs/seed42_n5000/OE_composition_background5000/best.pt": {
+      "bytes": 1213411,
+      "sha256": "ec01c3332635f805b7966e3bf52386d5217230faaa28b2de9abd0d64541973e1"
+    },
+    "expanded/runs/seed42_n5000/OE_composition_background5000/config.json": {
+      "bytes": 1542,
+      "sha256": "7949924492644e74b121a7603f5cfefeb40beb1be9436db50a6d0d10520a52df"
+    },
+    "expanded/runs/seed42_n5000/OE_composition_background5000/generalization/open_set_202503/baseline.json": {
+      "bytes": 12043,
+      "sha256": "420826e692787560081278a721583c3c67e45c69d9f941fe2a75351f9c9cae2a"
+    },
+    "expanded/runs/seed42_n5000/OE_composition_background5000/generalization/open_set_202503/baseline_predictions.npz": {
+      "bytes": 1567097,
+      "sha256": "809f9e6cee8a731064b04615a479408e8d0d17d9f55feadab03f824e47dd5f73"
+    },
+    "expanded/runs/seed42_n5000/OE_composition_background5000/generalization/open_set_202503/calibration.json": {
+      "bytes": 414,
+      "sha256": "ad6322710f27c41e1e3ea2438a006fe9afd576a2174c4173434dfe39e413e1a3"
+    },
+    "expanded/runs/seed42_n5000/OE_composition_background5000/generalization/open_set_202503/plan.json": {
+      "bytes": 2904,
+      "sha256": "d015d1f0168b23e9fd10ef681237ff23dbd98484e7cd694401a38bedc8df5ecb"
+    },
+    "expanded/runs/seed42_n5000/OE_composition_background5000/generalization/open_set_202503/summary.json": {
+      "bytes": 18327,
+      "sha256": "4eb586561001cb60769b7c8f9c20c27eab42058df8eab40d0b3343eeada1e381"
+    },
+    "expanded/runs/seed42_n5000/OE_composition_background5000/history.csv": {
+      "bytes": 1633,
+      "sha256": "74d7630f3848c49a8ad799295b62b57f870f78ff36514132650f22a394d6cac4"
+    },
+    "expanded/runs/seed42_n5000/OE_composition_background5000/metrics.json": {
+      "bytes": 10119,
+      "sha256": "be6217d4df334d717f7965ec1fbf1122a533a4b2042d20442e2df7abe51c0790"
+    },
+    "expanded/runs/seed42_n5000/OE_composition_background5000/validation_predictions.npz": {
+      "bytes": 2153,
+      "sha256": "187db75c0636f78813d1ffd41e58f16f1a1840793199c93452ab7ed86bcba13b"
+    },
+    "expanded/runs/seed42_n5000/OE_composition_balanced5000/best.pt": {
+      "bytes": 1213411,
+      "sha256": "9f34743a44c771e95e7c4d3d99e09f75578c6d8a3dff2501ed50cf5fc04fa6f4"
+    },
+    "expanded/runs/seed42_n5000/OE_composition_balanced5000/config.json": {
+      "bytes": 1538,
+      "sha256": "1771a38f97e3d100bf4f5ee0efd90ccd98c36cfc4e7e836c8c8bb32a2aced024"
+    },
+    "expanded/runs/seed42_n5000/OE_composition_balanced5000/generalization/open_set_202503/baseline.json": {
+      "bytes": 12044,
+      "sha256": "0bcce62ce5901e30df018b9b1d8d09bd1f8a05ce7b3c838b0e4ff6def5e17b29"
+    },
+    "expanded/runs/seed42_n5000/OE_composition_balanced5000/generalization/open_set_202503/baseline_predictions.npz": {
+      "bytes": 1564480,
+      "sha256": "0693131ec9e3a3f42fc1838ea966e9370e320a7d98679af14b7191727146d369"
+    },
+    "expanded/runs/seed42_n5000/OE_composition_balanced5000/generalization/open_set_202503/calibration.json": {
+      "bytes": 415,
+      "sha256": "9dae82de591ee4e2008279d6e509627b6ca604327ea0bab158c16a1032396914"
+    },
+    "expanded/runs/seed42_n5000/OE_composition_balanced5000/generalization/open_set_202503/plan.json": {
+      "bytes": 2900,
+      "sha256": "4f558138760462951abca71d28dec12d8947cb1f09643b0a874ad5127b32c56c"
+    },
+    "expanded/runs/seed42_n5000/OE_composition_balanced5000/generalization/open_set_202503/summary.json": {
+      "bytes": 18325,
+      "sha256": "2e0ed0bfcf37fe747912e4bb0cfce5651de25f2f179fadbded98df5c7c17b640"
+    },
+    "expanded/runs/seed42_n5000/OE_composition_balanced5000/history.csv": {
+      "bytes": 1632,
+      "sha256": "1d4d722f062c3f57305a75d10fc709c4cc227bb0be9286eaca05b5d3bc5ae09f"
+    },
+    "expanded/runs/seed42_n5000/OE_composition_balanced5000/metrics.json": {
+      "bytes": 10146,
+      "sha256": "a33ee6401982b32ccb8a69de50131e606e1d8679eaadb72b8c4710e3ab143b29"
+    },
+    "expanded/runs/seed42_n5000/OE_composition_balanced5000/validation_predictions.npz": {
+      "bytes": 2171,
+      "sha256": "427ebbd53fd713ab309e6f50a18e11b26a07a4a12e691ee5bccb9cb59fc7ebe3"
+    },
+    "outlier_data_composition/negative_selection.npz": {
+      "bytes": 20254,
+      "sha256": "29e07e78ec81fdd159a1414d6622e370960c2d99d05c45bc713229ae16ab2f38"
+    },
+    "outlier_data_composition/plan.json": {
+      "bytes": 7072,
+      "sha256": "35448a82d4d6d0f1b1d6dafe90d3dbe368a4062f2c34e64f19e8de65b0df6588"
+    },
+    "outlier_data_composition/progress.json": {
+      "bytes": 51,
+      "sha256": "1b1398e653368f940057d8150c8794d07e27522612a31ab119db176cbf297a45"
+    },
+    "outlier_data_composition/summary.json": {
+      "bytes": 143780,
+      "sha256": "314c3024ed114a95476f255eef9d157091b5a6c397e0ba4d2bc636540a523dbe"
+    },
+    "rejector_data/data_manifest.json": {
+      "bytes": 17548,
+      "sha256": "69517085353270e71b526f4298873a78b7f0705001ade08502971fd7b04c83b0"
+    }
+  },
+  "local_verification": {
+    "all_member_hashes": true,
+    "files": 26,
+    "verified_utc": "2026-10-01T08:09:35.310027+00:00"
+  }
+}

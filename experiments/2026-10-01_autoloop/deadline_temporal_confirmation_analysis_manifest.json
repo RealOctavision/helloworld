@@ -1,0 +1,30 @@
+{
+  "bytes": 30091,
+  "sha256": "fe039602e65cb1a77f9a9637912099f3d8a9a680270947a872b9f5c390dae8f8",
+  "files": {
+    "read_deadline_temporal_confirmation.py": {
+      "bytes": 8401,
+      "sha256": "c8dac8ac038f04e07ea64df1b1be63821c7715a89ad704717e72631915efd8de"
+    },
+    "deadline_temporal_confirmation_readout.log": {
+      "bytes": 81075,
+      "sha256": "ad360276886c888cbe1cf50c7648da397e670b6fa740ef473a2436ebe771ee45"
+    },
+    "current_runtime_results/deadline_temporal_mixture_seed_confirmation/readout.json": {
+      "bytes": 81075,
+      "sha256": "ad360276886c888cbe1cf50c7648da397e670b6fa740ef473a2436ebe771ee45"
+    },
+    "current_runtime_results/deadline_temporal_mixture_seed_confirmation/means.csv": {
+      "bytes": 1900,
+      "sha256": "2399d38dae60f4cc6881ba00579e9f7056324d3b5b49be703cea9b121c24f51e"
+    },
+    "current_runtime_results/deadline_temporal_mixture_seed_confirmation/seed_means.csv": {
+      "bytes": 5442,
+      "sha256": "7f2d2a26759e4d25eae54e74f26b73acae5e35bc66b6b84b1949a18a06aa2fbf"
+    },
+    "current_runtime_results/deadline_temporal_mixture_seed_confirmation/paired.csv": {
+      "bytes": 4633,
+      "sha256": "cfca3729dc016a37705f93a3420878d6a87a0b4eb68ff30032484faafb7cb1b5"
+    }
+  }
+}

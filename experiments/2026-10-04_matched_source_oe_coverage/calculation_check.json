@@ -1,0 +1,27 @@
+{
+  "status": "synthetic_APP_mass_equivalence_passed",
+  "loss_abs_error": 0.0,
+  "gradient_max_abs_error": 8.881784197001252e-16,
+  "per_APP": {
+    "7": {
+      "U_unique_indices": 2,
+      "full_indices": 4,
+      "U_weight": 4.0,
+      "X_weight": 4.0,
+      "X_per_index_weight": 1.0,
+      "absolute_mass_error": 0.0,
+      "new_indices": 2
+    },
+    "9": {
+      "U_unique_indices": 1,
+      "full_indices": 2,
+      "U_weight": 8.0,
+      "X_weight": 8.0,
+      "X_per_index_weight": 4.0,
+      "absolute_mass_error": 0.0,
+      "new_indices": 1
+    }
+  },
+  "new_model_loads": 0,
+  "new_fits": 0
+}

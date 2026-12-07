@@ -1,0 +1,18 @@
+{
+  "scaled_size_mixture/seed43/mix25/train_seed43.npz": {
+    "bytes": 5767213,
+    "sha256": "142f3ebd642bf966467d8aec53be3182d151f0874de795b99edbc5bb7a95b847"
+  },
+  "scaled_size_mixture/seed43/mix25/runs/seed43_n5000/OE_teacher_uniform01/best.pt": {
+    "bytes": 3661447,
+    "sha256": "195ba341e5611fd4cca4d95c36def294c92185514aecb6f1b0cd6896ffcbe60f"
+  },
+  "scaled_size_mixture/seed44/mix25/train_seed44.npz": {
+    "bytes": 5761775,
+    "sha256": "44a5ac4f0e1c8af0acfc199414e0c647ce225413bfe7fff99011dad133a50a3f"
+  },
+  "scaled_size_mixture/seed44/mix25/runs/seed44_n5000/OE_teacher_uniform01/best.pt": {
+    "bytes": 3661447,
+    "sha256": "33f680c7bddafb05b8ffd2726d66a5ac6352b1949c5571d91781bfea68a2e11b"
+  }
+}

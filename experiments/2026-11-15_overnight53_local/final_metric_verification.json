@@ -1,0 +1,17 @@
+{
+  "records": [
+    {
+      "run": "mlp30_graph_no_s815",
+      "rows": 912170,
+      "sklearn_macro_f1": 0.8522116157441861,
+      "all53_service_metrics_match": true
+    },
+    {
+      "run": "mlp30_graph_mixed_with_s815",
+      "rows": 912170,
+      "sklearn_macro_f1": 0.8619757168276596,
+      "all53_service_metrics_match": true
+    }
+  ],
+  "definition": "sklearn fixed labels0..52, macro average, zero_division0; natural unweighted test rows"
+}

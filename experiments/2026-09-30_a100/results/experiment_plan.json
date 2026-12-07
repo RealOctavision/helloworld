@@ -1,0 +1,885 @@
+{
+  "purpose": "personal_exploration",
+  "configs": [
+    {
+      "name": "M0",
+      "model": "M0",
+      "seed": 42,
+      "budget": 50,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M1",
+      "model": "M1",
+      "seed": 42,
+      "budget": 50,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M2",
+      "model": "M2",
+      "seed": 42,
+      "budget": 50,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M3",
+      "model": "M3",
+      "seed": 42,
+      "budget": 50,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M4",
+      "model": "M4",
+      "seed": 42,
+      "budget": 50,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M5",
+      "model": "M5",
+      "seed": 42,
+      "budget": 50,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "FrozenLinear",
+      "model": "FrozenLinear",
+      "seed": 42,
+      "budget": 50,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M0",
+      "model": "M0",
+      "seed": 42,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M1",
+      "model": "M1",
+      "seed": 42,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M2",
+      "model": "M2",
+      "seed": 42,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M3",
+      "model": "M3",
+      "seed": 42,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M4",
+      "model": "M4",
+      "seed": 42,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M5",
+      "model": "M5",
+      "seed": 42,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "FrozenLinear",
+      "model": "FrozenLinear",
+      "seed": 42,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M0",
+      "model": "M0",
+      "seed": 42,
+      "budget": 1000,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M1",
+      "model": "M1",
+      "seed": 42,
+      "budget": 1000,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M2",
+      "model": "M2",
+      "seed": 42,
+      "budget": 1000,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M3",
+      "model": "M3",
+      "seed": 42,
+      "budget": 1000,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M4",
+      "model": "M4",
+      "seed": 42,
+      "budget": 1000,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M5",
+      "model": "M5",
+      "seed": 42,
+      "budget": 1000,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "FrozenLinear",
+      "model": "FrozenLinear",
+      "seed": 42,
+      "budget": 1000,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M3_without_IPT",
+      "model": "M3",
+      "seed": 42,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": 0
+    },
+    {
+      "name": "M3_without_DIR",
+      "model": "M3",
+      "seed": 42,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": 1
+    },
+    {
+      "name": "M3_without_SIZE",
+      "model": "M3",
+      "seed": 42,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": 2
+    },
+    {
+      "name": "M5_alpha0.3_tau1.0",
+      "model": "M5",
+      "seed": 42,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.3,
+      "tau": 1.0,
+      "drop": null
+    },
+    {
+      "name": "M5_alpha0.7_tau4.0",
+      "model": "M5",
+      "seed": 42,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.7,
+      "tau": 4.0,
+      "drop": null
+    },
+    {
+      "name": "M3_lr0.003",
+      "model": "M3",
+      "seed": 42,
+      "budget": 200,
+      "lr": 0.003,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M5_lr0.003",
+      "model": "M5",
+      "seed": 42,
+      "budget": 200,
+      "lr": 0.003,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M0",
+      "model": "M0",
+      "seed": 43,
+      "budget": 50,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M1",
+      "model": "M1",
+      "seed": 43,
+      "budget": 50,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M2",
+      "model": "M2",
+      "seed": 43,
+      "budget": 50,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M3",
+      "model": "M3",
+      "seed": 43,
+      "budget": 50,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M4",
+      "model": "M4",
+      "seed": 43,
+      "budget": 50,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M5",
+      "model": "M5",
+      "seed": 43,
+      "budget": 50,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "FrozenLinear",
+      "model": "FrozenLinear",
+      "seed": 43,
+      "budget": 50,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M0",
+      "model": "M0",
+      "seed": 43,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M1",
+      "model": "M1",
+      "seed": 43,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M2",
+      "model": "M2",
+      "seed": 43,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M3",
+      "model": "M3",
+      "seed": 43,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M4",
+      "model": "M4",
+      "seed": 43,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M5",
+      "model": "M5",
+      "seed": 43,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "FrozenLinear",
+      "model": "FrozenLinear",
+      "seed": 43,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M0",
+      "model": "M0",
+      "seed": 43,
+      "budget": 1000,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M1",
+      "model": "M1",
+      "seed": 43,
+      "budget": 1000,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M2",
+      "model": "M2",
+      "seed": 43,
+      "budget": 1000,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M3",
+      "model": "M3",
+      "seed": 43,
+      "budget": 1000,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M4",
+      "model": "M4",
+      "seed": 43,
+      "budget": 1000,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M5",
+      "model": "M5",
+      "seed": 43,
+      "budget": 1000,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "FrozenLinear",
+      "model": "FrozenLinear",
+      "seed": 43,
+      "budget": 1000,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M3_without_IPT",
+      "model": "M3",
+      "seed": 43,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": 0
+    },
+    {
+      "name": "M3_without_DIR",
+      "model": "M3",
+      "seed": 43,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": 1
+    },
+    {
+      "name": "M3_without_SIZE",
+      "model": "M3",
+      "seed": 43,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": 2
+    },
+    {
+      "name": "M5_alpha0.3_tau1.0",
+      "model": "M5",
+      "seed": 43,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.3,
+      "tau": 1.0,
+      "drop": null
+    },
+    {
+      "name": "M5_alpha0.7_tau4.0",
+      "model": "M5",
+      "seed": 43,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.7,
+      "tau": 4.0,
+      "drop": null
+    },
+    {
+      "name": "M3_lr0.003",
+      "model": "M3",
+      "seed": 43,
+      "budget": 200,
+      "lr": 0.003,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M5_lr0.003",
+      "model": "M5",
+      "seed": 43,
+      "budget": 200,
+      "lr": 0.003,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M0",
+      "model": "M0",
+      "seed": 44,
+      "budget": 50,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M1",
+      "model": "M1",
+      "seed": 44,
+      "budget": 50,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M2",
+      "model": "M2",
+      "seed": 44,
+      "budget": 50,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M3",
+      "model": "M3",
+      "seed": 44,
+      "budget": 50,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M4",
+      "model": "M4",
+      "seed": 44,
+      "budget": 50,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M5",
+      "model": "M5",
+      "seed": 44,
+      "budget": 50,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "FrozenLinear",
+      "model": "FrozenLinear",
+      "seed": 44,
+      "budget": 50,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M0",
+      "model": "M0",
+      "seed": 44,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M1",
+      "model": "M1",
+      "seed": 44,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M2",
+      "model": "M2",
+      "seed": 44,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M3",
+      "model": "M3",
+      "seed": 44,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M4",
+      "model": "M4",
+      "seed": 44,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M5",
+      "model": "M5",
+      "seed": 44,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "FrozenLinear",
+      "model": "FrozenLinear",
+      "seed": 44,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M0",
+      "model": "M0",
+      "seed": 44,
+      "budget": 1000,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M1",
+      "model": "M1",
+      "seed": 44,
+      "budget": 1000,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M2",
+      "model": "M2",
+      "seed": 44,
+      "budget": 1000,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M3",
+      "model": "M3",
+      "seed": 44,
+      "budget": 1000,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M4",
+      "model": "M4",
+      "seed": 44,
+      "budget": 1000,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M5",
+      "model": "M5",
+      "seed": 44,
+      "budget": 1000,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "FrozenLinear",
+      "model": "FrozenLinear",
+      "seed": 44,
+      "budget": 1000,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M3_without_IPT",
+      "model": "M3",
+      "seed": 44,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": 0
+    },
+    {
+      "name": "M3_without_DIR",
+      "model": "M3",
+      "seed": 44,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": 1
+    },
+    {
+      "name": "M3_without_SIZE",
+      "model": "M3",
+      "seed": 44,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": 2
+    },
+    {
+      "name": "M5_alpha0.3_tau1.0",
+      "model": "M5",
+      "seed": 44,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.3,
+      "tau": 1.0,
+      "drop": null
+    },
+    {
+      "name": "M5_alpha0.7_tau4.0",
+      "model": "M5",
+      "seed": 44,
+      "budget": 200,
+      "lr": null,
+      "alpha": 0.7,
+      "tau": 4.0,
+      "drop": null
+    },
+    {
+      "name": "M3_lr0.003",
+      "model": "M3",
+      "seed": 44,
+      "budget": 200,
+      "lr": 0.003,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    },
+    {
+      "name": "M5_lr0.003",
+      "model": "M5",
+      "seed": 44,
+      "budget": 200,
+      "lr": 0.003,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null
+    }
+  ],
+  "train_month": "202501",
+  "validation_month": "202502",
+  "test_months": [
+    "202504",
+    "202505"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "budgets": [
+    50,
+    200,
+    1000
+  ],
+  "max_epochs": 120,
+  "patience": 20,
+  "batch_size": 128,
+  "precision": "FP32, TF32 disabled",
+  "student_encoding": "log1p(IPT)/log1p(65000), DIR unchanged, SIZE/1500; no fitted statistics",
+  "model_selection": "max February macro-F1, tie min cross-entropy; LightGBM early stopping uses February logloss",
+  "source_hashes": {
+    "runner.py": "1628dce4089efd67b3f6fa9bf6b749e90dc04183d8388b7ede8549a39448f9b6",
+    "pilot_train.py": "57c140c8f494a54f8d029aab7b133c4f6306ceeee3b8e139c6e9b3e97110c6f6",
+    "pilot_prepare.py": "8a1fd629672e041600f823c0fd138f5eb46c66d249f99e16a0621e36b98bc34c"
+  },
+  "hardware": {
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "python": "3.13.15",
+    "platform": "Linux-6.6.122+-x86_64-with-glibc2.39"
+  },
+  "versions": {
+    "torch": "2.11.0+cu128",
+    "numpy": "2.1.3",
+    "tables": "3.10.2",
+    "cesnet-models": "0.4.1",
+    "scikit-learn": "1.6.1",
+    "lightgbm": "4.6.0"
+  }
+}

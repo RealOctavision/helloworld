@@ -1,0 +1,424 @@
+{
+  "status": "AF_complete_next_control_selected_before_AG_fit",
+  "created_utc": "2026-10-04T04:53:23.142188+00:00",
+  "readout_sha256": "271679c1fd682fda0cc5e80aea7316fbdeae4c0bc5ca1afd03a19c9501071b65",
+  "decision_sha256": "979d59f586f1401c09b06d3ce8f86e5edb3a74b698e9d37eecd8b4bf5eba90e2",
+  "summary": {
+    "source": {
+      "B": {
+        "n": 3072,
+        "known": 1536,
+        "unknown": 1536,
+        "argmax_correct": 1084,
+        "correct_accepts": 935,
+        "wrong_accepts": 258,
+        "unknown_accepts": 329
+      },
+      "U": {
+        "n": 3072,
+        "known": 1536,
+        "unknown": 1536,
+        "argmax_correct": 1073,
+        "correct_accepts": 940,
+        "wrong_accepts": 248,
+        "unknown_accepts": 339
+      },
+      "AD": {
+        "n": 3072,
+        "known": 1536,
+        "unknown": 1536,
+        "argmax_correct": 1084,
+        "correct_accepts": 935,
+        "wrong_accepts": 260,
+        "unknown_accepts": 329
+      },
+      "AF": {
+        "n": 3072,
+        "known": 1536,
+        "unknown": 1536,
+        "argmax_correct": 1084,
+        "correct_accepts": 935,
+        "wrong_accepts": 260,
+        "unknown_accepts": 329
+      },
+      "AE": {
+        "n": 3072,
+        "known": 1536,
+        "unknown": 1536,
+        "argmax_correct": 1084,
+        "correct_accepts": 935,
+        "wrong_accepts": 260,
+        "unknown_accepts": 329
+      }
+    },
+    "old_native": {
+      "B": {
+        "n": 648,
+        "known": 369,
+        "unknown": 279,
+        "argmax_correct": 97,
+        "correct_accepts": 54,
+        "wrong_accepts": 85,
+        "unknown_accepts": 32
+      },
+      "U": {
+        "n": 648,
+        "known": 369,
+        "unknown": 279,
+        "argmax_correct": 346,
+        "correct_accepts": 335,
+        "wrong_accepts": 15,
+        "unknown_accepts": 8
+      },
+      "AD": {
+        "n": 648,
+        "known": 369,
+        "unknown": 279,
+        "argmax_correct": 330,
+        "correct_accepts": 319,
+        "wrong_accepts": 14,
+        "unknown_accepts": 9
+      },
+      "AF": {
+        "n": 648,
+        "known": 369,
+        "unknown": 279,
+        "argmax_correct": 330,
+        "correct_accepts": 319,
+        "wrong_accepts": 14,
+        "unknown_accepts": 9
+      },
+      "AE": {
+        "n": 648,
+        "known": 369,
+        "unknown": 279,
+        "argmax_correct": 343,
+        "correct_accepts": 332,
+        "wrong_accepts": 14,
+        "unknown_accepts": 8
+      }
+    },
+    "AE_previous_prospective": {
+      "B": {
+        "n": 69,
+        "known": 36,
+        "unknown": 33,
+        "argmax_correct": 4,
+        "correct_accepts": 1,
+        "wrong_accepts": 8,
+        "unknown_accepts": 7
+      },
+      "U": {
+        "n": 69,
+        "known": 36,
+        "unknown": 33,
+        "argmax_correct": 31,
+        "correct_accepts": 29,
+        "wrong_accepts": 5,
+        "unknown_accepts": 2
+      },
+      "AD": {
+        "n": 69,
+        "known": 36,
+        "unknown": 33,
+        "argmax_correct": 27,
+        "correct_accepts": 26,
+        "wrong_accepts": 5,
+        "unknown_accepts": 2
+      },
+      "AF": {
+        "n": 69,
+        "known": 36,
+        "unknown": 33,
+        "argmax_correct": 27,
+        "correct_accepts": 26,
+        "wrong_accepts": 5,
+        "unknown_accepts": 2
+      },
+      "AE": {
+        "n": 69,
+        "known": 36,
+        "unknown": 33,
+        "argmax_correct": 31,
+        "correct_accepts": 29,
+        "wrong_accepts": 5,
+        "unknown_accepts": 2
+      }
+    }
+  },
+  "paired_counts": {
+    "source": {
+      "AD_to_AF": {
+        "argmax_gains": 0,
+        "argmax_losses": 0,
+        "correct_accept_gains": 0,
+        "correct_accept_losses": 0,
+        "new_unknown_accepts": 0,
+        "removed_unknown_accepts": 0
+      },
+      "AF_to_AE": {
+        "argmax_gains": 0,
+        "argmax_losses": 0,
+        "correct_accept_gains": 0,
+        "correct_accept_losses": 0,
+        "new_unknown_accepts": 0,
+        "removed_unknown_accepts": 0
+      },
+      "U_to_AF": {
+        "argmax_gains": 35,
+        "argmax_losses": 24,
+        "correct_accept_gains": 24,
+        "correct_accept_losses": 29,
+        "new_unknown_accepts": 32,
+        "removed_unknown_accepts": 42
+      },
+      "B_to_AF": {
+        "argmax_gains": 0,
+        "argmax_losses": 0,
+        "correct_accept_gains": 0,
+        "correct_accept_losses": 0,
+        "new_unknown_accepts": 0,
+        "removed_unknown_accepts": 0
+      }
+    },
+    "old_native": {
+      "AD_to_AF": {
+        "argmax_gains": 0,
+        "argmax_losses": 0,
+        "correct_accept_gains": 0,
+        "correct_accept_losses": 0,
+        "new_unknown_accepts": 0,
+        "removed_unknown_accepts": 0
+      },
+      "AF_to_AE": {
+        "argmax_gains": 15,
+        "argmax_losses": 2,
+        "correct_accept_gains": 15,
+        "correct_accept_losses": 2,
+        "new_unknown_accepts": 0,
+        "removed_unknown_accepts": 1
+      },
+      "U_to_AF": {
+        "argmax_gains": 0,
+        "argmax_losses": 16,
+        "correct_accept_gains": 0,
+        "correct_accept_losses": 16,
+        "new_unknown_accepts": 1,
+        "removed_unknown_accepts": 0
+      },
+      "B_to_AF": {
+        "argmax_gains": 233,
+        "argmax_losses": 0,
+        "correct_accept_gains": 265,
+        "correct_accept_losses": 0,
+        "new_unknown_accepts": 0,
+        "removed_unknown_accepts": 23
+      }
+    },
+    "AE_previous_prospective": {
+      "AD_to_AF": {
+        "argmax_gains": 0,
+        "argmax_losses": 0,
+        "correct_accept_gains": 0,
+        "correct_accept_losses": 0,
+        "new_unknown_accepts": 0,
+        "removed_unknown_accepts": 0
+      },
+      "AF_to_AE": {
+        "argmax_gains": 4,
+        "argmax_losses": 0,
+        "correct_accept_gains": 3,
+        "correct_accept_losses": 0,
+        "new_unknown_accepts": 0,
+        "removed_unknown_accepts": 0
+      },
+      "U_to_AF": {
+        "argmax_gains": 0,
+        "argmax_losses": 4,
+        "correct_accept_gains": 0,
+        "correct_accept_losses": 3,
+        "new_unknown_accepts": 0,
+        "removed_unknown_accepts": 0
+      },
+      "B_to_AF": {
+        "argmax_gains": 23,
+        "argmax_losses": 0,
+        "correct_accept_gains": 25,
+        "correct_accept_losses": 0,
+        "new_unknown_accepts": 0,
+        "removed_unknown_accepts": 5
+      }
+    }
+  },
+  "AD_to_AF_route_changes": [
+    {
+      "seed": 42,
+      "cohort": "new_native",
+      "id": "outside_development_bing_1:main_document:88",
+      "y": -1,
+      "before": {
+        "expert": "U",
+        "logit": 0.05358200781347833,
+        "native_probability": 0.5133922979641679
+      },
+      "after": {
+        "expert": "B",
+        "logit": -0.23788068433789222,
+        "native_probability": 0.44080868866972617
+      },
+      "policy_changed": false,
+      "argmax_changed": false
+    },
+    {
+      "seed": 42,
+      "cohort": "fresh_native",
+      "id": "diversity_development_bing_fullpage_3:main_document:89",
+      "y": -1,
+      "before": {
+        "expert": "U",
+        "logit": 0.06670161946335362,
+        "native_probability": 0.5166692250615766
+      },
+      "after": {
+        "expert": "B",
+        "logit": -0.1872409796687906,
+        "native_probability": 0.4533260380567037
+      },
+      "policy_changed": false,
+      "argmax_changed": true
+    },
+    {
+      "seed": 42,
+      "cohort": "O_cloud",
+      "id": "O_development_bing_fullpage_1:main_document:93",
+      "y": -1,
+      "before": {
+        "expert": "U",
+        "logit": 0.15479910526992358,
+        "native_probability": 0.5386226815885046
+      },
+      "after": {
+        "expert": "B",
+        "logit": -0.09953904799346969,
+        "native_probability": 0.4751357642287098
+      },
+      "policy_changed": false,
+      "argmax_changed": true
+    },
+    {
+      "seed": 43,
+      "cohort": "O_cloud",
+      "id": "O_development_snapchat_fullpage_3:main_document:93",
+      "y": 3,
+      "before": {
+        "expert": "B",
+        "logit": -0.13345114809065306,
+        "native_probability": 0.4666866386929517
+      },
+      "after": {
+        "expert": "U",
+        "logit": 0.00888690944260695,
+        "native_probability": 0.5022217127386243
+      },
+      "policy_changed": false,
+      "argmax_changed": false
+    },
+    {
+      "seed": 43,
+      "cohort": "AB_fresh",
+      "id": "AB_development_bing_document_only_2:main_document:100",
+      "y": -1,
+      "before": {
+        "expert": "B",
+        "logit": -0.012480504477232923,
+        "native_probability": 0.49687991438007595
+      },
+      "after": {
+        "expert": "U",
+        "logit": 0.3470934754613091,
+        "native_probability": 0.5859125772959711
+      },
+      "policy_changed": false,
+      "argmax_changed": false
+    },
+    {
+      "seed": 44,
+      "cohort": "O_cloud",
+      "id": "O_development_instagram_document_only_3:main_document:93",
+      "y": 7,
+      "before": {
+        "expert": "U",
+        "logit": 0.32263215099782316,
+        "native_probability": 0.5799655932390754
+      },
+      "after": {
+        "expert": "B",
+        "logit": -0.00042762740612634076,
+        "native_probability": 0.4998930931500975
+      },
+      "policy_changed": false,
+      "argmax_changed": false
+    }
+  ],
+  "AD_to_AF_total_policy_changes": 0,
+  "AD_to_AF_total_raw_argmax_changes": 2,
+  "protection": {
+    "source_CA_OA": {
+      "passed": 6,
+      "total": 6
+    },
+    "old_native_U_retention": {
+      "passed": 12,
+      "total": 21
+    },
+    "AE_partial_U_retention": {
+      "passed": 1,
+      "total": 3
+    },
+    "source_WA_vs_B_delta": 2
+  },
+  "interpretation": [
+    "Changing old-input cell weights to AE cell masses does not explain the CA/OA improvement: AF matches AD policy decisions across all3789 seed-row evaluations. Gate routes do change for6 rows and two outside argmax labels change, so do not call all outputs identical.",
+    "AE vs AF at matched cell masses improves old-native CA by13 net and formerprospective CA by3 net. This supports an effect of the added within-cell feature support/distribution in this fixed recipe, not a universal sample-count or cloud-geography claim.",
+    "The two new AE losses are not present in AF, but AF retains older losses. Their causes cannot be assigned to mass change alone from this one contrast."
+  ],
+  "next": {
+    "stage": "AG_new_support_original_cell_mass_control",
+    "decision": "Complete the missing fixed factorial control using the AE old+new93 native feature rows but the original AD native role/service/mode total masses.",
+    "native_rows": 93,
+    "native_sessions": 91,
+    "formula": "For each native cell c: AG_m_i = AE_m_i * (sum original AD m in c)/(sum actual AE m in c). This preserves AE within-cell relative weights while restoring AD cell totals. Source multiplicities stay exactly unchanged; four role totals remain0.25.",
+    "contrasts": {
+      "AD_vs_AG": "Added within-cell empirical support at original cell masses",
+      "AF_vs_AE": "Added within-cell empirical support at AE cell masses (already observed)",
+      "AG_vs_AE": "Cell mass change at fixed expanded93-row support and fixed within-cell ratios"
+    },
+    "frozen": [
+      "A features",
+      "B/U experts",
+      "original acceptance operating points",
+      "gate449parameters",
+      "zero initialization",
+      "L2.001",
+      "cut.5",
+      "CPU FP64 unchanged LBFGS terminal settings",
+      "seeds42/43/44"
+    ],
+    "planned_gate_fits": 3,
+    "planned_new_encoder_forwards": 0,
+    "planned_new_captures": 0,
+    "evaluation": "Same observed ten development cohorts and exact cached predictions, no new independent test claim.",
+    "no_threshold_or_weight_grid": true,
+    "status": "selected_not_executed"
+  },
+  "limitations": [
+    "All ten cohorts have already been observed, including AE23. This is a posthoc adaptive diagnostic, not independent validation.",
+    "Three seed gates reuse the same sessions and do not multiply independent sample size.",
+    "Full source guards include May58/512 and QUIC1/512 exact TRAIN-input overlaps perseed. The nonoverlap subset is descriptive only.",
+    "AC21/24 and AE23/24 remain partial; missing sessions are never counted as model success or failure.",
+    "AD→AF varies old-input weighting; AF→AE uses matched role/service-mode mass while changing within-cell support/weights and TRAIN standardization. No isolated representation-causality claim.",
+    "AF latency was not measured. Existing AD timing does not measure the changed gate routing mixture."
+  ],
+  "policy_adopted": false,
+  "reserved_final_test_opened": false
+}

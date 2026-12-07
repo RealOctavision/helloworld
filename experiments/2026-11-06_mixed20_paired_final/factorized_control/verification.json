@@ -1,0 +1,8 @@
+{
+  "checkpoint_locks": 15,
+  "prediction_files": 30,
+  "expected_cells": 80,
+  "metrics_checked": 240,
+  "sklearn_max_error_pp": 7.133849067031406e-12,
+  "split_method": "all official rows plus secondary historical common intersection with identical IDs in order"
+}

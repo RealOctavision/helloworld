@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "current_stage": "reference6_p30_seed57_P",
+  "current_result": "~/Dev/캡스톤디자인/experiments/2026-10-05_service20_label_ablation/results/reference6_p30_seed57_P",
+  "completed_stages": 216,
+  "planned_stages": 216,
+  "updated_utc": "2026-10-05T15:51:24.309579+00:00",
+  "pid": 56326,
+  "started_utc": "2026-10-05T13:03:34.396728+00:00",
+  "device": "mps",
+  "total_fit_seconds": 11752.583420361945,
+  "first_started_utc": "2026-10-05T12:10:10.544742+00:00",
+  "resumed_by_user_utc": "2026-10-05T13:03:33.047672+00:00",
+  "completed_utc": "2026-10-05T15:51:24.308638+00:00",
+  "report": "~/Dev/캡스톤디자인/experiments/2026-10-05_service20_label_ablation/REPORT.md"
+}

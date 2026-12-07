@@ -1,0 +1,21 @@
+{
+  "status": "failed",
+  "owner_pid": 8166,
+  "active_pid": null,
+  "active_script": "/content/quic_autoloop_20261001/code/run_pretrain_followup.py",
+  "phase": "run_pretrain_followup.py",
+  "updated_unix": 1790824151.225632,
+  "current": null,
+  "command": [
+    "/usr/bin/python3",
+    "-u",
+    "/content/quic_autoloop_20261001/code/run_pretrain_followup.py",
+    "--root",
+    "/content/quic_autoloop_20261001"
+  ],
+  "log": "/content/quic_autoloop_20261001/run_pretrain_followup_runtime_resume.log",
+  "last_pid": 16290,
+  "returncode": 1,
+  "error_type": "RuntimeError",
+  "error": "run_pretrain_followup.py exited 1; see /content/quic_autoloop_20261001/run_pretrain_followup_runtime_resume.log"
+}

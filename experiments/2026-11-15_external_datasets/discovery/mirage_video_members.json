@@ -1,0 +1,878 @@
+[
+  {
+    "name": "MIRAGE2020_video_public/1567779973_com.facebook.orca_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 25676139,
+    "compressed": 4636404,
+    "crc": 4040240970
+  },
+  {
+    "name": "MIRAGE2020_video_public/1570005071_us.zoom.videomeetings_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 53683295,
+    "compressed": 7857485,
+    "crc": 819799997
+  },
+  {
+    "name": "MIRAGE2020_video_public/1570014135_com.amazon.avod.thirdpartyclient_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 223598660,
+    "compressed": 64807301,
+    "crc": 3888842899
+  },
+  {
+    "name": "MIRAGE2020_video_public/1570020936_com.google.android.gms.persistent_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 1740599,
+    "compressed": 448892,
+    "crc": 1461088757
+  },
+  {
+    "name": "MIRAGE2020_video_public/1570022422_com.facebook.orca_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 23056681,
+    "compressed": 3380742,
+    "crc": 3215055651
+  },
+  {
+    "name": "MIRAGE2020_video_public/1570124959_us.zoom.videomeetings_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 23809304,
+    "compressed": 6561317,
+    "crc": 1728417382
+  },
+  {
+    "name": "MIRAGE2020_video_public/1570198697_com.amazon.avod.thirdpartyclient_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 228950066,
+    "compressed": 66238041,
+    "crc": 2146708277
+  },
+  {
+    "name": "MIRAGE2020_video_public/1570439348_com.skype.raider_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 21635454,
+    "compressed": 4293971,
+    "crc": 453337430
+  },
+  {
+    "name": "MIRAGE2020_video_public/1570441315_com.skype.raider_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 95046054,
+    "compressed": 18841118,
+    "crc": 3923771435
+  },
+  {
+    "name": "MIRAGE2020_video_public/1570444512_in.fulldive.shell_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 36599576,
+    "compressed": 5823167,
+    "crc": 3642352041
+  },
+  {
+    "name": "MIRAGE2020_video_public/1570460156_com.google.android.youtube.player_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 15390987,
+    "compressed": 1911515,
+    "crc": 21462749
+  },
+  {
+    "name": "MIRAGE2020_video_public/1570460659_com.google.android.youtube.player_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 10840419,
+    "compressed": 1738326,
+    "crc": 1830892747
+  },
+  {
+    "name": "MIRAGE2020_video_public/1570461640_com.google.android.youtube.player_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 6558217,
+    "compressed": 1469345,
+    "crc": 2042434603
+  },
+  {
+    "name": "MIRAGE2020_video_public/1570462588_com.google.android.youtube.player_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 7313740,
+    "compressed": 2037865,
+    "crc": 3457084314
+  },
+  {
+    "name": "MIRAGE2020_video_public/1570463053_com.google.android.youtube.player_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 56744713,
+    "compressed": 8393835,
+    "crc": 1498058685
+  },
+  {
+    "name": "MIRAGE2020_video_public/1570464535_in.fulldive.shell_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 25064424,
+    "compressed": 4755062,
+    "crc": 90760266
+  },
+  {
+    "name": "MIRAGE2020_video_public/1570525801_in.fulldive.shell_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 26508358,
+    "compressed": 5901628,
+    "crc": 3644063839
+  },
+  {
+    "name": "MIRAGE2020_video_public/1570620887_com.whatsapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 16888841,
+    "compressed": 2563946,
+    "crc": 4053215681
+  },
+  {
+    "name": "MIRAGE2020_video_public/1570694324_com.amazon.avod.thirdpartyclient_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 250978672,
+    "compressed": 72836853,
+    "crc": 2226511549
+  },
+  {
+    "name": "MIRAGE2020_video_public/1570711021_com.amazon.avod.thirdpartyclient_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 232377756,
+    "compressed": 68987862,
+    "crc": 1642549510
+  },
+  {
+    "name": "MIRAGE2020_video_public/1570715307_com.amazon.avod.thirdpartyclient_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 238600252,
+    "compressed": 70114478,
+    "crc": 2377173454
+  },
+  {
+    "name": "MIRAGE2020_video_public/1570721575_com.amazon.avod.thirdpartyclient_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 228393076,
+    "compressed": 66130399,
+    "crc": 3721646465
+  },
+  {
+    "name": "MIRAGE2020_video_public/1570791693_com.amazon.avod.thirdpartyclient_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 254022088,
+    "compressed": 72448993,
+    "crc": 1902212871
+  },
+  {
+    "name": "MIRAGE2020_video_public/1571044457_com.vimeo.android.videoapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 129392755,
+    "compressed": 24092839,
+    "crc": 3158605418
+  },
+  {
+    "name": "MIRAGE2020_video_public/1571048509_com.vimeo.android.videoapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 114077240,
+    "compressed": 18380375,
+    "crc": 1128599416
+  },
+  {
+    "name": "MIRAGE2020_video_public/1571057576_com.vimeo.android.videoapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 75917205,
+    "compressed": 13090864,
+    "crc": 2573157844
+  },
+  {
+    "name": "MIRAGE2020_video_public/1571061403_com.whatsapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 21655755,
+    "compressed": 3577879,
+    "crc": 4268358446
+  },
+  {
+    "name": "MIRAGE2020_video_public/1571065404_com.facebook.orca_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 24892293,
+    "compressed": 3741937,
+    "crc": 2397520274
+  },
+  {
+    "name": "MIRAGE2020_video_public/1571219194_com.whatsapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 7474230,
+    "compressed": 1842984,
+    "crc": 4140823743
+  },
+  {
+    "name": "MIRAGE2020_video_public/1571220008_com.whatsapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 26579021,
+    "compressed": 4087721,
+    "crc": 438973933
+  },
+  {
+    "name": "MIRAGE2020_video_public/1571223945_com.skype.raider_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 93708354,
+    "compressed": 15470447,
+    "crc": 1814317282
+  },
+  {
+    "name": "MIRAGE2020_video_public/1571300323_com.amazon.avod.thirdpartyclient_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 257028839,
+    "compressed": 75620366,
+    "crc": 3875877141
+  },
+  {
+    "name": "MIRAGE2020_video_public/1571304380_com.amazon.avod.thirdpartyclient_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 149535534,
+    "compressed": 43488359,
+    "crc": 1975254033
+  },
+  {
+    "name": "MIRAGE2020_video_public/1571308401_com.amazon.avod.thirdpartyclient_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 231438645,
+    "compressed": 67963657,
+    "crc": 1748913157
+  },
+  {
+    "name": "MIRAGE2020_video_public/1571312303_com.amazon.avod.thirdpartyclient_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 231581522,
+    "compressed": 67881285,
+    "crc": 927141119
+  },
+  {
+    "name": "MIRAGE2020_video_public/1571742881_com.amazon.avod.thirdpartyclient_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 260741554,
+    "compressed": 74337314,
+    "crc": 282056134
+  },
+  {
+    "name": "MIRAGE2020_video_public/1571748714_com.amazon.avod.thirdpartyclient_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 292717932,
+    "compressed": 83912453,
+    "crc": 1154792156
+  },
+  {
+    "name": "MIRAGE2020_video_public/1571753254_com.amazon.avod.thirdpartyclient_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 224514299,
+    "compressed": 65107621,
+    "crc": 2102203048
+  },
+  {
+    "name": "MIRAGE2020_video_public/1571841497_com.netflix.mediaclient_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 120054711,
+    "compressed": 32641529,
+    "crc": 2907759814
+  },
+  {
+    "name": "MIRAGE2020_video_public/1572264726_com.netflix.mediaclient_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 25468921,
+    "compressed": 6892269,
+    "crc": 1511257005
+  },
+  {
+    "name": "MIRAGE2020_video_public/1572268486_com.netflix.mediaclient_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 107476121,
+    "compressed": 28659724,
+    "crc": 3712923876
+  },
+  {
+    "name": "MIRAGE2020_video_public/1572272368_com.netflix.mediaclient_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 127727126,
+    "compressed": 35233023,
+    "crc": 3820015702
+  },
+  {
+    "name": "MIRAGE2020_video_public/1579271394_com.google.android.youtube.player_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 14500228,
+    "compressed": 3863930,
+    "crc": 443414705
+  },
+  {
+    "name": "MIRAGE2020_video_public/1579277908_com.google.android.youtube.player_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 33403865,
+    "compressed": 5179974,
+    "crc": 3443427735
+  },
+  {
+    "name": "MIRAGE2020_video_public/1579785853_com.google.android.youtube.player_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 31583905,
+    "compressed": 4642604,
+    "crc": 2891481406
+  },
+  {
+    "name": "MIRAGE2020_video_public/1579786982_com.google.android.youtube.player_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 34807940,
+    "compressed": 5650460,
+    "crc": 356460595
+  },
+  {
+    "name": "MIRAGE2020_video_public/1579788025_com.google.android.youtube.player_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 38553310,
+    "compressed": 6690826,
+    "crc": 3688878160
+  },
+  {
+    "name": "MIRAGE2020_video_public/1579789111_com.google.android.youtube.player_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 31215814,
+    "compressed": 4592588,
+    "crc": 1705202119
+  },
+  {
+    "name": "MIRAGE2020_video_public/1579790210_com.google.android.youtube.player_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 32144527,
+    "compressed": 4855483,
+    "crc": 827095723
+  },
+  {
+    "name": "MIRAGE2020_video_public/1579791311_com.perfectfreeapps.vrrollercoaster.app_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 34687442,
+    "compressed": 5568259,
+    "crc": 1991250249
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580376329_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 13480509,
+    "compressed": 3510979,
+    "crc": 2270231683
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580376571_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 15314266,
+    "compressed": 3741082,
+    "crc": 310251517
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580377243_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 14298951,
+    "compressed": 3375412,
+    "crc": 2229251952
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580377563_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 10762627,
+    "compressed": 2392247,
+    "crc": 2285811048
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580378709_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 15896862,
+    "compressed": 4177858,
+    "crc": 3224749006
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580379273_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 12292493,
+    "compressed": 3189598,
+    "crc": 1418636341
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580380383_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 12791350,
+    "compressed": 2785668,
+    "crc": 445858392
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580380621_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 13745207,
+    "compressed": 3209039,
+    "crc": 1942715662
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580380857_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 11737426,
+    "compressed": 2748150,
+    "crc": 1660598822
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580381095_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 13527993,
+    "compressed": 3137417,
+    "crc": 1875972613
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580381339_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 12881666,
+    "compressed": 3098635,
+    "crc": 3104852222
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580381581_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 14931303,
+    "compressed": 3466382,
+    "crc": 913906592
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580381812_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 11319860,
+    "compressed": 2602277,
+    "crc": 777305865
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580382044_com.android.vending_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 15640415,
+    "compressed": 3760053,
+    "crc": 2113884865
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580382278_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 10059473,
+    "compressed": 2262861,
+    "crc": 1158795389
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580382512_com.android.vending_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 16000666,
+    "compressed": 3918765,
+    "crc": 2807607856
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580382742_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 10101677,
+    "compressed": 2417488,
+    "crc": 1280275742
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580382976_com.android.vending_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 15968631,
+    "compressed": 3688261,
+    "crc": 784909451
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580396867_com.skype.raider_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 21735298,
+    "compressed": 5532172,
+    "crc": 4196832271
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580397547_com.skype.raider_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 105231649,
+    "compressed": 22439508,
+    "crc": 1959042777
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580468578_com.shakingearthdigital.vrsecardboard_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 17117146,
+    "compressed": 4402376,
+    "crc": 2095641449
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580471503_com.skype.raider_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 39198468,
+    "compressed": 8661907,
+    "crc": 2741038842
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580724899_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 12503812,
+    "compressed": 2911045,
+    "crc": 308997552
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580725184_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 8168595,
+    "compressed": 2061425,
+    "crc": 1509763259
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580725448_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 11150811,
+    "compressed": 2662636,
+    "crc": 3101628333
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580725690_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 10126451,
+    "compressed": 2620290,
+    "crc": 1433508681
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580725954_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 6083967,
+    "compressed": 1468563,
+    "crc": 636986809
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580726183_com.android.vending_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 11254392,
+    "compressed": 2927885,
+    "crc": 4228476502
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580726417_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 9927226,
+    "compressed": 2537032,
+    "crc": 321118842
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580726645_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 10833423,
+    "compressed": 2591818,
+    "crc": 2902286579
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580726883_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 9140873,
+    "compressed": 2374011,
+    "crc": 2793018447
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580727141_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 12482359,
+    "compressed": 3299341,
+    "crc": 2091241309
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580730467_com.vimeo.android.videoapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 100233510,
+    "compressed": 21947854,
+    "crc": 2701831336
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580737890_com.vimeo.android.videoapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 77566323,
+    "compressed": 15597174,
+    "crc": 756062540
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580994169_com.perfectfreeapps.vrrollercoaster.app_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 38203263,
+    "compressed": 6154340,
+    "crc": 3477216265
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580996718_com.google.android.youtube.player_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 10032533,
+    "compressed": 2259765,
+    "crc": 3446888267
+  },
+  {
+    "name": "MIRAGE2020_video_public/1580996975_com.google.android.youtube.player_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 5573280,
+    "compressed": 1221360,
+    "crc": 875139333
+  },
+  {
+    "name": "MIRAGE2020_video_public/1581082632_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 10493355,
+    "compressed": 2417080,
+    "crc": 2396179526
+  },
+  {
+    "name": "MIRAGE2020_video_public/1581330786_com.vimeo.android.videoapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 154158810,
+    "compressed": 32362741,
+    "crc": 1645103486
+  },
+  {
+    "name": "MIRAGE2020_video_public/1581342342_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 14383459,
+    "compressed": 3421087,
+    "crc": 1661896222
+  },
+  {
+    "name": "MIRAGE2020_video_public/1581342571_com.android.vending_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 13409658,
+    "compressed": 3333085,
+    "crc": 2571817964
+  },
+  {
+    "name": "MIRAGE2020_video_public/1581342795_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 10932655,
+    "compressed": 2424989,
+    "crc": 3022235424
+  },
+  {
+    "name": "MIRAGE2020_video_public/1581343019_com.android.vending_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 13971368,
+    "compressed": 3358789,
+    "crc": 1274181841
+  },
+  {
+    "name": "MIRAGE2020_video_public/1581343245_com.android.vending_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 12536309,
+    "compressed": 2990208,
+    "crc": 559819910
+  },
+  {
+    "name": "MIRAGE2020_video_public/1581343472_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 11227458,
+    "compressed": 2525800,
+    "crc": 935589177
+  },
+  {
+    "name": "MIRAGE2020_video_public/1581343822_com.android.vending_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 12917148,
+    "compressed": 3001829,
+    "crc": 833392828
+  },
+  {
+    "name": "MIRAGE2020_video_public/1581344044_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 10963086,
+    "compressed": 2431061,
+    "crc": 634721101
+  },
+  {
+    "name": "MIRAGE2020_video_public/1581344268_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 12606925,
+    "compressed": 2851019,
+    "crc": 284909260
+  },
+  {
+    "name": "MIRAGE2020_video_public/1581412319_com.vimeo.android.videoapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 55557568,
+    "compressed": 10263539,
+    "crc": 708950679
+  },
+  {
+    "name": "MIRAGE2020_video_public/1581416025_com.vimeo.android.videoapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 66034492,
+    "compressed": 13652822,
+    "crc": 3106943410
+  },
+  {
+    "name": "MIRAGE2020_video_public/1581419712_com.vimeo.android.videoapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 76900631,
+    "compressed": 17086090,
+    "crc": 1533012242
+  },
+  {
+    "name": "MIRAGE2020_video_public/1581423398_com.vimeo.android.videoapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 58793444,
+    "compressed": 11549022,
+    "crc": 3935879326
+  },
+  {
+    "name": "MIRAGE2020_video_public/1581427071_com.vimeo.android.videoapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 62877935,
+    "compressed": 12648427,
+    "crc": 3163844850
+  },
+  {
+    "name": "MIRAGE2020_video_public/1581507298_com.skype.raider_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 72928616,
+    "compressed": 16107419,
+    "crc": 464724120
+  },
+  {
+    "name": "MIRAGE2020_video_public/1581523903_com.vimeo.android.videoapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 90826509,
+    "compressed": 16330597,
+    "crc": 4005339390
+  },
+  {
+    "name": "MIRAGE2020_video_public/1581950420_com.vimeo.android.videoapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 146812796,
+    "compressed": 30335832,
+    "crc": 3232405231
+  },
+  {
+    "name": "MIRAGE2020_video_public/1582018246_com.vimeo.android.videoapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 72653043,
+    "compressed": 15375121,
+    "crc": 3186157269
+  },
+  {
+    "name": "MIRAGE2020_video_public/1582022128_com.vimeo.android.videoapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 87068780,
+    "compressed": 20438255,
+    "crc": 4026109747
+  },
+  {
+    "name": "MIRAGE2020_video_public/1582025817_com.vimeo.android.videoapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 87800198,
+    "compressed": 17093860,
+    "crc": 2482962296
+  },
+  {
+    "name": "MIRAGE2020_video_public/1582104461_in.fulldive.shell_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 19908275,
+    "compressed": 3996951,
+    "crc": 4002268796
+  },
+  {
+    "name": "MIRAGE2020_video_public/1582105285_com.android.vending_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 22930509,
+    "compressed": 4784391,
+    "crc": 1548315180
+  },
+  {
+    "name": "MIRAGE2020_video_public/1582118666_com.vimeo.android.videoapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 121461549,
+    "compressed": 21811395,
+    "crc": 3492651841
+  },
+  {
+    "name": "MIRAGE2020_video_public/1582122369_com.vimeo.android.videoapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 123180336,
+    "compressed": 22409972,
+    "crc": 3211791851
+  },
+  {
+    "name": "MIRAGE2020_video_public/1582126181_com.vimeo.android.videoapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 105819677,
+    "compressed": 25201991,
+    "crc": 3822518740
+  },
+  {
+    "name": "MIRAGE2020_video_public/1582192478_in.fulldive.shell_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 19331435,
+    "compressed": 4726139,
+    "crc": 16750891
+  },
+  {
+    "name": "MIRAGE2020_video_public/1582192996_com.google.android.youtube.player_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 51201382,
+    "compressed": 9380023,
+    "crc": 2494346391
+  },
+  {
+    "name": "MIRAGE2020_video_public/1582206836_com.vimeo.android.videoapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 50050068,
+    "compressed": 10266286,
+    "crc": 3424175253
+  },
+  {
+    "name": "MIRAGE2020_video_public/1582723434_com.android.vending_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 37706033,
+    "compressed": 5498764,
+    "crc": 3937276894
+  },
+  {
+    "name": "MIRAGE2020_video_public/1582730691_com.vimeo.android.videoapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 40809356,
+    "compressed": 7536972,
+    "crc": 812880045
+  },
+  {
+    "name": "MIRAGE2020_video_public/1583140610_com.vimeo.android.videoapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 50742338,
+    "compressed": 10494126,
+    "crc": 1921980857
+  },
+  {
+    "name": "MIRAGE2020_video_public/1583144313_com.vimeo.android.videoapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 54837558,
+    "compressed": 11799440,
+    "crc": 3766029150
+  },
+  {
+    "name": "MIRAGE2020_video_public/1583148092_com.vimeo.android.videoapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 59734199,
+    "compressed": 13449408,
+    "crc": 4247651572
+  },
+  {
+    "name": "MIRAGE2020_video_public/1583156969_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 12847706,
+    "compressed": 2982783,
+    "crc": 2051318748
+  },
+  {
+    "name": "MIRAGE2020_video_public/1583157223_com.android.vending_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 12793721,
+    "compressed": 2972295,
+    "crc": 1832279417
+  },
+  {
+    "name": "MIRAGE2020_video_public/1583157458_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 9174711,
+    "compressed": 1954118,
+    "crc": 1258843990
+  },
+  {
+    "name": "MIRAGE2020_video_public/1583157755_com.android.vending_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 12238660,
+    "compressed": 2769129,
+    "crc": 1519854902
+  },
+  {
+    "name": "MIRAGE2020_video_public/1583158020_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 13530340,
+    "compressed": 3178713,
+    "crc": 3945596181
+  },
+  {
+    "name": "MIRAGE2020_video_public/1583158542_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 12480033,
+    "compressed": 2858561,
+    "crc": 1692744139
+  },
+  {
+    "name": "MIRAGE2020_video_public/1583158764_com.android.vending_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 12301393,
+    "compressed": 2878788,
+    "crc": 2540721998
+  },
+  {
+    "name": "MIRAGE2020_video_public/1583159270_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 13421551,
+    "compressed": 3208790,
+    "crc": 1411226111
+  },
+  {
+    "name": "MIRAGE2020_video_public/1583159493_com.android.vending_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 14008588,
+    "compressed": 3276413,
+    "crc": 2784180464
+  },
+  {
+    "name": "MIRAGE2020_video_public/1583160289_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 14065783,
+    "compressed": 3297113,
+    "crc": 2629319896
+  },
+  {
+    "name": "MIRAGE2020_video_public/1583160524_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 13854016,
+    "compressed": 3275568,
+    "crc": 453014857
+  },
+  {
+    "name": "MIRAGE2020_video_public/1583160749_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 13282666,
+    "compressed": 3085447,
+    "crc": 910389944
+  },
+  {
+    "name": "MIRAGE2020_video_public/1583160982_com.discovery.DiscoveryVR_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 11698911,
+    "compressed": 2602368,
+    "crc": 1488116296
+  },
+  {
+    "name": "MIRAGE2020_video_public/1583238216_com.android.vending_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 34572261,
+    "compressed": 4529014,
+    "crc": 2195145912
+  },
+  {
+    "name": "MIRAGE2020_video_public/1583242510_com.google.android.youtube_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 36827979,
+    "compressed": 5243761,
+    "crc": 1798167018
+  },
+  {
+    "name": "MIRAGE2020_video_public/1583312122_com.google.android.youtube.player_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 25028553,
+    "compressed": 4440660,
+    "crc": 3323467394
+  },
+  {
+    "name": "MIRAGE2020_video_public/1583313185_com.google.android.youtube.player_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 12514281,
+    "compressed": 3293388,
+    "crc": 1084497661
+  },
+  {
+    "name": "MIRAGE2020_video_public/1583331968_com.vimeo.android.videoapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 72861816,
+    "compressed": 17505302,
+    "crc": 2830675658
+  },
+  {
+    "name": "MIRAGE2020_video_public/1583418387_com.snapchat.android_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 49736560,
+    "compressed": 14835462,
+    "crc": 3630044345
+  },
+  {
+    "name": "MIRAGE2020_video_public/1583419720_com.snapchat.android_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 52104942,
+    "compressed": 15463143,
+    "crc": 208178347
+  },
+  {
+    "name": "MIRAGE2020_video_public/1583479811_com.vimeo.android.videoapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 65097118,
+    "compressed": 15145002,
+    "crc": 1938603647
+  },
+  {
+    "name": "MIRAGE2020_video_public/1583483498_com.vimeo.android.videoapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 32667036,
+    "compressed": 4825084,
+    "crc": 2454740232
+  },
+  {
+    "name": "MIRAGE2020_video_public/1583487171_com.vimeo.android.videoapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 70086237,
+    "compressed": 13864480,
+    "crc": 2963795755
+  },
+  {
+    "name": "MIRAGE2020_video_public/1583492653_com.vimeo.android.videoapp_mirage2020dataset_labeled_biflows_all_packets.json",
+    "bytes": 67710196,
+    "compressed": 13084449,
+    "crc": 3073976578
+  }
+]

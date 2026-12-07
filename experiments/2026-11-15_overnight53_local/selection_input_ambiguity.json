@@ -1,0 +1,554 @@
+{
+  "split": "selection",
+  "no_ipt": {
+    "rows": 918341,
+    "unique_inputs": 855365,
+    "conflicting_inputs": 2886,
+    "rows_in_conflicting_inputs": 26120,
+    "empirical_deterministic_accuracy_ceiling": 0.9905710406047427,
+    "per_class": [
+      {
+        "service": "default-background",
+        "support": 142855,
+        "conflict_rows": 7501
+      },
+      {
+        "service": "google-www",
+        "support": 35720,
+        "conflict_rows": 647
+      },
+      {
+        "service": "google-play",
+        "support": 54987,
+        "conflict_rows": 407
+      },
+      {
+        "service": "google-services",
+        "support": 27997,
+        "conflict_rows": 329
+      },
+      {
+        "service": "google-gstatic",
+        "support": 32591,
+        "conflict_rows": 917
+      },
+      {
+        "service": "google-usercontent",
+        "support": 19737,
+        "conflict_rows": 443
+      },
+      {
+        "service": "google-authentication",
+        "support": 10835,
+        "conflict_rows": 360
+      },
+      {
+        "service": "google-conncheck",
+        "support": 128,
+        "conflict_rows": 0
+      },
+      {
+        "service": "google-fonts",
+        "support": 15212,
+        "conflict_rows": 1352
+      },
+      {
+        "service": "google-drive",
+        "support": 820,
+        "conflict_rows": 53
+      },
+      {
+        "service": "google-docs",
+        "support": 1068,
+        "conflict_rows": 28
+      },
+      {
+        "service": "google-photos",
+        "support": 1284,
+        "conflict_rows": 45
+      },
+      {
+        "service": "google-colab",
+        "support": 80,
+        "conflict_rows": 0
+      },
+      {
+        "service": "google-translate",
+        "support": 1448,
+        "conflict_rows": 41
+      },
+      {
+        "service": "youtube",
+        "support": 74383,
+        "conflict_rows": 1668
+      },
+      {
+        "service": "google-hangouts",
+        "support": 758,
+        "conflict_rows": 7
+      },
+      {
+        "service": "google-ads",
+        "support": 87558,
+        "conflict_rows": 1992
+      },
+      {
+        "service": "google-safebrowsing",
+        "support": 4376,
+        "conflict_rows": 23
+      },
+      {
+        "service": "google-recaptcha",
+        "support": 900,
+        "conflict_rows": 6
+      },
+      {
+        "service": "google-pay",
+        "support": 558,
+        "conflict_rows": 7
+      },
+      {
+        "service": "google-imasdk",
+        "support": 1064,
+        "conflict_rows": 144
+      },
+      {
+        "service": "google-calendar",
+        "support": 18722,
+        "conflict_rows": 376
+      },
+      {
+        "service": "google-autofill",
+        "support": 1655,
+        "conflict_rows": 36
+      },
+      {
+        "service": "firebase-crashlytics",
+        "support": 1509,
+        "conflict_rows": 7
+      },
+      {
+        "service": "chrome-remotedesktop",
+        "support": 64,
+        "conflict_rows": 0
+      },
+      {
+        "service": "facebook-graph",
+        "support": 40777,
+        "conflict_rows": 2207
+      },
+      {
+        "service": "facebook-media",
+        "support": 13445,
+        "conflict_rows": 572
+      },
+      {
+        "service": "facebook-web",
+        "support": 13817,
+        "conflict_rows": 951
+      },
+      {
+        "service": "facebook-connect",
+        "support": 1856,
+        "conflict_rows": 207
+      },
+      {
+        "service": "facebook-rupload",
+        "support": 1162,
+        "conflict_rows": 86
+      },
+      {
+        "service": "facebook-messenger",
+        "support": 145,
+        "conflict_rows": 1
+      },
+      {
+        "service": "instagram",
+        "support": 42806,
+        "conflict_rows": 688
+      },
+      {
+        "service": "whatsapp",
+        "support": 2678,
+        "conflict_rows": 39
+      },
+      {
+        "service": "microsoft-outlook",
+        "support": 831,
+        "conflict_rows": 44
+      },
+      {
+        "service": "microsoft-substrate",
+        "support": 476,
+        "conflict_rows": 8
+      },
+      {
+        "service": "tiktok",
+        "support": 16165,
+        "conflict_rows": 182
+      },
+      {
+        "service": "snapchat",
+        "support": 46812,
+        "conflict_rows": 306
+      },
+      {
+        "service": "unitygames",
+        "support": 3157,
+        "conflict_rows": 40
+      },
+      {
+        "service": "jsdelivr",
+        "support": 912,
+        "conflict_rows": 27
+      },
+      {
+        "service": "cloudflare-cdnjs",
+        "support": 485,
+        "conflict_rows": 49
+      },
+      {
+        "service": "apple-privaterelay",
+        "support": 12589,
+        "conflict_rows": 2
+      },
+      {
+        "service": "dns-doh",
+        "support": 7085,
+        "conflict_rows": 29
+      },
+      {
+        "service": "uber",
+        "support": 67,
+        "conflict_rows": 1
+      },
+      {
+        "service": "openx",
+        "support": 1883,
+        "conflict_rows": 156
+      },
+      {
+        "service": "connectad",
+        "support": 576,
+        "conflict_rows": 14
+      },
+      {
+        "service": "joinhoney",
+        "support": 79,
+        "conflict_rows": 0
+      },
+      {
+        "service": "dm-de",
+        "support": 80,
+        "conflict_rows": 4
+      },
+      {
+        "service": "revolut",
+        "support": 142,
+        "conflict_rows": 0
+      },
+      {
+        "service": "spotify",
+        "support": 15475,
+        "conflict_rows": 525
+      },
+      {
+        "service": "usercentrics",
+        "support": 273,
+        "conflict_rows": 49
+      },
+      {
+        "service": "discord",
+        "support": 5215,
+        "conflict_rows": 249
+      },
+      {
+        "service": "google-background",
+        "support": 140416,
+        "conflict_rows": 2811
+      },
+      {
+        "service": "facebook-background",
+        "support": 12628,
+        "conflict_rows": 484
+      }
+    ],
+    "limitation": "Label-derived oracle for accuracy on these observed selection rows only; not a Macro-F1 bound, test result, or attainable/generalization guarantee. Timing can split identical patterns without proving causal service signal."
+  },
+  "with_ipt": {
+    "rows": 918341,
+    "unique_inputs": 909904,
+    "conflicting_inputs": 540,
+    "rows_in_conflicting_inputs": 3061,
+    "empirical_deterministic_accuracy_ceiling": 0.9987608088934284,
+    "per_class": [
+      {
+        "service": "default-background",
+        "support": 142855,
+        "conflict_rows": 207
+      },
+      {
+        "service": "google-www",
+        "support": 35720,
+        "conflict_rows": 52
+      },
+      {
+        "service": "google-play",
+        "support": 54987,
+        "conflict_rows": 30
+      },
+      {
+        "service": "google-services",
+        "support": 27997,
+        "conflict_rows": 102
+      },
+      {
+        "service": "google-gstatic",
+        "support": 32591,
+        "conflict_rows": 81
+      },
+      {
+        "service": "google-usercontent",
+        "support": 19737,
+        "conflict_rows": 13
+      },
+      {
+        "service": "google-authentication",
+        "support": 10835,
+        "conflict_rows": 15
+      },
+      {
+        "service": "google-conncheck",
+        "support": 128,
+        "conflict_rows": 0
+      },
+      {
+        "service": "google-fonts",
+        "support": 15212,
+        "conflict_rows": 99
+      },
+      {
+        "service": "google-drive",
+        "support": 820,
+        "conflict_rows": 10
+      },
+      {
+        "service": "google-docs",
+        "support": 1068,
+        "conflict_rows": 1
+      },
+      {
+        "service": "google-photos",
+        "support": 1284,
+        "conflict_rows": 2
+      },
+      {
+        "service": "google-colab",
+        "support": 80,
+        "conflict_rows": 0
+      },
+      {
+        "service": "google-translate",
+        "support": 1448,
+        "conflict_rows": 4
+      },
+      {
+        "service": "youtube",
+        "support": 74383,
+        "conflict_rows": 65
+      },
+      {
+        "service": "google-hangouts",
+        "support": 758,
+        "conflict_rows": 0
+      },
+      {
+        "service": "google-ads",
+        "support": 87558,
+        "conflict_rows": 235
+      },
+      {
+        "service": "google-safebrowsing",
+        "support": 4376,
+        "conflict_rows": 1
+      },
+      {
+        "service": "google-recaptcha",
+        "support": 900,
+        "conflict_rows": 0
+      },
+      {
+        "service": "google-pay",
+        "support": 558,
+        "conflict_rows": 0
+      },
+      {
+        "service": "google-imasdk",
+        "support": 1064,
+        "conflict_rows": 29
+      },
+      {
+        "service": "google-calendar",
+        "support": 18722,
+        "conflict_rows": 9
+      },
+      {
+        "service": "google-autofill",
+        "support": 1655,
+        "conflict_rows": 0
+      },
+      {
+        "service": "firebase-crashlytics",
+        "support": 1509,
+        "conflict_rows": 2
+      },
+      {
+        "service": "chrome-remotedesktop",
+        "support": 64,
+        "conflict_rows": 0
+      },
+      {
+        "service": "facebook-graph",
+        "support": 40777,
+        "conflict_rows": 591
+      },
+      {
+        "service": "facebook-media",
+        "support": 13445,
+        "conflict_rows": 35
+      },
+      {
+        "service": "facebook-web",
+        "support": 13817,
+        "conflict_rows": 286
+      },
+      {
+        "service": "facebook-connect",
+        "support": 1856,
+        "conflict_rows": 17
+      },
+      {
+        "service": "facebook-rupload",
+        "support": 1162,
+        "conflict_rows": 33
+      },
+      {
+        "service": "facebook-messenger",
+        "support": 145,
+        "conflict_rows": 0
+      },
+      {
+        "service": "instagram",
+        "support": 42806,
+        "conflict_rows": 6
+      },
+      {
+        "service": "whatsapp",
+        "support": 2678,
+        "conflict_rows": 0
+      },
+      {
+        "service": "microsoft-outlook",
+        "support": 831,
+        "conflict_rows": 0
+      },
+      {
+        "service": "microsoft-substrate",
+        "support": 476,
+        "conflict_rows": 0
+      },
+      {
+        "service": "tiktok",
+        "support": 16165,
+        "conflict_rows": 1
+      },
+      {
+        "service": "snapchat",
+        "support": 46812,
+        "conflict_rows": 0
+      },
+      {
+        "service": "unitygames",
+        "support": 3157,
+        "conflict_rows": 0
+      },
+      {
+        "service": "jsdelivr",
+        "support": 912,
+        "conflict_rows": 0
+      },
+      {
+        "service": "cloudflare-cdnjs",
+        "support": 485,
+        "conflict_rows": 2
+      },
+      {
+        "service": "apple-privaterelay",
+        "support": 12589,
+        "conflict_rows": 0
+      },
+      {
+        "service": "dns-doh",
+        "support": 7085,
+        "conflict_rows": 14
+      },
+      {
+        "service": "uber",
+        "support": 67,
+        "conflict_rows": 0
+      },
+      {
+        "service": "openx",
+        "support": 1883,
+        "conflict_rows": 50
+      },
+      {
+        "service": "connectad",
+        "support": 576,
+        "conflict_rows": 0
+      },
+      {
+        "service": "joinhoney",
+        "support": 79,
+        "conflict_rows": 0
+      },
+      {
+        "service": "dm-de",
+        "support": 80,
+        "conflict_rows": 1
+      },
+      {
+        "service": "revolut",
+        "support": 142,
+        "conflict_rows": 0
+      },
+      {
+        "service": "spotify",
+        "support": 15475,
+        "conflict_rows": 84
+      },
+      {
+        "service": "usercentrics",
+        "support": 273,
+        "conflict_rows": 3
+      },
+      {
+        "service": "discord",
+        "support": 5215,
+        "conflict_rows": 1
+      },
+      {
+        "service": "google-background",
+        "support": 140416,
+        "conflict_rows": 855
+      },
+      {
+        "service": "facebook-background",
+        "support": 12628,
+        "conflict_rows": 125
+      }
+    ],
+    "limitation": "Label-derived oracle for accuracy on these observed selection rows only; not a Macro-F1 bound, test result, or attainable/generalization guarantee. Timing can split identical patterns without proving causal service signal."
+  },
+  "elapsed_seconds": 2.4883611670229584
+}

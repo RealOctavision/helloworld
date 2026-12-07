@@ -1,0 +1,245 @@
+{
+  "status": "diagnostic_complete",
+  "rows": [
+    {
+      "service": "snapchat",
+      "quality_pass": true,
+      "capture_counts": {
+        "captured": 176,
+        "received": 176,
+        "dropped": 0
+      },
+      "pcap_sha256": "0804ffc6523944702e319d202498c956d8d5103ee33fa77f435f5d98f3409cb7",
+      "status": "diagnostic_complete",
+      "host": "www.snapchat.com",
+      "category_candidates": [
+        "snapchat"
+      ],
+      "prefix_packets": 30,
+      "trigger": "30_packets",
+      "raw_wait_ms": 27.705,
+      "original_gate": 0.450607270898978,
+      "policies": {
+        "original": {
+          "prediction": "REJECT",
+          "entropy_score": 0.11511313341397633,
+          "accepted": false,
+          "handoff": false
+        },
+        "temporal": {
+          "prediction": "REJECT",
+          "entropy_score": 0.1736234989024058,
+          "accepted": false,
+          "handoff": false
+        },
+        "cascade": {
+          "prediction": "REJECT",
+          "entropy_score": 0.11511313341397633,
+          "accepted": false,
+          "handoff": false
+        },
+        "q30": {
+          "prediction": "REJECT",
+          "entropy_score": 0.11511313341397633,
+          "accepted": false,
+          "handoff": false
+        }
+      }
+    },
+    {
+      "service": "instagram",
+      "quality_pass": true,
+      "capture_counts": {
+        "captured": 507,
+        "received": 507,
+        "dropped": 0
+      },
+      "pcap_sha256": "c77ee333401d98317c760d881c0e8a0a3fc5d4ea86f4f0bff837a71281aad407",
+      "status": "diagnostic_complete",
+      "host": "www.instagram.com",
+      "category_candidates": [
+        "instagram"
+      ],
+      "prefix_packets": 30,
+      "trigger": "30_packets",
+      "raw_wait_ms": 213.498,
+      "original_gate": 0.450607270898978,
+      "policies": {
+        "original": {
+          "prediction": "REJECT",
+          "entropy_score": 0.18659461514559517,
+          "accepted": false,
+          "handoff": false
+        },
+        "temporal": {
+          "prediction": "REJECT",
+          "entropy_score": 0.23108185188966768,
+          "accepted": false,
+          "handoff": false
+        },
+        "cascade": {
+          "prediction": "REJECT",
+          "entropy_score": 0.18659461514559517,
+          "accepted": false,
+          "handoff": false
+        },
+        "q30": {
+          "prediction": "REJECT",
+          "entropy_score": 0.18659461514559517,
+          "accepted": false,
+          "handoff": false
+        }
+      }
+    },
+    {
+      "service": "spotify",
+      "quality_pass": true,
+      "capture_counts": {
+        "captured": 458,
+        "received": 458,
+        "dropped": 0
+      },
+      "pcap_sha256": "00fe07447d6f268dcd2a6b2c33cabe4f14516aa9869e7bbd3879879d9270c182",
+      "status": "diagnostic_complete",
+      "host": "open.spotify.com",
+      "category_candidates": [
+        "spotify"
+      ],
+      "prefix_packets": 30,
+      "trigger": "30_packets",
+      "raw_wait_ms": 136.322,
+      "original_gate": 0.450607270898978,
+      "policies": {
+        "original": {
+          "prediction": "REJECT",
+          "entropy_score": 0.20544178559890214,
+          "accepted": false,
+          "handoff": false
+        },
+        "temporal": {
+          "prediction": "REJECT",
+          "entropy_score": 0.2162439313705553,
+          "accepted": false,
+          "handoff": false
+        },
+        "cascade": {
+          "prediction": "REJECT",
+          "entropy_score": 0.20544178559890214,
+          "accepted": false,
+          "handoff": false
+        },
+        "q30": {
+          "prediction": "REJECT",
+          "entropy_score": 0.20544178559890214,
+          "accepted": false,
+          "handoff": false
+        }
+      }
+    },
+    {
+      "service": "discord",
+      "quality_pass": true,
+      "capture_counts": {
+        "captured": 227,
+        "received": 227,
+        "dropped": 0
+      },
+      "pcap_sha256": "baf11d34ab549cf3ec2520d63697384b25ee347c5ab4b1bac2333ac93229781c",
+      "status": "diagnostic_complete",
+      "host": "discord.com",
+      "category_candidates": [],
+      "prefix_packets": 30,
+      "trigger": "30_packets",
+      "raw_wait_ms": 46.696,
+      "original_gate": 0.450607270898978,
+      "policies": {
+        "original": {
+          "prediction": "REJECT",
+          "entropy_score": 0.13795261055384322,
+          "accepted": false,
+          "handoff": false
+        },
+        "temporal": {
+          "prediction": "REJECT",
+          "entropy_score": 0.2624461961828952,
+          "accepted": false,
+          "handoff": false
+        },
+        "cascade": {
+          "prediction": "REJECT",
+          "entropy_score": 0.13795261055384322,
+          "accepted": false,
+          "handoff": false
+        },
+        "q30": {
+          "prediction": "REJECT",
+          "entropy_score": 0.13795261055384322,
+          "accepted": false,
+          "handoff": false
+        }
+      }
+    },
+    {
+      "service": "youtube",
+      "quality_pass": true,
+      "capture_counts": {
+        "captured": 1062,
+        "received": 1062,
+        "dropped": 0
+      },
+      "pcap_sha256": "a12d76fecc0f1cc58abbf59f2fdd9c013c98d8d2b1c39c6cfef04a0a0dcac9a8",
+      "status": "diagnostic_complete",
+      "host": "www.youtube.com",
+      "category_candidates": [
+        "youtube"
+      ],
+      "prefix_packets": 30,
+      "trigger": "30_packets",
+      "raw_wait_ms": 227.917,
+      "original_gate": 0.450607270898978,
+      "policies": {
+        "original": {
+          "prediction": "REJECT",
+          "entropy_score": 0.061406426327822006,
+          "accepted": false,
+          "handoff": false
+        },
+        "temporal": {
+          "prediction": "REJECT",
+          "entropy_score": 0.20558441030951558,
+          "accepted": false,
+          "handoff": false
+        },
+        "cascade": {
+          "prediction": "REJECT",
+          "entropy_score": 0.061406426327822006,
+          "accepted": false,
+          "handoff": false
+        },
+        "q30": {
+          "prediction": "REJECT",
+          "entropy_score": 0.061406426327822006,
+          "accepted": false,
+          "handoff": false
+        }
+      }
+    }
+  ],
+  "new_fits": 0,
+  "accuracy_evaluated": false,
+  "purpose": "Repeat the all-reject diagnostic on a new date using the same isolated curl implementation, not an independent app-usage evaluation.",
+  "capture_started_utc": "2026-10-03T11:21:27.123907+00:00",
+  "frozen_protocol_sha256": "127d42aff765c0811c0e49ff65a637cfa31b227ef3194ed60273cdc1144521d2",
+  "limitations": [
+    "Five new-date development sessions, same curl client/network; not independent final validation.",
+    "Domain candidates are label evidence, not adjudicated real-app ground truth.",
+    "Old six-class predictions.csv is a capture-pipeline byproduct; only this readout uses frozen 20-class policies.",
+    "Virtual 500ms prefix replay is not live online timing."
+  ],
+  "sources_sha256": {
+    "experiments/2026-10-03_input_contract/new_date_readout.py": "94a4adaeec98273dac94e3a7b7cc97c192a02b07f34f2f9a662d14fbb79a9ef1",
+    "experiments/2026-10-03_input_contract/replay.py": "8bf9b302a539c55118976124d61cd99c0e644a3d29acd791590f0c187bba2e19",
+    "experiments/2026-10-03_input_contract/new_date_plan.json": "4f2cf90c545438a738ad7cc8a586df9b2104fb5af5e89011709ef0849af35414",
+    "experiments/2026-10-03_input_contract/new_date_capture/capture_summary.json": "c1e34e11e8170153e10ac7a2c67df240044ab9010e5d0b3e77e9cb4ba34b9f52"
+  }
+}

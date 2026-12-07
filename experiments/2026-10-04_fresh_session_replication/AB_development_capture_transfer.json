@@ -1,0 +1,19 @@
+{
+  "status": "collection_finished_admission_pending",
+  "sessions_recorded": 48,
+  "capture_quality_pass": 46,
+  "admitted_sessions": null,
+  "new_model_forwards": 0,
+  "all_N_Q_preflight_excluded_from": [
+    "train",
+    "development",
+    "finaltest"
+  ],
+  "excluded_from": [
+    "train",
+    "finaltest"
+  ],
+  "zip": "/content/quic_independent_probe_20261004/AB_development_capture.zip",
+  "zip_sha256": "fdf50a71da81fc40f61acd8a1fa5ed7d3e483d3c5b9b803522defe07af4d4f55",
+  "zip_bytes": 204827319
+}

@@ -1,0 +1,15 @@
+{
+  "status": "failed_before_model_load_or_forward",
+  "recorded_utc": "2026-10-04T03:18:43.684850+00:00",
+  "original_exec_session": 99090,
+  "exit_code": 1,
+  "evaluation_plan_path": "experiments/2026-10-04_domain_selector/evaluation_plan.json",
+  "evaluation_plan_sha256": "c65478e2134d4cf331de886a032136f75d4a73da3083955cd890e1a7e5445724",
+  "evaluator_sha256": "a77424911ce4093a2a0e4d76b9611929f9f506dc561e9e131d520690910a64e7",
+  "exception": "AssertionError at evaluate_selector.py load_inputs line165 normalized_array_sha256 equality",
+  "execution_order": "Failure in data-only load_inputs before output mkdir, frozen identity, load_runtime or any model forward",
+  "actual_model_forwards": 0,
+  "new_fits": 0,
+  "trained_gates_preserved": true,
+  "correction_scope": "Explicit FP32 normalized array hashing, generic cohort metadata in paired changes; additive v2 code/plan without input/model/gate/policy changes."
+}

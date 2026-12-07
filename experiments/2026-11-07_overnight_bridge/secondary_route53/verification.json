@@ -1,0 +1,15 @@
+{
+  "verified": 30,
+  "quantile_bracket_all_cells": true,
+  "matched_counts_and_mass": true,
+  "max_abs_differences": {
+    "natural": 1.2079226507921703e-13,
+    "uniform": 9.947598300641403e-14,
+    "accuracy": 5.684341886080802e-14,
+    "weighted_call_pct": 9.450218385609332e-13,
+    "H_FP_per_100k": 3.410605131648481e-13
+  },
+  "code": "d065b7eca9840df7994679acf9db8ee2a0111a274d439ece5b05c104d2693bba",
+  "frozen": "be7d01ef4502814d52a555e89cec9895f1306a1f4ba92008ddf1d379464f6fa0",
+  "evaluation": "a33cd390f7c88f0915a56956b22ec753929e3ce3c1cf65eb5bf274584b415f3b"
+}

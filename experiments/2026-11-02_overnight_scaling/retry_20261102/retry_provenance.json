@@ -1,0 +1,13 @@
+{
+  "original_protocol_sha256": "500a82674cd3f045c963e3692246bce3094ddc6dd0fff7dccbc32708a0912a5c",
+  "original_campaign_sha256": "1ae87ea01570233706c6659fbabc72a0cad04813448dd0dcedca4352d5a120ab",
+  "original_input_manifest_sha256": "8e89ea3e64eb9b1eaac56bb5c2db0e18744e76d73a665fd7359e272519a264b8",
+  "original_bundle_sha256": "48267855db07e9ecfb8b594c27b4ba907eee3bce49973575e645a900c7361fbf",
+  "changes": [
+    "New user-authorized absolute start/end/training times only in protocol; scientific job definitions and training policy unchanged.",
+    "Campaign SIGTERM/SIGINT sets cooperative stop flag; next batch boundary saves checkpoint.",
+    "Supervisor operational sources included in operations archive.",
+    "Local postprocess ROOT adjusted for nested retry directory and new default deadline."
+  ],
+  "remote_base": "/content/overnight_scaling_retry_20261102"
+}

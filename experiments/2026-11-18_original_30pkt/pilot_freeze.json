@@ -1,0 +1,110 @@
+[
+  {
+    "kind": "author",
+    "seed": 461,
+    "validation": [
+      {
+        "update": 384,
+        "accuracy": 0.8698847834723877,
+        "macro_recall": 0.47433477164669186
+      },
+      {
+        "update": 768,
+        "accuracy": 0.8850317838696862,
+        "macro_recall": 0.5122987445757575
+      }
+    ],
+    "batches_sha256": "08e2893ba8179da9e6605e86fb410a9b6f2717f2da2f8caf936fa175d519baa4",
+    "checkpoint_sha256": "b1d507227f88ded98c83a9b05f603e730a4d7be2f8e182bafce400f23507b73a"
+  },
+  {
+    "kind": "three_regions",
+    "seed": 461,
+    "validation": [
+      {
+        "update": 384,
+        "accuracy": 0.8629817242749305,
+        "macro_recall": 0.44211631952875313
+      },
+      {
+        "update": 768,
+        "accuracy": 0.8776817640047676,
+        "macro_recall": 0.4850807687859772
+      }
+    ],
+    "batches_sha256": "08e2893ba8179da9e6605e86fb410a9b6f2717f2da2f8caf936fa175d519baa4",
+    "checkpoint_sha256": "e2caa56a21563676097dd10be5e9be413b835d643f036d8c7d47e38a92466814"
+  },
+  {
+    "kind": "author",
+    "seed": 462,
+    "validation": [
+      {
+        "update": 384,
+        "accuracy": 0.8654151767977751,
+        "macro_recall": 0.47796084585152826
+      },
+      {
+        "update": 768,
+        "accuracy": 0.8831446166070719,
+        "macro_recall": 0.526728036631434
+      }
+    ],
+    "batches_sha256": "69063ca8c4589c261afd42e55f66cc9b32fe792a1bd4c25e057a718143bd0bbc",
+    "checkpoint_sha256": "22cd584b07d591be4caedef161df6f7ed0daae9dfaa1389370d10ab05c19deac"
+  },
+  {
+    "kind": "three_regions",
+    "seed": 462,
+    "validation": [
+      {
+        "update": 384,
+        "accuracy": 0.8569725864123957,
+        "macro_recall": 0.4486026489439829
+      },
+      {
+        "update": 768,
+        "accuracy": 0.8743543901470004,
+        "macro_recall": 0.4857261389190142
+      }
+    ],
+    "batches_sha256": "69063ca8c4589c261afd42e55f66cc9b32fe792a1bd4c25e057a718143bd0bbc",
+    "checkpoint_sha256": "0cac88c1a5b455cebb60e0e6d1c51873775b14cf47ebf3f4635c401945301051"
+  },
+  {
+    "kind": "author",
+    "seed": 463,
+    "validation": [
+      {
+        "update": 384,
+        "accuracy": 0.8650178784266984,
+        "macro_recall": 0.4746830665754413
+      },
+      {
+        "update": 768,
+        "accuracy": 0.8801648788239969,
+        "macro_recall": 0.503247648432907
+      }
+    ],
+    "batches_sha256": "7dd0f92fa88ed5f342658c8c91b3a0367c05c9b0839c98e466b01a5601aceca1",
+    "checkpoint_sha256": "9fc31d1221b8b6cdd50404f4ee0f282a32a83d0291a659bbb2d8d232ab80c937"
+  },
+  {
+    "kind": "three_regions",
+    "seed": 463,
+    "validation": [
+      {
+        "update": 384,
+        "accuracy": 0.8581644815256257,
+        "macro_recall": 0.4499660357555345
+      },
+      {
+        "update": 768,
+        "accuracy": 0.8783770361541517,
+        "macro_recall": 0.4921754810305866
+      }
+    ],
+    "batches_sha256": "7dd0f92fa88ed5f342658c8c91b3a0367c05c9b0839c98e466b01a5601aceca1",
+    "checkpoint_sha256": "ed20cb90854ba1bf7a7e04bc0a5cc0e33d103877996b0b1466cee8762234fc68"
+  }
+]

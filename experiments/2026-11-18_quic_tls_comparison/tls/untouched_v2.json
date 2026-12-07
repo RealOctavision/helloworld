@@ -1,0 +1,33 @@
+{
+  "rows": 19093,
+  "classes": [
+    "alza-webapi",
+    "bitdefender-nimbus",
+    "chrome-remotedesktop",
+    "discord",
+    "facebook-graph",
+    "facebook-media",
+    "facebook-messenger",
+    "facebook-web",
+    "gmail",
+    "google-ads",
+    "google-authentication",
+    "google-conncheck",
+    "google-drive",
+    "google-fonts",
+    "google-hangouts",
+    "google-play",
+    "google-safebrowsing",
+    "google-services",
+    "google-translate",
+    "google-www",
+    "instagram",
+    "snapchat",
+    "spotify",
+    "tiktok",
+    "whatsapp",
+    "youtube"
+  ],
+  "unrestricted_F1": 0.09195320439352961,
+  "forced_common_F1": 0.09657204735808372
+}

@@ -1,0 +1,126 @@
+{
+  "bytes": 37907058,
+  "sha256": "a1a9b8c56a6248f61f9f94950277d1080306a094ab43705ff5449e76c1d8dd6e",
+  "files": {
+    "current_runtime_results/deadline_teacher500_entropy/seed42/QUIC22_Week47_scores.npz": {
+      "bytes": 3964079,
+      "sha256": "427e032b624cf199be405dc5591f8dfe56334ace34a85656d93216da84aa917b"
+    },
+    "current_runtime_results/deadline_teacher500_entropy/seed42/summary.json": {
+      "bytes": 220182,
+      "sha256": "6a33a1d741a6ca36a2a1db4c8c03d3878a00cdfbf3ac41fc094fe3455a349449"
+    },
+    "current_runtime_results/deadline_teacher500_entropy/seed42/plan.json": {
+      "bytes": 1273,
+      "sha256": "0a4deb60f745ce3162f8614f946c973406bb609b3c22c62b53f2cf6fcd5af289"
+    },
+    "current_runtime_results/deadline_teacher500_entropy/seed42/202505_scores.npz": {
+      "bytes": 2930306,
+      "sha256": "e3d2bc14ba9c1227a1990140823839385fdd2ddb8f89c28cd942d45d20272062"
+    },
+    "current_runtime_results/deadline_teacher500_entropy/seed42/calibration.json": {
+      "bytes": 257,
+      "sha256": "8add6471f3057c091a97bd4da1b8426118733777fc4937380618ab8074a67387"
+    },
+    "current_runtime_results/deadline_teacher500_entropy/seed42/202504_scores.npz": {
+      "bytes": 2912923,
+      "sha256": "2969402f35153b4a53d4cb4b09f87f4db71963c8be3dd1d8fa965eacf99e26aa"
+    },
+    "current_runtime_results/deadline_teacher500_entropy/seed42/202503_scores.npz": {
+      "bytes": 2872719,
+      "sha256": "3d4aa73c776541708b24e5a8fbb1f250b00cac0248bc41fed8ac43b7d733c078"
+    },
+    "current_runtime_results/deadline_teacher500_entropy/seed43/QUIC22_Week47_scores.npz": {
+      "bytes": 3968024,
+      "sha256": "099872909cd8ce3ecc959c6e58904d0c487742bba24eff350c991ebbdb39098f"
+    },
+    "current_runtime_results/deadline_teacher500_entropy/seed43/summary.json": {
+      "bytes": 220142,
+      "sha256": "c2394f4f9a5b301ae450b56563c8d59b6bf2e42ef12a72824468b8e5086820db"
+    },
+    "current_runtime_results/deadline_teacher500_entropy/seed43/plan.json": {
+      "bytes": 1273,
+      "sha256": "4dc1eb89ac6715e3d67a2c37a85d7bb4bbfe6fa647d494b97b978d794debe088"
+    },
+    "current_runtime_results/deadline_teacher500_entropy/seed43/202505_scores.npz": {
+      "bytes": 2933084,
+      "sha256": "747eda093dd11d568005c3f750bb3665815b56b8faab275ad3e77cbf403d3110"
+    },
+    "current_runtime_results/deadline_teacher500_entropy/seed43/calibration.json": {
+      "bytes": 256,
+      "sha256": "db24494f490974b4eb28e738a856ae5ecd7bff575259005ac375b6727da99a68"
+    },
+    "current_runtime_results/deadline_teacher500_entropy/seed43/202504_scores.npz": {
+      "bytes": 2916826,
+      "sha256": "ec0bbde5e3b7ab90ead751da19ec19195a97828ac9c0948985bc9077a1457afa"
+    },
+    "current_runtime_results/deadline_teacher500_entropy/seed43/202503_scores.npz": {
+      "bytes": 2876553,
+      "sha256": "ec70c0eb460ce653f6eab4d9c1f296699651de1a288ff27addc09627dfa2b6f1"
+    },
+    "current_runtime_results/deadline_teacher500_entropy/seed44/QUIC22_Week47_scores.npz": {
+      "bytes": 3967438,
+      "sha256": "0c4607d4284f73f77c740b1499ac4e330c2d93c3cb7a844dc907967f174c2a2e"
+    },
+    "current_runtime_results/deadline_teacher500_entropy/seed44/summary.json": {
+      "bytes": 219909,
+      "sha256": "229e9bb5b56e7ba4986e2a9c4590f9989ecb8c8098b2a7f8f93aa8a3005b6425"
+    },
+    "current_runtime_results/deadline_teacher500_entropy/seed44/plan.json": {
+      "bytes": 1273,
+      "sha256": "68f1b30974f37456f7af6cbf5a1771464d9e545ab7143890f735d1d49542d000"
+    },
+    "current_runtime_results/deadline_teacher500_entropy/seed44/202505_scores.npz": {
+      "bytes": 2933037,
+      "sha256": "13282a29822d7447f44a751298d034bdc37c57a73c1df0bbd29e15e4c939fc16"
+    },
+    "current_runtime_results/deadline_teacher500_entropy/seed44/calibration.json": {
+      "bytes": 253,
+      "sha256": "4eb14df3c0c28faf4694bb443bcfa1e6f6a851cdba6735909e23fed86df51829"
+    },
+    "current_runtime_results/deadline_teacher500_entropy/seed44/202504_scores.npz": {
+      "bytes": 2916882,
+      "sha256": "25422e1cbf0b681e9bd60630766dc573fbb960f78412a931cf99a0c270754744"
+    },
+    "current_runtime_results/deadline_teacher500_entropy/seed44/202503_scores.npz": {
+      "bytes": 2877640,
+      "sha256": "696d4bd5232d4e3febeb8207a4a15d90ef209b09ad382244d361f1470c8359c1"
+    },
+    "current_runtime_results/deadline500_training_score_comparison/summary.json": {
+      "bytes": 32273,
+      "sha256": "2dcd0550409bf4ccde90640c0c14d66190cc1f165d3c836784ecb07665df4211"
+    },
+    "current_runtime_results/deadline500_training_score_comparison/means.csv": {
+      "bytes": 1271,
+      "sha256": "3139dd77d771f53a591197c25861bc4b9127442d02b4076b1bec84d191196320"
+    },
+    "current_runtime_results/deadline500_training_score_comparison/conditions.csv": {
+      "bytes": 6947,
+      "sha256": "5c6d939df1a806dd8bace1240016b8ffcd69a3edbbc45f7e16741acf7462917f"
+    },
+    "read_teacher500_entropy.py": {
+      "bytes": 6217,
+      "sha256": "9f4fd1cf316236769e49739e90b98c0cbf583ef30a463cab4ebfbb073bafbe7d"
+    },
+    "read_deadline500_comparison.py": {
+      "bytes": 5733,
+      "sha256": "3f6aa4ef5d2667fc419eb26164fb94e1efe6cd49220d13b02902faf7a29b5368"
+    },
+    "deadline500_training_score_comparison.log": {
+      "bytes": 8266,
+      "sha256": "c70ec52a3446c5c4d2269db9aa913c98b23dd51048cc6675e6b528865089e1a7"
+    },
+    "deadline_teacher500_entropy_seed42.log": {
+      "bytes": 848,
+      "sha256": "f6159f527f4627a3f0f5dfc21264a87112c1febe07c66b3e598ae8d410cf018f"
+    },
+    "deadline_teacher500_entropy_seed43.log": {
+      "bytes": 846,
+      "sha256": "2431ffaa1d3346c6ced268e016de75fcbdb361ffc1f1979fa80f3c326681d185"
+    },
+    "deadline_teacher500_entropy_seed44.log": {
+      "bytes": 851,
+      "sha256": "483a578700fb57f69aa499026df8212ef2b2a60a37c09380f1f0ad9f6db1d44c"
+    }
+  }
+}

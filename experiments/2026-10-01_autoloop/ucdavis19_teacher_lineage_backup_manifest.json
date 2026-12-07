@@ -1,0 +1,134 @@
+{
+  "bytes": 755584,
+  "sha256": "915aff464e61a8d5e41c265a13015c61dfb01c9001302d9fe7be1e97a8546b38",
+  "files": {
+    "code/run_ucdavis19_teacher_lineage.py": {
+      "bytes": 4433,
+      "sha256": "1a76434d974a4139a454638ba3ff196997bc8e64f25922c4a31399837f0a6125"
+    },
+    "ucdavis19_lineage_references.json": {
+      "bytes": 1003,
+      "sha256": "da10023474d6235c1414e208ea5929b3d741463f6211e530a808510b13607e5c"
+    },
+    "ucdavis19_lineage_restore_manifest.json": {
+      "bytes": 2649,
+      "sha256": "ca4b8c4ee709fac3c98a1dc99321b0372e78151327fb5d313c811f04643ca4fd"
+    },
+    "ucdavis19_teacher_lineage/Deadline_teacher_full_different_dates/head.npz": {
+      "bytes": 24172,
+      "sha256": "d78c80ed1602ab5f37cb52da884bd76064b8bf594632e74b905d4ca28aaf44ed"
+    },
+    "ucdavis19_teacher_lineage/Deadline_teacher_full_different_dates/metrics.json": {
+      "bytes": 1086,
+      "sha256": "fd36f1871baf14fb1bfec919463140efe1fdb7403ffedd8aaab44ef03ee8a783"
+    },
+    "ucdavis19_teacher_lineage/Deadline_teacher_full_different_dates/predictions.npz": {
+      "bytes": 29457,
+      "sha256": "469f65ff4a25ae8a99a79863614344f442dfc4306c0f606958474fb272cc786b"
+    },
+    "ucdavis19_teacher_lineage/Deadline_teacher_full_same_dates/head.npz": {
+      "bytes": 24153,
+      "sha256": "ea17de2582a91aea093bc83066e2c9f7809de0aa5bd11f9a93c7f02706ee231d"
+    },
+    "ucdavis19_teacher_lineage/Deadline_teacher_full_same_dates/metrics.json": {
+      "bytes": 1069,
+      "sha256": "6af98687c6a674ac13ffa987d9b877dc1ec3f7d33ead535e738f0ef57c6b2aed"
+    },
+    "ucdavis19_teacher_lineage/Deadline_teacher_full_same_dates/predictions.npz": {
+      "bytes": 29264,
+      "sha256": "4e8c3fa8e1209890a535579a5bf0b38dd5a74315a93a8d0806b4cc63858d9f5c"
+    },
+    "ucdavis19_teacher_lineage/OE_teacher_control_different_dates/head.npz": {
+      "bytes": 24306,
+      "sha256": "0421413995a8caed662712c60fc494c337e00cd35a1ed4c540d1d3d85d05e163"
+    },
+    "ucdavis19_teacher_lineage/OE_teacher_control_different_dates/metrics.json": {
+      "bytes": 1084,
+      "sha256": "a88a114a8aa466893d614622bfa197a0af2018c84de65271a117765d8e2bfb8a"
+    },
+    "ucdavis19_teacher_lineage/OE_teacher_control_different_dates/predictions.npz": {
+      "bytes": 29467,
+      "sha256": "c56a1184e41ddb55f218de15f431bb301ffb57baf249b8d64a0a0027a319ec7e"
+    },
+    "ucdavis19_teacher_lineage/OE_teacher_control_same_dates/head.npz": {
+      "bytes": 24310,
+      "sha256": "821b51131c97b1dec961dec8449548a665028373640131210a06ed4a822ba616"
+    },
+    "ucdavis19_teacher_lineage/OE_teacher_control_same_dates/metrics.json": {
+      "bytes": 1076,
+      "sha256": "184d0b209e8feaf4cd9dd4df5dba14f3105d21dd47c4277dbeee754c4836463e"
+    },
+    "ucdavis19_teacher_lineage/OE_teacher_control_same_dates/predictions.npz": {
+      "bytes": 29319,
+      "sha256": "8e4365e885363c41f97bde2b1156e61a4ba9ea7df648cb404cf74a385bfdc35d"
+    },
+    "ucdavis19_teacher_lineage/OE_teacher_uniform01_different_dates/head.npz": {
+      "bytes": 24187,
+      "sha256": "57cf91217fc8100fb4f29e535ecbf00f0fd1af5de6d8ba9bcb9d0252ac584a28"
+    },
+    "ucdavis19_teacher_lineage/OE_teacher_uniform01_different_dates/metrics.json": {
+      "bytes": 1087,
+      "sha256": "6e5b4adcb78736641fbf308f95bac35dea89f0a6a26cbe2bcadc51a464d03011"
+    },
+    "ucdavis19_teacher_lineage/OE_teacher_uniform01_different_dates/predictions.npz": {
+      "bytes": 29464,
+      "sha256": "81c7baae2a9c8d3d94e64aea53db851d82962af78b8dc5ddfc889b35b867a9ef"
+    },
+    "ucdavis19_teacher_lineage/OE_teacher_uniform01_same_dates/head.npz": {
+      "bytes": 24141,
+      "sha256": "f6790b11f407b2fc0b86133516a6cf3a533ef4f34e19320735b198d65a4e07b4"
+    },
+    "ucdavis19_teacher_lineage/OE_teacher_uniform01_same_dates/metrics.json": {
+      "bytes": 1076,
+      "sha256": "879938a7a970ae33013ebb006d8c383b04cb8a67a70492943a059cdaf429a6be"
+    },
+    "ucdavis19_teacher_lineage/OE_teacher_uniform01_same_dates/predictions.npz": {
+      "bytes": 29296,
+      "sha256": "e98b618889c6d73879fef0e139a8cfc78757dffc752c22ee28841f331fd3b822"
+    },
+    "ucdavis19_teacher_lineage/Scaled_SIZE_mix25_different_dates/head.npz": {
+      "bytes": 24147,
+      "sha256": "45ee269ada7a23a0222ade5a9424b9c81bcb7375d9074ed3d9e0ea31de0c6567"
+    },
+    "ucdavis19_teacher_lineage/Scaled_SIZE_mix25_different_dates/metrics.json": {
+      "bytes": 1083,
+      "sha256": "052807f4f50c6057afb124bf9f8526273444cb7e602a309f185eebf3f773baca"
+    },
+    "ucdavis19_teacher_lineage/Scaled_SIZE_mix25_different_dates/predictions.npz": {
+      "bytes": 29448,
+      "sha256": "a236e22f3cae95c77685c20596bf71df690b0cc86717837b112f2dcff327bd30"
+    },
+    "ucdavis19_teacher_lineage/Scaled_SIZE_mix25_same_dates/head.npz": {
+      "bytes": 24301,
+      "sha256": "673fcae560a3d3cc4c1121940ec82fde49b8bfd8f5b401ef70e5c25d922cf14d"
+    },
+    "ucdavis19_teacher_lineage/Scaled_SIZE_mix25_same_dates/metrics.json": {
+      "bytes": 1072,
+      "sha256": "a22328c607f9e3453f9a004062c190d4e53b16ad0bde666cc6ed63013e45a33e"
+    },
+    "ucdavis19_teacher_lineage/Scaled_SIZE_mix25_same_dates/predictions.npz": {
+      "bytes": 29278,
+      "sha256": "0bca2d60401c69479fa870e4039e887d9055a8554f21e211e7fe4c67ac484a90"
+    },
+    "ucdavis19_teacher_lineage/plan.json": {
+      "bytes": 1997,
+      "sha256": "4cc2a314417819c71d7506b1ee5e4fafdeaa0d84f454c805ffb2e7a990b34b3b"
+    },
+    "ucdavis19_teacher_lineage/split.npz": {
+      "bytes": 338654,
+      "sha256": "880c8622246e2efb0b3a4975c795d9e29db8036c2e03aea7934c90d3fbd85ba0"
+    },
+    "ucdavis19_teacher_lineage/summary.json": {
+      "bytes": 12981,
+      "sha256": "010918003cf9733628fa248a1ab919d0b85b718fe3809e6d74dd8fef15af0c18"
+    },
+    "ucdavis19_teacher_lineage.log": {
+      "bytes": 5620,
+      "sha256": "a19c12db6a66f66ff4325ed1a20942fbf9b2aa0d19e7470bf7e6c8cdef2fbbca"
+    },
+    "ucdavis19_teacher_lineage_queue.json": {
+      "bytes": 58,
+      "sha256": "7a794ce2ca227564998f188a988403a5a9374af4ebf4cbfb80977689d9d59f16"
+    }
+  }
+}

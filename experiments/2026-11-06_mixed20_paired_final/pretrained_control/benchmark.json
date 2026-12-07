@@ -1,0 +1,28 @@
+{
+  "settings": "one CPU thread, FP32, NNPACK off, batch 1, inference_mode; 128 warmups per model then 1,024 preallocated disjoint-row calls in interleaved model order. Measures forward only, not observation delay.",
+  "seed": 201,
+  "torch": "2.14.0",
+  "machine": "arm64",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "rows_sha256": "3f1cb8962708e63066d1b28d0e08197a3687471df6c05f9e9641af81895c6c8a",
+  "teacher_inference_file_bytes": 2856561,
+  "student_best_file_bytes": 371563,
+  "summaries": {
+    "M2": {
+      "p50_ms": 0.39049999999999996,
+      "p95_ms": 0.4453766999999999,
+      "mean_ms": 0.40530834765625,
+      "parameters": 695593,
+      "buffer_elements": 8117,
+      "tensor_state_bytes": 2821708
+    },
+    "P_publicCE": {
+      "p50_ms": 0.143917,
+      "p95_ms": 0.17537319999999995,
+      "mean_ms": 0.15066869824218748,
+      "parameters": 85096,
+      "buffer_elements": 2665,
+      "tensor_state_bytes": 357864
+    }
+  }
+}

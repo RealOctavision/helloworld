@@ -1,0 +1,212 @@
+{
+  "status": "registered_before_numerical_inference",
+  "registered_utc": "2026-10-03T13:10:19.742396+00:00",
+  "purpose": "Distinguish rejected-but-argmax-correct new YouTube endpoints from rejected-wrong endpoints, without changing either frozen classifier or gate.",
+  "capture_inputs": [
+    {
+      "readout": "experiments/2026-10-03_video_probe/readout.json",
+      "experiment": "2026-10-03_video_probe",
+      "folder": "youtube_fullpage",
+      "role": "main_document",
+      "session_id": 87,
+      "playback_verified": false,
+      "input_sha256": "4f6e59b9f7ae06d2db74b74c01a9e8a00793fde44b4fe08a0a27e9147a116caf"
+    },
+    {
+      "readout": "experiments/2026-10-03_video_probe/readout.json",
+      "experiment": "2026-10-03_video_probe",
+      "folder": "youtube_fullpage",
+      "role": "media_endpoint",
+      "session_id": 264,
+      "playback_verified": false,
+      "input_sha256": "7833926d18e9bde6b403cd9a4e3a6d9829f955cbbd06e4ffe720e2af5e328bb4"
+    },
+    {
+      "readout": "experiments/2026-10-03_video_probe/readout.json",
+      "experiment": "2026-10-03_video_ready_probe",
+      "folder": "youtube_fullpage",
+      "role": "main_document",
+      "session_id": 88,
+      "playback_verified": true,
+      "input_sha256": "0f32fdb4fb50dbb083ae261ff8228f54a29ba2b808b2eeb0453f24c6103c3d37"
+    },
+    {
+      "readout": "experiments/2026-10-03_video_probe/readout.json",
+      "experiment": "2026-10-03_video_ready_probe",
+      "folder": "youtube_fullpage",
+      "role": "media_endpoint",
+      "session_id": 340,
+      "playback_verified": true,
+      "input_sha256": "475f26475d0ea0a9391171e31e6a8e4c88b070884b8d520af64ce9b633afe480"
+    },
+    {
+      "readout": "experiments/2026-10-03_video_repeats/readout.json",
+      "experiment": "2026-10-03_video_repeats",
+      "folder": "youtube_repeat1_fullpage",
+      "role": "main_document",
+      "session_id": 87,
+      "playback_verified": true,
+      "input_sha256": "0f2d3e6b91bc26f8fb16addd63d879aa84c2d47483391506b7a707c95f936aa1"
+    },
+    {
+      "readout": "experiments/2026-10-03_video_repeats/readout.json",
+      "experiment": "2026-10-03_video_repeats",
+      "folder": "youtube_repeat1_fullpage",
+      "role": "media_endpoint",
+      "session_id": 337,
+      "playback_verified": true,
+      "input_sha256": "e6b11c7f503ad52f67044b1723e3ffed5592defb0d75e08aa301b4545141ca01"
+    },
+    {
+      "readout": "experiments/2026-10-03_video_repeats/readout.json",
+      "experiment": "2026-10-03_video_repeats",
+      "folder": "youtube_repeat2_fullpage",
+      "role": "main_document",
+      "session_id": 90,
+      "playback_verified": true,
+      "input_sha256": "8c2e296d6a738c25b2f8401f306e990d5fe05971977cb3ef24b3aa9f447fca91"
+    },
+    {
+      "readout": "experiments/2026-10-03_video_repeats/readout.json",
+      "experiment": "2026-10-03_video_repeats",
+      "folder": "youtube_repeat2_fullpage",
+      "role": "media_endpoint",
+      "session_id": 263,
+      "playback_verified": true,
+      "input_sha256": "8dc1eceed44b1cde850bf2ed995a17ed4f9187e64df188a3f3384999e7e4bdd4"
+    },
+    {
+      "readout": "experiments/2026-10-03_video_diversity/readout.json",
+      "experiment": "2026-10-03_video_diversity",
+      "folder": "nasa_landing_1_fullpage",
+      "role": "main_document",
+      "session_id": 80,
+      "playback_verified": true,
+      "input_sha256": "82d7c45d6d220599312a290e6b3479529aab7f90e683b6906b44adcfe93a210c"
+    },
+    {
+      "readout": "experiments/2026-10-03_video_diversity/readout.json",
+      "experiment": "2026-10-03_video_diversity",
+      "folder": "nasa_landing_1_fullpage",
+      "role": "media_endpoint",
+      "session_id": 259,
+      "playback_verified": true,
+      "input_sha256": "d96075365d8d2cddf36004df0b1381342a7572837ce033c2000f3fcb42988a46"
+    },
+    {
+      "readout": "experiments/2026-10-03_video_diversity/readout.json",
+      "experiment": "2026-10-03_video_diversity",
+      "folder": "nasa_flight_1_fullpage",
+      "role": "main_document",
+      "session_id": 90,
+      "playback_verified": true,
+      "input_sha256": "aef88a81b916d7ad2b4a25cad0b53789b82dee74f2263863e70d18b998d0f0a9"
+    },
+    {
+      "readout": "experiments/2026-10-03_video_diversity/readout.json",
+      "experiment": "2026-10-03_video_diversity",
+      "folder": "nasa_flight_1_fullpage",
+      "role": "media_endpoint",
+      "session_id": 334,
+      "playback_verified": true,
+      "input_sha256": "99264298352cbdda4b404af997301721f3057dfa560c8a774b04d64b1bc01f7f"
+    },
+    {
+      "readout": "experiments/2026-10-03_video_diversity/readout.json",
+      "experiment": "2026-10-03_video_diversity",
+      "folder": "nasa_flight_1_fullpage",
+      "role": "media_endpoint",
+      "session_id": 477,
+      "playback_verified": true,
+      "input_sha256": "af39374307acc42bffcb9cb394371ce36be68b1732ea398279abd8817de651be"
+    },
+    {
+      "readout": "experiments/2026-10-03_video_diversity/readout.json",
+      "experiment": "2026-10-03_video_diversity",
+      "folder": "nasa_flight_2_fullpage",
+      "role": "main_document",
+      "session_id": 87,
+      "playback_verified": true,
+      "input_sha256": "b312cf32bd04e24057b51e15c8d7e5b02ca2aa1e640416577683e14069daa9e9"
+    },
+    {
+      "readout": "experiments/2026-10-03_video_diversity/readout.json",
+      "experiment": "2026-10-03_video_diversity",
+      "folder": "nasa_flight_2_fullpage",
+      "role": "media_endpoint",
+      "session_id": 262,
+      "playback_verified": true,
+      "input_sha256": "9d505aba9d50b3f9ae8a3d764ba84cba39032fd61fafdff2b2b2bd0445a69a44"
+    },
+    {
+      "readout": "experiments/2026-10-03_video_diversity/readout.json",
+      "experiment": "2026-10-03_video_diversity",
+      "folder": "nasa_flight_2_fullpage",
+      "role": "media_endpoint",
+      "session_id": 1296,
+      "playback_verified": true,
+      "input_sha256": "15420b5861b05fcabd6813d78e54fef88e2fe3cd2f58a07cdbc8320e8cb630da"
+    },
+    {
+      "readout": "experiments/2026-10-03_video_diversity/readout.json",
+      "experiment": "2026-10-03_video_diversity",
+      "folder": "nasa_landing_2_fullpage",
+      "role": "main_document",
+      "session_id": 90,
+      "playback_verified": true,
+      "input_sha256": "52ec40862057161cf11e502796a0e4ad2e563e2c0708fe3f26742eddb8af7c16"
+    },
+    {
+      "readout": "experiments/2026-10-03_video_diversity/readout.json",
+      "experiment": "2026-10-03_video_diversity",
+      "folder": "nasa_landing_2_fullpage",
+      "role": "media_endpoint",
+      "session_id": 263,
+      "playback_verified": true,
+      "input_sha256": "85467cd1fd458f8518d501b2a9ff4162f215ad14605b830ee950c39ce2a8b6ea"
+    }
+  ],
+  "reference_pool": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_gate_cpu_cost/202505_known_pool.npz",
+  "reference_pool_sha256": "bad50eac84174a87d60d708922ace6b67b64c5b96e38849a42155d7172165f90",
+  "reference_rows": 512,
+  "seeds": [
+    "42",
+    "43",
+    "44"
+  ],
+  "models": [
+    "original",
+    "temporal"
+  ],
+  "capture_forward_batch": 1,
+  "reference_forward_batch": 64,
+  "threads": 1,
+  "interop_threads": 1,
+  "device": "cpu",
+  "precision": "float32",
+  "new_fits": 0,
+  "new_calibration_fits": 0,
+  "gate_changes": 0,
+  "seed_selection": false,
+  "protocol_sha256": "127d42aff765c0811c0e49ff65a637cfa31b227ef3194ed60273cdc1144521d2",
+  "input_sources_sha256": {
+    "experiments/2026-10-03_video_probe/readout.json": "56e5982a5553b4776eae64938c0a5dad9805f9012d438102ba50feb775dcfc58",
+    "experiments/2026-10-03_video_repeats/readout.json": "471e0f0f216a91a9e431bc9680c6bca334bfebe5e7bab072167f64e03bbd3f02",
+    "experiments/2026-10-03_video_diversity/readout.json": "0a43ade75d6616d82548f8575ae7799834dfd2e2b8e55d855852b6489f8c0106"
+  },
+  "metrics": [
+    "true_class_rank",
+    "argmax",
+    "frozen_temperature_true_class_probability",
+    "top1_minus_top2_probability_margin",
+    "one_minus_normalized_entropy",
+    "acceptance_at_frozen_model_specific_gate"
+  ],
+  "parity_required": "For all18 inputs x3seeds x2models reproduce saved original/temporal entropy withinabsolute1e-6, exactgate acceptance and post-rejectionlabel before interpretation.",
+  "preprocessing": "Captured rawPPI already rawmicrosecond500ms-cropped; apply same runner.clip. MayrawPPI: existing cropped(raw,500), then same runner.clip; use original20-class y exactly.",
+  "limitations": [
+    "New captures only YouTube endpoints; cannot estimate multiclass deploymentrates or fit gate/routing thresholds.",
+    "May pool alreadyobserved, notindependentfinaltest. Same18capturedinputs reusedacrossseeds, not54sessions.",
+    "Diagnostic oflogit/gatebehavior doesnot prove XS producerinputparity or causeofdistributiondifference."
+  ]
+}

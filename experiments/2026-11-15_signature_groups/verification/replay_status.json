@@ -1,0 +1,40 @@
+[
+  {
+    "script": "adapt.py",
+    "args": [],
+    "seconds": 10.379797666100785
+  },
+  {
+    "script": "explore.py",
+    "args": [
+      "202501",
+      "202504"
+    ],
+    "seconds": 60.06954950001091,
+    "max_absolute_difference": 0.0
+  },
+  {
+    "script": "explore.py",
+    "args": [
+      "202407",
+      "202410"
+    ],
+    "seconds": 133.76220037508756,
+    "max_absolute_difference": 0.0
+  },
+  {
+    "script": "explore.py",
+    "args": [
+      "202503",
+      "202504"
+    ],
+    "seconds": 90.65108066704124,
+    "max_absolute_difference": 0.0
+  },
+  {
+    "script": "checks.py",
+    "args": [],
+    "seconds": 329.6009051669389,
+    "max_absolute_difference": 0.0
+  }
+]

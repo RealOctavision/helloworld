@@ -1,0 +1,51 @@
+{
+  "status": "U_training_and_evaluation_complete",
+  "design_sha256": "e68a5fb7390c785101bc2e70ec535c835618c2c87b221771e34d9e08bf484692",
+  "registered_sessions": 4,
+  "colab_cell": "MLwYM1-c5jaO",
+  "execution": 36,
+  "observed_started_utc": "2026-10-03T22:36:24.409154+00:00",
+  "new_fits": 3,
+  "new_model_forwards": 501,
+  "new_calibrations": 0,
+  "training_plan_sha256": "a67320285bc0145db137f6d7546a9886e3b263174ef1684249542e6d0664b0a6",
+  "new_capture_sessions": 4,
+  "admitted_sessions": 4,
+  "zip_sha256": "c6d03db8f30e032babe5a33ae0dc34e31629088a507c2a93e8ba4c6ccc2efaa8",
+  "no_new_capture_overlap": true,
+  "admission_sha256": "1bdf00bfdaae8bb2455bec9bdff6bfa99bd3ca97ec96b40a59fdeb49dcb15560",
+  "new_feature_forward_rows": 12,
+  "new_feature_forward_batches": 3,
+  "completed_training_utc": "2026-10-03T22:42:15.110353+00:00",
+  "training_summary_sha256": "841d574171b15f293ff4c86a54368741e75e0f8143b72837185e6692e4b7d0eb",
+  "completed_evaluation_utc": "2026-10-03T22:43:07.008766+00:00",
+  "new_evaluation_forward_rows": 3522,
+  "new_evaluation_forward_batches": 498,
+  "new_model_forward_batch_scope": "Feature extraction plus evaluation",
+  "readout_sha256": "d916f92f6eebc4eef08db0d3c591feedb2f7d3dc99817dff22461323b5e6a6d9",
+  "decision_sha256": "5c0027c0b48aab59f638a5cced719b944e78ed35376e3269d5e1935fb7714c78",
+  "evaluation_plan_sha256": "25a15e0e8fad771eb570dd8e50f8f05f3462e7629fd68e4c9663badd80a598fb",
+  "local_hypothesis_passed_seeds": [
+    42,
+    43,
+    44
+  ],
+  "all_conditions_passed_seeds": [
+    43
+  ],
+  "diagnostic_success": false,
+  "policy_adopted": false,
+  "colab_verified_summary": {
+    "cell": "LyI51hyJ8eNp",
+    "execution": 38,
+    "url": "<private-colab-link>",
+    "display_only_local_readout": true
+  },
+  "cached_outside_attribution": {
+    "path": "experiments/2026-10-04_matched_instagram_support/source_outside_attribution.json",
+    "sha256": "3f753d0b116dff093eebd07d82ed394d8118982ad4d8cb49c31bb864ffcb1b61",
+    "new_model_calls": 0,
+    "completed": true
+  },
+  "report_html_sha256": "34e9c66a9945937b8f92bd09db68b619e88f8129b0042a952ce986be242d3b69"
+}

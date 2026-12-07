@@ -1,0 +1,37 @@
+{
+ "rmin:Google 서비스 라벨": {
+  "n": 1218432,
+  "median": 24.0,
+  "share_lt32": 0.943836012186154
+ },
+ "rmin:Meta 서비스 라벨": {
+  "n": 369709,
+  "median": 39.0,
+  "share_lt32": 0.008833974828851881
+ },
+ "rmin:일반 배경 → Google 서버 (ASN 396982)": {
+  "n": 50191,
+  "median": 26.0,
+  "share_lt32": 0.9263812237253691
+ },
+ "rmin:일반 배경 → Meta 서버 (ASN 32934)": {
+  "n": 984,
+  "median": 39.0,
+  "share_lt32": 0.019308943089430895
+ },
+ "smin:YouTube (Google 서버)": {
+  "n": 191339,
+  "median": 31.0,
+  "share_lt32": 0.6319882512190406
+ },
+ "smin:Facebook Web (Meta 서버)": {
+  "n": 36681,
+  "median": 31.0,
+  "share_lt32": 0.5011586379869687
+ },
+ "smin:Instagram (Meta 서버)": {
+  "n": 119243,
+  "median": 36.0,
+  "share_lt32": 0.20237665942654914
+ }
+}

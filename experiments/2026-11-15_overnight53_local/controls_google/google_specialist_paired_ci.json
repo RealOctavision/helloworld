@@ -1,0 +1,23 @@
+{
+  "rows": [
+    {
+      "arm": "no_ipt",
+      "delta_pp": 0.17022365070203938,
+      "paired_day_ci95_pp": [
+        -0.17036029037697664,
+        0.5401462579312124
+      ]
+    },
+    {
+      "arm": "with_ipt",
+      "delta_pp": 0.18675718584801881,
+      "paired_day_ci95_pp": [
+        -0.05381514073967892,
+        0.43444209648833965
+      ]
+    }
+  ],
+  "days": 351,
+  "replicates": 1000,
+  "interpretation": "Within-corpus day sampling, one training seed; not an independent confirmation."
+}

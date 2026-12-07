@@ -1,0 +1,42 @@
+{
+  "protocol_sha256": "127d42aff765c0811c0e49ff65a637cfa31b227ef3194ed60273cdc1144521d2",
+  "script_sha256": "8bf9b302a539c55118976124d61cd99c0e644a3d29acd791590f0c187bba2e19",
+  "adapter_sha256": "d1649882dcdc0c5f406c1a3e6f02a1dff925bfb6186d973f09576626341ab098",
+  "fixtures": [
+    [
+      "buffer_fix_2026-09-26",
+      "youtube"
+    ],
+    [
+      "buffer_fix_2026-09-26",
+      "instagram"
+    ],
+    [
+      "buffer_fix_2026-09-26",
+      "spotify"
+    ],
+    [
+      "local_smoke_verified_2026-09-26",
+      "snapchat"
+    ],
+    [
+      "local_smoke_verified_2026-09-26",
+      "discord"
+    ]
+  ],
+  "seed": 42,
+  "policies": [
+    "original",
+    "temporal",
+    "cascade",
+    "q30"
+  ],
+  "warmups_per_flow_policy": 32,
+  "samples_per_flow_policy": 100,
+  "threads": 1,
+  "new_fits": 0,
+  "accuracy_evaluated": false,
+  "live_capture": false,
+  "timing": "Event-time wait and repeated warm CPU conversion+inference separately; no live scheduler, capture or queue.",
+  "quantization": "raw relative timestamp <=500000us, then floor adjacent IPT/1000; XS parity unresolved"
+}

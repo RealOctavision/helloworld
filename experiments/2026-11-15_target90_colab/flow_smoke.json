@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "arm": "no_ipt",
+      "initial_predictions_identical": true,
+      "nonzero_branch_timing_invariance": true
+    },
+    {
+      "arm": "with_ipt",
+      "initial_predictions_identical": true,
+      "nonzero_branch_timing_invariance": false
+    }
+  ]
+}

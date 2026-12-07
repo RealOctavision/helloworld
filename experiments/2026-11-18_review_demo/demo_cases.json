@@ -1,0 +1,101 @@
+{
+  "selection": "Up to six examples per registered/unregistered × alerted/accepted group; selected after scoring, not representative traffic.",
+  "cases": [
+    {
+      "index": 408,
+      "case": "registered_flagged"
+    },
+    {
+      "index": 1401,
+      "case": "unregistered_flagged"
+    },
+    {
+      "index": 200,
+      "case": "registered_accepted"
+    },
+    {
+      "index": 400,
+      "case": "registered_accepted"
+    },
+    {
+      "index": 3342,
+      "case": "unregistered_missed"
+    },
+    {
+      "index": 1,
+      "case": "unregistered_flagged"
+    },
+    {
+      "index": 1228,
+      "case": "registered_flagged"
+    },
+    {
+      "index": 1200,
+      "case": "registered_accepted"
+    },
+    {
+      "index": 2400,
+      "case": "unregistered_flagged"
+    },
+    {
+      "index": 601,
+      "case": "registered_accepted"
+    },
+    {
+      "index": 210,
+      "case": "registered_flagged"
+    },
+    {
+      "index": 811,
+      "case": "registered_flagged"
+    },
+    {
+      "index": 1000,
+      "case": "registered_accepted"
+    },
+    {
+      "index": 1067,
+      "case": "registered_flagged"
+    },
+    {
+      "index": 2837,
+      "case": "unregistered_missed"
+    },
+    {
+      "index": 0,
+      "case": "unregistered_missed"
+    },
+    {
+      "index": 3406,
+      "case": "unregistered_flagged"
+    },
+    {
+      "index": 2844,
+      "case": "unregistered_flagged"
+    },
+    {
+      "index": 2403,
+      "case": "unregistered_missed"
+    },
+    {
+      "index": 1400,
+      "case": "unregistered_missed"
+    },
+    {
+      "index": 2207,
+      "case": "unregistered_flagged"
+    },
+    {
+      "index": 2200,
+      "case": "unregistered_missed"
+    },
+    {
+      "index": 600,
+      "case": "registered_flagged"
+    },
+    {
+      "index": 800,
+      "case": "registered_accepted"
+    }
+  ]
+}

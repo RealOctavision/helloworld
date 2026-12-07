@@ -1,0 +1,21 @@
+{
+  "train_upload.zip": {
+    "bytes": 9228432,
+    "sha256": "9e61b3ce66e3441b1f959e3753e57c29a56f3a3a3468e867034696f039c15cf4"
+  },
+  "test_upload.zip": {
+    "bytes": 45592118,
+    "sha256": "5e0bc571682caef8c77168bd71a4d73e155f3cda5ca07aaad45d53736aa1ebf1"
+  },
+  "scope": "Public CESNET first30 size/direction/IPT, labels and row IDs only; public initial weights and code. No packet payload, IP addresses, domains, or task-trained checkpoints uploaded.",
+  "test_gate": "Upload tests only after four frozen selections are downloaded and verified",
+  "session": "capstone-cnn-temporal-20261115",
+  "training_uploaded": true,
+  "test_uploaded": true,
+  "status": "complete_verified_session_terminated",
+  "selection_sha256": "0ae7eab565a7dadbb73ffdfbc4a4c7e1cb0018052c1a9a7d1feb721a8d33b8c4",
+  "training_result_archive_sha256": "cc5161fca77f65ac0394a35c16847daa892a744602eef3c0ed3c0f65091391a4",
+  "eval_launch_note": "First invocation stopped before extraction/inference because upload had not finished; upload success observed, then same unmodified job launched.",
+  "session_terminated": true,
+  "evaluation_result_archive_sha256": "91f9668d79dd76c2b065f1ba466fc38702697a861999f0a5c523f92d84054cc3"
+}

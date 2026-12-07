@@ -1,0 +1,58 @@
+{
+  "bytes": 10257614,
+  "sha256": "c3bae377c680d1536655f474dc89d72ada7f3a508260b23bfcb161a73947e17b",
+  "files": {
+    "code/run_deadline_latency_budget.py": {
+      "bytes": 10035,
+      "sha256": "b87e3d3dd95a745b5ca5dd0ba02f4da954a0732b2b15a455320a5459bba50886"
+    },
+    "code/run_deadline_staged_exit.py": {
+      "bytes": 8605,
+      "sha256": "5e3d79e4c405977b9ee0e60832562e4fe7360b4e2494fbad8e74d9b3cbc8101d"
+    },
+    "code/run_deadline_staged_quic22.py": {
+      "bytes": 6599,
+      "sha256": "aa896605d9b94c0909d8786f75e0126a5a2fb9a79d6d41aae1417df1831ccef9"
+    },
+    "code/run_quic22_week47.py": {
+      "bytes": 9332,
+      "sha256": "9962ee05609c0bb219794524ece574871d90d8cba10008bd0a85948b0ce36bd9"
+    },
+    "deadline_staged_quic22/1000_predictions.npz": {
+      "bytes": 2630486,
+      "sha256": "e2d6ef7155942988deded563afb87eb113082de4601ee0bfdeba51e86c5f7e89"
+    },
+    "deadline_staged_quic22/250_predictions.npz": {
+      "bytes": 2577260,
+      "sha256": "b6c80bbfcd9ec85cbcb6c08c291bd4f52fae9b701238bf63221f2aac7450ef2b"
+    },
+    "deadline_staged_quic22/500_predictions.npz": {
+      "bytes": 2608419,
+      "sha256": "93173d29afb56daa51a833618e0da2b5f2b262ad9e65d337019380b8790d49bd"
+    },
+    "deadline_staged_quic22/plan.json": {
+      "bytes": 1920,
+      "sha256": "060ea720f8b91aafb3d555869490f11fa8b98b838a52df451fa1cb09cf916415"
+    },
+    "deadline_staged_quic22/readout.json": {
+      "bytes": 1417,
+      "sha256": "6f641b90110d193b3e17a161d1998ef9c882a23fba276d64eb1a0447b26e6ec0"
+    },
+    "deadline_staged_quic22/staged_predictions.npz": {
+      "bytes": 2638966,
+      "sha256": "a1e14bd5373fa4ba326802e62e1f577df0de18eb7d50548e12e745e466b16a3c"
+    },
+    "deadline_staged_quic22/summary.json": {
+      "bytes": 129921,
+      "sha256": "0506a0afa2cfb0f7448e608b8f9e1cc41f833bd7b08f05f3f4ae9b99a4fa31b2"
+    },
+    "deadline_staged_quic22.log": {
+      "bytes": 587,
+      "sha256": "22815803de88337dd4da7b659b5aa44c5efbb0ec5ba69beb6423a06a8d17241d"
+    },
+    "deadline_staged_quic22_process.json": {
+      "bytes": 30,
+      "sha256": "05f479c8f82ecde99836ad166d4bd4afc72298992659876710d33c39a8e26fc9"
+    }
+  }
+}

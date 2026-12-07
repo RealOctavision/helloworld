@@ -1,0 +1,7 @@
+{
+  "R_alpha_half_loss_and_gradient": "bitwise equal to pilot",
+  "D_alpha_half_loss_and_gradient": "bitwise equal to pilot",
+  "alpha_zero": "matches supervised CE",
+  "all_10_exported_groups_forward": "bitwise equal to pilot architecture",
+  "smoke": "6 short actual fits, both class counts and all four alpha values"
+}

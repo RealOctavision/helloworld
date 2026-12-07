@@ -1,0 +1,134 @@
+{
+ "fig1": {
+  "youtube": {
+   "recv": 10597.5,
+   "sent": 6381.0,
+   "pkts": 37.0,
+   "dur": 0.6355040073394775,
+   "ratio": 2.061340808868408
+  },
+  "instagram": {
+   "recv": 13562.0,
+   "sent": 11520.0,
+   "pkts": 82.0,
+   "dur": 25.208967208862305,
+   "ratio": 1.327219009399414
+  },
+  "facebook-media": {
+   "recv": 98827.5,
+   "sent": 6820.5,
+   "pkts": 124.0,
+   "dur": 4.30288028717041,
+   "ratio": 15.163119316101074
+  },
+  "discord": {
+   "recv": 5177.5,
+   "sent": 5406.0,
+   "pkts": 26.0,
+   "dur": 0.3458334803581238,
+   "ratio": 0.8072636127471924
+  },
+  "spotify": {
+   "recv": 5781.0,
+   "sent": 5844.0,
+   "pkts": 29.0,
+   "dur": 0.9896080493927002,
+   "ratio": 0.9978023767471313
+  },
+  "google-drive": {
+   "recv": 10616.0,
+   "sent": 9265.0,
+   "pkts": 36.0,
+   "dur": 0.23601499199867249,
+   "ratio": 1.380035161972046
+  },
+  "google-docs": {
+   "recv": 11320.5,
+   "sent": 7827.5,
+   "pkts": 42.0,
+   "dur": 0.5358585119247437,
+   "ratio": 1.2136421203613281
+  },
+  "default-background": {
+   "recv": 6347.0,
+   "sent": 3985.0,
+   "pkts": 24.0,
+   "dur": 0.09895749390125275,
+   "ratio": 1.2148517370224
+  }
+ },
+ "fig2": {
+  "google-drive": {
+   "recv30_median": 8859.5,
+   "recv_whole_median": 10513.0,
+   "recv30_iqr": [
+    4195.0,
+    10748.5
+   ],
+   "recv_whole_iqr": [
+    4946.75,
+    26168.25
+   ]
+  },
+  "google-docs": {
+   "recv30_median": 8803.0,
+   "recv_whole_median": 11348.5,
+   "recv30_iqr": [
+    4710.75,
+    10598.0
+   ],
+   "recv_whole_iqr": [
+    6225.5,
+    26513.75
+   ]
+  },
+  "google-translate": {
+   "recv30_median": 5890.5,
+   "recv_whole_median": 7171.0,
+   "recv30_iqr": [
+    3862.0,
+    8959.0
+   ],
+   "recv_whole_iqr": [
+    4192.0,
+    13795.5
+   ]
+  },
+  "google-imasdk": {
+   "recv30_median": 6837.5,
+   "recv_whole_median": 7178.0,
+   "recv30_iqr": [
+    2372.0,
+    17347.25
+   ],
+   "recv_whole_iqr": [
+    2512.0,
+    33021.25
+   ]
+  },
+  "google-fonts": {
+   "recv30_median": 6613.0,
+   "recv_whole_median": 7067.0,
+   "recv30_iqr": [
+    2653.75,
+    15186.5
+   ],
+   "recv_whole_iqr": [
+    2857.25,
+    22360.75
+   ]
+  },
+  "google-gstatic": {
+   "recv30_median": 3572.5,
+   "recv_whole_median": 4258.5,
+   "recv30_iqr": [
+    2734.0,
+    12369.25
+   ],
+   "recv_whole_iqr": [
+    2979.0,
+    19840.0
+   ]
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+  "files": {
+    "experiments/2026-11-07_overnight_bridge/paired_five/PLAN.md": "4068787ad5612246422f9bf1860a2bc147fc1f51ede72ddd47dfd9f28f49ba49",
+    "experiments/2026-11-07_overnight_bridge/paired_five/fit.py": "4172d675dc102a003c5d6e836c666402acc0a60bb2b7d89f3dc048166618bb6b",
+    "experiments/2026-11-07_overnight_bridge/teacher/design_lock.json": "68fb8e043ecab02339c5bd1cf5fc60e5c549803cbbd25eff6746a46dd6a221b3",
+    "experiments/2026-11-07_overnight_bridge/teacher/replicate/design_lock.json": "73c6ed29ee9e9d82cc2dc1a7b28daca2264b54de5410af55ba052cc22529cecb",
+    "experiments/2026-11-07_overnight_bridge/teacher/matrix.py": "b0cac1efb202a5061844d446392592ce449b63949e5fbacae4b4267d15ca306c",
+    "experiments/2026-11-07_overnight_bridge/teacher/replicates.py": "65b19e7bbfb939c9445a36b17a4f865219594d2fc05abab070aa458a63741068",
+    "side_experiments/2026-11-05_mixed_nongoogle_transfer/common.py": "ac2f9d8305fb16b3f8eb4d3d80acceff6f61004e5731cad0f3ad2db9b6aabc13",
+    "research/2026-09-22_plan_support/models/30pktTCNET_256_CESNET_QUIC22_Week46_Domains.pth": "dc4b3333388239ac25b8c028c922965e2333cc151dd5fad951950099e86fabc4"
+  },
+  "cells": [
+    "q116000",
+    "jan4000",
+    "q14000",
+    "jan16000"
+  ],
+  "seeds": [
+    301,
+    302,
+    303,
+    304,
+    305
+  ],
+  "arms": [
+    "public_CE",
+    "public_KD",
+    "adapted_CE",
+    "adapted_KD",
+    "adapted_singleKD"
+  ],
+  "steps": 1700
+}

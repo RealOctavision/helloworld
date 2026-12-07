@@ -1,0 +1,350 @@
+{
+  "status": "diagnostic_complete",
+  "checks": [
+    "literal TEXT and unpadded microseconds",
+    "first-observed endpoint normalization",
+    "HTTP3 client evidence requires matching endpoints, TLS verification and no redirects",
+    "TikTok homepage does not match the official tiktokv.com label",
+    "exact 1 second included; 1 second plus 1 microsecond excluded before quantization",
+    "padding, dtype, raw preservation and invalid input rejection",
+    "raw 499999/500000us included and 500001us excluded before floor",
+    "post-deadline packet changes cannot alter the prefix; invalid deadlines rejected",
+    "virtual timeout at EOF",
+    "future payload and direction cannot change emitted prefix",
+    "30th arrival trigger, client-oriented DIR and timestamp disorder rejection",
+    "native PCAP decode: 34 payload+1 empty UDP, exact first30 fields and 500ms synthetic prefix"
+  ],
+  "rows": [
+    {
+      "service": "youtube",
+      "pcap": "pilot/exporter/runs/buffer_fix_2026-09-26/youtube/capture.pcap",
+      "pcap_sha256": "a84919142595e9bf42b5bd5d65e153ca2ae1d65248c1fad75f16a17fe6f799c4",
+      "native_decode_matches_exporter": true,
+      "packet_count": 920,
+      "prefix_packets": 30,
+      "trigger": "30_packets",
+      "raw_wait_ms": 316.041,
+      "floor_wait_underestimate_ms": 7.040999999999997,
+      "changed_slots_vs_legacy": 0,
+      "tcpdump_decode_wall_ms": 9.647041,
+      "replay_state_wall_ms": 0.1675,
+      "label_evidence": {
+        "host": "www.youtube.com",
+        "candidates": [
+          "youtube"
+        ],
+        "status": "verified HTTP3 endpoint; service category not adjudicated"
+      },
+      "policies": {
+        "original": {
+          "prediction": "REJECT",
+          "entropy_score": 0.05975337711267481,
+          "accepted": false,
+          "handoff": false,
+          "preprocessing_mean_ms": 0.020544979999999997,
+          "inference_mean_ms": 0.38966546999999996,
+          "total_mean_ms": 0.41021045,
+          "total_p95_ms": 0.43725805
+        },
+        "temporal": {
+          "prediction": "REJECT",
+          "entropy_score": 0.1082560831884779,
+          "accepted": false,
+          "handoff": false,
+          "preprocessing_mean_ms": 0.019850089999999997,
+          "inference_mean_ms": 0.38426537000000005,
+          "total_mean_ms": 0.40411546000000004,
+          "total_p95_ms": 0.41808305
+        },
+        "cascade": {
+          "prediction": "REJECT",
+          "entropy_score": 0.05975337711267481,
+          "accepted": false,
+          "handoff": false,
+          "preprocessing_mean_ms": 0.02065251,
+          "inference_mean_ms": 0.3821749700000001,
+          "total_mean_ms": 0.40282748000000007,
+          "total_p95_ms": 0.42047355000000003
+        },
+        "q30": {
+          "prediction": "REJECT",
+          "entropy_score": 0.05975337711267481,
+          "accepted": false,
+          "handoff": false,
+          "preprocessing_mean_ms": 0.019625399999999998,
+          "inference_mean_ms": 0.38290451999999997,
+          "total_mean_ms": 0.40252992,
+          "total_p95_ms": 0.4201955
+        }
+      }
+    },
+    {
+      "service": "instagram",
+      "pcap": "pilot/exporter/runs/buffer_fix_2026-09-26/instagram/capture.pcap",
+      "pcap_sha256": "205642b0409beb7f29b7f9d994d765cb689a1c443c38ed75fabb983b223d5a85",
+      "native_decode_matches_exporter": true,
+      "packet_count": 470,
+      "prefix_packets": 30,
+      "trigger": "30_packets",
+      "raw_wait_ms": 347.509,
+      "floor_wait_underestimate_ms": 5.5090000000000146,
+      "changed_slots_vs_legacy": 0,
+      "tcpdump_decode_wall_ms": 8.337375,
+      "replay_state_wall_ms": 0.107334,
+      "label_evidence": {
+        "host": "www.instagram.com",
+        "candidates": [
+          "instagram"
+        ],
+        "status": "verified HTTP3 endpoint; service category not adjudicated"
+      },
+      "policies": {
+        "original": {
+          "prediction": "REJECT",
+          "entropy_score": 0.08378571778587929,
+          "accepted": false,
+          "handoff": false,
+          "preprocessing_mean_ms": 0.019807469999999997,
+          "inference_mean_ms": 0.38554592000000004,
+          "total_mean_ms": 0.40535339,
+          "total_p95_ms": 0.42939585
+        },
+        "temporal": {
+          "prediction": "REJECT",
+          "entropy_score": 0.09040333856993643,
+          "accepted": false,
+          "handoff": false,
+          "preprocessing_mean_ms": 0.01988123,
+          "inference_mean_ms": 0.38742462000000005,
+          "total_mean_ms": 0.40730584999999997,
+          "total_p95_ms": 0.42638125
+        },
+        "cascade": {
+          "prediction": "REJECT",
+          "entropy_score": 0.08378571778587929,
+          "accepted": false,
+          "handoff": false,
+          "preprocessing_mean_ms": 0.020439600000000002,
+          "inference_mean_ms": 0.38513745,
+          "total_mean_ms": 0.40557705000000005,
+          "total_p95_ms": 0.42463395
+        },
+        "q30": {
+          "prediction": "REJECT",
+          "entropy_score": 0.08378571778587929,
+          "accepted": false,
+          "handoff": false,
+          "preprocessing_mean_ms": 0.019624569999999997,
+          "inference_mean_ms": 0.38806787,
+          "total_mean_ms": 0.40769244,
+          "total_p95_ms": 0.42922885
+        }
+      }
+    },
+    {
+      "service": "spotify",
+      "pcap": "pilot/exporter/runs/buffer_fix_2026-09-26/spotify/capture.pcap",
+      "pcap_sha256": "87fed16401accda415c506a395d18c2f925a8f5d071b266f5720f494d249d11b",
+      "native_decode_matches_exporter": true,
+      "packet_count": 314,
+      "prefix_packets": 30,
+      "trigger": "30_packets",
+      "raw_wait_ms": 214.164,
+      "floor_wait_underestimate_ms": 6.163999999999987,
+      "changed_slots_vs_legacy": 0,
+      "tcpdump_decode_wall_ms": 7.727042,
+      "replay_state_wall_ms": 0.071125,
+      "label_evidence": {
+        "host": "open.spotify.com",
+        "candidates": [
+          "spotify"
+        ],
+        "status": "verified HTTP3 endpoint; service category not adjudicated"
+      },
+      "policies": {
+        "original": {
+          "prediction": "REJECT",
+          "entropy_score": 0.13623301512983554,
+          "accepted": false,
+          "handoff": false,
+          "preprocessing_mean_ms": 0.01989707,
+          "inference_mean_ms": 0.38797087999999996,
+          "total_mean_ms": 0.40786795,
+          "total_p95_ms": 0.42960479999999995
+        },
+        "temporal": {
+          "prediction": "REJECT",
+          "entropy_score": 0.11698778750971262,
+          "accepted": false,
+          "handoff": false,
+          "preprocessing_mean_ms": 0.01947959,
+          "inference_mean_ms": 0.38387174,
+          "total_mean_ms": 0.40335133,
+          "total_p95_ms": 0.42193335
+        },
+        "cascade": {
+          "prediction": "REJECT",
+          "entropy_score": 0.13623301512983554,
+          "accepted": false,
+          "handoff": false,
+          "preprocessing_mean_ms": 0.02023539,
+          "inference_mean_ms": 0.3816687199999999,
+          "total_mean_ms": 0.4019041099999999,
+          "total_p95_ms": 0.41402085
+        },
+        "q30": {
+          "prediction": "REJECT",
+          "entropy_score": 0.13623301512983554,
+          "accepted": false,
+          "handoff": false,
+          "preprocessing_mean_ms": 0.019514919999999998,
+          "inference_mean_ms": 0.38387501999999996,
+          "total_mean_ms": 0.40338994,
+          "total_p95_ms": 0.41655834999999997
+        }
+      }
+    },
+    {
+      "service": "snapchat",
+      "pcap": "pilot/exporter/runs/local_smoke_verified_2026-09-26/snapchat/capture.pcap",
+      "pcap_sha256": "4d59f25e05ab8cdb10ee774b218fe8ff3052108597d5321c33423b12aa6b07c0",
+      "native_decode_matches_exporter": true,
+      "packet_count": 179,
+      "prefix_packets": 30,
+      "trigger": "30_packets",
+      "raw_wait_ms": 109.205,
+      "floor_wait_underestimate_ms": 5.204999999999998,
+      "changed_slots_vs_legacy": 0,
+      "tcpdump_decode_wall_ms": 8.309542,
+      "replay_state_wall_ms": 0.046167,
+      "label_evidence": {
+        "host": "www.snapchat.com",
+        "candidates": [
+          "snapchat"
+        ],
+        "status": "verified HTTP3 endpoint; service category not adjudicated"
+      },
+      "policies": {
+        "original": {
+          "prediction": "REJECT",
+          "entropy_score": 0.14997444337520782,
+          "accepted": false,
+          "handoff": false,
+          "preprocessing_mean_ms": 0.0199475,
+          "inference_mean_ms": 0.3876287,
+          "total_mean_ms": 0.40757620000000006,
+          "total_p95_ms": 0.4310952
+        },
+        "temporal": {
+          "prediction": "REJECT",
+          "entropy_score": 0.20001307386854617,
+          "accepted": false,
+          "handoff": false,
+          "preprocessing_mean_ms": 0.019678289999999998,
+          "inference_mean_ms": 0.38564498,
+          "total_mean_ms": 0.40532326999999996,
+          "total_p95_ms": 0.41788305
+        },
+        "cascade": {
+          "prediction": "REJECT",
+          "entropy_score": 0.14997444337520782,
+          "accepted": false,
+          "handoff": false,
+          "preprocessing_mean_ms": 0.020424559999999994,
+          "inference_mean_ms": 0.3862404800000001,
+          "total_mean_ms": 0.40666504,
+          "total_p95_ms": 0.42376634999999996
+        },
+        "q30": {
+          "prediction": "REJECT",
+          "entropy_score": 0.14997444337520782,
+          "accepted": false,
+          "handoff": false,
+          "preprocessing_mean_ms": 0.019654960000000003,
+          "inference_mean_ms": 0.38540580999999996,
+          "total_mean_ms": 0.40506076999999996,
+          "total_p95_ms": 0.42170979999999997
+        }
+      }
+    },
+    {
+      "service": "discord",
+      "pcap": "pilot/exporter/runs/local_smoke_verified_2026-09-26/discord/capture.pcap",
+      "pcap_sha256": "3100113b2f4a4732d4aacb637db0031e808c0a72fae3c9dd0631661664f71218",
+      "native_decode_matches_exporter": true,
+      "packet_count": 192,
+      "prefix_packets": 30,
+      "trigger": "30_packets",
+      "raw_wait_ms": 101.102,
+      "floor_wait_underestimate_ms": 4.102000000000004,
+      "changed_slots_vs_legacy": 0,
+      "tcpdump_decode_wall_ms": 7.04425,
+      "replay_state_wall_ms": 0.049042,
+      "label_evidence": {
+        "host": "discord.com",
+        "candidates": [],
+        "status": "verified HTTP3 endpoint; service category not adjudicated"
+      },
+      "policies": {
+        "original": {
+          "prediction": "REJECT",
+          "entropy_score": 0.08532597575225831,
+          "accepted": false,
+          "handoff": false,
+          "preprocessing_mean_ms": 0.019893279999999996,
+          "inference_mean_ms": 0.38676463,
+          "total_mean_ms": 0.40665791,
+          "total_p95_ms": 0.419425
+        },
+        "temporal": {
+          "prediction": "REJECT",
+          "entropy_score": 0.1316610615507806,
+          "accepted": false,
+          "handoff": false,
+          "preprocessing_mean_ms": 0.01976673,
+          "inference_mean_ms": 0.38498417,
+          "total_mean_ms": 0.4047509,
+          "total_p95_ms": 0.418775
+        },
+        "cascade": {
+          "prediction": "REJECT",
+          "entropy_score": 0.08532597575225831,
+          "accepted": false,
+          "handoff": false,
+          "preprocessing_mean_ms": 0.020140420000000003,
+          "inference_mean_ms": 0.38477629,
+          "total_mean_ms": 0.40491671,
+          "total_p95_ms": 0.42510414999999996
+        },
+        "q30": {
+          "prediction": "REJECT",
+          "entropy_score": 0.08532597575225831,
+          "accepted": false,
+          "handoff": false,
+          "preprocessing_mean_ms": 0.019699119999999997,
+          "inference_mean_ms": 0.38789666999999994,
+          "total_mean_ms": 0.40759578999999996,
+          "total_p95_ms": 0.423275
+        }
+      }
+    }
+  ],
+  "protocol_sha256": "127d42aff765c0811c0e49ff65a637cfa31b227ef3194ed60273cdc1144521d2",
+  "source_sha256": {
+    "experiments/2026-10-03_input_contract/replay.py": "8bf9b302a539c55118976124d61cd99c0e644a3d29acd791590f0c187bba2e19",
+    "pilot/exporter/pcap_to_predictions.py": "d1649882dcdc0c5f406c1a3e6f02a1dff925bfb6186d973f09576626341ab098",
+    "pilot/exporter/check_exporter.py": "020069ccbfac81b2fb652c0e2376379ad17780d8a825b6de47fa1ce4c65f52b4",
+    "experiments/2026-10-01_autoloop/benchmark_deadline_temporal_gate.py": "6d4fdc35dfb9c201d5896d309e63c1430b4797ac95a5b1ea83921e9256325d8b",
+    "experiments/2026-10-01_autoloop/run_deadline_score_probe.py": "faea6135a039e3cbbc74cf83b7ce1162d2bc665f905acff8179801b58c480dc4"
+  },
+  "new_fits": 0,
+  "accuracy_evaluated": false,
+  "input_parity_with_xs": "unresolved",
+  "limitations": [
+    "Five previously observed homepage requests, no independent accuracy or external FAR estimate.",
+    "PCAP prefix replay uses virtual event time; no live capture/QUIC eligibility/scheduling/queue latency.",
+    "Native decode is IPv4 UDP only; no CID migration, 5-tuple reuse, IPv6 or fragment reassembly.",
+    "SNI absent; HTTP3 endpoint evidence is joined after prediction input, not an online eligibility signal.",
+    "Warm repeated timings on the local CPU and five inputs are diagnostics, not population P95 or target-device SLA."
+  ]
+}

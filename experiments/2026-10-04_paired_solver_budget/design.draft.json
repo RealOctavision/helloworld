@@ -1,0 +1,145 @@
+{
+  "status": "draft_after_Z_before_any_new_model_or_fit",
+  "stage": "AA_paired_Y_Z_solver_budget_sensitivity",
+  "created_utc": "2026-10-04T00:44:20.928012+00:00",
+  "question": "How sensitive is the Y/Z data contrast to the unresolved 500-iteration solver cap?",
+  "trigger": {
+    "Y": {
+      "42": {
+        "stop": "iteration_cap",
+        "iterations": 500,
+        "gradient_infinity_norm": 1.4845293030341212e-05,
+        "terminal_objective": 0.43090094362885256,
+        "last100closure_net_objective_drop": 5.8608383043945445e-06,
+        "closure_trials_are_not_only_accepted_iterates": true
+      },
+      "43": {
+        "stop": "iteration_cap",
+        "iterations": 500,
+        "gradient_infinity_norm": 3.914675657893008e-05,
+        "terminal_objective": 0.42012545461772377,
+        "last100closure_net_objective_drop": 8.117539232799231e-06,
+        "closure_trials_are_not_only_accepted_iterates": true
+      },
+      "44": {
+        "stop": "iteration_cap",
+        "iterations": 500,
+        "gradient_infinity_norm": 1.5143793987469887e-05,
+        "terminal_objective": 0.4448334362459742,
+        "last100closure_net_objective_drop": 2.5574549341600417e-06,
+        "closure_trials_are_not_only_accepted_iterates": true
+      }
+    },
+    "Z": {
+      "42": {
+        "stop": "iteration_cap",
+        "iterations": 500,
+        "gradient_infinity_norm": 3.220997692182552e-05,
+        "terminal_objective": 0.4490357776771101,
+        "last100closure_net_objective_drop": 5.9498535470159375e-06,
+        "closure_trials_are_not_only_accepted_iterates": true
+      },
+      "43": {
+        "stop": "iteration_cap",
+        "iterations": 500,
+        "gradient_infinity_norm": 4.18574039920394e-05,
+        "terminal_objective": 0.43899114269085926,
+        "last100closure_net_objective_drop": 8.277891866859122e-06,
+        "closure_trials_are_not_only_accepted_iterates": true
+      },
+      "44": {
+        "stop": "iteration_cap",
+        "iterations": 500,
+        "gradient_infinity_norm": 5.007625752043673e-05,
+        "terminal_objective": 0.4614181521686473,
+        "last100closure_net_objective_drop": 2.62717155252723e-06,
+        "closure_trials_are_not_only_accepted_iterates": true
+      }
+    }
+  },
+  "Z_result": {
+    "source_correct_accept_Y_Z": [
+      931,
+      931
+    ],
+    "source_outside_accept_Y_Z": [
+      314,
+      321
+    ],
+    "passing_seeds": []
+  },
+  "hypothesis": "Both arms stopped at the fixed iteration cap above their registered gradient tolerance. A matched larger budget can quantify numerical truncation sensitivity before more data, loss, or threshold changes. Better TRAIN optimization is not assumed to improve development performance.",
+  "contrast": {
+    "arms": [
+      "Y2000",
+      "Z2000"
+    ],
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "initialization": "Fresh original A head for each arm/seed, preserving original initial state and arithmetic; not selected from prior development checkpoints.",
+    "data": "Exact corresponding Y/Z cached TRAIN features, labels, multiplicities, group order and FP64 target_logp, pinned before execution.",
+    "optimizer": {
+      "lr": 1.0,
+      "max_iter": 2000,
+      "max_eval": 4000,
+      "tolerance_grad": 1e-06,
+      "tolerance_change": 1e-10,
+      "history_size": 20,
+      "line_search_fn": "strong_wolfe"
+    },
+    "only_changed_settings": [
+      "max_iter500to2000",
+      "max_eval1000to4000"
+    ],
+    "budget_reason": "One fourfold cap contrast, no budget grid or development-selected early stopping.",
+    "objective": "Exact S/Y/Z objective, role weights [.75,.25,.075,.025], known-source A KL temperature2 coefficient.5 denominator100000.",
+    "runtime": "Same CPU single thread deterministic FP64 head optimization; cached FP32 A features promoted to FP64.",
+    "model_selection": "Sole terminal iterate; no intermediate checkpoint development scoring."
+  },
+  "planned_work": {
+    "new_head_fits": 6,
+    "new_A_feature_rows": 0,
+    "new_A_target_rows": 0,
+    "new_encoder_forward_batches_for_training": 0,
+    "new_captures": 0,
+    "new_calibrations": 0
+  },
+  "readout_intent": {
+    "registration": "Pin all six terminal results before one evaluation; retain both arms regardless of TRAIN ranking; any failed fit is recorded and not silently replaced.",
+    "primary": "TRAIN terminal objective delta and gradient infinity norm vs corresponding500 arm, stop evidence, elapsed time and head parameter change. Do not claim convergence from a cap or small step.",
+    "development": "Exact seven repeatedly used cohorts and original A operating points;6arm/seed combinations ×1174 rows=7044 rows/996 batches. Compare each2000 arm to its own500 arm and compareY2000/Z2000. Describe paired flips and all existing global/native/source guards without changing thresholds.",
+    "interpretation": "No new deployment adoption criterion. Numerical sensitivity and the original data contrast are reported separately. No choice of a best budget on these repeatedly read development rows."
+  },
+  "limitations": [
+    "Does not create independent validation evidence.",
+    "A lower TRAIN objective is not evidence of better generalization.",
+    "2000 remains a cap; convergence and uniqueness are not guaranteed.",
+    "Data and objective effects cannot be explained solely by iteration counts or a single norm."
+  ],
+  "not_executed": {
+    "plan_registration": true,
+    "fits": true,
+    "evaluation": true
+  },
+  "sources_sha256": {
+    "experiments/2026-10-04_matched_historical_oe/design.json": "77b98acac9b9d67af85ec65c330a680fa144bc3566b2f6983c2b98a2b955b207",
+    "experiments/2026-10-04_matched_historical_oe/training_plan.json": "0a05e1090bce138716229e7fe936df7279e6c26eb32138183cfb287357836b9c",
+    "experiments/2026-10-04_matched_historical_oe/runs/summary.json": "fb7905423f249ce952039c6f6579b4c10e79bd8eaed54c354c038b3f44d7edb2",
+    "experiments/2026-10-04_matched_historical_oe/readout.json": "a0af96fc52b4208dee1931671a1a20390f61b81b58797028dd159d0dbf57e1ba",
+    "experiments/2026-10-04_matched_historical_oe/decision.json": "8feb1a24fde86e4c544e5c8053fda1c727795110f79863d60340f6513085a85e",
+    "experiments/2026-10-04_matched_historical_oe/runs/seed42/result.json": "434b28b9cdd03f8990a9980d426837a3b8bde9ed6ba5b5ba33dda89ebe19dfd0",
+    "experiments/2026-10-04_matched_historical_oe/runs/seed43/result.json": "4f8652a2d83bb875db11c7ad588ddb89b9a19eed63dba5df879dcd904b71ee1c",
+    "experiments/2026-10-04_matched_historical_oe/runs/seed44/result.json": "8ce5d4b585dcea91cc2cb9bc1975e618147256982fab75e4924db2873cb6d5a5",
+    "experiments/2026-10-04_matched_historical_known/design.json": "1ac23e5756b53800936989a85bd2c1dfe4caac9809b70895c8aa0ed7f5d82015",
+    "experiments/2026-10-04_matched_historical_known/training_plan.json": "49517b92280bfae0600e0e7bb4020e36ebef8d17ce001f8ecbeb643cc041bfce",
+    "experiments/2026-10-04_matched_historical_known/runs/summary.json": "7b437bc08e3d47e9e20b8c772b53d71d5d30201e34a45f04ebec0d2481dc8544",
+    "experiments/2026-10-04_matched_historical_known/readout.json": "fc62dfdbe174eb0e8f2b6b0dfddee2c244191223966e61e1e09aefc75e842675",
+    "experiments/2026-10-04_matched_historical_known/decision.json": "b2c976938b28d040d4b73e448caa453c893df7fa4f70a92025b343faabd37fc8",
+    "experiments/2026-10-04_matched_historical_known/runs/seed42/result.json": "350bba9bf1da31e255b65046965b414e457356f17a650f5b8bb61149b6301fc3",
+    "experiments/2026-10-04_matched_historical_known/runs/seed43/result.json": "41b907e16f39d71a6bfe689166ed31d72c7e83cd6c442580c5e008f0c0bb8641",
+    "experiments/2026-10-04_matched_historical_known/runs/seed44/result.json": "e7e7ba2a08e91b512b2cb5a2243fb5775dc39a51091018ecf6aaf3e577063372"
+  }
+}

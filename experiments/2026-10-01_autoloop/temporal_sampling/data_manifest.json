@@ -1,0 +1,2195 @@
+{
+  "classes": [
+    "google-ads",
+    "youtube",
+    "google-play",
+    "snapchat",
+    "apple-privaterelay",
+    "google-gstatic",
+    "facebook-graph",
+    "instagram",
+    "google-www",
+    "google-services",
+    "google-usercontent",
+    "google-calendar",
+    "google-fonts",
+    "spotify",
+    "microsoft-outlook",
+    "facebook-media",
+    "facebook-web",
+    "google-authentication",
+    "tiktok",
+    "google-safebrowsing"
+  ],
+  "codes": [
+    16,
+    14,
+    2,
+    36,
+    40,
+    4,
+    25,
+    31,
+    1,
+    3,
+    5,
+    21,
+    8,
+    48,
+    33,
+    26,
+    27,
+    6,
+    35,
+    17
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "prepare_script_sha256": "02afaa5b938f7a78e79a7c1b1766e6cfaf31bc3b655ce3b27ed71c6d3ebe0e32",
+  "source_sha256": "6b323c4c53b7c9d0ec9011f895b3c5ba6b35247576e41ef19fe84ab8632810ab",
+  "source_bytes": 3544625537,
+  "source_sha256_verified_during_preparation": false,
+  "source_hash_verification": "Reuse previously verified source SHA256; current byte size checked; H5 not rehashed",
+  "verified_source_claim": {
+    "path": "experiments/2026-10-01_autoloop/data_manifest.json",
+    "sha256": "12719f2b9935bd71fd64abd9435f3a7823c15f52e712fbb55d91e14cffccb732",
+    "download_manifest_sha256": "9f2f041e5510fea32c4c9d5ef43180f57fad8e514fe3248ce621210cd016e8da"
+  },
+  "downstream": {
+    "per_class_train": 200,
+    "total_train": 4000,
+    "january_per_class": 100,
+    "historical_per_class": 100,
+    "historical_month_quotas": {
+      "202406": 15,
+      "202407": 15,
+      "202408": 14,
+      "202409": 14,
+      "202410": 14,
+      "202411": 14,
+      "202412": 14
+    },
+    "validation_month": "202502",
+    "validation_per_class": 200,
+    "valid_training_budget": 200,
+    "january_sampling": "Exact first100 per class from existing nested5000 January artifact",
+    "historical_sampling": "Seeded uniform permutation per class/month after quality and ID exclusions"
+  },
+  "preprocessing": {
+    "X": "Original unscaled int32 PPI (IPT,DIR,SIZE), shape(N,3,30); no crop/scale",
+    "quality_filter": "pilot.prepare_data.quality unchanged",
+    "model_inputs": [
+      "X"
+    ]
+  },
+  "historical_eligible_per_class_by_month": {
+    "202406": [
+      65342,
+      48948,
+      52565,
+      22198,
+      3598,
+      28814,
+      16800,
+      16052,
+      28691,
+      24134,
+      10379,
+      6275,
+      12425,
+      8856,
+      6652,
+      7520,
+      5727,
+      7801,
+      16231,
+      3871
+    ],
+    "202407": [
+      66014,
+      40963,
+      45788,
+      5926,
+      1966,
+      27108,
+      11371,
+      9702,
+      26417,
+      22258,
+      9455,
+      5047,
+      12502,
+      5974,
+      6247,
+      5878,
+      3956,
+      7721,
+      8988,
+      3487
+    ],
+    "202408": [
+      65656,
+      39729,
+      45036,
+      4757,
+      4175,
+      25557,
+      11413,
+      9024,
+      25947,
+      20968,
+      9946,
+      6022,
+      12258,
+      4756,
+      6938,
+      5551,
+      4276,
+      7269,
+      6810,
+      3282
+    ],
+    "202409": [
+      99131,
+      66492,
+      73952,
+      45739,
+      11973,
+      36240,
+      29368,
+      28397,
+      42678,
+      30148,
+      17520,
+      13709,
+      18879,
+      10166,
+      14684,
+      10688,
+      10688,
+      10434,
+      20382,
+      5599
+    ],
+    "202410": [
+      103545,
+      86549,
+      77002,
+      49656,
+      22466,
+      36646,
+      50639,
+      46984,
+      44521,
+      29572,
+      20190,
+      17390,
+      20962,
+      14487,
+      19041,
+      16014,
+      18166,
+      11956,
+      23869,
+      5971
+    ],
+    "202411": [
+      125732,
+      88315,
+      72992,
+      43569,
+      21388,
+      35873,
+      52045,
+      74436,
+      44084,
+      30465,
+      20195,
+      17688,
+      19890,
+      14378,
+      17535,
+      17269,
+      17710,
+      11949,
+      16506,
+      5190
+    ],
+    "202412": [
+      63679,
+      56153,
+      43547,
+      24295,
+      16388,
+      20110,
+      28706,
+      26429,
+      22414,
+      16588,
+      12850,
+      11550,
+      9202,
+      9158,
+      9527,
+      9052,
+      9456,
+      6598,
+      8800,
+      3355
+    ]
+  },
+  "daily_quality": {
+    "20240601": {
+      "known_rows": 472,
+      "candidates_after_ID_exclusion": 444,
+      "quality_accepted": 444
+    },
+    "20240602": {
+      "known_rows": 495,
+      "candidates_after_ID_exclusion": 464,
+      "quality_accepted": 464
+    },
+    "20240603": {
+      "known_rows": 1176,
+      "candidates_after_ID_exclusion": 1113,
+      "quality_accepted": 1113
+    },
+    "20240604": {
+      "known_rows": 1223,
+      "candidates_after_ID_exclusion": 1167,
+      "quality_accepted": 1167
+    },
+    "20240605": {
+      "known_rows": 1136,
+      "candidates_after_ID_exclusion": 1072,
+      "quality_accepted": 1072
+    },
+    "20240606": {
+      "known_rows": 1021,
+      "candidates_after_ID_exclusion": 975,
+      "quality_accepted": 975
+    },
+    "20240607": {
+      "known_rows": 2840,
+      "candidates_after_ID_exclusion": 2719,
+      "quality_accepted": 2719
+    },
+    "20240608": {
+      "known_rows": 10266,
+      "candidates_after_ID_exclusion": 9739,
+      "quality_accepted": 9739
+    },
+    "20240609": {
+      "known_rows": 11025,
+      "candidates_after_ID_exclusion": 10490,
+      "quality_accepted": 10490
+    },
+    "20240610": {
+      "known_rows": 25154,
+      "candidates_after_ID_exclusion": 23952,
+      "quality_accepted": 23952
+    },
+    "20240611": {
+      "known_rows": 25159,
+      "candidates_after_ID_exclusion": 23922,
+      "quality_accepted": 23922
+    },
+    "20240612": {
+      "known_rows": 20862,
+      "candidates_after_ID_exclusion": 19853,
+      "quality_accepted": 19853
+    },
+    "20240613": {
+      "known_rows": 23829,
+      "candidates_after_ID_exclusion": 22677,
+      "quality_accepted": 22677
+    },
+    "20240614": {
+      "known_rows": 21084,
+      "candidates_after_ID_exclusion": 20080,
+      "quality_accepted": 20080
+    },
+    "20240615": {
+      "known_rows": 9869,
+      "candidates_after_ID_exclusion": 9442,
+      "quality_accepted": 9442
+    },
+    "20240616": {
+      "known_rows": 10192,
+      "candidates_after_ID_exclusion": 9702,
+      "quality_accepted": 9702
+    },
+    "20240617": {
+      "known_rows": 24843,
+      "candidates_after_ID_exclusion": 23745,
+      "quality_accepted": 23745
+    },
+    "20240618": {
+      "known_rows": 24174,
+      "candidates_after_ID_exclusion": 23049,
+      "quality_accepted": 23049
+    },
+    "20240619": {
+      "known_rows": 23703,
+      "candidates_after_ID_exclusion": 22647,
+      "quality_accepted": 22647
+    },
+    "20240620": {
+      "known_rows": 22436,
+      "candidates_after_ID_exclusion": 21430,
+      "quality_accepted": 21430
+    },
+    "20240621": {
+      "known_rows": 18939,
+      "candidates_after_ID_exclusion": 18139,
+      "quality_accepted": 18139
+    },
+    "20240622": {
+      "known_rows": 8960,
+      "candidates_after_ID_exclusion": 8567,
+      "quality_accepted": 8567
+    },
+    "20240623": {
+      "known_rows": 9395,
+      "candidates_after_ID_exclusion": 8946,
+      "quality_accepted": 8946
+    },
+    "20240624": {
+      "known_rows": 22103,
+      "candidates_after_ID_exclusion": 21152,
+      "quality_accepted": 21152
+    },
+    "20240625": {
+      "known_rows": 21635,
+      "candidates_after_ID_exclusion": 20725,
+      "quality_accepted": 20725
+    },
+    "20240626": {
+      "known_rows": 20771,
+      "candidates_after_ID_exclusion": 19921,
+      "quality_accepted": 19921
+    },
+    "20240627": {
+      "known_rows": 19627,
+      "candidates_after_ID_exclusion": 18805,
+      "quality_accepted": 18805
+    },
+    "20240628": {
+      "known_rows": 15388,
+      "candidates_after_ID_exclusion": 14751,
+      "quality_accepted": 14751
+    },
+    "20240629": {
+      "known_rows": 6806,
+      "candidates_after_ID_exclusion": 6525,
+      "quality_accepted": 6525
+    },
+    "20240630": {
+      "known_rows": 6983,
+      "candidates_after_ID_exclusion": 6666,
+      "quality_accepted": 6666
+    },
+    "20240701": {
+      "known_rows": 14855,
+      "candidates_after_ID_exclusion": 14140,
+      "quality_accepted": 14140
+    },
+    "20240702": {
+      "known_rows": 14257,
+      "candidates_after_ID_exclusion": 13586,
+      "quality_accepted": 13586
+    },
+    "20240703": {
+      "known_rows": 13889,
+      "candidates_after_ID_exclusion": 13247,
+      "quality_accepted": 13247
+    },
+    "20240704": {
+      "known_rows": 12342,
+      "candidates_after_ID_exclusion": 11774,
+      "quality_accepted": 11774
+    },
+    "20240705": {
+      "known_rows": 6518,
+      "candidates_after_ID_exclusion": 6217,
+      "quality_accepted": 6217
+    },
+    "20240706": {
+      "known_rows": 6099,
+      "candidates_after_ID_exclusion": 5796,
+      "quality_accepted": 5796
+    },
+    "20240707": {
+      "known_rows": 6193,
+      "candidates_after_ID_exclusion": 5886,
+      "quality_accepted": 5886
+    },
+    "20240708": {
+      "known_rows": 13750,
+      "candidates_after_ID_exclusion": 13115,
+      "quality_accepted": 13115
+    },
+    "20240709": {
+      "known_rows": 14249,
+      "candidates_after_ID_exclusion": 13539,
+      "quality_accepted": 13539
+    },
+    "20240710": {
+      "known_rows": 13609,
+      "candidates_after_ID_exclusion": 12955,
+      "quality_accepted": 12955
+    },
+    "20240711": {
+      "known_rows": 13070,
+      "candidates_after_ID_exclusion": 12465,
+      "quality_accepted": 12465
+    },
+    "20240712": {
+      "known_rows": 11466,
+      "candidates_after_ID_exclusion": 10933,
+      "quality_accepted": 10933
+    },
+    "20240713": {
+      "known_rows": 6059,
+      "candidates_after_ID_exclusion": 5742,
+      "quality_accepted": 5742
+    },
+    "20240714": {
+      "known_rows": 6128,
+      "candidates_after_ID_exclusion": 5859,
+      "quality_accepted": 5859
+    },
+    "20240715": {
+      "known_rows": 13307,
+      "candidates_after_ID_exclusion": 12694,
+      "quality_accepted": 12694
+    },
+    "20240716": {
+      "known_rows": 13421,
+      "candidates_after_ID_exclusion": 12825,
+      "quality_accepted": 12825
+    },
+    "20240717": {
+      "known_rows": 13370,
+      "candidates_after_ID_exclusion": 12722,
+      "quality_accepted": 12722
+    },
+    "20240718": {
+      "known_rows": 12878,
+      "candidates_after_ID_exclusion": 12275,
+      "quality_accepted": 12275
+    },
+    "20240719": {
+      "known_rows": 11090,
+      "candidates_after_ID_exclusion": 10542,
+      "quality_accepted": 10542
+    },
+    "20240720": {
+      "known_rows": 6150,
+      "candidates_after_ID_exclusion": 5854,
+      "quality_accepted": 5854
+    },
+    "20240721": {
+      "known_rows": 6202,
+      "candidates_after_ID_exclusion": 5920,
+      "quality_accepted": 5920
+    },
+    "20240722": {
+      "known_rows": 13380,
+      "candidates_after_ID_exclusion": 12766,
+      "quality_accepted": 12766
+    },
+    "20240723": {
+      "known_rows": 13524,
+      "candidates_after_ID_exclusion": 12897,
+      "quality_accepted": 12897
+    },
+    "20240724": {
+      "known_rows": 13222,
+      "candidates_after_ID_exclusion": 12606,
+      "quality_accepted": 12606
+    },
+    "20240725": {
+      "known_rows": 12619,
+      "candidates_after_ID_exclusion": 12039,
+      "quality_accepted": 12039
+    },
+    "20240726": {
+      "known_rows": 11085,
+      "candidates_after_ID_exclusion": 10577,
+      "quality_accepted": 10577
+    },
+    "20240727": {
+      "known_rows": 5990,
+      "candidates_after_ID_exclusion": 5701,
+      "quality_accepted": 5701
+    },
+    "20240728": {
+      "known_rows": 5978,
+      "candidates_after_ID_exclusion": 5685,
+      "quality_accepted": 5685
+    },
+    "20240729": {
+      "known_rows": 12780,
+      "candidates_after_ID_exclusion": 12190,
+      "quality_accepted": 12190
+    },
+    "20240730": {
+      "known_rows": 12806,
+      "candidates_after_ID_exclusion": 12195,
+      "quality_accepted": 12195
+    },
+    "20240731": {
+      "known_rows": 12611,
+      "candidates_after_ID_exclusion": 12026,
+      "quality_accepted": 12026
+    },
+    "20240801": {
+      "known_rows": 12103,
+      "candidates_after_ID_exclusion": 11514,
+      "quality_accepted": 11514
+    },
+    "20240802": {
+      "known_rows": 11124,
+      "candidates_after_ID_exclusion": 10617,
+      "quality_accepted": 10617
+    },
+    "20240803": {
+      "known_rows": 5746,
+      "candidates_after_ID_exclusion": 5496,
+      "quality_accepted": 5496
+    },
+    "20240804": {
+      "known_rows": 6042,
+      "candidates_after_ID_exclusion": 5740,
+      "quality_accepted": 5740
+    },
+    "20240805": {
+      "known_rows": 13004,
+      "candidates_after_ID_exclusion": 12411,
+      "quality_accepted": 12411
+    },
+    "20240806": {
+      "known_rows": 12972,
+      "candidates_after_ID_exclusion": 12358,
+      "quality_accepted": 12358
+    },
+    "20240807": {
+      "known_rows": 12793,
+      "candidates_after_ID_exclusion": 12213,
+      "quality_accepted": 12213
+    },
+    "20240808": {
+      "known_rows": 12472,
+      "candidates_after_ID_exclusion": 11875,
+      "quality_accepted": 11875
+    },
+    "20240809": {
+      "known_rows": 10853,
+      "candidates_after_ID_exclusion": 10355,
+      "quality_accepted": 10355
+    },
+    "20240810": {
+      "known_rows": 5805,
+      "candidates_after_ID_exclusion": 5540,
+      "quality_accepted": 5540
+    },
+    "20240811": {
+      "known_rows": 5858,
+      "candidates_after_ID_exclusion": 5577,
+      "quality_accepted": 5577
+    },
+    "20240812": {
+      "known_rows": 12736,
+      "candidates_after_ID_exclusion": 12185,
+      "quality_accepted": 12185
+    },
+    "20240813": {
+      "known_rows": 12974,
+      "candidates_after_ID_exclusion": 12421,
+      "quality_accepted": 12421
+    },
+    "20240814": {
+      "known_rows": 12460,
+      "candidates_after_ID_exclusion": 11885,
+      "quality_accepted": 11885
+    },
+    "20240815": {
+      "known_rows": 12399,
+      "candidates_after_ID_exclusion": 11799,
+      "quality_accepted": 11799
+    },
+    "20240816": {
+      "known_rows": 10790,
+      "candidates_after_ID_exclusion": 10322,
+      "quality_accepted": 10322
+    },
+    "20240817": {
+      "known_rows": 5939,
+      "candidates_after_ID_exclusion": 5664,
+      "quality_accepted": 5664
+    },
+    "20240818": {
+      "known_rows": 6111,
+      "candidates_after_ID_exclusion": 5819,
+      "quality_accepted": 5819
+    },
+    "20240819": {
+      "known_rows": 13394,
+      "candidates_after_ID_exclusion": 12768,
+      "quality_accepted": 12768
+    },
+    "20240820": {
+      "known_rows": 13790,
+      "candidates_after_ID_exclusion": 13136,
+      "quality_accepted": 13136
+    },
+    "20240821": {
+      "known_rows": 13605,
+      "candidates_after_ID_exclusion": 12982,
+      "quality_accepted": 12982
+    },
+    "20240822": {
+      "known_rows": 13763,
+      "candidates_after_ID_exclusion": 13127,
+      "quality_accepted": 13127
+    },
+    "20240823": {
+      "known_rows": 11736,
+      "candidates_after_ID_exclusion": 11169,
+      "quality_accepted": 11169
+    },
+    "20240824": {
+      "known_rows": 6093,
+      "candidates_after_ID_exclusion": 5780,
+      "quality_accepted": 5780
+    },
+    "20240825": {
+      "known_rows": 6378,
+      "candidates_after_ID_exclusion": 6090,
+      "quality_accepted": 6090
+    },
+    "20240826": {
+      "known_rows": 14929,
+      "candidates_after_ID_exclusion": 14234,
+      "quality_accepted": 14234
+    },
+    "20240827": {
+      "known_rows": 14891,
+      "candidates_after_ID_exclusion": 14199,
+      "quality_accepted": 14199
+    },
+    "20240828": {
+      "known_rows": 14707,
+      "candidates_after_ID_exclusion": 14047,
+      "quality_accepted": 14047
+    },
+    "20240829": {
+      "known_rows": 12203,
+      "candidates_after_ID_exclusion": 11601,
+      "quality_accepted": 11601
+    },
+    "20240830": {
+      "known_rows": 11309,
+      "candidates_after_ID_exclusion": 10794,
+      "quality_accepted": 10794
+    },
+    "20240831": {
+      "known_rows": 5959,
+      "candidates_after_ID_exclusion": 5652,
+      "quality_accepted": 5652
+    },
+    "20240901": {
+      "known_rows": 6676,
+      "candidates_after_ID_exclusion": 6425,
+      "quality_accepted": 6425
+    },
+    "20240902": {
+      "known_rows": 18384,
+      "candidates_after_ID_exclusion": 17779,
+      "quality_accepted": 17779
+    },
+    "20240903": {
+      "known_rows": 21341,
+      "candidates_after_ID_exclusion": 20582,
+      "quality_accepted": 20582
+    },
+    "20240904": {
+      "known_rows": 20235,
+      "candidates_after_ID_exclusion": 19581,
+      "quality_accepted": 19581
+    },
+    "20240905": {
+      "known_rows": 21020,
+      "candidates_after_ID_exclusion": 20325,
+      "quality_accepted": 20325
+    },
+    "20240906": {
+      "known_rows": 18287,
+      "candidates_after_ID_exclusion": 17688,
+      "quality_accepted": 17688
+    },
+    "20240907": {
+      "known_rows": 6843,
+      "candidates_after_ID_exclusion": 6593,
+      "quality_accepted": 6593
+    },
+    "20240908": {
+      "known_rows": 7634,
+      "candidates_after_ID_exclusion": 7387,
+      "quality_accepted": 7387
+    },
+    "20240909": {
+      "known_rows": 22725,
+      "candidates_after_ID_exclusion": 22004,
+      "quality_accepted": 22004
+    },
+    "20240910": {
+      "known_rows": 23829,
+      "candidates_after_ID_exclusion": 23057,
+      "quality_accepted": 23057
+    },
+    "20240911": {
+      "known_rows": 23184,
+      "candidates_after_ID_exclusion": 22396,
+      "quality_accepted": 22396
+    },
+    "20240912": {
+      "known_rows": 23274,
+      "candidates_after_ID_exclusion": 22484,
+      "quality_accepted": 22484
+    },
+    "20240913": {
+      "known_rows": 21282,
+      "candidates_after_ID_exclusion": 20607,
+      "quality_accepted": 20607
+    },
+    "20240914": {
+      "known_rows": 8770,
+      "candidates_after_ID_exclusion": 8455,
+      "quality_accepted": 8455
+    },
+    "20240915": {
+      "known_rows": 10370,
+      "candidates_after_ID_exclusion": 10016,
+      "quality_accepted": 10016
+    },
+    "20240916": {
+      "known_rows": 28060,
+      "candidates_after_ID_exclusion": 27161,
+      "quality_accepted": 27161
+    },
+    "20240917": {
+      "known_rows": 28054,
+      "candidates_after_ID_exclusion": 27074,
+      "quality_accepted": 27074
+    },
+    "20240918": {
+      "known_rows": 27720,
+      "candidates_after_ID_exclusion": 26777,
+      "quality_accepted": 26777
+    },
+    "20240919": {
+      "known_rows": 27195,
+      "candidates_after_ID_exclusion": 26239,
+      "quality_accepted": 26239
+    },
+    "20240920": {
+      "known_rows": 23279,
+      "candidates_after_ID_exclusion": 22435,
+      "quality_accepted": 22435
+    },
+    "20240921": {
+      "known_rows": 10135,
+      "candidates_after_ID_exclusion": 9792,
+      "quality_accepted": 9792
+    },
+    "20240922": {
+      "known_rows": 12466,
+      "candidates_after_ID_exclusion": 12026,
+      "quality_accepted": 12026
+    },
+    "20240923": {
+      "known_rows": 31993,
+      "candidates_after_ID_exclusion": 30945,
+      "quality_accepted": 30945
+    },
+    "20240924": {
+      "known_rows": 31865,
+      "candidates_after_ID_exclusion": 30788,
+      "quality_accepted": 30788
+    },
+    "20240925": {
+      "known_rows": 32581,
+      "candidates_after_ID_exclusion": 31489,
+      "quality_accepted": 31489
+    },
+    "20240926": {
+      "known_rows": 29620,
+      "candidates_after_ID_exclusion": 28636,
+      "quality_accepted": 28636
+    },
+    "20240927": {
+      "known_rows": 24030,
+      "candidates_after_ID_exclusion": 23238,
+      "quality_accepted": 23238
+    },
+    "20240928": {
+      "known_rows": 11165,
+      "candidates_after_ID_exclusion": 10769,
+      "quality_accepted": 10769
+    },
+    "20240929": {
+      "known_rows": 13260,
+      "candidates_after_ID_exclusion": 12768,
+      "quality_accepted": 12768
+    },
+    "20240930": {
+      "known_rows": 32505,
+      "candidates_after_ID_exclusion": 31351,
+      "quality_accepted": 31351
+    },
+    "20241001": {
+      "known_rows": 33217,
+      "candidates_after_ID_exclusion": 32200,
+      "quality_accepted": 32200
+    },
+    "20241002": {
+      "known_rows": 32399,
+      "candidates_after_ID_exclusion": 31414,
+      "quality_accepted": 31414
+    },
+    "20241003": {
+      "known_rows": 30729,
+      "candidates_after_ID_exclusion": 29800,
+      "quality_accepted": 29800
+    },
+    "20241004": {
+      "known_rows": 25862,
+      "candidates_after_ID_exclusion": 25134,
+      "quality_accepted": 25134
+    },
+    "20241005": {
+      "known_rows": 11543,
+      "candidates_after_ID_exclusion": 11201,
+      "quality_accepted": 11201
+    },
+    "20241006": {
+      "known_rows": 14115,
+      "candidates_after_ID_exclusion": 13659,
+      "quality_accepted": 13659
+    },
+    "20241007": {
+      "known_rows": 31489,
+      "candidates_after_ID_exclusion": 30515,
+      "quality_accepted": 30515
+    },
+    "20241008": {
+      "known_rows": 32883,
+      "candidates_after_ID_exclusion": 31978,
+      "quality_accepted": 31978
+    },
+    "20241009": {
+      "known_rows": 29642,
+      "candidates_after_ID_exclusion": 28754,
+      "quality_accepted": 28754
+    },
+    "20241010": {
+      "known_rows": 28233,
+      "candidates_after_ID_exclusion": 27467,
+      "quality_accepted": 27467
+    },
+    "20241011": {
+      "known_rows": 25450,
+      "candidates_after_ID_exclusion": 24678,
+      "quality_accepted": 24678
+    },
+    "20241012": {
+      "known_rows": 11911,
+      "candidates_after_ID_exclusion": 11548,
+      "quality_accepted": 11548
+    },
+    "20241013": {
+      "known_rows": 14240,
+      "candidates_after_ID_exclusion": 13797,
+      "quality_accepted": 13797
+    },
+    "20241014": {
+      "known_rows": 31408,
+      "candidates_after_ID_exclusion": 30460,
+      "quality_accepted": 30460
+    },
+    "20241015": {
+      "known_rows": 32330,
+      "candidates_after_ID_exclusion": 31380,
+      "quality_accepted": 31380
+    },
+    "20241016": {
+      "known_rows": 31741,
+      "candidates_after_ID_exclusion": 30847,
+      "quality_accepted": 30847
+    },
+    "20241017": {
+      "known_rows": 31185,
+      "candidates_after_ID_exclusion": 30289,
+      "quality_accepted": 30289
+    },
+    "20241018": {
+      "known_rows": 25621,
+      "candidates_after_ID_exclusion": 24892,
+      "quality_accepted": 24892
+    },
+    "20241019": {
+      "known_rows": 12519,
+      "candidates_after_ID_exclusion": 12141,
+      "quality_accepted": 12141
+    },
+    "20241020": {
+      "known_rows": 14535,
+      "candidates_after_ID_exclusion": 14091,
+      "quality_accepted": 14091
+    },
+    "20241021": {
+      "known_rows": 31314,
+      "candidates_after_ID_exclusion": 30333,
+      "quality_accepted": 30333
+    },
+    "20241022": {
+      "known_rows": 33199,
+      "candidates_after_ID_exclusion": 32214,
+      "quality_accepted": 32214
+    },
+    "20241023": {
+      "known_rows": 32861,
+      "candidates_after_ID_exclusion": 31880,
+      "quality_accepted": 31880
+    },
+    "20241024": {
+      "known_rows": 30858,
+      "candidates_after_ID_exclusion": 29874,
+      "quality_accepted": 29874
+    },
+    "20241025": {
+      "known_rows": 25498,
+      "candidates_after_ID_exclusion": 24735,
+      "quality_accepted": 24735
+    },
+    "20241026": {
+      "known_rows": 11517,
+      "candidates_after_ID_exclusion": 11126,
+      "quality_accepted": 11126
+    },
+    "20241027": {
+      "known_rows": 12053,
+      "candidates_after_ID_exclusion": 11666,
+      "quality_accepted": 11666
+    },
+    "20241028": {
+      "known_rows": 24511,
+      "candidates_after_ID_exclusion": 23778,
+      "quality_accepted": 23778
+    },
+    "20241029": {
+      "known_rows": 32282,
+      "candidates_after_ID_exclusion": 31319,
+      "quality_accepted": 31319
+    },
+    "20241030": {
+      "known_rows": 2537,
+      "candidates_after_ID_exclusion": 2456,
+      "quality_accepted": 2456
+    },
+    "20241101": {
+      "known_rows": 4729,
+      "candidates_after_ID_exclusion": 4590,
+      "quality_accepted": 4590
+    },
+    "20241102": {
+      "known_rows": 11831,
+      "candidates_after_ID_exclusion": 11505,
+      "quality_accepted": 11505
+    },
+    "20241103": {
+      "known_rows": 14309,
+      "candidates_after_ID_exclusion": 13887,
+      "quality_accepted": 13887
+    },
+    "20241104": {
+      "known_rows": 27221,
+      "candidates_after_ID_exclusion": 26398,
+      "quality_accepted": 26398
+    },
+    "20241105": {
+      "known_rows": 32180,
+      "candidates_after_ID_exclusion": 31222,
+      "quality_accepted": 31222
+    },
+    "20241106": {
+      "known_rows": 33792,
+      "candidates_after_ID_exclusion": 32800,
+      "quality_accepted": 32800
+    },
+    "20241107": {
+      "known_rows": 32322,
+      "candidates_after_ID_exclusion": 31436,
+      "quality_accepted": 31436
+    },
+    "20241108": {
+      "known_rows": 29469,
+      "candidates_after_ID_exclusion": 28643,
+      "quality_accepted": 28643
+    },
+    "20241109": {
+      "known_rows": 16048,
+      "candidates_after_ID_exclusion": 15558,
+      "quality_accepted": 15558
+    },
+    "20241110": {
+      "known_rows": 20472,
+      "candidates_after_ID_exclusion": 19895,
+      "quality_accepted": 19895
+    },
+    "20241111": {
+      "known_rows": 44031,
+      "candidates_after_ID_exclusion": 42782,
+      "quality_accepted": 42782
+    },
+    "20241112": {
+      "known_rows": 36956,
+      "candidates_after_ID_exclusion": 35932,
+      "quality_accepted": 35932
+    },
+    "20241113": {
+      "known_rows": 31210,
+      "candidates_after_ID_exclusion": 30345,
+      "quality_accepted": 30345
+    },
+    "20241114": {
+      "known_rows": 32543,
+      "candidates_after_ID_exclusion": 31601,
+      "quality_accepted": 31601
+    },
+    "20241115": {
+      "known_rows": 26237,
+      "candidates_after_ID_exclusion": 25483,
+      "quality_accepted": 25483
+    },
+    "20241116": {
+      "known_rows": 12816,
+      "candidates_after_ID_exclusion": 12413,
+      "quality_accepted": 12413
+    },
+    "20241117": {
+      "known_rows": 15206,
+      "candidates_after_ID_exclusion": 14752,
+      "quality_accepted": 14752
+    },
+    "20241118": {
+      "known_rows": 31547,
+      "candidates_after_ID_exclusion": 30585,
+      "quality_accepted": 30585
+    },
+    "20241119": {
+      "known_rows": 31223,
+      "candidates_after_ID_exclusion": 30327,
+      "quality_accepted": 30327
+    },
+    "20241120": {
+      "known_rows": 31357,
+      "candidates_after_ID_exclusion": 30438,
+      "quality_accepted": 30438
+    },
+    "20241121": {
+      "known_rows": 29530,
+      "candidates_after_ID_exclusion": 28697,
+      "quality_accepted": 28697
+    },
+    "20241122": {
+      "known_rows": 25454,
+      "candidates_after_ID_exclusion": 24739,
+      "quality_accepted": 24739
+    },
+    "20241123": {
+      "known_rows": 13300,
+      "candidates_after_ID_exclusion": 12883,
+      "quality_accepted": 12883
+    },
+    "20241124": {
+      "known_rows": 15410,
+      "candidates_after_ID_exclusion": 14964,
+      "quality_accepted": 14964
+    },
+    "20241125": {
+      "known_rows": 32218,
+      "candidates_after_ID_exclusion": 31255,
+      "quality_accepted": 31255
+    },
+    "20241126": {
+      "known_rows": 32588,
+      "candidates_after_ID_exclusion": 31655,
+      "quality_accepted": 31655
+    },
+    "20241127": {
+      "known_rows": 33453,
+      "candidates_after_ID_exclusion": 32461,
+      "quality_accepted": 32461
+    },
+    "20241128": {
+      "known_rows": 32302,
+      "candidates_after_ID_exclusion": 31373,
+      "quality_accepted": 31373
+    },
+    "20241129": {
+      "known_rows": 26659,
+      "candidates_after_ID_exclusion": 25860,
+      "quality_accepted": 25860
+    },
+    "20241130": {
+      "known_rows": 13140,
+      "candidates_after_ID_exclusion": 12730,
+      "quality_accepted": 12730
+    },
+    "20241201": {
+      "known_rows": 14750,
+      "candidates_after_ID_exclusion": 14195,
+      "quality_accepted": 14195
+    },
+    "20241202": {
+      "known_rows": 31739,
+      "candidates_after_ID_exclusion": 30527,
+      "quality_accepted": 30527
+    },
+    "20241203": {
+      "known_rows": 31735,
+      "candidates_after_ID_exclusion": 30524,
+      "quality_accepted": 30524
+    },
+    "20241204": {
+      "known_rows": 36407,
+      "candidates_after_ID_exclusion": 35026,
+      "quality_accepted": 35026
+    },
+    "20241205": {
+      "known_rows": 32870,
+      "candidates_after_ID_exclusion": 31673,
+      "quality_accepted": 31673
+    },
+    "20241206": {
+      "known_rows": 21997,
+      "candidates_after_ID_exclusion": 21149,
+      "quality_accepted": 21149
+    },
+    "20241207": {
+      "known_rows": 12061,
+      "candidates_after_ID_exclusion": 11640,
+      "quality_accepted": 11640
+    },
+    "20241208": {
+      "known_rows": 13673,
+      "candidates_after_ID_exclusion": 13137,
+      "quality_accepted": 13137
+    },
+    "20241209": {
+      "known_rows": 28777,
+      "candidates_after_ID_exclusion": 27656,
+      "quality_accepted": 27656
+    },
+    "20241210": {
+      "known_rows": 2622,
+      "candidates_after_ID_exclusion": 2518,
+      "quality_accepted": 2518
+    },
+    "20241215": {
+      "known_rows": 6882,
+      "candidates_after_ID_exclusion": 6613,
+      "quality_accepted": 6613
+    },
+    "20241216": {
+      "known_rows": 25523,
+      "candidates_after_ID_exclusion": 24525,
+      "quality_accepted": 24525
+    },
+    "20241217": {
+      "known_rows": 26915,
+      "candidates_after_ID_exclusion": 25911,
+      "quality_accepted": 25911
+    },
+    "20241218": {
+      "known_rows": 25745,
+      "candidates_after_ID_exclusion": 24738,
+      "quality_accepted": 24738
+    },
+    "20241219": {
+      "known_rows": 27802,
+      "candidates_after_ID_exclusion": 26734,
+      "quality_accepted": 26734
+    },
+    "20241220": {
+      "known_rows": 16942,
+      "candidates_after_ID_exclusion": 16290,
+      "quality_accepted": 16290
+    },
+    "20241221": {
+      "known_rows": 6866,
+      "candidates_after_ID_exclusion": 6574,
+      "quality_accepted": 6574
+    },
+    "20241222": {
+      "known_rows": 6060,
+      "candidates_after_ID_exclusion": 5835,
+      "quality_accepted": 5835
+    },
+    "20241223": {
+      "known_rows": 6615,
+      "candidates_after_ID_exclusion": 6354,
+      "quality_accepted": 6354
+    },
+    "20241224": {
+      "known_rows": 5317,
+      "candidates_after_ID_exclusion": 5103,
+      "quality_accepted": 5103
+    },
+    "20241225": {
+      "known_rows": 4982,
+      "candidates_after_ID_exclusion": 4787,
+      "quality_accepted": 4787
+    },
+    "20241226": {
+      "known_rows": 5559,
+      "candidates_after_ID_exclusion": 5327,
+      "quality_accepted": 5327
+    },
+    "20241227": {
+      "known_rows": 6291,
+      "candidates_after_ID_exclusion": 6068,
+      "quality_accepted": 6068
+    },
+    "20241228": {
+      "known_rows": 5643,
+      "candidates_after_ID_exclusion": 5419,
+      "quality_accepted": 5419
+    },
+    "20241229": {
+      "known_rows": 5763,
+      "candidates_after_ID_exclusion": 5525,
+      "quality_accepted": 5525
+    },
+    "20241230": {
+      "known_rows": 7780,
+      "candidates_after_ID_exclusion": 7480,
+      "quality_accepted": 7480
+    },
+    "20241231": {
+      "known_rows": 6795,
+      "candidates_after_ID_exclusion": 6529,
+      "quality_accepted": 6529
+    }
+  },
+  "exclusions": [
+    {
+      "path": "experiments/2026-10-01_autoloop/data/domain_pretrain_train.npz",
+      "fields": [
+        "id"
+      ],
+      "rows": 115200,
+      "artifact_sha256": "607a1be80005105865b092c8e9186215a9a34bb42d2b78c838a4e11a7cd44360",
+      "source_ids_sha256": "66d55c3790959a699f7180f7f2fee3102c7bbd6f7ba42b462549cb55505bc4ee"
+    },
+    {
+      "path": "experiments/2026-10-01_autoloop/data/domain_pretrain_validation.npz",
+      "fields": [
+        "id"
+      ],
+      "rows": 12800,
+      "artifact_sha256": "6451e7009fe59f949d576d377575b4b386548525eb332cf4c514102f016327c3",
+      "source_ids_sha256": "d0311953959849f93213ce613265ac02ae686f5b53278a7980713579ebfff836"
+    },
+    {
+      "path": "experiments/2026-10-01_autoloop/data/pretrain_2024.npz",
+      "fields": [
+        "id"
+      ],
+      "rows": 100000,
+      "artifact_sha256": "2d99afb22832e04749dede04704b4f0c268b8317610de4de5f562064988f5b3e",
+      "source_ids_sha256": "784a1fd3d12f54923f7a3e6f6b8f9b8fbf46559b260e7167cba5e9d88a6a9792"
+    },
+    {
+      "path": "experiments/2026-10-01_autoloop/data/train_seed42.npz",
+      "fields": [
+        "id"
+      ],
+      "rows": 100000,
+      "artifact_sha256": "98aaf386285f33474a346c537998f9650de673cf15e260164b982183504bb315",
+      "source_ids_sha256": "1b4d2ae16e5a1395e1e97ad17bca48d1ec43ec288753ebe775a31406da379366"
+    },
+    {
+      "path": "experiments/2026-10-01_autoloop/data/train_seed43.npz",
+      "fields": [
+        "id"
+      ],
+      "rows": 100000,
+      "artifact_sha256": "1c1792374d6d21f9830d61ab7e6f5346b0917ed80f834628b4373d2cda6556af",
+      "source_ids_sha256": "fb19cf576bf488ea0ddece301f7f6614427218417d372aa63bf2b39ff5b51ecb"
+    },
+    {
+      "path": "experiments/2026-10-01_autoloop/data/train_seed44.npz",
+      "fields": [
+        "id"
+      ],
+      "rows": 100000,
+      "artifact_sha256": "7db4898a380ae4e28f0616bae33e038a5b2268471317b01db6dfc81639ba0551",
+      "source_ids_sha256": "63ca1f448ba4b7790a86d2bc0216088c8fe7d04a38da6bc68357c0797e775cf7"
+    },
+    {
+      "path": "experiments/2026-10-01_autoloop/data/validation.npz",
+      "fields": [
+        "id"
+      ],
+      "rows": 4000,
+      "artifact_sha256": "4b271a7d9f62b0439094f1a1fd889bf37d0aef93a735054fd7a24b31f1c2e844",
+      "source_ids_sha256": "f9c7473e5d951cba024d45ff233cdaa4b2042c4cf04b3f38defce4aa72d17bbf"
+    },
+    {
+      "path": "pilot/data/split_seed42.npz",
+      "fields": [
+        "id_train",
+        "id_val"
+      ],
+      "rows": 1200,
+      "artifact_sha256": "c7b1347333e96827d5b6fe1771bbf0baf62a384d2562dba2482360a26321b9fd",
+      "source_ids_sha256": "1751dc703e532056ea6ab9932dbc3144315519fb6906187c5d20814cae24c219"
+    },
+    {
+      "path": "research/2026-09-22_plan_support/data/june_train_ppi4.npz",
+      "fields": [
+        "ID"
+      ],
+      "rows": 4,
+      "artifact_sha256": "5f6efa31715f92b5fa2d48e9931e6c71e5298239829efdf319d138431dad49af",
+      "source_ids_sha256": "1ac6b6958e50785914f30d61367331ad34584b491db7c13c45e8760ce91b2682"
+    }
+  ],
+  "reference_separation": "June-Dec2024 source tables only; Jan-May2025 reference months disjoint by dated source/global IDs. Exact January/February artifact IDs also excluded from historical samples; reference scores never read.",
+  "caveat": "Label budget is unchanged, but the intervention assumes labeled historical data are available; it changes label availability and temporal composition together.",
+  "comparison_plan": {
+    "selected_teacher": {
+      "name": "T_refined_bn1_cosine_lr0.001",
+      "model": "M2",
+      "seed": 42,
+      "budget": 200,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null,
+      "tap": "refined",
+      "bn_freeze": true,
+      "bn_affine_freeze": false,
+      "schedule": "cosine",
+      "freeze": "none",
+      "max_epochs": 120,
+      "patience": 20,
+      "batch": 128
+    },
+    "teacher_summary_sha256": "b6f269b15d003505ed951b9a494969fa6f42d5383e7b3a2a898563a971fda0df",
+    "baseline": "Existing same-recipe January-only200/class seeds42/43/44",
+    "selection": "February fixed validation only; no March/April/May scores",
+    "automatic_training": false,
+    "comparison_seeds": [
+      42,
+      43,
+      44
+    ]
+  },
+  "summaries": {
+    "train_seed42.npz": {
+      "rows": 4000,
+      "shape": [
+        4000,
+        3,
+        30
+      ],
+      "dates": [
+        "20240601",
+        "20240602",
+        "20240603",
+        "20240605",
+        "20240606",
+        "20240607",
+        "20240608",
+        "20240609",
+        "20240610",
+        "20240611",
+        "20240612",
+        "20240613",
+        "20240614",
+        "20240615",
+        "20240616",
+        "20240617",
+        "20240618",
+        "20240619",
+        "20240620",
+        "20240621",
+        "20240622",
+        "20240623",
+        "20240624",
+        "20240625",
+        "20240626",
+        "20240627",
+        "20240628",
+        "20240629",
+        "20240630",
+        "20240701",
+        "20240702",
+        "20240703",
+        "20240704",
+        "20240705",
+        "20240706",
+        "20240707",
+        "20240708",
+        "20240709",
+        "20240710",
+        "20240711",
+        "20240712",
+        "20240713",
+        "20240714",
+        "20240715",
+        "20240716",
+        "20240717",
+        "20240718",
+        "20240719",
+        "20240720",
+        "20240721",
+        "20240722",
+        "20240723",
+        "20240724",
+        "20240725",
+        "20240726",
+        "20240727",
+        "20240728",
+        "20240729",
+        "20240730",
+        "20240731",
+        "20240801",
+        "20240802",
+        "20240803",
+        "20240804",
+        "20240805",
+        "20240806",
+        "20240807",
+        "20240808",
+        "20240809",
+        "20240810",
+        "20240811",
+        "20240812",
+        "20240813",
+        "20240814",
+        "20240815",
+        "20240816",
+        "20240817",
+        "20240818",
+        "20240819",
+        "20240820",
+        "20240821",
+        "20240822",
+        "20240823",
+        "20240824",
+        "20240825",
+        "20240826",
+        "20240827",
+        "20240828",
+        "20240829",
+        "20240830",
+        "20240831",
+        "20240901",
+        "20240902",
+        "20240903",
+        "20240904",
+        "20240905",
+        "20240906",
+        "20240907",
+        "20240908",
+        "20240909",
+        "20240910",
+        "20240911",
+        "20240912",
+        "20240913",
+        "20240914",
+        "20240915",
+        "20240916",
+        "20240917",
+        "20240918",
+        "20240919",
+        "20240920",
+        "20240921",
+        "20240922",
+        "20240923",
+        "20240924",
+        "20240925",
+        "20240926",
+        "20240927",
+        "20240928",
+        "20240929",
+        "20240930",
+        "20241001",
+        "20241002",
+        "20241003",
+        "20241004",
+        "20241005",
+        "20241006",
+        "20241007",
+        "20241008",
+        "20241009",
+        "20241010",
+        "20241011",
+        "20241012",
+        "20241013",
+        "20241014",
+        "20241015",
+        "20241016",
+        "20241017",
+        "20241018",
+        "20241019",
+        "20241020",
+        "20241021",
+        "20241022",
+        "20241023",
+        "20241024",
+        "20241025",
+        "20241026",
+        "20241027",
+        "20241028",
+        "20241029",
+        "20241101",
+        "20241102",
+        "20241103",
+        "20241104",
+        "20241105",
+        "20241106",
+        "20241107",
+        "20241108",
+        "20241109",
+        "20241110",
+        "20241111",
+        "20241112",
+        "20241113",
+        "20241114",
+        "20241115",
+        "20241116",
+        "20241117",
+        "20241118",
+        "20241119",
+        "20241120",
+        "20241121",
+        "20241122",
+        "20241123",
+        "20241124",
+        "20241125",
+        "20241126",
+        "20241127",
+        "20241128",
+        "20241129",
+        "20241130",
+        "20241201",
+        "20241202",
+        "20241203",
+        "20241204",
+        "20241205",
+        "20241206",
+        "20241207",
+        "20241208",
+        "20241209",
+        "20241210",
+        "20241215",
+        "20241216",
+        "20241217",
+        "20241218",
+        "20241219",
+        "20241220",
+        "20241221",
+        "20241222",
+        "20241223",
+        "20241224",
+        "20241226",
+        "20241227",
+        "20241228",
+        "20241229",
+        "20241230",
+        "20241231",
+        "20250101",
+        "20250102",
+        "20250103",
+        "20250104",
+        "20250105",
+        "20250106",
+        "20250107",
+        "20250108",
+        "20250109",
+        "20250110",
+        "20250111",
+        "20250112",
+        "20250113",
+        "20250114",
+        "20250115",
+        "20250116",
+        "20250117",
+        "20250118",
+        "20250119",
+        "20250120",
+        "20250121",
+        "20250122",
+        "20250123",
+        "20250124",
+        "20250125",
+        "20250126",
+        "20250127",
+        "20250128",
+        "20250129",
+        "20250130",
+        "20250131"
+      ],
+      "source_ids_sha256": "0e00511bb508ec5e186e3de8c594bc43576dfdd1b9254c9b5b84674bfacb9746",
+      "fields": {
+        "X": "int32",
+        "app": "int16",
+        "id": "uint32",
+        "date": "<U8",
+        "y": "int64"
+      },
+      "per_class_total": 200,
+      "january_per_class": 100,
+      "historical_per_class": 100,
+      "historical_overlap_with_exclusions": 0
+    },
+    "train_seed43.npz": {
+      "rows": 4000,
+      "shape": [
+        4000,
+        3,
+        30
+      ],
+      "dates": [
+        "20240601",
+        "20240602",
+        "20240603",
+        "20240604",
+        "20240605",
+        "20240606",
+        "20240607",
+        "20240608",
+        "20240609",
+        "20240610",
+        "20240611",
+        "20240612",
+        "20240613",
+        "20240614",
+        "20240615",
+        "20240616",
+        "20240617",
+        "20240618",
+        "20240619",
+        "20240620",
+        "20240621",
+        "20240622",
+        "20240623",
+        "20240624",
+        "20240625",
+        "20240626",
+        "20240627",
+        "20240628",
+        "20240629",
+        "20240630",
+        "20240701",
+        "20240702",
+        "20240703",
+        "20240704",
+        "20240705",
+        "20240706",
+        "20240707",
+        "20240708",
+        "20240709",
+        "20240710",
+        "20240711",
+        "20240712",
+        "20240713",
+        "20240714",
+        "20240715",
+        "20240716",
+        "20240717",
+        "20240718",
+        "20240719",
+        "20240720",
+        "20240721",
+        "20240722",
+        "20240723",
+        "20240724",
+        "20240725",
+        "20240726",
+        "20240727",
+        "20240728",
+        "20240729",
+        "20240730",
+        "20240731",
+        "20240801",
+        "20240802",
+        "20240803",
+        "20240804",
+        "20240805",
+        "20240806",
+        "20240807",
+        "20240808",
+        "20240809",
+        "20240810",
+        "20240811",
+        "20240812",
+        "20240813",
+        "20240814",
+        "20240815",
+        "20240816",
+        "20240817",
+        "20240818",
+        "20240819",
+        "20240820",
+        "20240821",
+        "20240822",
+        "20240823",
+        "20240824",
+        "20240825",
+        "20240826",
+        "20240827",
+        "20240828",
+        "20240829",
+        "20240830",
+        "20240831",
+        "20240901",
+        "20240902",
+        "20240903",
+        "20240904",
+        "20240905",
+        "20240906",
+        "20240907",
+        "20240908",
+        "20240909",
+        "20240910",
+        "20240911",
+        "20240912",
+        "20240913",
+        "20240914",
+        "20240915",
+        "20240916",
+        "20240917",
+        "20240918",
+        "20240919",
+        "20240920",
+        "20240921",
+        "20240922",
+        "20240923",
+        "20240924",
+        "20240925",
+        "20240926",
+        "20240927",
+        "20240928",
+        "20240929",
+        "20240930",
+        "20241001",
+        "20241002",
+        "20241003",
+        "20241004",
+        "20241005",
+        "20241006",
+        "20241007",
+        "20241008",
+        "20241009",
+        "20241010",
+        "20241011",
+        "20241012",
+        "20241013",
+        "20241014",
+        "20241015",
+        "20241016",
+        "20241017",
+        "20241018",
+        "20241019",
+        "20241020",
+        "20241021",
+        "20241022",
+        "20241023",
+        "20241024",
+        "20241025",
+        "20241026",
+        "20241027",
+        "20241028",
+        "20241029",
+        "20241030",
+        "20241101",
+        "20241102",
+        "20241103",
+        "20241104",
+        "20241105",
+        "20241106",
+        "20241107",
+        "20241108",
+        "20241109",
+        "20241110",
+        "20241111",
+        "20241112",
+        "20241113",
+        "20241114",
+        "20241115",
+        "20241116",
+        "20241117",
+        "20241118",
+        "20241119",
+        "20241120",
+        "20241121",
+        "20241122",
+        "20241123",
+        "20241124",
+        "20241125",
+        "20241126",
+        "20241127",
+        "20241128",
+        "20241129",
+        "20241130",
+        "20241201",
+        "20241202",
+        "20241203",
+        "20241204",
+        "20241205",
+        "20241206",
+        "20241207",
+        "20241208",
+        "20241209",
+        "20241210",
+        "20241215",
+        "20241216",
+        "20241217",
+        "20241218",
+        "20241219",
+        "20241220",
+        "20241221",
+        "20241222",
+        "20241223",
+        "20241224",
+        "20241225",
+        "20241226",
+        "20241227",
+        "20241228",
+        "20241229",
+        "20241230",
+        "20241231",
+        "20250101",
+        "20250102",
+        "20250103",
+        "20250104",
+        "20250105",
+        "20250106",
+        "20250107",
+        "20250108",
+        "20250109",
+        "20250110",
+        "20250111",
+        "20250112",
+        "20250113",
+        "20250114",
+        "20250115",
+        "20250116",
+        "20250117",
+        "20250118",
+        "20250119",
+        "20250120",
+        "20250121",
+        "20250122",
+        "20250123",
+        "20250124",
+        "20250125",
+        "20250126",
+        "20250127",
+        "20250128",
+        "20250129",
+        "20250130",
+        "20250131"
+      ],
+      "source_ids_sha256": "e22d448067185b4a6c7b7c36ce759168bd060af61d905f6c44cdef8ff694f627",
+      "fields": {
+        "X": "int32",
+        "app": "int16",
+        "id": "uint32",
+        "date": "<U8",
+        "y": "int64"
+      },
+      "per_class_total": 200,
+      "january_per_class": 100,
+      "historical_per_class": 100,
+      "historical_overlap_with_exclusions": 0
+    },
+    "train_seed44.npz": {
+      "rows": 4000,
+      "shape": [
+        4000,
+        3,
+        30
+      ],
+      "dates": [
+        "20240601",
+        "20240602",
+        "20240604",
+        "20240605",
+        "20240607",
+        "20240608",
+        "20240609",
+        "20240610",
+        "20240611",
+        "20240612",
+        "20240613",
+        "20240614",
+        "20240615",
+        "20240616",
+        "20240617",
+        "20240618",
+        "20240619",
+        "20240620",
+        "20240621",
+        "20240622",
+        "20240623",
+        "20240624",
+        "20240625",
+        "20240626",
+        "20240627",
+        "20240628",
+        "20240629",
+        "20240630",
+        "20240701",
+        "20240702",
+        "20240703",
+        "20240704",
+        "20240705",
+        "20240706",
+        "20240707",
+        "20240708",
+        "20240709",
+        "20240710",
+        "20240711",
+        "20240712",
+        "20240713",
+        "20240714",
+        "20240715",
+        "20240716",
+        "20240717",
+        "20240718",
+        "20240719",
+        "20240720",
+        "20240721",
+        "20240722",
+        "20240723",
+        "20240724",
+        "20240725",
+        "20240726",
+        "20240727",
+        "20240728",
+        "20240729",
+        "20240730",
+        "20240731",
+        "20240801",
+        "20240802",
+        "20240803",
+        "20240804",
+        "20240805",
+        "20240806",
+        "20240807",
+        "20240808",
+        "20240809",
+        "20240810",
+        "20240811",
+        "20240812",
+        "20240813",
+        "20240814",
+        "20240815",
+        "20240816",
+        "20240817",
+        "20240818",
+        "20240819",
+        "20240820",
+        "20240821",
+        "20240822",
+        "20240823",
+        "20240824",
+        "20240825",
+        "20240826",
+        "20240827",
+        "20240828",
+        "20240829",
+        "20240830",
+        "20240831",
+        "20240901",
+        "20240902",
+        "20240903",
+        "20240904",
+        "20240905",
+        "20240906",
+        "20240907",
+        "20240908",
+        "20240909",
+        "20240910",
+        "20240911",
+        "20240912",
+        "20240913",
+        "20240914",
+        "20240915",
+        "20240916",
+        "20240917",
+        "20240918",
+        "20240919",
+        "20240920",
+        "20240921",
+        "20240922",
+        "20240923",
+        "20240924",
+        "20240925",
+        "20240926",
+        "20240927",
+        "20240928",
+        "20240929",
+        "20240930",
+        "20241001",
+        "20241002",
+        "20241003",
+        "20241004",
+        "20241005",
+        "20241006",
+        "20241007",
+        "20241008",
+        "20241009",
+        "20241010",
+        "20241011",
+        "20241012",
+        "20241013",
+        "20241014",
+        "20241015",
+        "20241016",
+        "20241017",
+        "20241018",
+        "20241019",
+        "20241020",
+        "20241021",
+        "20241022",
+        "20241023",
+        "20241024",
+        "20241025",
+        "20241027",
+        "20241028",
+        "20241029",
+        "20241030",
+        "20241101",
+        "20241102",
+        "20241103",
+        "20241104",
+        "20241105",
+        "20241106",
+        "20241107",
+        "20241108",
+        "20241109",
+        "20241110",
+        "20241111",
+        "20241112",
+        "20241113",
+        "20241114",
+        "20241115",
+        "20241116",
+        "20241117",
+        "20241118",
+        "20241119",
+        "20241120",
+        "20241121",
+        "20241122",
+        "20241123",
+        "20241124",
+        "20241125",
+        "20241126",
+        "20241127",
+        "20241128",
+        "20241129",
+        "20241130",
+        "20241201",
+        "20241202",
+        "20241203",
+        "20241204",
+        "20241205",
+        "20241206",
+        "20241207",
+        "20241208",
+        "20241209",
+        "20241210",
+        "20241215",
+        "20241216",
+        "20241217",
+        "20241218",
+        "20241219",
+        "20241220",
+        "20241221",
+        "20241222",
+        "20241223",
+        "20241224",
+        "20241225",
+        "20241226",
+        "20241227",
+        "20241228",
+        "20241229",
+        "20241230",
+        "20241231",
+        "20250101",
+        "20250102",
+        "20250103",
+        "20250104",
+        "20250105",
+        "20250106",
+        "20250107",
+        "20250108",
+        "20250109",
+        "20250110",
+        "20250111",
+        "20250112",
+        "20250113",
+        "20250114",
+        "20250115",
+        "20250116",
+        "20250117",
+        "20250118",
+        "20250119",
+        "20250120",
+        "20250121",
+        "20250122",
+        "20250123",
+        "20250124",
+        "20250125",
+        "20250126",
+        "20250127",
+        "20250128",
+        "20250129",
+        "20250130",
+        "20250131"
+      ],
+      "source_ids_sha256": "17b83b1bafebf56a8ae7e5122adbade02cd8ca33750325911286abaf55389fec",
+      "fields": {
+        "X": "int32",
+        "app": "int16",
+        "id": "uint32",
+        "date": "<U8",
+        "y": "int64"
+      },
+      "per_class_total": 200,
+      "january_per_class": 100,
+      "historical_per_class": 100,
+      "historical_overlap_with_exclusions": 0
+    }
+  },
+  "original_validation_sha256": "4b271a7d9f62b0439094f1a1fd889bf37d0aef93a735054fd7a24b31f1c2e844",
+  "artifacts": {
+    "train_seed42.npz": "25c07c71c8f0349a781939d2f40149692ecbf07d55e40bd51ed768f83d6d74ba",
+    "train_seed43.npz": "5d4f2e72e56d5738935e8bd487b835674a5a3ea9a3fe1559c613a2b036fcbdbc",
+    "train_seed44.npz": "c565a4fcd53bc52857b6089222326a7dde35174622cfca430b1bfe7e5a43c3fd",
+    "validation.npz": "4b271a7d9f62b0439094f1a1fd889bf37d0aef93a735054fd7a24b31f1c2e844"
+  }
+}

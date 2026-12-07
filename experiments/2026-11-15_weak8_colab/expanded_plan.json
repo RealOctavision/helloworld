@@ -1,0 +1,11 @@
+{
+  "sampling": "sqrt",
+  "sampling_selection": {
+    "uniform": 0.8698733266896946,
+    "sqrt": 0.872600398229507
+  },
+  "steps": 16000,
+  "seed": 8916,
+  "checkpoint": "fixed final",
+  "confirmation_accessed": false
+}

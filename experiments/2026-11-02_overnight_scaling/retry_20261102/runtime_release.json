@@ -1,0 +1,30 @@
+{
+  "state": "released",
+  "runtime_released": true,
+  "observed_utc": "2026-11-02T06:09:16.633Z",
+  "notebook_url": "<private-colab-link>",
+  "method": "Read-only UI observation after user handoff; confirmation dialog absent, disconnected button shown, active sessions dialog says 활성 세션 없음. Agent did not bypass rejected deletion.",
+  "ui_evidence": "runtime_released.png",
+  "ui_text": "활성 세션 없음",
+  "original_archives_verified": true,
+  "original_archives_preserved": true,
+  "archive_count": 49,
+  "total_bytes": 91947531,
+  "verification": "recovery_verification.json",
+  "prior_approval_block": {
+    "state": "blocked_after_explicit_user_confirmation",
+    "runtime_released": false,
+    "recorded_utc": "2026-11-02T06:04:10.075Z",
+    "reason": "Automatic approval review rejected the same disconnect-and-delete click even after the explicit question reply, describing that reply as untrusted transcript content.",
+    "original_archives_verified": true,
+    "archive_count": 49,
+    "completed_fits": 48,
+    "verification": "recovery_verification.json",
+    "pending_question": "No repeat approval requested. User asked to click the open Colab confirmation Yes directly; await read-only UI confirmation of disconnection.",
+    "ui_evidence": "runtime_release_approval_pending.png",
+    "latest_attempt_utc": "2026-11-02T06:07:00.052Z",
+    "user_confirmation_received": "예, 이 A100 런타임 해제·삭제 승인",
+    "rejection_count": 3
+  },
+  "reconnection_prohibited": true
+}

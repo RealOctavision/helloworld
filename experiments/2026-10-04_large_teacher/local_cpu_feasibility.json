@@ -1,0 +1,47 @@
+{
+  "kind": "short_CPU_benchmark_only_not_training_resume",
+  "chip": "Apple M5",
+  "memory_gb": 24,
+  "torch_version": "2.14.0",
+  "batch": 512,
+  "checkpoint_epoch": 13,
+  "train_rows": 731136,
+  "validation_rows": 164528,
+  "results": [
+    {
+      "threads": 2,
+      "train_batch_seconds": [
+        10.253975375002483,
+        10.155709250000655,
+        10.146227207995253,
+        10.188434000010602
+      ],
+      "eval_batch_seconds": [
+        9.500090707995696,
+        9.5240416250017,
+        9.4926972079993,
+        9.493273917003535
+      ],
+      "estimated_epoch_minutes": 293.06083308554855,
+      "remaining_17_pretrain_epochs_hours": 83.0339027075721
+    },
+    {
+      "threads": 4,
+      "train_batch_seconds": [
+        10.04827679200389,
+        10.160621667004307,
+        10.138075499999104,
+        10.285037915993598
+      ],
+      "eval_batch_seconds": [
+        9.504685208012233,
+        9.464185749995522,
+        9.88466954199248,
+        9.74112750000495
+      ],
+      "estimated_epoch_minutes": 293.19742705385335,
+      "remaining_17_pretrain_epochs_hours": 83.07260433192512
+    }
+  ],
+  "limitation": "Four timed batches per setting; excludes sustained thermal effects and metric/checkpoint overhead. No original checkpoints modified."
+}

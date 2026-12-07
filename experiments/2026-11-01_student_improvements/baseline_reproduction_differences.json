@@ -1,0 +1,464 @@
+[
+  {
+    "cohort": "google_only20",
+    "month": "202501",
+    "seed": 201,
+    "n": 14344,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "google_only20",
+    "month": "202501",
+    "seed": 202,
+    "n": 14344,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "google_only20",
+    "month": "202501",
+    "seed": 203,
+    "n": 14344,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "google_only20",
+    "month": "202501",
+    "seed": 204,
+    "n": 14344,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "google_only20",
+    "month": "202501",
+    "seed": 205,
+    "n": 14344,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "google_only20",
+    "month": "202504",
+    "seed": 201,
+    "n": 234763,
+    "different": 1,
+    "ids": [
+      177604663
+    ],
+    "old": [
+      0
+    ],
+    "new": [
+      1
+    ]
+  },
+  {
+    "cohort": "google_only20",
+    "month": "202504",
+    "seed": 202,
+    "n": 234763,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "google_only20",
+    "month": "202504",
+    "seed": 203,
+    "n": 234763,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "google_only20",
+    "month": "202504",
+    "seed": 204,
+    "n": 234763,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "google_only20",
+    "month": "202504",
+    "seed": 205,
+    "n": 234763,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "google_only20",
+    "month": "202505",
+    "seed": 201,
+    "n": 231584,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "google_only20",
+    "month": "202505",
+    "seed": 202,
+    "n": 231584,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "google_only20",
+    "month": "202505",
+    "seed": 203,
+    "n": 231584,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "google_only20",
+    "month": "202505",
+    "seed": 204,
+    "n": 231584,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "google_only20",
+    "month": "202505",
+    "seed": 205,
+    "n": 231584,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "non_google13",
+    "month": "202501",
+    "seed": 201,
+    "n": 12838,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "non_google13",
+    "month": "202501",
+    "seed": 202,
+    "n": 12838,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "non_google13",
+    "month": "202501",
+    "seed": 203,
+    "n": 12838,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "non_google13",
+    "month": "202501",
+    "seed": 204,
+    "n": 12838,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "non_google13",
+    "month": "202501",
+    "seed": 205,
+    "n": 12838,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "non_google13",
+    "month": "202504",
+    "seed": 201,
+    "n": 251967,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "non_google13",
+    "month": "202504",
+    "seed": 202,
+    "n": 251967,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "non_google13",
+    "month": "202504",
+    "seed": 203,
+    "n": 251967,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "non_google13",
+    "month": "202504",
+    "seed": 204,
+    "n": 251967,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "non_google13",
+    "month": "202504",
+    "seed": 205,
+    "n": 251967,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "non_google13",
+    "month": "202505",
+    "seed": 201,
+    "n": 224305,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "non_google13",
+    "month": "202505",
+    "seed": 202,
+    "n": 224305,
+    "different": 1,
+    "ids": [
+      188226820
+    ],
+    "old": [
+      0
+    ],
+    "new": [
+      11
+    ]
+  },
+  {
+    "cohort": "non_google13",
+    "month": "202505",
+    "seed": 203,
+    "n": 224305,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "non_google13",
+    "month": "202505",
+    "seed": 204,
+    "n": 224305,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "non_google13",
+    "month": "202505",
+    "seed": 205,
+    "n": 224305,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "google_included20",
+    "month": "202501",
+    "seed": 201,
+    "n": 17257,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "google_included20",
+    "month": "202501",
+    "seed": 202,
+    "n": 17257,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "google_included20",
+    "month": "202501",
+    "seed": 203,
+    "n": 17257,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "google_included20",
+    "month": "202501",
+    "seed": 204,
+    "n": 17257,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "google_included20",
+    "month": "202501",
+    "seed": 205,
+    "n": 17257,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "google_included20",
+    "month": "202504",
+    "seed": 201,
+    "n": 376282,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "google_included20",
+    "month": "202504",
+    "seed": 202,
+    "n": 376282,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "google_included20",
+    "month": "202504",
+    "seed": 203,
+    "n": 376282,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "google_included20",
+    "month": "202504",
+    "seed": 204,
+    "n": 376282,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "google_included20",
+    "month": "202504",
+    "seed": 205,
+    "n": 376282,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "google_included20",
+    "month": "202505",
+    "seed": 201,
+    "n": 362336,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "google_included20",
+    "month": "202505",
+    "seed": 202,
+    "n": 362336,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "google_included20",
+    "month": "202505",
+    "seed": 203,
+    "n": 362336,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "google_included20",
+    "month": "202505",
+    "seed": 204,
+    "n": 362336,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  },
+  {
+    "cohort": "google_included20",
+    "month": "202505",
+    "seed": 205,
+    "n": 362336,
+    "different": 0,
+    "ids": [],
+    "old": [],
+    "new": []
+  }
+]

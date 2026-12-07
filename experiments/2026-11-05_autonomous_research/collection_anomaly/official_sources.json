@@ -1,0 +1,31 @@
+{
+  "checked_date_KST": "2026-11-05",
+  "primary_sources": [
+    {
+      "title": "CESNET-QUICEXT-25 official Zenodo record",
+      "url": "https://zenodo.org/records/17249078",
+      "verified_sections": [
+        "Description sampling uniform1:100",
+        "Missing data: smaller outage March15-16,2025",
+        "Ethics: flow start hour clipping and adjusted end times"
+      ],
+      "relation": "Documented outage supports collection impairment but does not name a mechanism or explain the entire observed March13-19 window."
+    },
+    {
+      "title": "CESNET DataZoo dataset overview",
+      "url": "https://cesnet.github.io/cesnet-datazoo/datasets_overview/",
+      "verified_sections": [
+        "CESNET-QUICEXT-25:194million samples,12months,50named+3background",
+        "Change in data sampling:uniform1:100without class rebalancing"
+      ],
+      "relation": "Network sampling description; not a proof that localXS daily counts equal true ISP traffic or full Parquet daily counts."
+    },
+    {
+      "title": "Waiting for QUIC: Passive Measurements to Understand QUIC Deployments,author PDF",
+      "url": "https://zirngibl.github.io/files/muecke2025waitingforquic.pdf",
+      "section": "3.1,Verification using passive flow data,p5",
+      "verified_statement": "The CESNET passive flow verification analysis removes incomplete/invalid flows with unparsed TLS ClientHello or missing QUIC transport parameters.",
+      "scope": "The paper uses July2024 andApril2025 verification corpora. It does not establish that the entire year-long MarchXS release uses exactly the same filter. Supports conditional-missingness concern; does not identify the Marchoutage physical cause."
+    }
+  ]
+}

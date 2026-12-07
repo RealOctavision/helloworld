@@ -1,0 +1,33 @@
+{
+  "matched_fields": [
+    "seed",
+    "steps",
+    "batch",
+    "cap",
+    "lr",
+    "eval_every",
+    "device",
+    "sampler_power",
+    "time_aug",
+    "initial",
+    "bn_mode",
+    "time_mode",
+    "source",
+    "readout",
+    "threads",
+    "train_rows",
+    "train_indices_sha256",
+    "train_manifest_sha256",
+    "manifest_sha256",
+    "public_sha256",
+    "sample_prior",
+    "calibration_rows",
+    "selection_rows"
+  ],
+  "all_match": true,
+  "same_batch_order": true,
+  "batch_order_sha256": "a3c5e6d3bcd309fd93f3e027594a3de8435c2ca70876e94d4c7c6d36bc5cbc74",
+  "baseline_checkpoint_unchanged": true,
+  "baseline_updates": 48000,
+  "candidate_updates": 48000
+}

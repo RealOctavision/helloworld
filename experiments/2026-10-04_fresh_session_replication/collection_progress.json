@@ -1,0 +1,41 @@
+{
+  "status": "collection_finished_admission_pending",
+  "observed_utc": "2026-10-04T01:51:25.872335+00:00",
+  "source": "Terminal originalColabprocess exit0 plus downloadedSHAverified completecapturemanifest",
+  "pid": 118730,
+  "process_poll": 0,
+  "recorded_sessions": 48,
+  "capture_quality_pass": 46,
+  "planned_attempts": 48,
+  "last_recorded_id": "AB_development_snapchat_fullpage_2",
+  "admitted_sessions": null,
+  "model_forward_batches": 0,
+  "model_fits": 0,
+  "calibrations": 0,
+  "runtime_scope": "/content/quic_independent_probe_20261004/AB_development",
+  "launch_cell": "yDTCfLYciFOq",
+  "poll_cell": "9dn_NygxiZLz",
+  "browser_tab_id": "4",
+  "same_process_must_not_restart": true,
+  "plan_sha256": "e47f3835299d0b3962eb64e5414539487a84647c4f2ab0e17e2b0dca65df14d4",
+  "manifest_sha256": "e6a7fe47169e1c53fa04638deb66eb59f52c4bbe8b06d5a3e75fe3e0ee5997e5",
+  "archive_sha256": "fdf50a71da81fc40f61acd8a1fa5ed7d3e483d3c5b9b803522defe07af4d4f55",
+  "technical_quality_failures": [
+    {
+      "id": "AB_development_discord_fullpage_3",
+      "counts": {
+        "captured": 40000,
+        "received": 40003,
+        "dropped": 0
+      }
+    },
+    {
+      "id": "AB_development_discord_fullpage_1",
+      "counts": {
+        "captured": 40000,
+        "received": 40003,
+        "dropped": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "choice": {
+    "tilt": -0.1,
+    "epoch": 9.0,
+    "acc": 0.9329619049840412,
+    "f1": 0.3568761338635148
+  },
+  "train_rows": 412157,
+  "training_prefixes": 2567,
+  "train_classes": 53,
+  "months": {
+    "202502": {
+      "unseen": {
+        "rows": 18468,
+        "classes": 46,
+        "prefixes": 200,
+        "overlap": 0,
+        "accuracy": 0.6821529131470652,
+        "macro_f1": 0.5181277367737024,
+        "macro_present": 0.5969732619349181
+      },
+      "seen": {
+        "rows": 25933,
+        "classes": 50,
+        "prefixes": 654,
+        "overlap": 654,
+        "accuracy": 0.7583773570354375,
+        "macro_f1": 0.6140989453226685,
+        "macro_present": 0.6509448820420287
+      }
+    },
+    "202503": {
+      "unseen": {
+        "rows": 19194,
+        "classes": 45,
+        "prefixes": 231,
+        "overlap": 0,
+        "accuracy": 0.6218609982286131,
+        "macro_f1": 0.4669226149428574,
+        "macro_present": 0.5499310798215876
+      },
+      "seen": {
+        "rows": 29729,
+        "classes": 50,
+        "prefixes": 669,
+        "overlap": 669,
+        "accuracy": 0.7563322008812944,
+        "macro_f1": 0.5918542359183953,
+        "macro_present": 0.627365490073499
+      }
+    },
+    "202504": {
+      "unseen": {
+        "rows": 19219,
+        "classes": 43,
+        "prefixes": 208,
+        "overlap": 0,
+        "accuracy": 0.6213122430927728,
+        "macro_f1": 0.47036094881054896,
+        "macro_present": 0.5797472159757929
+      },
+      "seen": {
+        "rows": 29238,
+        "classes": 49,
+        "prefixes": 641,
+        "overlap": 641,
+        "accuracy": 0.723373691770983,
+        "macro_f1": 0.5728009233640102,
+        "macro_present": 0.6195601824141336
+      }
+    },
+    "202505": {
+      "unseen": {
+        "rows": 20111,
+        "classes": 46,
+        "prefixes": 235,
+        "overlap": 0,
+        "accuracy": 0.6397991149122371,
+        "macro_f1": 0.45607000301131256,
+        "macro_present": 0.525471959991295
+      },
+      "seen": {
+        "rows": 27427,
+        "classes": 50,
+        "prefixes": 626,
+        "overlap": 626,
+        "accuracy": 0.7695701316221242,
+        "macro_f1": 0.5506913322110478,
+        "macro_present": 0.5837328121437108
+      }
+    }
+  }
+}

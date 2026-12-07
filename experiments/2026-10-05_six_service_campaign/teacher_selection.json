@@ -1,0 +1,604 @@
+{
+  "settings": {
+    "lr": 0.004,
+    "mode": "layerwise",
+    "freeze_bn": false,
+    "neck": true,
+    "weight_decay": 0.0,
+    "epochs": 60,
+    "batch": 64,
+    "warmup_epochs": 2
+  },
+  "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/probe_teacher_3",
+  "validation": {
+    "accuracy": 0.9975,
+    "macro_f1": 0.9974999843749024,
+    "cross_entropy": 0.015081126242876053,
+    "per_class": [
+      {
+        "name": "youtube",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 200
+      },
+      {
+        "name": "instagram",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 200
+      },
+      {
+        "name": "tiktok",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 200
+      },
+      {
+        "name": "snapchat",
+        "precision": 0.9949748743718593,
+        "recall": 0.99,
+        "f1": 0.9924812030075187,
+        "support": 200
+      },
+      {
+        "name": "spotify",
+        "precision": 0.9900497512437811,
+        "recall": 0.995,
+        "f1": 0.9925187032418953,
+        "support": 200
+      },
+      {
+        "name": "discord",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 200
+      }
+    ],
+    "confusion_matrix": [
+      [
+        200,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        200,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        200,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        198,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        199,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        200
+      ]
+    ]
+  },
+  "selection": "Seed42 budget1000 February development accuracy; four prespecified candidates; no test used",
+  "tuning_budget_labels_per_class": 1000,
+  "candidate_results": [
+    {
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/probe_teacher_0",
+      "config": {
+        "name": "probe_teacher_0",
+        "role": "teacher",
+        "seed": 42,
+        "budget": 1000,
+        "kind": "small",
+        "epochs": 60,
+        "batch": 64,
+        "lr": 0.001,
+        "weight_decay": 0.0,
+        "mode": "standard",
+        "warmup_epochs": 2,
+        "alpha": 0.0,
+        "tau": 2.0,
+        "feature_weight": 0.0,
+        "patience": 0,
+        "pretrained": true,
+        "freeze_bn": true,
+        "neck": true
+      },
+      "validation": {
+        "accuracy": 0.9933333333333333,
+        "macro_f1": 0.9933162470475904,
+        "cross_entropy": 0.029924653470516205,
+        "per_class": [
+          {
+            "name": "youtube",
+            "precision": 0.9851485148514851,
+            "recall": 0.995,
+            "f1": 0.9900497512437811,
+            "support": 200
+          },
+          {
+            "name": "instagram",
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 200
+          },
+          {
+            "name": "tiktok",
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 200
+          },
+          {
+            "name": "snapchat",
+            "precision": 0.9897959183673469,
+            "recall": 0.97,
+            "f1": 0.9797979797979798,
+            "support": 200
+          },
+          {
+            "name": "spotify",
+            "precision": 0.9851485148514851,
+            "recall": 0.995,
+            "f1": 0.9900497512437811,
+            "support": 200
+          },
+          {
+            "name": "discord",
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 200
+          }
+        ],
+        "confusion_matrix": [
+          [
+            199,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            200,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            200,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            194,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            199,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            200
+          ]
+        ]
+      }
+    },
+    {
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/probe_teacher_1",
+      "config": {
+        "name": "probe_teacher_1",
+        "role": "teacher",
+        "seed": 42,
+        "budget": 1000,
+        "kind": "small",
+        "epochs": 60,
+        "batch": 64,
+        "lr": 0.004,
+        "weight_decay": 0.0,
+        "mode": "layerwise",
+        "warmup_epochs": 2,
+        "alpha": 0.0,
+        "tau": 2.0,
+        "feature_weight": 0.0,
+        "patience": 0,
+        "pretrained": true,
+        "freeze_bn": true,
+        "neck": true
+      },
+      "validation": {
+        "accuracy": 0.9958333333333333,
+        "macro_f1": 0.9958353958462242,
+        "cross_entropy": 0.018590841442346573,
+        "per_class": [
+          {
+            "name": "youtube",
+            "precision": 0.9949748743718593,
+            "recall": 0.99,
+            "f1": 0.9924812030075187,
+            "support": 200
+          },
+          {
+            "name": "instagram",
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 200
+          },
+          {
+            "name": "tiktok",
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 200
+          },
+          {
+            "name": "snapchat",
+            "precision": 0.9850746268656716,
+            "recall": 0.99,
+            "f1": 0.9875311720698254,
+            "support": 200
+          },
+          {
+            "name": "spotify",
+            "precision": 0.995,
+            "recall": 0.995,
+            "f1": 0.995,
+            "support": 200
+          },
+          {
+            "name": "discord",
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 200
+          }
+        ],
+        "confusion_matrix": [
+          [
+            198,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            200,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            200,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            198,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            199,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            200
+          ]
+        ]
+      }
+    },
+    {
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/probe_teacher_2",
+      "config": {
+        "name": "probe_teacher_2",
+        "role": "teacher",
+        "seed": 42,
+        "budget": 1000,
+        "kind": "small",
+        "epochs": 60,
+        "batch": 64,
+        "lr": 0.01,
+        "weight_decay": 0.0,
+        "mode": "layerwise",
+        "warmup_epochs": 2,
+        "alpha": 0.0,
+        "tau": 2.0,
+        "feature_weight": 0.0,
+        "patience": 0,
+        "pretrained": true,
+        "freeze_bn": true,
+        "neck": true
+      },
+      "validation": {
+        "accuracy": 0.9933333333333333,
+        "macro_f1": 0.9933371477851303,
+        "cross_entropy": 0.02487701177597046,
+        "per_class": [
+          {
+            "name": "youtube",
+            "precision": 1.0,
+            "recall": 0.99,
+            "f1": 0.9949748743718593,
+            "support": 200
+          },
+          {
+            "name": "instagram",
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 200
+          },
+          {
+            "name": "tiktok",
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 200
+          },
+          {
+            "name": "snapchat",
+            "precision": 0.9848484848484849,
+            "recall": 0.975,
+            "f1": 0.9798994974874372,
+            "support": 200
+          },
+          {
+            "name": "spotify",
+            "precision": 0.9754901960784313,
+            "recall": 0.995,
+            "f1": 0.9851485148514851,
+            "support": 200
+          },
+          {
+            "name": "discord",
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 200
+          }
+        ],
+        "confusion_matrix": [
+          [
+            198,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            200,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            200,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            195,
+            5,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            199,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            200
+          ]
+        ]
+      }
+    },
+    {
+      "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/probe_teacher_3",
+      "config": {
+        "name": "probe_teacher_3",
+        "role": "teacher",
+        "seed": 42,
+        "budget": 1000,
+        "kind": "small",
+        "epochs": 60,
+        "batch": 64,
+        "lr": 0.004,
+        "weight_decay": 0.0,
+        "mode": "layerwise",
+        "warmup_epochs": 2,
+        "alpha": 0.0,
+        "tau": 2.0,
+        "feature_weight": 0.0,
+        "patience": 0,
+        "pretrained": true,
+        "freeze_bn": false,
+        "neck": true
+      },
+      "validation": {
+        "accuracy": 0.9975,
+        "macro_f1": 0.9974999843749024,
+        "cross_entropy": 0.015081126242876053,
+        "per_class": [
+          {
+            "name": "youtube",
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 200
+          },
+          {
+            "name": "instagram",
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 200
+          },
+          {
+            "name": "tiktok",
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 200
+          },
+          {
+            "name": "snapchat",
+            "precision": 0.9949748743718593,
+            "recall": 0.99,
+            "f1": 0.9924812030075187,
+            "support": 200
+          },
+          {
+            "name": "spotify",
+            "precision": 0.9900497512437811,
+            "recall": 0.995,
+            "f1": 0.9925187032418953,
+            "support": 200
+          },
+          {
+            "name": "discord",
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 200
+          }
+        ],
+        "confusion_matrix": [
+          [
+            200,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            200,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            200,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            198,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            199,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            200
+          ]
+        ]
+      }
+    }
+  ]
+}

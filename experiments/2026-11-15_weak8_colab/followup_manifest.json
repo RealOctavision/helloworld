@@ -1,0 +1,20 @@
+{
+  "archives": [
+    "stats_with_ipt_d7_r400_cap100000.tar.xz",
+    "stats_no_ipt_d7_r400_cap100000.tar.xz",
+    "continued_uniform_with_ipt.tar.xz",
+    "continued_sqrt_with_ipt.tar.xz"
+  ],
+  "results": {
+    "stats_with_ipt_d7_r400_cap100000": 0.8836904488443429,
+    "combo_continued_sqrt_ratios_with_ipt_d7_r400": 0.8837796947769216,
+    "combo_continued_sqrt_stats_with_ipt_d7_r400_cap100000": 0.8848012167686016,
+    "combo_continued_uniform_ratios_with_ipt_d7_r400": 0.8833771587373056,
+    "stats_no_ipt_d7_r400_cap100000": 0.8737237054412805,
+    "continued_uniform_with_ipt": 0.8698733266896946,
+    "combo_continued_uniform_stats_with_ipt_d7_r400_cap100000": 0.8840574590049262,
+    "continued_sqrt_with_ipt": 0.872600398229507
+  },
+  "confirmation_accessed": false,
+  "all_declared_followups_complete": true
+}

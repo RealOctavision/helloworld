@@ -1,0 +1,3 @@
+[
+  ["--name","scratchcnn_medium10k_no_ipt_s815","--arm","no_ipt","--initial","scratch","--source","medium","--cap","10000","--steps","24000","--eval-every","6000","--lr","0.0005","--device","cpu","--threads","3"]
+]

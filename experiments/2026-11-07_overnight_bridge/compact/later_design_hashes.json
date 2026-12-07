@@ -1,0 +1,12 @@
+{
+  "utc": "2026-11-06T20:02:45.593145+00:00",
+  "policy": "Same-sample scores from any new compact confirm output have not yet been inspected in this lane. Freeze follow-up designs before preliminary inspection.",
+  "files": {
+    "DUAL_CONDITION.md": "23f803d284cb4c8481bc1c38d0f04002c0fd2a7f7a1012084340991d9a3de615",
+    "dual.py": "26aae27189d44b6e2e132c8a152af9b11e62da852491fbfa92342ef1a876c6ca",
+    "TINY_RECOVERY.md": "0a0f5e03235c2879fc39657e9aa3e97ba4cfd7b0fc01aadb4a75bdb7f7eacef6",
+    "tiny_recovery.py": "acee6334a7e7331902e933b13e1df2c2774e5d98905447ad2ba66abd850f9910",
+    "RESTART.md": "3d225d35838eeaf28b7d09963962615fe4b5d3e1cd4ce29fb29d93fe129b9664",
+    "restarts.py": "4747da6436ab05dca6467101e2bb6514852cce86caece462fb0cf671fefec4d6"
+  }
+}

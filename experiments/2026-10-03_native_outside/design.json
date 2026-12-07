@@ -1,0 +1,34 @@
+{
+  "status": "designed_before_new_data_capture_no_training_executed",
+  "created_utc": "2026-10-03T14:45:42.644008+00:00",
+  "question": "Can replacing only16sourceOE slots with native outside inputs reduce outside acceptance while retaining native known gains?",
+  "control": "Reuse exact existing fullC final100 checkpoint and saved old/cohort readouts; sameA initialization, known/OEold schedule. Reuse proven execution, notcontinue C fornewcandidate.",
+  "candidate": "D starts fromsameoriginalA. Same64known batch48source+16native. Same64OE batch first48originalsourceoutside and last16newnativeoutside. One64rowOE forward and uniform_loss mean multipliedby.1.",
+  "frozen_hyperparameters": "Samefull897641trainableweights,AdamW1e-5WD1e-4,100steps,BNbuffersfrozen,dropoutmodes,known/OEperstepRNG andsavedknownschedule. Last100 only.",
+  "outside_sampling": "1600 nativeOEslots allocate3services equally within1slot; shuffle with fixednew RNG2026100311, then sampletraincaptures uniformly using2026100312; one admittedmainconnection/session. Preserve originalschedules.",
+  "primary_operating_point": "Originalseed42temperature1.058585204378138/gate0.450607270898978 fixed forB/C/D.",
+  "secondary_operating_point": "Predeclared Februaryonly originalNLLtemperature+10thquantilelower calibration forD; compare with existingB_cal/C_cal. Secondary cannotreplace primaryfaileddecision.",
+  "project_guard": "Apply originalB->C numerical advancecriteria toB->D onoriginalnative15 andMay/QUICrefs; alloriginalfailuresremain.",
+  "added_OE_value_guard": {
+    "unknown": "VersusC, no unknown-countincrease separately oldnative6,newnativeOEservices6,newBing2,May256,QUIC256. Atleastone ofoldnative6/newnative6/newBing2 mustshow strictdecrease. Baselineallreject cohort is uninformative forimprovement; no fabricatedgain.",
+    "known": "C->D argmaxcorrect andcorrectaccept eachloseatmost1 separately onoldnativeknown9 andnewnativeknown cohort. PreserveoriginalB sourcecorrectlossatmost2 guard. NewnativeknownB->D mustalsogainatleast2correctaccepts acrossatleast2classes.",
+    "decision": "Both primaryprojectguard andaddedOEvalueguard mustpass tojustifyseedconfirmation. Iflocalbaselineoutsideallreject/no measurablegain reportinconclusiveevenifothercountslookgood. No deploymentadoption fromdevelopment."
+  },
+  "admission": [
+    "No newtrainingoutside session overlapsold/newdevelopment IDs. Compare raw500 andclipped inputs againstoldknowndata/dev plusnewdev; cross-role exactmatches needexplicitreport/resolution beforetraining, no silentdropping.",
+    "Withintraining repeatedsame-label features arecounted andkept withsessionuniformsampling; contradictoryknown/outsideidenticalfeatures triggerdiagnosis.",
+    "Minimum4admittedtrainingcaptures/service and2developmentcaptures/service; recordingqualityfailure only mayjustifypreregistered replacement beforeanymodelscore."
+  ],
+  "scope_limits": [
+    "BingnotinthisnativeOEtrainset isnotproofunseeninhistoricalpretraining/OE.",
+    "Outside documentonly vs knownfullpage/video workload mismatch remains.",
+    "Samephysicalnetwork/date; controlledendpointlabels, notdeploymenttrafficdistribution.",
+    "Spotify rawargmax errors remainaseparatedata/generalizationproblem."
+  ],
+  "artifacts": {
+    "capture_plan": "experiments/2026-10-03_native_outside/development/plan.json",
+    "capture_plan_sha256": "79afd5bde7ff99df3a6be61e4cb282c9ce0aee1766f823365d81ae3a55dc2d67",
+    "original_schedule": "experiments/2026-10-03_domain_adaptation/pilot_seed42/schedule.npz",
+    "original_schedule_sha256": "50ee8ac9a23bd3a9f703b5fc54886f5fbd34f16d4d5695033467ff624b044774"
+  }
+}

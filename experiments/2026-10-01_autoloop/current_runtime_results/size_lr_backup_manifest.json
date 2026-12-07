@@ -1,0 +1,206 @@
+{
+  "bytes": 17189623,
+  "sha256": "4f97f757b369bbe7fe27a0ab6b888932676d2323d59ff33868eeddf98556e4e5",
+  "files": {
+    "code/run_deadline_size_lr.py": {
+      "bytes": 14980,
+      "sha256": "37e2f18dc9a267fc09eb247af860f17c2ed29ceabd7ad34424de8f4e84195b00"
+    },
+    "code/train_size_lr.py": {
+      "bytes": 9733,
+      "sha256": "11c7e00969510c76027d93143ae2dd76868a6607b93956a797b9a28032926a3a"
+    },
+    "deadline_size_lr/initial_agreement.json": {
+      "bytes": 193,
+      "sha256": "59e120f923ff9d19508466912ea0375ac06edfa18ab99e1de958dddf0f727db1"
+    },
+    "deadline_size_lr/plan.json": {
+      "bytes": 10207,
+      "sha256": "774f65784bcd52873e1694f354d2369b5c81850bd30d706d41cad5f5dc46f7e8"
+    },
+    "deadline_size_lr/progress.json": {
+      "bytes": 77,
+      "sha256": "7e055bae562884cc55bba676337b9b6a30a6c2d99b4759106d8378f28344d4ce"
+    },
+    "deadline_size_lr/summary.json": {
+      "bytes": 836042,
+      "sha256": "79d906b21ffbdafc07f3d9ccfc7e5ef95cb7a522e5ccadf972a4715c922eefa8"
+    },
+    "deadline_size_lr/targets.json": {
+      "bytes": 1354,
+      "sha256": "d9bd922673a397f6d0a4bcd90d3e72b8b7b94d88946d8a2eb33b4b87d2393cc0"
+    },
+    "deadline_size_lr/work/size/data_manifest.json": {
+      "bytes": 1395,
+      "sha256": "83fca2308f21855a0ab0b881c1b8dbf6250616bc95a582e78587f4da4235683c"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/best.pt": {
+      "bytes": 1425865,
+      "sha256": "efaef6dbbb8a17920e18ad00e957606ab2dd31f71a1a2fd3547f7eadb46ef0c8"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/config.json": {
+      "bytes": 1130,
+      "sha256": "54b9fdc367a99c28f291fd28ee65f6c71566ddd16f9bf2e451796b47d5196ec8"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/embedding_changes.json": {
+      "bytes": 193,
+      "sha256": "1a252b52d1f3640527cd3fe9acfe61989357f28882600417d87edd00b4c373d0"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/generalization/open_set_202410_1000ms/baseline.json": {
+      "bytes": 12108,
+      "sha256": "9a67872ebd1ad9dcdaa14bc10518e587a7f3700a442b097806cb7c60a3d500d5"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/generalization/open_set_202410_1000ms/baseline_predictions.npz": {
+      "bytes": 1613438,
+      "sha256": "2f1effd91350f4ff256185a454618b15c8bfa08a5d504fd3db1ba64a60f7f74d"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/generalization/open_set_202410_1000ms/calibration.json": {
+      "bytes": 412,
+      "sha256": "12dbdadf9ee38b338e153e1f0eb062b014995fcff878d8654cbc2abc61361e3a"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/generalization/open_set_202410_1000ms/plan.json": {
+      "bytes": 2483,
+      "sha256": "b69f32037127f93de2c3eee63d2f82aacce05cac59f3589f7e2529ae85e3dac9"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/generalization/open_set_202410_1000ms/summary.json": {
+      "bytes": 17927,
+      "sha256": "bbbc70e76c1e0dcdd6039afc021d7fe5fe594719a3d36c9835fed97fa9746007"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/generalization/open_set_202503_1000ms/baseline.json": {
+      "bytes": 12011,
+      "sha256": "29f517e2180eb3984bde23f2cc50e8da398f795612b9f2ba7207cd61131c6bb0"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/generalization/open_set_202503_1000ms/baseline_predictions.npz": {
+      "bytes": 1550970,
+      "sha256": "0ee9c603fe5c2e51a279063d5e554d6557cccf1bd05696afe3f484e4fa6fb855"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/generalization/open_set_202503_1000ms/calibration.json": {
+      "bytes": 412,
+      "sha256": "12dbdadf9ee38b338e153e1f0eb062b014995fcff878d8654cbc2abc61361e3a"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/generalization/open_set_202503_1000ms/plan.json": {
+      "bytes": 2515,
+      "sha256": "7122cf395a195ac79369e204bc92a39863d593aea0990edab074acca7abedc68"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/generalization/open_set_202503_1000ms/size0.95.json": {
+      "bytes": 12137,
+      "sha256": "f47d3690058787eadaffb5f8000dfe4807a34e196747db6775029e0cf2b34cb6"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/generalization/open_set_202503_1000ms/size0.95_predictions.npz": {
+      "bytes": 1562123,
+      "sha256": "a5ceba9cdfb35b342997d7dc8a587257a4bbff51488f80e9f1ed8883da687cd2"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/generalization/open_set_202503_1000ms/size1.05.json": {
+      "bytes": 12067,
+      "sha256": "ebc3c5f044b83479d9af154be40f6d62cd64823fbb03d6d431467fb0576988bb"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/generalization/open_set_202503_1000ms/size1.05_predictions.npz": {
+      "bytes": 1559174,
+      "sha256": "ff62abe67510f868845f8f3ba153a24960cb51fd64d2e62bdc31167e1ef85d20"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/generalization/open_set_202503_1000ms/summary.json": {
+      "bytes": 47552,
+      "sha256": "8f32a49b08a2c5e5aa5d2d9aa2d7072f78a0b0fc0ff0f3f1e0c5c8f3b217906b"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/generalization/open_set_202504_1000ms/baseline.json": {
+      "bytes": 12008,
+      "sha256": "19ebb9dfea1973402de9fa326178bd9112b75a5179ad6a459c4729ffa59722c0"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/generalization/open_set_202504_1000ms/baseline_predictions.npz": {
+      "bytes": 1565222,
+      "sha256": "363a3f1531b5fc6229df4869e9e9ceb91b5740e9650b9a4f4e3e47659f5e3fc6"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/generalization/open_set_202504_1000ms/calibration.json": {
+      "bytes": 412,
+      "sha256": "12dbdadf9ee38b338e153e1f0eb062b014995fcff878d8654cbc2abc61361e3a"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/generalization/open_set_202504_1000ms/plan.json": {
+      "bytes": 2515,
+      "sha256": "e9f41ff7681b8520ab35eaf63d517939d75fffc52517ae0769a56b93855f88d6"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/generalization/open_set_202504_1000ms/size0.95.json": {
+      "bytes": 12142,
+      "sha256": "a3f146b224e6ee5fb8416382fdc9535d2a5fbdd0936ed60f857615563fd78df5"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/generalization/open_set_202504_1000ms/size0.95_predictions.npz": {
+      "bytes": 1576381,
+      "sha256": "a243c960ccba28fe063acb0f93a0ada6a933eb34a2f5d6814ca1576a782ea7aa"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/generalization/open_set_202504_1000ms/size1.05.json": {
+      "bytes": 12082,
+      "sha256": "4c735d8ea0444b662dc6aca466af9c96c2ed5841588106d35b4b9bf157a205a3"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/generalization/open_set_202504_1000ms/size1.05_predictions.npz": {
+      "bytes": 1573603,
+      "sha256": "fbd1c6f659aabc7133276a471a820f7c3ea80e2bedf1d3b69fdeda65d4a2cbe3"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/generalization/open_set_202504_1000ms/summary.json": {
+      "bytes": 47569,
+      "sha256": "3a91179155fc117b1bebc344a4a45453979f7ef9666ec47316edcebea86c424c"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/generalization/open_set_202505_1000ms/baseline.json": {
+      "bytes": 12012,
+      "sha256": "c4d8f535b69a5e57af1e9a80a3562489a4117e4429799a626319f529d0bd9b93"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/generalization/open_set_202505_1000ms/baseline_predictions.npz": {
+      "bytes": 1569391,
+      "sha256": "dbf83ef325a540e17fec315cbfa5375a8d7ea023b6bcfd77bf0a5cca2355a41d"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/generalization/open_set_202505_1000ms/calibration.json": {
+      "bytes": 412,
+      "sha256": "12dbdadf9ee38b338e153e1f0eb062b014995fcff878d8654cbc2abc61361e3a"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/generalization/open_set_202505_1000ms/plan.json": {
+      "bytes": 2515,
+      "sha256": "7776d20b5f0e900621d257ac58784f6d545030e3abbbddfe9b3ce337bf02deb7"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/generalization/open_set_202505_1000ms/size0.95.json": {
+      "bytes": 12111,
+      "sha256": "702f4c07f12f8fe253bc550e61d3f1496075083b730dca6e2179632562cb6deb"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/generalization/open_set_202505_1000ms/size0.95_predictions.npz": {
+      "bytes": 1579701,
+      "sha256": "48327f4519838f9861d5a2f0c056a3d0f91c07f4f12a5684aa4d25766c8e1666"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/generalization/open_set_202505_1000ms/size1.05.json": {
+      "bytes": 12041,
+      "sha256": "5c5f5bcaea3b21117de6cf78417132af1dda6c591c7464ae7a39d9c618607bc9"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/generalization/open_set_202505_1000ms/size1.05_predictions.npz": {
+      "bytes": 1577056,
+      "sha256": "958c16e7354e6996ff4c0fcdd2398f6a546fd8a903e0b5a06b8ce618c40c93a6"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/generalization/open_set_202505_1000ms/summary.json": {
+      "bytes": 47501,
+      "sha256": "a5fbd0a9e4acdbcaeb6dad6bcd176a3ecfd863e45511330969fd74063770767c"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/history.csv": {
+      "bytes": 1629,
+      "sha256": "9ce107c2d6802ccfb0080e2e83b69c65d63a224e49730f33c845075f2fbb12f0"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/metrics.json": {
+      "bytes": 12244,
+      "sha256": "aa2319183dc531ea7756fbcbe4634a78816206ceb6bbc11e2646c3051ea0d5d1"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/optimizer_groups.json": {
+      "bytes": 566,
+      "sha256": "66bf953611a56f7ade469739a0fc63a99bb8536fa86553d03f8b00e87a1277bf"
+    },
+    "deadline_size_lr/work/size/runs/seed42_n5000/Deadline_size_lr_01/validation_predictions.npz": {
+      "bytes": 2079,
+      "sha256": "a69367f0994f70a1bb77cfb52753e24b07a020220497926a1b72fe6e2e0db872"
+    },
+    "trainable_runtime_environment.json": {
+      "bytes": 207,
+      "sha256": "f0c8c933bbe62840b5eca9fcf3f6f12499e7039ab8884bf0dea8a807406de16c"
+    }
+  },
+  "local_verification": {
+    "archive_sha256": true,
+    "all_member_hashes": true,
+    "files": 48,
+    "checkpoints": 1,
+    "evaluation_predictions": 10,
+    "validation_predictions": 1
+  }
+}

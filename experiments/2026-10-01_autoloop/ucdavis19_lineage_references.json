@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Scaled_SIZE_mix25",
+    "run_dir": "scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Scaled_SIZE_mix25",
+    "checkpoint_sha256": "ab11a02ce53334ee4ac117d15fd400ab187c5abac33b65c27427203315e54154",
+    "selected_epoch": 11
+  },
+  {
+    "name": "OE_teacher_control",
+    "run_dir": "scaled_size_mixture/seed42/mix25/runs/seed42_n5000/OE_teacher_control",
+    "checkpoint_sha256": "6a9db154276cb160d608f70c167ca4082655f19b11df383f357162f851519489",
+    "selected_epoch": 3
+  },
+  {
+    "name": "OE_teacher_uniform01",
+    "run_dir": "scaled_size_mixture/seed42/mix25/runs/seed42_n5000/OE_teacher_uniform01",
+    "checkpoint_sha256": "a44866104cc6b4e63dff8fdb4e4e1be2db50e19e8b25b213ff73cab3eb646084",
+    "selected_epoch": 6
+  },
+  {
+    "name": "Deadline_teacher_full",
+    "run_dir": "scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_full",
+    "checkpoint_sha256": "99779fae92f1e1c6cf1361aea14fc9ab8ccb0d7c18e31cc52ed747ff69528baf",
+    "selected_epoch": 6
+  }
+]

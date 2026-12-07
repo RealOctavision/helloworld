@@ -1,0 +1,102 @@
+{
+  "completed": true,
+  "fit_calls": 0,
+  "device": "cpu",
+  "threads": 1,
+  "training_set_evaluations": 45,
+  "perturbed_seed201_models": 6,
+  "perturbation_sample_per_class": 100,
+  "parity": [
+    {
+      "cohort": "google_included20",
+      "model": "M2",
+      "n": 2000,
+      "all_labels_equal": true,
+      "max_logp_error": 0.0
+    },
+    {
+      "cohort": "google_included20",
+      "model": "M5",
+      "n": 2000,
+      "all_labels_equal": true,
+      "max_logp_error": 0.0
+    },
+    {
+      "cohort": "non_google13",
+      "model": "M2",
+      "n": 1300,
+      "all_labels_equal": true,
+      "max_logp_error": 0.0
+    },
+    {
+      "cohort": "non_google13",
+      "model": "M5",
+      "n": 1300,
+      "all_labels_equal": true,
+      "max_logp_error": 3.5762786865234375e-07
+    },
+    {
+      "cohort": "google_only20",
+      "model": "M2",
+      "n": 2000,
+      "all_labels_equal": true,
+      "max_logp_error": 0.0
+    },
+    {
+      "cohort": "google_only20",
+      "model": "M5",
+      "n": 2000,
+      "all_labels_equal": true,
+      "max_logp_error": 1.043081283569336e-07
+    }
+  ],
+  "checkpoints": {
+    "experiments/2026-10-30_midterm_restart/main_recovered/training_0a6ed0ab2a84e29c/extracted/main_training/fits/M2_s201_n200/best.pt": "e92c62a00cfe7e094b708a3ba65a15f2fb84c1a6eaa833fc2530e1a56e79f959",
+    "experiments/2026-10-30_midterm_restart/main_recovered/training_0a6ed0ab2a84e29c/extracted/main_training/fits/M3_s201_n200/best.pt": "a78113faab7d830fd0927e903d692b0d2818752b6cb766f1362782c66c2a68b2",
+    "experiments/2026-10-30_midterm_restart/main_recovered/training_0a6ed0ab2a84e29c/extracted/main_training/fits/M5_s201_n200/best.pt": "bf8afa2b11ec56c7a483d6930dd722574ddd201102837613767f049547219152",
+    "experiments/2026-10-30_midterm_restart/main_recovered/training_0a6ed0ab2a84e29c/extracted/main_training/fits/M2_s202_n200/best.pt": "429956e0f759b0867729d134452143931401624126ec1411411b766026b313fa",
+    "experiments/2026-10-30_midterm_restart/main_recovered/training_0a6ed0ab2a84e29c/extracted/main_training/fits/M3_s202_n200/best.pt": "a924eeed97488070e8b386f8ee621ea43cd981b3f485b55972af7614ca7792e5",
+    "experiments/2026-10-30_midterm_restart/main_recovered/training_0a6ed0ab2a84e29c/extracted/main_training/fits/M5_s202_n200/best.pt": "137ce186c8cc20ba390a39e9c62b1daa02f62cbe3261de304d19c4f866cfb6ad",
+    "experiments/2026-10-30_midterm_restart/main_recovered/training_0a6ed0ab2a84e29c/extracted/main_training/fits/M2_s203_n200/best.pt": "5ac830086fa859a7f68513d4e5cb9cf60b2bcd8ae7f37e6674e807f18550ec26",
+    "experiments/2026-10-30_midterm_restart/main_recovered/training_0a6ed0ab2a84e29c/extracted/main_training/fits/M3_s203_n200/best.pt": "441bb32798abee1c17b5a2316768051f9d76ad5af839776e6bede5b9f4b69e4f",
+    "experiments/2026-10-30_midterm_restart/main_recovered/training_0a6ed0ab2a84e29c/extracted/main_training/fits/M5_s203_n200/best.pt": "cad2621bfc7c7cba94cf645053184b5b17853a547e6207e4dbd24e4a7ee1a2cd",
+    "experiments/2026-10-30_midterm_restart/main_recovered/training_0a6ed0ab2a84e29c/extracted/main_training/fits/M2_s204_n200/best.pt": "7f7a09d6d1080b0eff48e2e49c076932a3c226fa7b7d457061f347b73d2d060b",
+    "experiments/2026-10-30_midterm_restart/main_recovered/training_0a6ed0ab2a84e29c/extracted/main_training/fits/M3_s204_n200/best.pt": "800ea95cd5f84be2a375fb3c88151e6e554bcca0e75ca7abe98266935bb7b50c",
+    "experiments/2026-10-30_midterm_restart/main_recovered/training_0a6ed0ab2a84e29c/extracted/main_training/fits/M5_s204_n200/best.pt": "ce3ee3a7e0bbe2a9272442080248bf588056637554b40b5b3bffcdeea29752bb",
+    "experiments/2026-10-30_midterm_restart/main_recovered/training_0a6ed0ab2a84e29c/extracted/main_training/fits/M2_s205_n200/best.pt": "fef47681ef0a264eb9b1b0c7b34ea44283542c0afa6d0f2fe8a873747daa6d2e",
+    "experiments/2026-10-30_midterm_restart/main_recovered/training_0a6ed0ab2a84e29c/extracted/main_training/fits/M3_s205_n200/best.pt": "2ed907debc242a484e033d956318a5fede4ed610488284e367a6e98032653229",
+    "experiments/2026-10-30_midterm_restart/main_recovered/training_0a6ed0ab2a84e29c/extracted/main_training/fits/M5_s205_n200/best.pt": "c0ff516b5c32b17bb4634d866a8f972f450726fed79bd2030f4bccbbdda0bcac",
+    "experiments/2026-10-30_midterm_restart/continuation_recovered/nongoogle_n200/training_ce7744b1f97a6366/extracted/continuation/nongoogle_n200/training/fits/M2_s201_n200/best.pt": "30a71e4ebd21267ea09028e92abc0deb49581e4f4d57a1bc422b3d483992d419",
+    "experiments/2026-10-30_midterm_restart/continuation_recovered/nongoogle_n200/training_ce7744b1f97a6366/extracted/continuation/nongoogle_n200/training/fits/M3_s201_n200/best.pt": "f4c3a7cf1beefd47d84044d985a01b08e95bcf8ae4be3e23ddb8f5a5c82a4770",
+    "experiments/2026-10-30_midterm_restart/continuation_recovered/nongoogle_n200/training_ce7744b1f97a6366/extracted/continuation/nongoogle_n200/training/fits/M5_s201_n200/best.pt": "a885a4d2637b2ef5acace74a95b849c26fb8c34bb82c9c536ce20b6672269968",
+    "experiments/2026-10-30_midterm_restart/continuation_recovered/nongoogle_n200/training_ce7744b1f97a6366/extracted/continuation/nongoogle_n200/training/fits/M2_s202_n200/best.pt": "8a8518c8a9f54f95b6b3a5b5b6c40c144b4fad6a5d7e4f28951891017aab7b59",
+    "experiments/2026-10-30_midterm_restart/continuation_recovered/nongoogle_n200/training_ce7744b1f97a6366/extracted/continuation/nongoogle_n200/training/fits/M3_s202_n200/best.pt": "3f860cccdbfb87f2a6a6f3327a76c3e361b931df959e22b94cd89d7b43d58a1e",
+    "experiments/2026-10-30_midterm_restart/continuation_recovered/nongoogle_n200/training_ce7744b1f97a6366/extracted/continuation/nongoogle_n200/training/fits/M5_s202_n200/best.pt": "d3cbe817b1543ca07f5ddd543871c36afde8f761fcca8751708ffe2f60dbdb5b",
+    "experiments/2026-10-30_midterm_restart/continuation_recovered/nongoogle_n200/training_ce7744b1f97a6366/extracted/continuation/nongoogle_n200/training/fits/M2_s203_n200/best.pt": "2a0d5a4298f07fc9738773d5a2453c6d29376bf0ea509bca348bbe1d3e49b081",
+    "experiments/2026-10-30_midterm_restart/continuation_recovered/nongoogle_n200/training_ce7744b1f97a6366/extracted/continuation/nongoogle_n200/training/fits/M3_s203_n200/best.pt": "1955fb478af8437093ae079f3fbcfceabe46f09793a684004bd5ec1cb72a5642",
+    "experiments/2026-10-30_midterm_restart/continuation_recovered/nongoogle_n200/training_ce7744b1f97a6366/extracted/continuation/nongoogle_n200/training/fits/M5_s203_n200/best.pt": "b05a6dcdef816606e14809bff2a4064591e1ca458faec58d49b21bd4fc8750ea",
+    "experiments/2026-10-30_midterm_restart/continuation_recovered/nongoogle_n200/training_ce7744b1f97a6366/extracted/continuation/nongoogle_n200/training/fits/M2_s204_n200/best.pt": "b27b39b1889d422654c12234a43b93b028528d66af83c83c359badb4436af1ec",
+    "experiments/2026-10-30_midterm_restart/continuation_recovered/nongoogle_n200/training_ce7744b1f97a6366/extracted/continuation/nongoogle_n200/training/fits/M3_s204_n200/best.pt": "6876eff0a690dfc9cb96a784952fb280454f5fa5caa259cdd451a0000dc40ed3",
+    "experiments/2026-10-30_midterm_restart/continuation_recovered/nongoogle_n200/training_ce7744b1f97a6366/extracted/continuation/nongoogle_n200/training/fits/M5_s204_n200/best.pt": "3960033045d398bf84d9d818a9188ddddd9a73c7d1874183f8c6ed5801944213",
+    "experiments/2026-10-30_midterm_restart/continuation_recovered/nongoogle_n200/training_ce7744b1f97a6366/extracted/continuation/nongoogle_n200/training/fits/M2_s205_n200/best.pt": "2ccab554daacea7293002d38f5bfeb9e5186d5075fba57442330ea81364c4b18",
+    "experiments/2026-10-30_midterm_restart/continuation_recovered/nongoogle_n200/training_ce7744b1f97a6366/extracted/continuation/nongoogle_n200/training/fits/M3_s205_n200/best.pt": "70208fea991ee764b9b0e61cd55dd521400c76339d210f9ed9929f217a824e30",
+    "experiments/2026-10-30_midterm_restart/continuation_recovered/nongoogle_n200/training_ce7744b1f97a6366/extracted/continuation/nongoogle_n200/training/fits/M5_s205_n200/best.pt": "e81064f76270bcccb6bb5544b092e3a03bb8de2682a3f600a60f39df8c74d98a",
+    "experiments/2026-10-30_midterm_restart/continuation_recovered/googleonly_n200/training_7e6253252c0ee856/extracted/continuation/googleonly_n200/training/fits/M2_s201_n200/best.pt": "9a2b3968ffd04a05fcd08d021109d0a098a06edf604df16ee15418e02ce35841",
+    "experiments/2026-10-30_midterm_restart/continuation_recovered/googleonly_n200/training_7e6253252c0ee856/extracted/continuation/googleonly_n200/training/fits/M3_s201_n200/best.pt": "34e6595bd62bef48e822434b6744e963a81cf411ad3f5dac8ed852405b585fda",
+    "experiments/2026-10-30_midterm_restart/continuation_recovered/googleonly_n200/training_7e6253252c0ee856/extracted/continuation/googleonly_n200/training/fits/M5_s201_n200/best.pt": "2e727f5dd9eba6aec2ab7f04abbcf58e595155af041d9ea4ec272ad59e05ad99",
+    "experiments/2026-10-30_midterm_restart/continuation_recovered/googleonly_n200/training_7e6253252c0ee856/extracted/continuation/googleonly_n200/training/fits/M2_s202_n200/best.pt": "b7c479867af6ab7c196d8cabc25a4887352c9efcfbd63198f2dc775ddb4b8e3b",
+    "experiments/2026-10-30_midterm_restart/continuation_recovered/googleonly_n200/training_7e6253252c0ee856/extracted/continuation/googleonly_n200/training/fits/M3_s202_n200/best.pt": "74bb766cf3cb28bb4372b650b121d18d6e485116e053192b84d5b44467e8238c",
+    "experiments/2026-10-30_midterm_restart/continuation_recovered/googleonly_n200/training_7e6253252c0ee856/extracted/continuation/googleonly_n200/training/fits/M5_s202_n200/best.pt": "4eccc7132c6b393c76dfe2c766c31acd5dcf39caaa214ce37a5fe9dd2526e6cb",
+    "experiments/2026-10-30_midterm_restart/continuation_recovered/googleonly_n200/training_7e6253252c0ee856/extracted/continuation/googleonly_n200/training/fits/M2_s203_n200/best.pt": "3ddd81e6c59f803fd1028f22e1423abd776b59faa518c109047bb30215416d32",
+    "experiments/2026-10-30_midterm_restart/continuation_recovered/googleonly_n200/training_7e6253252c0ee856/extracted/continuation/googleonly_n200/training/fits/M3_s203_n200/best.pt": "06e7ae67b28a135c7f39cdaa879852531e5c9fcea5cb24d890ae3fd325c68fa1",
+    "experiments/2026-10-30_midterm_restart/continuation_recovered/googleonly_n200/training_7e6253252c0ee856/extracted/continuation/googleonly_n200/training/fits/M5_s203_n200/best.pt": "a883a6a5e3ba6b271fc449e30fdf3e365930cc992dffcdb46ce3bd72146ea513",
+    "experiments/2026-10-30_midterm_restart/continuation_recovered/googleonly_n200/training_7e6253252c0ee856/extracted/continuation/googleonly_n200/training/fits/M2_s204_n200/best.pt": "bb5cf95c49beeed8b305a9eb6acf66f4ff232d6bdd2dc4caf03af00c74f64bd9",
+    "experiments/2026-10-30_midterm_restart/continuation_recovered/googleonly_n200/training_7e6253252c0ee856/extracted/continuation/googleonly_n200/training/fits/M3_s204_n200/best.pt": "4bdd8ece1ea51e47728f55aeec00d2c0211d1fd4d24d7ec3e57d2e227bb5feae",
+    "experiments/2026-10-30_midterm_restart/continuation_recovered/googleonly_n200/training_7e6253252c0ee856/extracted/continuation/googleonly_n200/training/fits/M5_s204_n200/best.pt": "a455d6a44e5e6da37fe536adfd3c16c1ae02c4b86016ba8ee95e81e725788f3e",
+    "experiments/2026-10-30_midterm_restart/continuation_recovered/googleonly_n200/training_7e6253252c0ee856/extracted/continuation/googleonly_n200/training/fits/M2_s205_n200/best.pt": "30f6e9825f17afa20183e098288b00da8a811769334a21da2b03407d31392801",
+    "experiments/2026-10-30_midterm_restart/continuation_recovered/googleonly_n200/training_7e6253252c0ee856/extracted/continuation/googleonly_n200/training/fits/M3_s205_n200/best.pt": "3b47fd1392723302ce2eb99897641c1db919c10d368e731c9ed4f369ab495b9c",
+    "experiments/2026-10-30_midterm_restart/continuation_recovered/googleonly_n200/training_7e6253252c0ee856/extracted/continuation/googleonly_n200/training/fits/M5_s205_n200/best.pt": "b8adf12a32041b967b8ff015b27f1ad52ea84051aa977fdd6a66161792dc46a7"
+  },
+  "elapsed_seconds": 46.652679708000505,
+  "limitation": "All perturbations may produce unnatural inputs. Performance change measures frozen-model sensitivity, not causal feature value or benefits from retraining. Train-set accuracy is resubstitution, not held-out."
+}

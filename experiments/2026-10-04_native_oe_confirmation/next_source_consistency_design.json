@@ -1,0 +1,53 @@
+{
+  "status": "designed_from_failed_confirmation_not_executed",
+  "created_utc": "2026-10-03T15:21:56.411027+00:00",
+  "question": "Can a single source-output consistency term preserve source behavior while retaining native known and native outside adaptation?",
+  "motivation": [
+    "CtoD preservednativeknowncounts acrossallthree and reducedsourceunknown, butBtoD sourceguardfailed43/44.",
+    "Mostseed44May damage already BtoC: knowncorrect184to180,unknown37to45. Dknown179unknown43.",
+    "Savedoutputdiagnosis shows extraoutsideacceptances largely confidencecrossings withsameargmax towardnativeknownclasses, while nativeOEalso rejects somecorrect google-ads."
+  ],
+  "sources": {
+    "experiments/2026-10-04_native_oe_confirmation/readout.json": "0575cbd8e6b917a0906d83d0ac45ad46a6ce8a1963b50478eb840756715d414b",
+    "experiments/2026-10-04_native_oe_confirmation/decision.json": "45134a6d2bf2002e2485d1b8bbe6a360e920a6ba2cded9627d4611b9169e5e1e",
+    "experiments/2026-10-04_native_oe_confirmation/saved_output_diagnosis.json": "4a6b3c8b29eb3a3a9fa13b5d53677953eafcf1f40cb30a211964d73c71752aac"
+  },
+  "candidate": "E starts same originalAperseed; pairedD isimmutablecontrol, frozenBperseed provides source training logits.",
+  "planned_seeds": [
+    42,
+    43,
+    44
+  ],
+  "new_neural_fits": 3,
+  "new_calibrations": 0,
+  "fixed_unchanged": [
+    "Same exactD known andOE inputs/schedules perseed,100updates,AdamW1e-5WD1e-4,full897641 parameters,BNbuffersfrozen.",
+    "Same model train/dropout modes and known/OEstepRNG; same originalperseedT/gate.",
+    "Nativeknown16 andnativeoutside16 are not anchored; do not suppress native learning by targeting B on theseinputs.",
+    "Last100 only; no developmentcheckpoint/temperature/gate search."
+  ],
+  "changed_variable": {
+    "name": "source_logit_consistency",
+    "teacher": "Corresponding already completed source-only B final100,evalmode,no gradients.",
+    "source_population": "Only the48Januaryknown and48Januaryoutside rows already forwarded at eachDstep; 96rowcombinedmean.",
+    "objective": "CE(known64)+0.1*UniformCE(OE64)+1.0*(2.0**2)*mean_96 KL(softmax(B(x)/2.0) || softmax(E(x)/2.0)).",
+    "coefficient": 1.0,
+    "temperature": 2.0,
+    "normalization": "Sumover20classes perrow, thenmeanover96source rows; equal48known/48outside.",
+    "teacher_inputs": "Exactly same clipped500ms and fixedSIZE sourcearrays as paired student; deterministicB eval targets. Studentusesexistingtraining forwards, so no extra dropout draw stream.",
+    "target_record": "Hashsource schedules andfrozenBweights; savecached logits identity beforeoptimizer, confirmweightsunchanged."
+  },
+  "decision": {
+    "original_D_confirmation": "Remainsfailed; no reinterpretation ofD42/43/44 guards.",
+    "question_specific": "Eisnewsource-preservationquestion; do not demand a strictlocalunknown decrease forseed44 whenC/Dalreadyrejectalllocal.",
+    "diagnostic_progress": "VersusD, everyseed mustretain nativeold/newcorrectaccept andargmax counts within1 each; sourcecorrectaccepts mustnotfall andsourceunknownaccepts mustnotrise separatelyMay/QUIC. Atleastone failed43/44 source projectguard mustrecover; reporteachseed andBanchorerrors.",
+    "project_safety": "Also apply unchangedoriginalB-to-candidate projectguard toEperseed andreporteach failure, plus localoutsidecounts no worse thanD separatelyold6/newOE6/Bing2.",
+    "adoption": "No adoptionornewfinaltest merelyfromdiagnosticprogress. Candidatefreeze requires all3 originalprojectguards andallabovepreservationconditions; then registerfresh independenttest. Nochoosebestseed."
+  },
+  "scope_limits": [
+    "Allsameobserveddevelopmentinputs; no additionalsample generalization claim.",
+    "Btargets can preserveB mistakes. Benefits onnewreferenceoutside distributions are not guaranteed.",
+    "Onlyonecoefficient/temperaturechoice, nohyperparametergrid.",
+    "Design is pending implementation and execution registration; noE checkpoint exists."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "pid": 6882,
+  "args": [
+    "/usr/bin/python3",
+    "-u",
+    "/content/large_teacher_20261004/run_experiment.py",
+    "--root",
+    "/content/large_teacher_20261004",
+    "--device",
+    "cuda",
+    "--public-checkpoint",
+    "/content/large_teacher_20261004/public.pth",
+    "--pretrain-epochs",
+    "30",
+    "--finetune-epochs",
+    "50",
+    "--student-epochs",
+    "60",
+    "--batch",
+    "512"
+  ],
+  "started_unix": 1791100759.6156032,
+  "gpu": "NVIDIA A100-SXM4-40GB"
+}

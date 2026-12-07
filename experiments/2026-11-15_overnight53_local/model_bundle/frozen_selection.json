@@ -1,0 +1,247 @@
+{
+  "created_utc": "2026-11-14T23:53:51.122039+00:00",
+  "primary": {
+    "no_ipt": "mlp30_graph_no_s815",
+    "with_ipt": "mlp30_graph_mixed_with_s815"
+  },
+  "singles": {
+    "single_no_ipt": "public_trainbn_mlp_medium30k_no_ipt_s815",
+    "single_with_ipt": "public_trainbn_mlp_medium30k_with_ipt_s815"
+  },
+  "reason": "전체 selection에서 시간 제외 CNN+Graph는85.4146%로 단일CNN85.1459%보다0.2687%p 높아 선택했다. 시간 포함 최고clean은 두 구성원 모두IPT를 쓰는86.6317%였지만,0.0288%p 차이의86.6029%(IPT CNN75%+no-IPT Graph25%)를07:20에 정한0.2%p 이내 동일비용 후보의 no-IPT 보조 우선 방침으로 선택했다. 단일 대안은 같은3만cap·48k update MLP CNN 쌍(제외85.1459%,포함86.3939%)이다. 이 모든 수치는 selection이며 최종test를 보고 선택을 바꾸지 않는다.",
+  "candidates": [
+    {
+      "run": "mlp30_graph_no_s815",
+      "run_path": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/ensembles/mlp30_graph_no_s815",
+      "checkpoint_sha256": "745ba7b663f50f580b3606336d18469a6cbf54f3c8d440570941d90f58fdae50",
+      "bias_file": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/full_selection/mlp30_graph_no_s815/length_bias.json",
+      "bias_sha256": "5465ad4d1ca11103be3ee51f04cfe13245632d744377d2699a367438848b9cc2",
+      "data_manifest_sha256": "f96d150b460587ee2627f9ed68edb7c62baeaa34273f4280a4db87ff07595fd5",
+      "selection_macro_f1": 0.8541462442626835,
+      "decision": "length"
+    },
+    {
+      "run": "mlp30_graph_mixed_with_s815",
+      "run_path": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/ensembles/mlp30_graph_mixed_with_s815",
+      "checkpoint_sha256": "5cfe238d95057d1a39c8541197bd714aa678f9313c8fda752b22197c8e8a7c35",
+      "bias_file": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/full_selection/mlp30_graph_mixed_with_s815/length_bias.json",
+      "bias_sha256": "c6e1fdc588fa0a70aaec254285b2f45f9ab8f6250faaa5abce0cc45d471f42e4",
+      "data_manifest_sha256": "f96d150b460587ee2627f9ed68edb7c62baeaa34273f4280a4db87ff07595fd5",
+      "selection_macro_f1": 0.8660292180418232,
+      "decision": "length"
+    },
+    {
+      "run": "public_trainbn_mlp_medium30k_no_ipt_s815",
+      "run_path": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/runs/public_trainbn_mlp_medium30k_no_ipt_s815",
+      "checkpoint_sha256": "7b986758596eece1d271c3594a033b4fd9e58f363945f04322fcbe7fdbe1dd15",
+      "bias_file": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/full_selection/public_trainbn_mlp_medium30k_no_ipt_s815/selected_bias.json",
+      "bias_sha256": "c6e326f78968a6a67e4165b9a05ec5709b28bc445cc4b7b989d71d237e3bfc0e",
+      "data_manifest_sha256": "f96d150b460587ee2627f9ed68edb7c62baeaa34273f4280a4db87ff07595fd5",
+      "selection_macro_f1": 0.8514594902878794,
+      "decision": "class"
+    },
+    {
+      "run": "public_trainbn_mlp_medium30k_with_ipt_s815",
+      "run_path": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/runs/public_trainbn_mlp_medium30k_with_ipt_s815",
+      "checkpoint_sha256": "d5d99f571123208d2831bc7ba86cf8a946d7edcc119d964e8bbb3f081e9ea9c1",
+      "bias_file": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/full_selection/public_trainbn_mlp_medium30k_with_ipt_s815/length_bias.json",
+      "bias_sha256": "34270b3907ee9399f9d9ced56e711dfe13242cd72f95376f309f70b741184d03",
+      "data_manifest_sha256": "f96d150b460587ee2627f9ed68edb7c62baeaa34273f4280a4db87ff07595fd5",
+      "selection_macro_f1": 0.8639385281396227,
+      "decision": "length"
+    },
+    {
+      "run": "base_no_ipt_s815",
+      "run_path": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/runs/base_no_ipt_s815",
+      "checkpoint_sha256": "169e1c23f012c7f5be4bc2e0ad9e741c579719e10aa493d0cf72da4bfa58798f",
+      "bias_file": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/full_selection/base_no_ipt_s815/length_bias.json",
+      "bias_sha256": "c5365ee07868d74458c8a0f2dc95a6f30e2b63fce9f976fe8a72f74f9e83ab11",
+      "data_manifest_sha256": "f96d150b460587ee2627f9ed68edb7c62baeaa34273f4280a4db87ff07595fd5",
+      "selection_macro_f1": 0.7292368449634871,
+      "decision": "length"
+    },
+    {
+      "run": "base_with_ipt_s815",
+      "run_path": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/runs/base_with_ipt_s815",
+      "checkpoint_sha256": "a628406034a5fac66794b3d6ee0835941a893b0eff67eb3855445b0edb184fb2",
+      "bias_file": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/full_selection/base_with_ipt_s815/length_bias.json",
+      "bias_sha256": "9d903a9adf463104aa80f9e556353ff2c0db5e93c55eab7c114a1e290ed3f355",
+      "data_manifest_sha256": "f96d150b460587ee2627f9ed68edb7c62baeaa34273f4280a4db87ff07595fd5",
+      "selection_macro_f1": 0.7436010694127755,
+      "decision": "length"
+    },
+    {
+      "run": "mlp_no_ipt_s815",
+      "run_path": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/runs/mlp_no_ipt_s815",
+      "checkpoint_sha256": "36417d46456670872c886ad1b15fba8bfc3eea17428f5001a2315fbf4d2d820c",
+      "bias_file": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/full_selection/mlp_no_ipt_s815/length_bias.json",
+      "bias_sha256": "267efcd2f30c73664f4f6e30edfc3ec2e036f1f80bee75c8aafc84c3f181c594",
+      "data_manifest_sha256": "f96d150b460587ee2627f9ed68edb7c62baeaa34273f4280a4db87ff07595fd5",
+      "selection_macro_f1": 0.7432610523055164,
+      "decision": "length"
+    },
+    {
+      "run": "mlp_with_ipt_s815",
+      "run_path": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/runs/mlp_with_ipt_s815",
+      "checkpoint_sha256": "68f10c4ff936acfdd052b5551fcd8ad27bf2e7724f34967c3d1dfac58223794d",
+      "bias_file": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/full_selection/mlp_with_ipt_s815/length_bias.json",
+      "bias_sha256": "ef6599de995dbd6ac9f3585706f0ae31e26d283e83ffbef90eec300297102074",
+      "data_manifest_sha256": "f96d150b460587ee2627f9ed68edb7c62baeaa34273f4280a4db87ff07595fd5",
+      "selection_macro_f1": 0.7637283056161746,
+      "decision": "length"
+    },
+    {
+      "run": "position_no_ipt_s815",
+      "run_path": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/runs/position_no_ipt_s815",
+      "checkpoint_sha256": "f976f1bee99ee749c30d894706bee4262b6faa65ad85ebab73ebfd21f1cd0565",
+      "bias_file": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/full_selection/position_no_ipt_s815/length_bias.json",
+      "bias_sha256": "8986568f336a5fc31efe172c0911bf186221cb799342863b161d501c72604403",
+      "data_manifest_sha256": "f96d150b460587ee2627f9ed68edb7c62baeaa34273f4280a4db87ff07595fd5",
+      "selection_macro_f1": 0.7463644065800928,
+      "decision": "length"
+    },
+    {
+      "run": "position_with_ipt_s815",
+      "run_path": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/runs/position_with_ipt_s815",
+      "checkpoint_sha256": "117cacdb0a40e51bd51d53beff19a908489b2e2325dbb049b7f99630ac7521a1",
+      "bias_file": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/full_selection/position_with_ipt_s815/length_bias.json",
+      "bias_sha256": "fd598c62505057ce64e627ec4833f866e4511d4ab735fbf4336df2ceb3e85726",
+      "data_manifest_sha256": "f96d150b460587ee2627f9ed68edb7c62baeaa34273f4280a4db87ff07595fd5",
+      "selection_macro_f1": 0.7576544138142092,
+      "decision": "length"
+    },
+    {
+      "run": "random_no_ipt_s815",
+      "run_path": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/runs/random_no_ipt_s815",
+      "checkpoint_sha256": "9b6cd22587c32011f362b36ca55637b06767d72996e48b040f8e0b66e1e63e79",
+      "bias_file": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/full_selection/random_no_ipt_s815/length_bias.json",
+      "bias_sha256": "b754f2fcd00ca410fe8bffea5a1815d6c4270fe523aae6945cba46633b07c6bd",
+      "data_manifest_sha256": "f96d150b460587ee2627f9ed68edb7c62baeaa34273f4280a4db87ff07595fd5",
+      "selection_macro_f1": 0.7315308962413332,
+      "decision": "length"
+    },
+    {
+      "run": "random_with_ipt_s815",
+      "run_path": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/runs/random_with_ipt_s815",
+      "checkpoint_sha256": "58d989037a15967ad79d7018e96a2304573bc8adff2fdd57dbb2c0c90424994b",
+      "bias_file": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/full_selection/random_with_ipt_s815/length_bias.json",
+      "bias_sha256": "08e16297e85e86c47efdd75d6d6aad73ef47494a49acf7163c5744b65e9a5a6f",
+      "data_manifest_sha256": "f96d150b460587ee2627f9ed68edb7c62baeaa34273f4280a4db87ff07595fd5",
+      "selection_macro_f1": 0.7431664783318215,
+      "decision": "length"
+    },
+    {
+      "run": "hard_no_ipt_s815",
+      "run_path": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/runs/hard_no_ipt_s815",
+      "checkpoint_sha256": "0bc752508b0545bc7942dc5277de50be11d31c97546a0b5e09409dcc49715af3",
+      "bias_file": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/full_selection/hard_no_ipt_s815/length_bias.json",
+      "bias_sha256": "15e0c32f892d6f44c9cac6fed7677ce39b7ec626db017bbd84e147a66c6392cb",
+      "data_manifest_sha256": "f96d150b460587ee2627f9ed68edb7c62baeaa34273f4280a4db87ff07595fd5",
+      "selection_macro_f1": 0.7166909039134973,
+      "decision": "length"
+    },
+    {
+      "run": "hard_with_ipt_s815",
+      "run_path": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/runs/hard_with_ipt_s815",
+      "checkpoint_sha256": "afaaaccb59c6eea7d4c9d4580724f308e6e3a719900e28c5d0bc71a477b1e5ff",
+      "bias_file": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/full_selection/hard_with_ipt_s815/length_bias.json",
+      "bias_sha256": "c77f4af77cbba058aed527ce8e62333f63e189dc3eb58124d91ecfdf2b79b248",
+      "data_manifest_sha256": "f96d150b460587ee2627f9ed68edb7c62baeaa34273f4280a4db87ff07595fd5",
+      "selection_macro_f1": 0.7308954585669665,
+      "decision": "length"
+    },
+    {
+      "run": "scratchcnn_medium30k_no_ipt_s815",
+      "run_path": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/runs/scratchcnn_medium30k_no_ipt_s815",
+      "checkpoint_sha256": "81c951f21f254a8cdd173d1ef8b91e3dc52ad234a7d052f4dca63e6fb5fb0b02",
+      "bias_file": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/full_selection/scratchcnn_medium30k_no_ipt_s815/length_bias.json",
+      "bias_sha256": "65cd176df89200d5f3dba6fbfff74570011e264790bee576b1fa64aa2a59b073",
+      "data_manifest_sha256": "f96d150b460587ee2627f9ed68edb7c62baeaa34273f4280a4db87ff07595fd5",
+      "selection_macro_f1": 0.8386291879200447,
+      "decision": "length"
+    },
+    {
+      "run": "scratchcnn_medium30k_with_ipt_s815",
+      "run_path": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/runs/scratchcnn_medium30k_with_ipt_s815",
+      "checkpoint_sha256": "6665e15b48fd1a0dd18f015d0ce156aeaa3beff37d7e782392cde50e59d40b1a",
+      "bias_file": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/full_selection/scratchcnn_medium30k_with_ipt_s815/length_bias.json",
+      "bias_sha256": "2df428651fcd9e9b98f065ec54a813b36883e968ca71873e6d0200604c5ef1b2",
+      "data_manifest_sha256": "f96d150b460587ee2627f9ed68edb7c62baeaa34273f4280a4db87ff07595fd5",
+      "selection_macro_f1": 0.8469617939824519,
+      "decision": "length"
+    },
+    {
+      "run": "public_trainbn_medium30k_no_ipt_s815",
+      "run_path": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/runs/public_trainbn_medium30k_no_ipt_s815",
+      "checkpoint_sha256": "ad9dc5757408c95b72291d2d40f5aab749a8fc8b90967831bacbbf7771a88f72",
+      "bias_file": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/full_selection/public_trainbn_medium30k_no_ipt_s815/selected_bias.json",
+      "bias_sha256": "422b4a0606a4e2c0e4d0f2991e86581276231391e5cac59bad0a0abf31901684",
+      "data_manifest_sha256": "f96d150b460587ee2627f9ed68edb7c62baeaa34273f4280a4db87ff07595fd5",
+      "selection_macro_f1": 0.8425714201292969,
+      "decision": "class"
+    },
+    {
+      "run": "public_trainbn_medium30k_with_ipt_s815",
+      "run_path": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/runs/public_trainbn_medium30k_with_ipt_s815",
+      "checkpoint_sha256": "2f45bfb167c7c7826ea067cf455b19b60165075ca9f360a4bb8d5e27a8043bf1",
+      "bias_file": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/full_selection/public_trainbn_medium30k_with_ipt_s815/length_bias.json",
+      "bias_sha256": "4af85f15a6fb545e040b75f7665d5c7a9d96e168c8279b7f6e0b17a19fd53b1a",
+      "data_manifest_sha256": "f96d150b460587ee2627f9ed68edb7c62baeaa34273f4280a4db87ff07595fd5",
+      "selection_macro_f1": 0.8555608979899165,
+      "decision": "length"
+    }
+  ],
+  "metric": "Unweighted mean of 53 class F1 values on all natural-frequency test rows; zero_division=0",
+  "cohort": "All 12 months mixed, label-blind exact canonical SIZE/DIR input-group holdout",
+  "test_not_scored_at_freeze": true,
+  "calibration_ablations": [
+    {
+      "run": "base_no_ipt_s815",
+      "variants": [
+        "raw_argmax",
+        "training_prior",
+        "selected_decision"
+      ],
+      "prior_file": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/runs/base_no_ipt_s815/best_metrics.json",
+      "prior_sha256": "93b7d9a9835be0c89388683dada2d12778f9b5e24dc333e848afcc575b560946"
+    },
+    {
+      "run": "base_with_ipt_s815",
+      "variants": [
+        "raw_argmax",
+        "training_prior",
+        "selected_decision"
+      ],
+      "prior_file": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/runs/base_with_ipt_s815/best_metrics.json",
+      "prior_sha256": "03c1ff9d2d330fdbd42eeb4a9febef1112bbcc74176de350b0ed0c470276602f"
+    }
+  ],
+  "stress_conditions": {
+    "base": [
+      "clean",
+      "scale0.25",
+      "scale0.5",
+      "scale2",
+      "scale4",
+      "flow_lognormal0.5",
+      "packet_lognormal0.5",
+      "packet_lognormal1"
+    ],
+    "measurement": [
+      "clean",
+      "scale0.25_roundms",
+      "scale4_roundms",
+      "additive_ms0.5",
+      "additive_ms2",
+      "additive_ms10"
+    ]
+  },
+  "stress_reason": "Before any final test scoring, sufficient remaining runtime allowed the full 8+6 conditions already explored on selection probes. No-IPT outputs may reuse clean results only after architecture/input invariance and 4096-row actual-forward checks.",
+  "source_sha256": {
+    "core.py": "f6717ba16f17ac97064b26c119b877d3b950e00b5376d8731cc11962a4e44c4f",
+    "evaluate.py": "1df427039dc835edb5ece9a5fdb9d0d1ad3916a05995f66dcca1c344832aabf3",
+    "stress.py": "014385ef16012f6d392f91b54b55ec75ddaf6adf9276c577ebecbebe3e78f6f7",
+    "bundle_predict.py": "167ea4c374e104031eb756a71d045adc048c3d1280c1f5ec8b04063078b1ac72"
+  },
+  "rule": "Do not select a new model, bias, threshold or blend weight after observing test results."
+}

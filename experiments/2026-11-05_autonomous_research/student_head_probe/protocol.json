@@ -1,0 +1,276 @@
+{
+  "created_utc": "2026-11-04T16:20:06.783269+00:00",
+  "state": "frozen_before_feature_extraction",
+  "classes": [
+    "google-www",
+    "google-play",
+    "google-services",
+    "google-gstatic",
+    "google-usercontent",
+    "google-authentication",
+    "google-fonts",
+    "google-drive",
+    "google-docs",
+    "google-photos",
+    "google-translate",
+    "youtube",
+    "google-hangouts",
+    "google-ads",
+    "google-safebrowsing",
+    "google-recaptcha",
+    "google-imasdk",
+    "google-calendar",
+    "google-autofill",
+    "firebase-crashlytics"
+  ],
+  "jobs": {
+    "e2_long_january_s401": {
+      "job": {
+        "variant": "ce",
+        "max_updates": 10000,
+        "warmup_updates": 500,
+        "eval_every": 500,
+        "checkpoint_every": 2500,
+        "batch_size": 128,
+        "lr": 0.003,
+        "weight_decay": 0.0001,
+        "gamma": 1.0,
+        "jitter": true,
+        "selection_metric": "uniform_macro_f1",
+        "id": "e2_long_january_s401",
+        "seed": 401,
+        "train_path": "inputs/e2_january_s401.npz",
+        "validation_path": "inputs/e2_validation_march_late.npz"
+      },
+      "checkpoint": "recovered_e2_long/e2_long_results/e2_long_january_s401/best.pt",
+      "checkpoint_sha256": "44feab928c4b20cb21f6730b4c10a9c8073c9a478d19ba6f6fe7371630ca10ce",
+      "metrics": "recovered_e2_long/e2_long_results/e2_long_january_s401/metrics.json",
+      "metrics_sha256": "2647d89f4868db4f07f8fc031e58b41f75a937f2f031ec85834308a46f068b98",
+      "selected_updates": 9000,
+      "parameters": 32956,
+      "support_sha256": "e948159dd97ee7678fb893fcefe3e3a17ef912ca31cf64f0a4b4534e00e36479"
+    },
+    "e2_long_march_s401": {
+      "job": {
+        "variant": "ce",
+        "max_updates": 10000,
+        "warmup_updates": 500,
+        "eval_every": 500,
+        "checkpoint_every": 2500,
+        "batch_size": 128,
+        "lr": 0.003,
+        "weight_decay": 0.0001,
+        "gamma": 1.0,
+        "jitter": true,
+        "selection_metric": "uniform_macro_f1",
+        "id": "e2_long_march_s401",
+        "seed": 401,
+        "train_path": "inputs/e2_march_s401.npz",
+        "validation_path": "inputs/e2_validation_march_late.npz"
+      },
+      "checkpoint": "recovered_e2_long/e2_long_results/e2_long_march_s401/best.pt",
+      "checkpoint_sha256": "06a9f0e6d19772def8fc3a6aabbf2859b6d36026ae429bdc98938649193ba1bf",
+      "metrics": "recovered_e2_long/e2_long_results/e2_long_march_s401/metrics.json",
+      "metrics_sha256": "3fe9622017fdf33182084a4b98baffe3965ff9590f88fd4d04bf669bd0f0d68e",
+      "selected_updates": 8000,
+      "parameters": 32956,
+      "support_sha256": "81957662b21176b5f31712bab1103ea54201bcbf42a354005693ffaf708bf42b"
+    },
+    "e2_long_q1mix_s401": {
+      "job": {
+        "variant": "ce",
+        "max_updates": 10000,
+        "warmup_updates": 500,
+        "eval_every": 500,
+        "checkpoint_every": 2500,
+        "batch_size": 128,
+        "lr": 0.003,
+        "weight_decay": 0.0001,
+        "gamma": 1.0,
+        "jitter": true,
+        "selection_metric": "uniform_macro_f1",
+        "id": "e2_long_q1mix_s401",
+        "seed": 401,
+        "train_path": "inputs/e2_q1mix_s401.npz",
+        "validation_path": "inputs/e2_validation_march_late.npz"
+      },
+      "checkpoint": "recovered_e2_long/e2_long_results/e2_long_q1mix_s401/best.pt",
+      "checkpoint_sha256": "93f51794c6cb70d4f17d5f1dd58281d7de46db08a19f505bfc4e2d3d76079fb1",
+      "metrics": "recovered_e2_long/e2_long_results/e2_long_q1mix_s401/metrics.json",
+      "metrics_sha256": "c8eaada5251fe560c59e003b38af088911921798d27d94c13cbaeb0a3bbd6a29",
+      "selected_updates": 9000,
+      "parameters": 32956,
+      "support_sha256": "bd63721dd7a1b88242313ebc79ecbf8b51b9500febee70c407da5ca6f44bd9ae"
+    },
+    "e2_long_january_s402": {
+      "job": {
+        "variant": "ce",
+        "max_updates": 10000,
+        "warmup_updates": 500,
+        "eval_every": 500,
+        "checkpoint_every": 2500,
+        "batch_size": 128,
+        "lr": 0.003,
+        "weight_decay": 0.0001,
+        "gamma": 1.0,
+        "jitter": true,
+        "selection_metric": "uniform_macro_f1",
+        "id": "e2_long_january_s402",
+        "seed": 402,
+        "train_path": "inputs/e2_january_s402.npz",
+        "validation_path": "inputs/e2_validation_march_late.npz"
+      },
+      "checkpoint": "recovered_e2_long/e2_long_results/e2_long_january_s402/best.pt",
+      "checkpoint_sha256": "c6af4412854eb77f175a3173a371fc22b2438b7304949111e046727a3af5dbb0",
+      "metrics": "recovered_e2_long/e2_long_results/e2_long_january_s402/metrics.json",
+      "metrics_sha256": "01f20c8c82f3480ec24a55940eadf714eee21d200ec4470c3e2c1f23ba156dc5",
+      "selected_updates": 5000,
+      "parameters": 32956,
+      "support_sha256": "a70c29479313979ff3aa3ace7db358599a51975b244f093e313a9035b25e8294"
+    },
+    "e2_long_march_s402": {
+      "job": {
+        "variant": "ce",
+        "max_updates": 10000,
+        "warmup_updates": 500,
+        "eval_every": 500,
+        "checkpoint_every": 2500,
+        "batch_size": 128,
+        "lr": 0.003,
+        "weight_decay": 0.0001,
+        "gamma": 1.0,
+        "jitter": true,
+        "selection_metric": "uniform_macro_f1",
+        "id": "e2_long_march_s402",
+        "seed": 402,
+        "train_path": "inputs/e2_march_s402.npz",
+        "validation_path": "inputs/e2_validation_march_late.npz"
+      },
+      "checkpoint": "recovered_e2_long/e2_long_results/e2_long_march_s402/best.pt",
+      "checkpoint_sha256": "81e1a9cad5b98028ff27249a2fa3bc11f1bf057f119624823b3c90f7af55337b",
+      "metrics": "recovered_e2_long/e2_long_results/e2_long_march_s402/metrics.json",
+      "metrics_sha256": "b474f68577c3638a2fcd7601e807b5c2b5dd466575854ebfb03bcaa7e6e2d84e",
+      "selected_updates": 9000,
+      "parameters": 32956,
+      "support_sha256": "2491909ac54dbe7e6cbda84bef1413e06b529f4ab2c4bf1daee7d2f9083776f8"
+    },
+    "e2_long_q1mix_s402": {
+      "job": {
+        "variant": "ce",
+        "max_updates": 10000,
+        "warmup_updates": 500,
+        "eval_every": 500,
+        "checkpoint_every": 2500,
+        "batch_size": 128,
+        "lr": 0.003,
+        "weight_decay": 0.0001,
+        "gamma": 1.0,
+        "jitter": true,
+        "selection_metric": "uniform_macro_f1",
+        "id": "e2_long_q1mix_s402",
+        "seed": 402,
+        "train_path": "inputs/e2_q1mix_s402.npz",
+        "validation_path": "inputs/e2_validation_march_late.npz"
+      },
+      "checkpoint": "recovered_e2_long/e2_long_results/e2_long_q1mix_s402/best.pt",
+      "checkpoint_sha256": "8c6b80a4b440fa37a98ba101229dc2b78c4f01f9b10f7a58858d3734ae462bf7",
+      "metrics": "recovered_e2_long/e2_long_results/e2_long_q1mix_s402/metrics.json",
+      "metrics_sha256": "e1f744f9d5416648b4bd907ab383885fbcccd7ec6849d6cbebb54f97fa270d7f",
+      "selected_updates": 6000,
+      "parameters": 32956,
+      "support_sha256": "b59b86b2735292e1807e0289d68129b8763d6f03f52d30a48298cc64a96a8a47"
+    }
+  },
+  "populations": {
+    "march_late_validation": {
+      "source": "inputs/e2_validation_march_late.npz",
+      "sha256": "c4f175c32ba386b553033aa12ee13f880b1882cce940a96f75af8b9faff7c31c",
+      "source_root": "HERE"
+    },
+    "202501": {
+      "source": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202501.npz",
+      "sha256": "df0379135bb43d366ede5ac53e4097f669845b5e09ab31ca2eeb456eab4d7c7e",
+      "source_root": "ROOT"
+    },
+    "202504": {
+      "source": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202504.npz",
+      "sha256": "a3b79fb3b318f5be3a881c8a915463ef00988e37779ae204549e9fd6f3142e39",
+      "source_root": "ROOT"
+    },
+    "202505": {
+      "source": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202505.npz",
+      "sha256": "05ab26c2fde1877e7598b147d3013cbd7e1a22d004e65ed089149e2fae16265d",
+      "source_root": "ROOT"
+    }
+  },
+  "e4_protocol_sha256": "f90b9e8befaaa324e3dc624bf03cddd450d6097f3cbdcff656fe264706a4af61",
+  "e4_verification_sha256": "1bc20c69a7de1e8f5109c5872702916e4aeb9d90bb723c4d4054acb5ffbff5ef",
+  "long_protocol_sha256": "93137b26a0524c3629a506da88afbf3a2b5ff5a70441ccff323122d05cc5478a",
+  "feature": {
+    "dimension": 64,
+    "source": "Pooled masked global mean passed into existing model.head. Verify forward-pre-hook against Identity-head copy, then use unchanged forward with Identity head.",
+    "normalization": "L2 after original pooled features; zero vectors remain zero.",
+    "encoder_updates": 0,
+    "checkpoint_selection": "Already selected E2 long10000 checkpoints; no new selection."
+  },
+  "methods": [
+    "student_original_head",
+    "student64_1nn",
+    "public448_1nn"
+  ],
+  "nearest": {
+    "k": 1,
+    "distance": "Cosine dot product after L2 normalization; same existing nearest helper",
+    "support": "Exactly same3847 train IDs/class budgets as original student and public448 comparator.",
+    "ties": "ascending source ID; first exact maximum"
+  },
+  "original_predictions": "Reuse verified CPU predictions in e2_evaluation/long10000 after checkpoint/source SHA and all-row head parity checks.",
+  "public_predictions": "Reuse E4 fixed public448_1nn predictions for same period/seed/support/query after source SHA/ID/y checks.",
+  "execution": {
+    "device": "cpu",
+    "torch_threads": 2,
+    "interop_threads": 1,
+    "nnpack_enabled": false,
+    "encoding_batch": 512,
+    "query_batch": 512,
+    "new_labels": 0,
+    "new_neural_fits": 0,
+    "new_heads": 0
+  },
+  "benchmark": {
+    "queries": "First5 per class in common March validation:100fixed actual flows",
+    "warmup": 10,
+    "rounds": 2,
+    "components": [
+      "encoder_pool64_normalize",
+      "resident_cosine_search",
+      "encoder_plus_search"
+    ],
+    "excludes": [
+      "packet observation",
+      "disk IO",
+      "model load",
+      "support feature encoding",
+      "RSS"
+    ]
+  },
+  "code_sha256": {
+    "experiments/2026-11-05_autonomous_research/student_head_probe.py": "1c918b2108418862f1a53f513eed82f970ce802f8cb117bf7b287222526cc344",
+    "experiments/2026-11-05_autonomous_research/models.py": "0815313606e8d06d93b053a3358b6001e81046a73e050e9713af15cf33262680",
+    "experiments/2026-11-02_student_followup/knn_evaluation.py": "8f4c18351228ac8cc1c97f2aa47b9c9e38eecdca1a0a85bc18254904ad68b27e"
+  },
+  "environment": {
+    "torch": "2.14.0",
+    "numpy": "2.5.3",
+    "python": "3.12.14",
+    "machine": "arm64"
+  },
+  "limitations": [
+    "Student64 1NN was explored previously. This new comparison fixes freshness,budget,hybrid architecture and long10000 training, rather than claiming a new method.",
+    "1NN changes normalization,distance,decoder complexity and retention of training examples; a failure to close the gap does not prove no decoder can use the representation.",
+    "Public448 backbone has external pretraining; this is an information/representation package comparison, not architecture alone.",
+    "3847 fitting/support labels exclude original curation and validation label access; no low-total-annotation claim.",
+    "All periods and prior E2/E4 outcomes were inspected; exploratory head diagnosis, not blind confirmation.",
+    "Two support/model seeds share evaluation rows; SD is not an independent-environment confidence interval."
+  ]
+}

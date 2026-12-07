@@ -1,0 +1,14 @@
+{
+  "bytes": 841376,
+  "full_dev_accuracy": 0.9276583333333334,
+  "full_dev_macro_f1": 0.8542763274725469,
+  "parent": "distilled_tuned_boundary",
+  "pilot": {
+    "tag": "distilled_tuned_boundary_bits_group_crossentropy288",
+    "average": 2.88,
+    "bytes": 841376,
+    "acc": 0.9271428571428572,
+    "f1": 0.8057894165241607
+  },
+  "mode": "crossentropy"
+}

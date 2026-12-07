@@ -1,0 +1,893 @@
+{
+  "cohort": "already inspected original reference4327793",
+  "method": "For each class independently, sort exact-input groups by positive fraction and maximize binary F1 over prefixes. Average of independent optima is optimistic for mutually-exclusive53-way predictions.",
+  "limitations": [
+    "Uses true reference labels; cannot be deployed or counted toward90goal.",
+    "Optima for different classes may be incompatible.",
+    "Hash equality treated as input equality (128bit cryptographic hash).",
+    "Continuous timing makes inputs unique without proving generalizable predictive value.",
+    "Finite observed-reference bound, not a population bound or external-domain guarantee."
+  ],
+  "tracks": {
+    "first30_no_ipt": {
+      "optimistic_macro_bound": 0.9798273484181312,
+      "ambiguity_rows_pct": 3.4848247131967724,
+      "unique_inputs": 3936043,
+      "services": {
+        "default-background": {
+          "optimistic_binary_f1_bound": 0.993902528027091,
+          "current_model_f1": 0.9368702963696548
+        },
+        "google-www": {
+          "optimistic_binary_f1_bound": 0.9889793934220199,
+          "current_model_f1": 0.8657262140188969
+        },
+        "google-play": {
+          "optimistic_binary_f1_bound": 0.9955194194067937,
+          "current_model_f1": 0.9454183437693605
+        },
+        "google-services": {
+          "optimistic_binary_f1_bound": 0.9943181818181818,
+          "current_model_f1": 0.9341481598800938
+        },
+        "google-gstatic": {
+          "optimistic_binary_f1_bound": 0.9810824922286422,
+          "current_model_f1": 0.847798109997725
+        },
+        "google-usercontent": {
+          "optimistic_binary_f1_bound": 0.9926634462608103,
+          "current_model_f1": 0.918655195713822
+        },
+        "google-authentication": {
+          "optimistic_binary_f1_bound": 0.9795448911804076,
+          "current_model_f1": 0.8647131400370142
+        },
+        "google-conncheck": {
+          "optimistic_binary_f1_bound": 0.998324958123953,
+          "current_model_f1": 0.9832214765100671
+        },
+        "google-fonts": {
+          "optimistic_binary_f1_bound": 0.9499733105583431,
+          "current_model_f1": 0.7493087433894392
+        },
+        "google-drive": {
+          "optimistic_binary_f1_bound": 0.963333784332296,
+          "current_model_f1": 0.5206329506670804
+        },
+        "google-docs": {
+          "optimistic_binary_f1_bound": 0.9790746784411596,
+          "current_model_f1": 0.6671897769308374
+        },
+        "google-photos": {
+          "optimistic_binary_f1_bound": 0.9789208106128429,
+          "current_model_f1": 0.868766629473865
+        },
+        "google-colab": {
+          "optimistic_binary_f1_bound": 0.9972144846796658,
+          "current_model_f1": 0.8898550724637682
+        },
+        "google-translate": {
+          "optimistic_binary_f1_bound": 0.9751651856915015,
+          "current_model_f1": 0.640212882523284
+        },
+        "youtube": {
+          "optimistic_binary_f1_bound": 0.9844389797633949,
+          "current_model_f1": 0.8712304025951172
+        },
+        "google-hangouts": {
+          "optimistic_binary_f1_bound": 0.9911238563430288,
+          "current_model_f1": 0.8333820520315697
+        },
+        "google-ads": {
+          "optimistic_binary_f1_bound": 0.9871764417911744,
+          "current_model_f1": 0.8819183768448418
+        },
+        "google-safebrowsing": {
+          "optimistic_binary_f1_bound": 0.9958872881953421,
+          "current_model_f1": 0.9414657436142277
+        },
+        "google-recaptcha": {
+          "optimistic_binary_f1_bound": 0.9973285841495992,
+          "current_model_f1": 0.8635609162332633
+        },
+        "google-pay": {
+          "optimistic_binary_f1_bound": 0.9887313704107598,
+          "current_model_f1": 0.8903154805575936
+        },
+        "google-imasdk": {
+          "optimistic_binary_f1_bound": 0.894127732533219,
+          "current_model_f1": 0.517908787541713
+        },
+        "google-calendar": {
+          "optimistic_binary_f1_bound": 0.9854658142326698,
+          "current_model_f1": 0.884217049281915
+        },
+        "google-autofill": {
+          "optimistic_binary_f1_bound": 0.9902489249591182,
+          "current_model_f1": 0.9191392435413295
+        },
+        "firebase-crashlytics": {
+          "optimistic_binary_f1_bound": 0.9960657580441197,
+          "current_model_f1": 0.9581382346774757
+        },
+        "chrome-remotedesktop": {
+          "optimistic_binary_f1_bound": 0.9959349593495935,
+          "current_model_f1": 0.9371196754563894
+        },
+        "facebook-graph": {
+          "optimistic_binary_f1_bound": 0.974218781178912,
+          "current_model_f1": 0.942371256774984
+        },
+        "facebook-media": {
+          "optimistic_binary_f1_bound": 0.9747917666213102,
+          "current_model_f1": 0.8821593255600926
+        },
+        "facebook-web": {
+          "optimistic_binary_f1_bound": 0.9531785186814568,
+          "current_model_f1": 0.8889208150755453
+        },
+        "facebook-connect": {
+          "optimistic_binary_f1_bound": 0.9465364946536494,
+          "current_model_f1": 0.8531005418422637
+        },
+        "facebook-rupload": {
+          "optimistic_binary_f1_bound": 0.9520528814821712,
+          "current_model_f1": 0.8496387424331185
+        },
+        "facebook-messenger": {
+          "optimistic_binary_f1_bound": 0.9821276595744681,
+          "current_model_f1": 0.6070460704607046
+        },
+        "instagram": {
+          "optimistic_binary_f1_bound": 0.9915591740644465,
+          "current_model_f1": 0.9522332841027855
+        },
+        "whatsapp": {
+          "optimistic_binary_f1_bound": 0.9902837155071901,
+          "current_model_f1": 0.9543484203538095
+        },
+        "microsoft-outlook": {
+          "optimistic_binary_f1_bound": 0.9900221729490022,
+          "current_model_f1": 0.9232125681308112
+        },
+        "microsoft-substrate": {
+          "optimistic_binary_f1_bound": 0.9833759590792839,
+          "current_model_f1": 0.8226034308779011
+        },
+        "tiktok": {
+          "optimistic_binary_f1_bound": 0.9976008582295764,
+          "current_model_f1": 0.9833152093481157
+        },
+        "snapchat": {
+          "optimistic_binary_f1_bound": 0.998422296405138,
+          "current_model_f1": 0.9893806188395855
+        },
+        "unitygames": {
+          "optimistic_binary_f1_bound": 0.9934943288259137,
+          "current_model_f1": 0.9306910773564028
+        },
+        "jsdelivr": {
+          "optimistic_binary_f1_bound": 0.970360824742268,
+          "current_model_f1": 0.9198142803363032
+        },
+        "cloudflare-cdnjs": {
+          "optimistic_binary_f1_bound": 0.9086737035337311,
+          "current_model_f1": 0.754572522330923
+        },
+        "apple-privaterelay": {
+          "optimistic_binary_f1_bound": 0.9995779178249669,
+          "current_model_f1": 0.9980515609323426
+        },
+        "dns-doh": {
+          "optimistic_binary_f1_bound": 0.9976218429212198,
+          "current_model_f1": 0.9810888942423512
+        },
+        "uber": {
+          "optimistic_binary_f1_bound": 0.9939577039274925,
+          "current_model_f1": 0.7980613893376414
+        },
+        "openx": {
+          "optimistic_binary_f1_bound": 0.9817582676238672,
+          "current_model_f1": 0.8416826671321348
+        },
+        "connectad": {
+          "optimistic_binary_f1_bound": 0.9820953731607871,
+          "current_model_f1": 0.7724659109577788
+        },
+        "joinhoney": {
+          "optimistic_binary_f1_bound": 0.9798850574712644,
+          "current_model_f1": 0.7307132459970888
+        },
+        "dm-de": {
+          "optimistic_binary_f1_bound": 0.978601997146933,
+          "current_model_f1": 0.7635327635327636
+        },
+        "revolut": {
+          "optimistic_binary_f1_bound": 0.9925625422582827,
+          "current_model_f1": 0.8733379986004198
+        },
+        "spotify": {
+          "optimistic_binary_f1_bound": 0.9932213044716605,
+          "current_model_f1": 0.9486195300319511
+        },
+        "usercentrics": {
+          "optimistic_binary_f1_bound": 0.8948004836759371,
+          "current_model_f1": 0.4537037037037037
+        },
+        "discord": {
+          "optimistic_binary_f1_bound": 0.98624688618618,
+          "current_model_f1": 0.8662614591482618
+        },
+        "google-background": {
+          "optimistic_binary_f1_bound": 0.9909837662484765,
+          "current_model_f1": 0.9052017115579937
+        },
+        "facebook-background": {
+          "optimistic_binary_f1_bound": 0.9782899131596526,
+          "current_model_f1": 0.9168514600084638
+        }
+      },
+      "seconds": 3.899001667043194
+    },
+    "first30_with_ipt": {
+      "optimistic_macro_bound": 0.9968500036316501,
+      "ambiguity_rows_pct": 0.42000622488182776,
+      "unique_inputs": 4301737,
+      "services": {
+        "default-background": {
+          "optimistic_binary_f1_bound": 0.9992254721966055,
+          "current_model_f1": 0.9370804045112965
+        },
+        "google-www": {
+          "optimistic_binary_f1_bound": 0.9983139874197523,
+          "current_model_f1": 0.8746443137626861
+        },
+        "google-play": {
+          "optimistic_binary_f1_bound": 0.9996959102838493,
+          "current_model_f1": 0.9511851026828458
+        },
+        "google-services": {
+          "optimistic_binary_f1_bound": 0.999466784481905,
+          "current_model_f1": 0.9428016002048759
+        },
+        "google-gstatic": {
+          "optimistic_binary_f1_bound": 0.997252323176191,
+          "current_model_f1": 0.8570415961933904
+        },
+        "google-usercontent": {
+          "optimistic_binary_f1_bound": 0.998937516351036,
+          "current_model_f1": 0.9223459587437797
+        },
+        "google-authentication": {
+          "optimistic_binary_f1_bound": 0.9987255651628335,
+          "current_model_f1": 0.8909917993447822
+        },
+        "google-conncheck": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.9782244556113903
+        },
+        "google-fonts": {
+          "optimistic_binary_f1_bound": 0.9931292854596668,
+          "current_model_f1": 0.762210641134408
+        },
+        "google-drive": {
+          "optimistic_binary_f1_bound": 0.9940389455557027,
+          "current_model_f1": 0.5545134818288394
+        },
+        "google-docs": {
+          "optimistic_binary_f1_bound": 0.9993328885923949,
+          "current_model_f1": 0.6869098712446352
+        },
+        "google-photos": {
+          "optimistic_binary_f1_bound": 0.9988751406074241,
+          "current_model_f1": 0.8772292582062549
+        },
+        "google-colab": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.8988439306358381
+        },
+        "google-translate": {
+          "optimistic_binary_f1_bound": 0.9992467610726122,
+          "current_model_f1": 0.6638401956787607
+        },
+        "youtube": {
+          "optimistic_binary_f1_bound": 0.9986334543458569,
+          "current_model_f1": 0.8748257065939702
+        },
+        "google-hangouts": {
+          "optimistic_binary_f1_bound": 0.9997278170930866,
+          "current_model_f1": 0.851203828323613
+        },
+        "google-ads": {
+          "optimistic_binary_f1_bound": 0.9980535990461917,
+          "current_model_f1": 0.8822649112969304
+        },
+        "google-safebrowsing": {
+          "optimistic_binary_f1_bound": 0.9999061473486626,
+          "current_model_f1": 0.9497177177177177
+        },
+        "google-recaptcha": {
+          "optimistic_binary_f1_bound": 0.9994443827091899,
+          "current_model_f1": 0.8666590099919604
+        },
+        "google-pay": {
+          "optimistic_binary_f1_bound": 0.9996389891696751,
+          "current_model_f1": 0.9430507233107489
+        },
+        "google-imasdk": {
+          "optimistic_binary_f1_bound": 0.9796167957602935,
+          "current_model_f1": 0.533939522097695
+        },
+        "google-calendar": {
+          "optimistic_binary_f1_bound": 0.9995549621717846,
+          "current_model_f1": 0.8951546152334562
+        },
+        "google-autofill": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.9257191406724117
+        },
+        "firebase-crashlytics": {
+          "optimistic_binary_f1_bound": 0.9995084614844463,
+          "current_model_f1": 0.9626247014191373
+        },
+        "chrome-remotedesktop": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.9471544715447154
+        },
+        "facebook-graph": {
+          "optimistic_binary_f1_bound": 0.9915262811756969,
+          "current_model_f1": 0.9442993585807397
+        },
+        "facebook-media": {
+          "optimistic_binary_f1_bound": 0.9967852701233486,
+          "current_model_f1": 0.8916561720234976
+        },
+        "facebook-web": {
+          "optimistic_binary_f1_bound": 0.9837289903079377,
+          "current_model_f1": 0.8925706453823518
+        },
+        "facebook-connect": {
+          "optimistic_binary_f1_bound": 0.9911823853967927,
+          "current_model_f1": 0.8570568159004216
+        },
+        "facebook-rupload": {
+          "optimistic_binary_f1_bound": 0.9844049247606019,
+          "current_model_f1": 0.8529496402877698
+        },
+        "facebook-messenger": {
+          "optimistic_binary_f1_bound": 0.9966442953020134,
+          "current_model_f1": 0.6289752650176679
+        },
+        "instagram": {
+          "optimistic_binary_f1_bound": 0.9997128601825424,
+          "current_model_f1": 0.9563674750021992
+        },
+        "whatsapp": {
+          "optimistic_binary_f1_bound": 0.9990288622149711,
+          "current_model_f1": 0.9583479995306817
+        },
+        "microsoft-outlook": {
+          "optimistic_binary_f1_bound": 0.9986541049798116,
+          "current_model_f1": 0.9200388475234704
+        },
+        "microsoft-substrate": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.8083609271523179
+        },
+        "tiktok": {
+          "optimistic_binary_f1_bound": 0.9998437805116188,
+          "current_model_f1": 0.9840654190503895
+        },
+        "snapchat": {
+          "optimistic_binary_f1_bound": 0.9998690662163748,
+          "current_model_f1": 0.990260143332769
+        },
+        "unitygames": {
+          "optimistic_binary_f1_bound": 0.9999658458280679,
+          "current_model_f1": 0.9358218508910824
+        },
+        "jsdelivr": {
+          "optimistic_binary_f1_bound": 0.9961089494163424,
+          "current_model_f1": 0.9181235064771727
+        },
+        "cloudflare-cdnjs": {
+          "optimistic_binary_f1_bound": 0.9913156752062527,
+          "current_model_f1": 0.7632224949787993
+        },
+        "apple-privaterelay": {
+          "optimistic_binary_f1_bound": 0.9999563191613279,
+          "current_model_f1": 0.99693048011374
+        },
+        "dns-doh": {
+          "optimistic_binary_f1_bound": 0.9992783257156603,
+          "current_model_f1": 0.9829827106758554
+        },
+        "uber": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.8181818181818182
+        },
+        "openx": {
+          "optimistic_binary_f1_bound": 0.9970953874753108,
+          "current_model_f1": 0.8465508037250133
+        },
+        "connectad": {
+          "optimistic_binary_f1_bound": 0.9980548187444739,
+          "current_model_f1": 0.780741910023678
+        },
+        "joinhoney": {
+          "optimistic_binary_f1_bound": 0.9957567185289957,
+          "current_model_f1": 0.7553516819571865
+        },
+        "dm-de": {
+          "optimistic_binary_f1_bound": 0.99581589958159,
+          "current_model_f1": 0.7974882260596546
+        },
+        "revolut": {
+          "optimistic_binary_f1_bound": 0.9993256911665542,
+          "current_model_f1": 0.8797153024911032
+        },
+        "spotify": {
+          "optimistic_binary_f1_bound": 0.9992625159551837,
+          "current_model_f1": 0.9609017558498865
+        },
+        "usercentrics": {
+          "optimistic_binary_f1_bound": 0.9786116322701689,
+          "current_model_f1": 0.4879948085658663
+        },
+        "discord": {
+          "optimistic_binary_f1_bound": 0.9980451690720792,
+          "current_model_f1": 0.871004543362088
+        },
+        "google-background": {
+          "optimistic_binary_f1_bound": 0.9993963011370668,
+          "current_model_f1": 0.9098198406398521
+        },
+        "facebook-background": {
+          "optimistic_binary_f1_bound": 0.9933549325575245,
+          "current_model_f1": 0.9203108074682497
+        }
+      },
+      "seconds": 2.9129569579381496
+    },
+    "whole_flow_no_ipt": {
+      "optimistic_macro_bound": 0.9813486139248332,
+      "ambiguity_rows_pct": 3.064055974950743,
+      "unique_inputs": 3996645,
+      "services": {
+        "default-background": {
+          "optimistic_binary_f1_bound": 0.9942526086087932,
+          "current_model_f1": 0.936381142790558
+        },
+        "google-www": {
+          "optimistic_binary_f1_bound": 0.9906835151870855,
+          "current_model_f1": 0.8752984667772585
+        },
+        "google-play": {
+          "optimistic_binary_f1_bound": 0.9958803336871499,
+          "current_model_f1": 0.9446967662667082
+        },
+        "google-services": {
+          "optimistic_binary_f1_bound": 0.9949066473215991,
+          "current_model_f1": 0.9330608668003149
+        },
+        "google-gstatic": {
+          "optimistic_binary_f1_bound": 0.9816746955869181,
+          "current_model_f1": 0.8543373547825908
+        },
+        "google-usercontent": {
+          "optimistic_binary_f1_bound": 0.9959728097807775,
+          "current_model_f1": 0.9215321760159375
+        },
+        "google-authentication": {
+          "optimistic_binary_f1_bound": 0.9810812150042119,
+          "current_model_f1": 0.8720911941441111
+        },
+        "google-conncheck": {
+          "optimistic_binary_f1_bound": 0.9983277591973244,
+          "current_model_f1": 0.975609756097561
+        },
+        "google-fonts": {
+          "optimistic_binary_f1_bound": 0.9512087474016914,
+          "current_model_f1": 0.7579748475198359
+        },
+        "google-drive": {
+          "optimistic_binary_f1_bound": 0.9657969447073138,
+          "current_model_f1": 0.5535158680771625
+        },
+        "google-docs": {
+          "optimistic_binary_f1_bound": 0.9815809669992326,
+          "current_model_f1": 0.7020417321067983
+        },
+        "google-photos": {
+          "optimistic_binary_f1_bound": 0.9796747967479674,
+          "current_model_f1": 0.8837289897764685
+        },
+        "google-colab": {
+          "optimistic_binary_f1_bound": 0.9986091794158554,
+          "current_model_f1": 0.8967551622418879
+        },
+        "google-translate": {
+          "optimistic_binary_f1_bound": 0.9759246601351864,
+          "current_model_f1": 0.6506269592476489
+        },
+        "youtube": {
+          "optimistic_binary_f1_bound": 0.987725149528829,
+          "current_model_f1": 0.8921569585272752
+        },
+        "google-hangouts": {
+          "optimistic_binary_f1_bound": 0.9912592187926796,
+          "current_model_f1": 0.8430559668344685
+        },
+        "google-ads": {
+          "optimistic_binary_f1_bound": 0.9875806725799432,
+          "current_model_f1": 0.8767252406921161
+        },
+        "google-safebrowsing": {
+          "optimistic_binary_f1_bound": 0.9960990741175918,
+          "current_model_f1": 0.9444766039556198
+        },
+        "google-recaptcha": {
+          "optimistic_binary_f1_bound": 0.9979959919839679,
+          "current_model_f1": 0.8656578491394248
+        },
+        "google-pay": {
+          "optimistic_binary_f1_bound": 0.9887313704107598,
+          "current_model_f1": 0.8995502248875562
+        },
+        "google-imasdk": {
+          "optimistic_binary_f1_bound": 0.897902397260274,
+          "current_model_f1": 0.5379644588045234
+        },
+        "google-calendar": {
+          "optimistic_binary_f1_bound": 0.9918667396574646,
+          "current_model_f1": 0.9129448510133826
+        },
+        "google-autofill": {
+          "optimistic_binary_f1_bound": 0.9902489249591182,
+          "current_model_f1": 0.9191602316602316
+        },
+        "firebase-crashlytics": {
+          "optimistic_binary_f1_bound": 0.9963472885642034,
+          "current_model_f1": 0.9653166891268884
+        },
+        "chrome-remotedesktop": {
+          "optimistic_binary_f1_bound": 0.9959349593495935,
+          "current_model_f1": 0.9515789473684211
+        },
+        "facebook-graph": {
+          "optimistic_binary_f1_bound": 0.9759178602966488,
+          "current_model_f1": 0.9459234157578269
+        },
+        "facebook-media": {
+          "optimistic_binary_f1_bound": 0.9844218613474814,
+          "current_model_f1": 0.9039053944393234
+        },
+        "facebook-web": {
+          "optimistic_binary_f1_bound": 0.9555511980861995,
+          "current_model_f1": 0.8976410816190575
+        },
+        "facebook-connect": {
+          "optimistic_binary_f1_bound": 0.9484504132231405,
+          "current_model_f1": 0.86188605108055
+        },
+        "facebook-rupload": {
+          "optimistic_binary_f1_bound": 0.9630386329866271,
+          "current_model_f1": 0.9137295662855524
+        },
+        "facebook-messenger": {
+          "optimistic_binary_f1_bound": 0.9821276595744681,
+          "current_model_f1": 0.6158038147138964
+        },
+        "instagram": {
+          "optimistic_binary_f1_bound": 0.9950532360183337,
+          "current_model_f1": 0.9612325752017609
+        },
+        "whatsapp": {
+          "optimistic_binary_f1_bound": 0.9908691766717178,
+          "current_model_f1": 0.9542857142857143
+        },
+        "microsoft-outlook": {
+          "optimistic_binary_f1_bound": 0.9905727640022182,
+          "current_model_f1": 0.9323640960809102
+        },
+        "microsoft-substrate": {
+          "optimistic_binary_f1_bound": 0.985080988917306,
+          "current_model_f1": 0.8399238739691267
+        },
+        "tiktok": {
+          "optimistic_binary_f1_bound": 0.9976008582295764,
+          "current_model_f1": 0.9837791065593884
+        },
+        "snapchat": {
+          "optimistic_binary_f1_bound": 0.9984268176801316,
+          "current_model_f1": 0.9897200310474918
+        },
+        "unitygames": {
+          "optimistic_binary_f1_bound": 0.9938336796920246,
+          "current_model_f1": 0.9384306109237112
+        },
+        "jsdelivr": {
+          "optimistic_binary_f1_bound": 0.9708912931478619,
+          "current_model_f1": 0.9187975551952102
+        },
+        "cloudflare-cdnjs": {
+          "optimistic_binary_f1_bound": 0.911617312072893,
+          "current_model_f1": 0.7565063961182179
+        },
+        "apple-privaterelay": {
+          "optimistic_binary_f1_bound": 0.9995851920851739,
+          "current_model_f1": 0.9986615650959454
+        },
+        "dns-doh": {
+          "optimistic_binary_f1_bound": 0.9976823982663136,
+          "current_model_f1": 0.9818346545866364
+        },
+        "uber": {
+          "optimistic_binary_f1_bound": 0.9939577039274925,
+          "current_model_f1": 0.8040201005025126
+        },
+        "openx": {
+          "optimistic_binary_f1_bound": 0.9817582676238672,
+          "current_model_f1": 0.8435610369394719
+        },
+        "connectad": {
+          "optimistic_binary_f1_bound": 0.984604494779685,
+          "current_model_f1": 0.7897507897507897
+        },
+        "joinhoney": {
+          "optimistic_binary_f1_bound": 0.9798850574712644,
+          "current_model_f1": 0.7772511848341233
+        },
+        "dm-de": {
+          "optimistic_binary_f1_bound": 0.978601997146933,
+          "current_model_f1": 0.7981510015408321
+        },
+        "revolut": {
+          "optimistic_binary_f1_bound": 0.993234100135318,
+          "current_model_f1": 0.8868715083798883
+        },
+        "spotify": {
+          "optimistic_binary_f1_bound": 0.9932495941211655,
+          "current_model_f1": 0.9508911308749605
+        },
+        "usercentrics": {
+          "optimistic_binary_f1_bound": 0.896496173983085,
+          "current_model_f1": 0.4728778467908903
+        },
+        "discord": {
+          "optimistic_binary_f1_bound": 0.9890924316968491,
+          "current_model_f1": 0.8699689152638166
+        },
+        "google-background": {
+          "optimistic_binary_f1_bound": 0.991873798834799,
+          "current_model_f1": 0.9078184016238868
+        },
+        "facebook-background": {
+          "optimistic_binary_f1_bound": 0.9807349090120594,
+          "current_model_f1": 0.9238811289692979
+        }
+      },
+      "seconds": 3.2302577500231564
+    },
+    "whole_flow_with_ipt": {
+      "optimistic_macro_bound": 0.9999729233340217,
+      "ambiguity_rows_pct": 0.0037201409586826357,
+      "unique_inputs": 4327135,
+      "services": {
+        "default-background": {
+          "optimistic_binary_f1_bound": 0.9999969235738843,
+          "current_model_f1": 0.9407234755226944
+        },
+        "google-www": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.8865321215094746
+        },
+        "google-play": {
+          "optimistic_binary_f1_bound": 0.9999980632578714,
+          "current_model_f1": 0.9522670664341171
+        },
+        "google-services": {
+          "optimistic_binary_f1_bound": 0.9999885751280537,
+          "current_model_f1": 0.943092730401664
+        },
+        "google-gstatic": {
+          "optimistic_binary_f1_bound": 0.9999965715735449,
+          "current_model_f1": 0.8585175570814493
+        },
+        "google-usercontent": {
+          "optimistic_binary_f1_bound": 0.9999946623680938,
+          "current_model_f1": 0.926362951042296
+        },
+        "google-authentication": {
+          "optimistic_binary_f1_bound": 0.9999804017638413,
+          "current_model_f1": 0.8944077589764754
+        },
+        "google-conncheck": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.9823083403538332
+        },
+        "google-fonts": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.7606756552453992
+        },
+        "google-drive": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.6113774368807926
+        },
+        "google-docs": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.7411613456181702
+        },
+        "google-photos": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.8925221581619482
+        },
+        "google-colab": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.9034090909090909
+        },
+        "google-translate": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.6706948640483383
+        },
+        "youtube": {
+          "optimistic_binary_f1_bound": 0.9999914690325883,
+          "current_model_f1": 0.9021032407824754
+        },
+        "google-hangouts": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.8568109207086843
+        },
+        "google-ads": {
+          "optimistic_binary_f1_bound": 0.9999940149649815,
+          "current_model_f1": 0.8844187625722303
+        },
+        "google-safebrowsing": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.9506583707133556
+        },
+        "google-recaptcha": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.8736782262649232
+        },
+        "google-pay": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.9463037881574108
+        },
+        "google-imasdk": {
+          "optimistic_binary_f1_bound": 0.9998985698346688,
+          "current_model_f1": 0.5525982256020279
+        },
+        "google-calendar": {
+          "optimistic_binary_f1_bound": 0.9999944379863286,
+          "current_model_f1": 0.9184570257200131
+        },
+        "google-autofill": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.9231962761830876
+        },
+        "firebase-crashlytics": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.9663617171006333
+        },
+        "chrome-remotedesktop": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.9646569646569647
+        },
+        "facebook-graph": {
+          "optimistic_binary_f1_bound": 0.9998550330244943,
+          "current_model_f1": 0.9471627833644556
+        },
+        "facebook-media": {
+          "optimistic_binary_f1_bound": 0.9999453283035372,
+          "current_model_f1": 0.9107144241278011
+        },
+        "facebook-web": {
+          "optimistic_binary_f1_bound": 0.999705021442672,
+          "current_model_f1": 0.8992528358638785
+        },
+        "facebook-connect": {
+          "optimistic_binary_f1_bound": 0.9997945346209164,
+          "current_model_f1": 0.8667043063183288
+        },
+        "facebook-rupload": {
+          "optimistic_binary_f1_bound": 0.9998201115308508,
+          "current_model_f1": 0.9135614219003145
+        },
+        "facebook-messenger": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.6419098143236074
+        },
+        "instagram": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.9644355521732193
+        },
+        "whatsapp": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.9579968944099378
+        },
+        "microsoft-outlook": {
+          "optimistic_binary_f1_bound": 0.9997622255686772,
+          "current_model_f1": 0.9368053350269927
+        },
+        "microsoft-substrate": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.8526142445450803
+        },
+        "tiktok": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.9845904194007457
+        },
+        "snapchat": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.9894717469807861
+        },
+        "unitygames": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.9394962522790196
+        },
+        "jsdelivr": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.9216380182002022
+        },
+        "cloudflare-cdnjs": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.7607309817254568
+        },
+        "apple-privaterelay": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.998836025025462
+        },
+        "dns-doh": {
+          "optimistic_binary_f1_bound": 0.9999849730265827,
+          "current_model_f1": 0.9833431670675804
+        },
+        "uber": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.8062283737024222
+        },
+        "openx": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.8538716480867731
+        },
+        "connectad": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.7968582649053909
+        },
+        "joinhoney": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.7346938775510204
+        },
+        "dm-de": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.783744557329463
+        },
+        "revolut": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.8923293455313159
+        },
+        "spotify": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.9625455469875435
+        },
+        "usercentrics": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.5041683207622072
+        },
+        "discord": {
+          "optimistic_binary_f1_bound": 1.0,
+          "current_model_f1": 0.8768925037389114
+        },
+        "google-background": {
+          "optimistic_binary_f1_bound": 0.9999954732491659,
+          "current_model_f1": 0.9092098758910074
+        },
+        "facebook-background": {
+          "optimistic_binary_f1_bound": 0.9998685464523974,
+          "current_model_f1": 0.9253499884970305
+        }
+      },
+      "seconds": 3.565409625065513
+    }
+  }
+}

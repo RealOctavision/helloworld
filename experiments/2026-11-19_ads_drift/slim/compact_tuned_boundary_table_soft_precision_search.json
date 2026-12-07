@@ -1,0 +1,171 @@
+{
+  "parent": "compact_tuned_boundary_table_soft",
+  "options": [
+    {
+      "tag": "compact_tuned_boundary_table_soft_bits_uniform200",
+      "mode": "uniform",
+      "average": 2.0,
+      "bytes": 374138,
+      "acc": 0.10142857142857142,
+      "f1": 0.009021427268932744
+    },
+    {
+      "tag": "compact_tuned_boundary_table_soft_bits_uniform300",
+      "mode": "uniform",
+      "average": 3.0,
+      "bytes": 437730,
+      "acc": 0.7257857142857143,
+      "f1": 0.4815193191120229
+    },
+    {
+      "tag": "compact_tuned_boundary_table_soft_bits_uniform400",
+      "mode": "uniform",
+      "average": 4.0,
+      "bytes": 475196,
+      "acc": 0.8946428571428572,
+      "f1": 0.7376906508705202
+    },
+    {
+      "tag": "compact_tuned_boundary_table_soft_bits_uniform500",
+      "mode": "uniform",
+      "average": 5.0,
+      "bytes": 539685,
+      "acc": 0.9167142857142857,
+      "f1": 0.7943154298415686
+    },
+    {
+      "tag": "compact_tuned_boundary_table_soft_bits_mse235",
+      "mode": "mse",
+      "average": 2.35,
+      "bytes": 393945,
+      "acc": 0.18257142857142858,
+      "f1": 0.018430255172678486
+    },
+    {
+      "tag": "compact_tuned_boundary_table_soft_bits_mse265",
+      "mode": "mse",
+      "average": 2.65,
+      "bytes": 417779,
+      "acc": 0.1645,
+      "f1": 0.017511743317440813
+    },
+    {
+      "tag": "compact_tuned_boundary_table_soft_bits_mse290",
+      "mode": "mse",
+      "average": 2.9,
+      "bytes": 429979,
+      "acc": 0.4502857142857143,
+      "f1": 0.183549828368136
+    },
+    {
+      "tag": "compact_tuned_boundary_table_soft_bits_mse316",
+      "mode": "mse",
+      "average": 3.16,
+      "bytes": 440376,
+      "acc": 0.46,
+      "f1": 0.21188192818277204
+    },
+    {
+      "tag": "compact_tuned_boundary_table_soft_bits_mse350",
+      "mode": "mse",
+      "average": 3.5,
+      "bytes": 450904,
+      "acc": 0.4642857142857143,
+      "f1": 0.22219156032624093
+    },
+    {
+      "tag": "compact_tuned_boundary_table_soft_bits_mse390",
+      "mode": "mse",
+      "average": 3.9,
+      "bytes": 468935,
+      "acc": 0.4967857142857143,
+      "f1": 0.27735756980944193
+    },
+    {
+      "tag": "compact_tuned_boundary_table_soft_bits_mse450",
+      "mode": "mse",
+      "average": 4.5,
+      "bytes": 509127,
+      "acc": 0.9024285714285715,
+      "f1": 0.7480603934209861
+    },
+    {
+      "tag": "compact_tuned_boundary_table_soft_bits_mse520",
+      "mode": "mse",
+      "average": 5.2,
+      "bytes": 547738,
+      "acc": 0.917,
+      "f1": 0.7910175078927904
+    },
+    {
+      "tag": "compact_tuned_boundary_table_soft_bits_rival235",
+      "mode": "rival",
+      "average": 2.35,
+      "bytes": 394876,
+      "acc": 0.5267142857142857,
+      "f1": 0.20720069957765624
+    },
+    {
+      "tag": "compact_tuned_boundary_table_soft_bits_rival265",
+      "mode": "rival",
+      "average": 2.65,
+      "bytes": 407366,
+      "acc": 0.744,
+      "f1": 0.4525436877586327
+    },
+    {
+      "tag": "compact_tuned_boundary_table_soft_bits_rival290",
+      "mode": "rival",
+      "average": 2.9,
+      "bytes": 428438,
+      "acc": 0.8664285714285714,
+      "f1": 0.6996441921811797
+    },
+    {
+      "tag": "compact_tuned_boundary_table_soft_bits_rival316",
+      "mode": "rival",
+      "average": 3.16,
+      "bytes": 444706,
+      "acc": 0.8887142857142857,
+      "f1": 0.7416861961328355
+    },
+    {
+      "tag": "compact_tuned_boundary_table_soft_bits_rival350",
+      "mode": "rival",
+      "average": 3.5,
+      "bytes": 458285,
+      "acc": 0.9079285714285714,
+      "f1": 0.7746055020096753
+    },
+    {
+      "tag": "compact_tuned_boundary_table_soft_bits_rival390",
+      "mode": "rival",
+      "average": 3.9,
+      "bytes": 475725,
+      "acc": 0.9165,
+      "f1": 0.7870576660455395
+    },
+    {
+      "tag": "compact_tuned_boundary_table_soft_bits_rival450",
+      "mode": "rival",
+      "average": 4.5,
+      "bytes": 510124,
+      "acc": 0.9214285714285714,
+      "f1": 0.804873598998039
+    },
+    {
+      "tag": "compact_tuned_boundary_table_soft_bits_rival520",
+      "mode": "rival",
+      "average": 5.2,
+      "bytes": 541279,
+      "acc": 0.9225,
+      "f1": 0.7992133488394052
+    }
+  ],
+  "finalists": [
+    "compact_tuned_boundary_table_soft_bits_uniform500",
+    "compact_tuned_boundary_table_soft_bits_mse520",
+    "compact_tuned_boundary_table_soft_bits_rival520"
+  ],
+  "pilot_rows": 14000
+}

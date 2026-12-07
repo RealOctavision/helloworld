@@ -1,0 +1,18 @@
+{
+  "teacher_cnn+graph_1517k": {
+    "single_ms": 0.897,
+    "flows_per_second_batch256": 3896
+  },
+  "teacher_cnn_816k": {
+    "single_ms": 0.687,
+    "flows_per_second_batch256": 7821
+  },
+  "student_235k": {
+    "single_ms": 0.41,
+    "flows_per_second_batch256": 17461
+  },
+  "student_136k": {
+    "single_ms": 0.483,
+    "flows_per_second_batch256": 24190
+  }
+}

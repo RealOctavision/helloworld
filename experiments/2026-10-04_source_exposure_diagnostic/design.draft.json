@@ -1,0 +1,150 @@
+{
+  "stage": "W_source_TRAIN_exposure_stratified_diagnostic",
+  "status": "draft_after_preliminary_exposure_inventory_before_any_W_scoring",
+  "created_utc": "2026-10-03T23:10:43.310468+00:00",
+  "question": "Does U preserve its lower TRAIN-outside acceptance on January negatives omitted from its final head-fit sample, after separating B continuation and U head exposure?",
+  "motivation": "V found lower U mean confidence, U-training-weighted uniform-OE loss and total false acceptance on all three matched TRAIN subsets. Unweighted uniform-OE increased slightly for seed43. An overall TRAIN-overconfidence explanation is not supported; inspect final-stage exposure before considering a new suppression loss.",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "input": {
+    "path": "experiments/2026-10-01_autoloop/rejector_data/january_rejector_train.npz",
+    "selection": "y < 0; exactly 10000 January 2025 negatives; keep canonical source index, ID and file row",
+    "transform": "Existing raw500 crop and clipping; class order and original per-seed A temperature/entropy gate unchanged"
+  },
+  "comparison": {
+    "models": [
+      "full source-only B last100 checkpoint",
+      "terminal U FP64 head on cached FP32 frozen-A features, as in V"
+    ],
+    "runtime": "B full-model CPU1 FP32 eval/inference batch96; U head FP64 batch256 on cached FP32 A features; NNPACK disabled. Original A temperature/entropy gate and FP32 ranking arithmetic.",
+    "cache_reuse": "Reuse V U scores for its exact matched rows; M contains all10000 A source-outside features. Verify overlapping M/U feature equality and all index/raw/ID identities before scoring only missing Uhead rows.",
+    "B_scoring": "Score full10000 perseed once under common ordered batch96 protocol; compare overlap with V cached B to quantify numerical differences without additional model calls.",
+    "new_A_encoder_forwards": 0,
+    "precision_limit": "Different B FP32 full-model and U cached-feature FP64 head paths, same descriptive limitation as V; not exact FP32 end-to-end U evaluation."
+  },
+  "exposure": {
+    "U": "group2 unique indices and multiplicities from immutable U TRAIN manifest",
+    "B": "verify exact outside indices used by B100 continuation from original schedule and trainer; do not assume E first48 columns describe full B exposure",
+    "strata": [
+      "seen by both final stages",
+      "B continuation only",
+      "U head only",
+      "neither final stage"
+    ],
+    "required_checks": [
+      "TRAIN raw index/ID/file-row agreement",
+      "all labels outside",
+      "full unique coverage10000 with disjoint exhaustive strata",
+      "no replacement of failed/missing inputs"
+    ]
+  },
+  "planned_outputs": [
+    "B/U original-policy falseaccept counts and fractions for each final-stage exposure stratum, per seed",
+    "Paired B-only/U-only accepts, mean confidence and uniform-OE loss; descriptive and unweighted full pool",
+    "Compare W full-B overlap scores with V cached B and report max logit/score difference and decision flips; reuse exact V U scores after feature identity validation.",
+    "Determine whether loss appears already within January head-unused rows or is localized to observed later/older references; neither outcome proves a unique cause"
+  ],
+  "expected_work_if_registered": {
+    "new_fits": 0,
+    "new_calibrations": 0,
+    "new_captures": 0,
+    "B_full_model_rows": 30000,
+    "B_full_model_batches": 315,
+    "B_batch_size": 96,
+    "new_U_head_rows": 18549,
+    "new_U_head_batches": 75,
+    "U_head_batch_size": 256,
+    "reused_V_U_head_rows": 11451,
+    "new_A_encoder_forwards": 0,
+    "development_or_test_rows": 0
+  },
+  "decision_rule": "No model pass/adoption criterion. Use the prespecified exposure table to choose whether sampling coverage or period/environment composition deserves the next controlled comparison. Do not automatically add outside KL, tune a threshold, or choose a favorable seed.",
+  "limitations": [
+    "This entire corpus is TRAIN and may have been used in earlier A training. Head-unused is not globally unseen data, independent development, or final test.",
+    "B and U have different preceding objectives and trainable modules; exposure strata are descriptive, not randomized causal groups.",
+    "The current source-reference failures and all previous negative results remain unchanged.",
+    "M already tested full January outside support with a different native support pool and failed overall guards; this diagnostic does not justify claiming simple pool expansion will solve the issue."
+  ],
+  "execution_state": "Preliminary cache availability and final-stage exposure counts inspected; W model scoring/fit/calibration not executed. Freeze exact inventory/executor before model scoring.",
+  "sources_sha256": {
+    "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_1000ms/best.pt": "150dfa7755058ae3fbaa80c6d429f61580c617ea290dbd3eaf77ffe2cb85075e",
+    "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed43/mix25/runs/seed43_n5000/Deadline_teacher_1000ms/best.pt": "75ccc8218b98adc9328ea2ca5a9610aed28f3c3a7b1c2d0bf49d7a5a500452ad",
+    "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed44/mix25/runs/seed44_n5000/Deadline_teacher_1000ms/best.pt": "71fb4f177c29395cd1d9fea78842867bb0c36dceb0b23b2db878b95be74f5023",
+    "experiments/2026-10-01_autoloop/rejector_data/january_rejector_train.npz": "34afcb804469b51fff4a37eb0ccc7db31cea218873b6ad4eb3223e89aca74e37",
+    "experiments/2026-10-03_domain_adaptation/pilot_seed42/B/last.pt": "43c133c2281104543002862029a58e7db2e5497026edcf76265a57a1b06bbcd7",
+    "experiments/2026-10-03_domain_adaptation/pilot_seed42/B/metrics.json": "c14eccda12012185e8145cf9170fecd69a57919c7c1d0a333197b8848e8ca228",
+    "experiments/2026-10-03_domain_adaptation/pilot_seed42/schedule.npz": "50ee8ac9a23bd3a9f703b5fc54886f5fbd34f16d4d5695033467ff624b044774",
+    "experiments/2026-10-04_full_source_oe_head/decision.json": "17ea8a2259373de5448f66c20c5996423ad00bb39918bc6b619bc1a6e0814606",
+    "experiments/2026-10-04_full_source_oe_head/design.json": "6c366f649c3ecc70d363c3ea7693067dd5900e38a221df7e66fa539910ad4b1d",
+    "experiments/2026-10-04_full_source_oe_head/runs/seed42/feature_receipt.json": "2413d1aece56bc6845c53452ba9d2a4efa71d0715ce19bf307a60bc01d9d3e87",
+    "experiments/2026-10-04_full_source_oe_head/runs/seed42/features.npz": "66a8989862dcca270056ef5ce7d93df97b91befdd097d778eb5ca80e9f1fbebe",
+    "experiments/2026-10-04_full_source_oe_head/runs/seed42/input_manifest.json": "57208c2c5d501823606dfed8ed54f292dbc1a0f761ed9ecf6ee4479192147a3f",
+    "experiments/2026-10-04_full_source_oe_head/runs/seed43/feature_receipt.json": "0166620c55288c95abd1eb783687278a82c90ed8887a5a20f03189646cce3b1d",
+    "experiments/2026-10-04_full_source_oe_head/runs/seed43/features.npz": "3943339a2c3daefdde5dae27075210a3b12f95d0d110b1cb85ec65d537147936",
+    "experiments/2026-10-04_full_source_oe_head/runs/seed43/input_manifest.json": "7723ae293c20c8d89b631d0689c59de94d3147f0cee62799d268708880a28edc",
+    "experiments/2026-10-04_full_source_oe_head/runs/seed44/feature_receipt.json": "ba0b0b1c2c966f306afb103871277220695ea8d8fc1441a277e3e732393f9a74",
+    "experiments/2026-10-04_full_source_oe_head/runs/seed44/features.npz": "cf386997be9edd69ae7d14a6ebd6af61fba897179550d5601028dcb54f758c6c",
+    "experiments/2026-10-04_full_source_oe_head/runs/seed44/input_manifest.json": "0786b020ae418733279e058dc5dafc24b446b13b831322abdbfb0850796128ec",
+    "experiments/2026-10-04_independent_environment_development/decision.json": "84a29ed9cd86d55ccb9e3e0ae6f8363cde56b7a8140279a4258dc982efcb95e8",
+    "experiments/2026-10-04_matched_instagram_support/readout.json": "d916f92f6eebc4eef08db0d3c591feedb2f7d3dc99817dff22461323b5e6a6d9",
+    "experiments/2026-10-04_matched_instagram_support/runs/seed42/input_manifest.json": "80627986dc83b76c13b71c0d1547a7c3d8a9c0bbc9f193ba990c3255bdbd9d95",
+    "experiments/2026-10-04_matched_instagram_support/runs/seed42/terminal_head.pt": "6a80aecc12a9fd75ca0fcec4c4de6fb18f66b4d61fd0385e827ddf1d6979bafa",
+    "experiments/2026-10-04_matched_instagram_support/runs/seed43/input_manifest.json": "e80e5e1d3cf884edbb44e3fb6cd050891d4cf8892c0ea69fc7988b060512551a",
+    "experiments/2026-10-04_matched_instagram_support/runs/seed43/terminal_head.pt": "9cde966e7a108cd2e105455edf0b6098f81b54fa3a1b7c26afe82d9b0b1b3007",
+    "experiments/2026-10-04_matched_instagram_support/runs/seed44/input_manifest.json": "5d6f030f37f633d8603949338252c25a17b93697caf600f38297da7fe917c940",
+    "experiments/2026-10-04_matched_instagram_support/runs/seed44/terminal_head.pt": "088abca8b7b53ab61574f91613a9a409b485414142a9eb8a65363ab67bd8b84d",
+    "experiments/2026-10-04_matched_instagram_support/training_plan.json": "a67320285bc0145db137f6d7546a9886e3b263174ef1684249542e6d0664b0a6",
+    "experiments/2026-10-04_native_oe_confirmation/runs/seed43/B/last.pt": "efe15cb4f15724a354f20c5d46e36b0848dda68c7b90dbae526c49afa729b94a",
+    "experiments/2026-10-04_native_oe_confirmation/runs/seed43/B/metrics.json": "8e56b5074e26fdedbd26e16fc67ba2885cbb72f329200b416b00478e82f6cb80",
+    "experiments/2026-10-04_native_oe_confirmation/runs/seed43/schedule.npz": "cd93a64a8345ccff152a2141594cf208b99052f648d70550769e69b1872efc1e",
+    "experiments/2026-10-04_native_oe_confirmation/runs/seed44/B/last.pt": "b5c11dd54c11902f78eeceec38db09a6e6e5f01db7c61450a1235da1ba7c66d3",
+    "experiments/2026-10-04_native_oe_confirmation/runs/seed44/B/metrics.json": "36fc0b2381cbc615acb9bea9a8c089ad9cf3b2f797a21c674831087f2e41d780",
+    "experiments/2026-10-04_native_oe_confirmation/runs/seed44/schedule.npz": "42b3af6e90dbbfe82e85a0f9569a4b74bd7952bf7b92e91490547b8a3dfdc0df",
+    "experiments/2026-10-04_source_confidence_diagnostic/decision.json": "a209171094c414bdd647c9e5de3dfc8992878bf7cde6e68065bffbf5111f98bf",
+    "experiments/2026-10-04_source_confidence_diagnostic/plan.json": "4e04cab18edfd6bf2af0107fa4a28b64e7b96e7e6826f8faec4181a95a3b897b",
+    "experiments/2026-10-04_source_confidence_diagnostic/readout.json": "1a85777772663643fe82a92823c78a894a919a6ccd748aa5c1aff8bdd0a9502a",
+    "experiments/2026-10-04_source_confidence_diagnostic/scores/seed42.npz": "62366c088bf3ba61075076809306866db805ee8b582adab85f29de96a6274077",
+    "experiments/2026-10-04_source_confidence_diagnostic/scores/seed43.npz": "c96b752f538a3978915c1f084c332338f6535480546505af126da67950281085",
+    "experiments/2026-10-04_source_confidence_diagnostic/scores/seed44.npz": "b18b88fca8105f7f799368614d8c2cdeee3eaa98d8e2aff0c10d7136182cc9cc",
+    "experiments/2026-10-04_source_consistency/plan.json": "cb2fbda3e1c852c67c98c2d1f0d89e5691b5a6d2d6137a073d3b199bde44a4e5"
+  },
+  "updated_utc": "2026-10-03T23:12:26.946212+00:00",
+  "preliminary_exposure_inventory": {
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "U_head_seen": [
+      3832,
+      3801,
+      3818
+    ],
+    "B100_step_seen": [
+      4753,
+      4728,
+      4717
+    ],
+    "U_only": [
+      0,
+      0,
+      0
+    ],
+    "B100_only": [
+      921,
+      927,
+      899
+    ],
+    "neither_final_stage": [
+      5247,
+      5272,
+      5283
+    ],
+    "needs_executor_identity_verification_before_registration": true,
+    "M_full_A_feature_cache_available": true
+  },
+  "metadata_summary": "Preserve January app/date and describe background codes0/51/52 versus other named outside categories; no additional scoring or per-service search."
+}

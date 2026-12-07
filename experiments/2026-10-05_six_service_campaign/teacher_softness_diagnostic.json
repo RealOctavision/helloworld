@@ -1,0 +1,74 @@
+{
+  "scope": "February development only; diagnostic, no test read",
+  "rows": [
+    {
+      "name": "probe_teacher_0",
+      "macro_f1": 0.9933162470475904,
+      "accuracy": 0.9933333333333333,
+      "cross_entropy": 0.029924653470516205,
+      "softness": [
+        {
+          "temperature": 1.0,
+          "mean_max_probability": 0.9956187968900825,
+          "mean_entropy_nats": 0.033043273480836195
+        },
+        {
+          "temperature": 2.0,
+          "mean_max_probability": 0.8773357920497913,
+          "mean_entropy_nats": 0.5676125534934033
+        },
+        {
+          "temperature": 4.0,
+          "mean_max_probability": 0.5453965674507134,
+          "mean_entropy_nats": 1.419884073925598
+        }
+      ]
+    },
+    {
+      "name": "probe_teacher_1",
+      "macro_f1": 0.9958353958462242,
+      "accuracy": 0.9958333333333333,
+      "cross_entropy": 0.018590841442346573,
+      "softness": [
+        {
+          "temperature": 1.0,
+          "mean_max_probability": 0.998627256478918,
+          "mean_entropy_nats": 0.006984450650207646
+        },
+        {
+          "temperature": 2.0,
+          "mean_max_probability": 0.95141516868805,
+          "mean_entropy_nats": 0.26844527588237205
+        },
+        {
+          "temperature": 4.0,
+          "mean_max_probability": 0.6671866694631402,
+          "mean_entropy_nats": 1.1700756237969827
+        }
+      ]
+    },
+    {
+      "name": "probe_teacher_2",
+      "macro_f1": 0.9933371477851303,
+      "accuracy": 0.9933333333333333,
+      "cross_entropy": 0.02487701177597046,
+      "softness": [
+        {
+          "temperature": 1.0,
+          "mean_max_probability": 0.9987491257272706,
+          "mean_entropy_nats": 0.004852254178721999
+        },
+        {
+          "temperature": 2.0,
+          "mean_max_probability": 0.9712270359706683,
+          "mean_entropy_nats": 0.16932312784947565
+        },
+        {
+          "temperature": 4.0,
+          "mean_max_probability": 0.7297188168858867,
+          "mean_entropy_nats": 1.0147104918436072
+        }
+      ]
+    }
+  ]
+}

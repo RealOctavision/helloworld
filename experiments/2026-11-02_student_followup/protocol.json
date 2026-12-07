@@ -1,0 +1,688 @@
+{
+  "created_utc": "2026-11-01T16:04:46.946952+00:00",
+  "purpose": "User-authorized post-hoc diagnosis and controlled follow-ups; separate from original midterm campaign.",
+  "cohorts": {
+    "google_only20": {
+      "classes": [
+        "google-www",
+        "google-play",
+        "google-services",
+        "google-gstatic",
+        "google-usercontent",
+        "google-authentication",
+        "google-fonts",
+        "google-drive",
+        "google-docs",
+        "google-photos",
+        "google-translate",
+        "youtube",
+        "google-hangouts",
+        "google-ads",
+        "google-safebrowsing",
+        "google-recaptcha",
+        "google-imasdk",
+        "google-calendar",
+        "google-autofill",
+        "firebase-crashlytics"
+      ],
+      "codes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        20,
+        21,
+        22,
+        23
+      ],
+      "eligibility": "January only; exact post-clean support >=1000 rechecked during preparation"
+    },
+    "non_google13": {
+      "classes": [
+        "snapchat",
+        "apple-privaterelay",
+        "facebook-graph",
+        "instagram",
+        "spotify",
+        "facebook-media",
+        "facebook-web",
+        "tiktok",
+        "discord",
+        "whatsapp",
+        "unitygames",
+        "openx",
+        "facebook-connect"
+      ],
+      "codes": [
+        36,
+        40,
+        25,
+        31,
+        48,
+        26,
+        27,
+        35,
+        50,
+        32,
+        37,
+        43,
+        28
+      ],
+      "eligibility": "January only; exact post-clean support >=1000 rechecked during preparation"
+    },
+    "google_included20": {
+      "classes": [
+        "youtube",
+        "instagram",
+        "tiktok",
+        "snapchat",
+        "spotify",
+        "discord",
+        "google-www",
+        "google-play",
+        "google-services",
+        "google-gstatic",
+        "google-usercontent",
+        "google-authentication",
+        "google-fonts",
+        "google-drive",
+        "google-docs",
+        "google-translate",
+        "google-ads",
+        "google-safebrowsing",
+        "google-imasdk",
+        "google-calendar"
+      ],
+      "codes": [
+        14,
+        31,
+        35,
+        36,
+        48,
+        50,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        13,
+        16,
+        17,
+        20,
+        21
+      ],
+      "eligibility": "January only; exact post-clean support >=1000 rechecked during preparation"
+    }
+  },
+  "seeds": [
+    201,
+    202,
+    203,
+    204,
+    205
+  ],
+  "budget": 200,
+  "runs_by_cohort": {
+    "google_only20": [
+      "baseline",
+      "embedding",
+      "hybrid",
+      "embedding_jitter",
+      "hybrid_jitter",
+      "hybrid_jitter_long150",
+      "hybrid_jitter_rf19",
+      "hybrid_jitter_rf19_long150",
+      "no_size",
+      "size_dropout",
+      "wide2",
+      "wide4",
+      "batch64",
+      "batch256",
+      "batch64_updates",
+      "batch256_updates",
+      "mask_first8",
+      "prefix15",
+      "prefix20",
+      "window20",
+      "sample_uniform15",
+      "sample_random15",
+      "hybrid_logitKD",
+      "hybrid_pooledKD",
+      "hybrid_hierKD",
+      "prefix_fullstats"
+    ],
+    "non_google13": [
+      "baseline",
+      "embedding",
+      "hybrid",
+      "embedding_jitter",
+      "hybrid_jitter",
+      "hybrid_jitter_long150",
+      "wide2"
+    ],
+    "google_included20": [
+      "baseline",
+      "embedding",
+      "hybrid",
+      "embedding_jitter",
+      "hybrid_jitter",
+      "hybrid_jitter_long150",
+      "wide2"
+    ]
+  },
+  "variants": {
+    "baseline": {
+      "epochs": 50,
+      "batch_size": 128,
+      "match_updates": false
+    },
+    "embedding": {
+      "epochs": 50,
+      "batch_size": 128,
+      "match_updates": false
+    },
+    "hybrid": {
+      "epochs": 50,
+      "batch_size": 128,
+      "match_updates": false
+    },
+    "embedding_jitter": {
+      "epochs": 50,
+      "batch_size": 128,
+      "match_updates": false
+    },
+    "hybrid_jitter": {
+      "epochs": 50,
+      "batch_size": 128,
+      "match_updates": false
+    },
+    "hybrid_jitter_long150": {
+      "epochs": 150,
+      "batch_size": 128,
+      "match_updates": false
+    },
+    "hybrid_jitter_rf19": {
+      "epochs": 50,
+      "batch_size": 128,
+      "match_updates": false
+    },
+    "hybrid_jitter_rf19_long150": {
+      "epochs": 150,
+      "batch_size": 128,
+      "match_updates": false
+    },
+    "no_size": {
+      "epochs": 50,
+      "batch_size": 128,
+      "match_updates": false
+    },
+    "size_dropout": {
+      "epochs": 50,
+      "batch_size": 128,
+      "match_updates": false
+    },
+    "wide2": {
+      "epochs": 50,
+      "batch_size": 128,
+      "match_updates": false
+    },
+    "wide4": {
+      "epochs": 50,
+      "batch_size": 128,
+      "match_updates": false
+    },
+    "batch64": {
+      "epochs": 50,
+      "batch_size": 64,
+      "match_updates": false
+    },
+    "batch256": {
+      "epochs": 50,
+      "batch_size": 256,
+      "match_updates": false
+    },
+    "batch64_updates": {
+      "epochs": 50,
+      "batch_size": 64,
+      "match_updates": true
+    },
+    "batch256_updates": {
+      "epochs": 50,
+      "batch_size": 256,
+      "match_updates": true
+    },
+    "mask_first8": {
+      "epochs": 50,
+      "batch_size": 128,
+      "match_updates": false
+    },
+    "prefix15": {
+      "epochs": 50,
+      "batch_size": 128,
+      "match_updates": false
+    },
+    "prefix20": {
+      "epochs": 50,
+      "batch_size": 128,
+      "match_updates": false
+    },
+    "window20": {
+      "epochs": 50,
+      "batch_size": 128,
+      "match_updates": false
+    },
+    "sample_uniform15": {
+      "epochs": 50,
+      "batch_size": 128,
+      "match_updates": false
+    },
+    "sample_random15": {
+      "epochs": 50,
+      "batch_size": 128,
+      "match_updates": false
+    },
+    "hybrid_logitKD": {
+      "epochs": 50,
+      "batch_size": 128,
+      "match_updates": false
+    },
+    "hybrid_pooledKD": {
+      "epochs": 50,
+      "batch_size": 128,
+      "match_updates": false
+    },
+    "hybrid_hierKD": {
+      "epochs": 50,
+      "batch_size": 128,
+      "match_updates": false
+    },
+    "prefix_fullstats": {
+      "epochs": 50,
+      "batch_size": 128,
+      "match_updates": false
+    }
+  },
+  "planned_fits": 200,
+  "maximum_gpu_training_seconds": 5400,
+  "training": {
+    "device": "cuda_only",
+    "precision": "FP32",
+    "tf32": false,
+    "optimizer": "AdamW",
+    "lr": 0.003,
+    "weight_decay": 0.0001,
+    "warmup_epochs": 5,
+    "checkpoint": "February natural Macro-F1, lower ground-truth CE, earlier completed epoch/pass",
+    "schedule": "linear warmup then cosine; matched-update runs fix both total and warmup updates to batch128 reference",
+    "shuffle": "seed*100000+zero_based_pass",
+    "initial_seed": "seed+10000",
+    "training_seed": "seed+30000"
+  },
+  "initial_refs": {
+    "google_only20": {
+      "201": {
+        "baseline": "ab1cd7bb7420d398d4bc533528a94c2921ae79a1e404b3206f6dfc29744324b5",
+        "embedding": "d8223c6e9d3cf7da6c49887f2b72cda9d1ff5bd04272c0907fee47f15d17b307",
+        "hybrid": "a444364060dc97a4136e79f9af53de03777ed81b6ba4685359bb013ac6680b9d",
+        "embedding_jitter": "d8223c6e9d3cf7da6c49887f2b72cda9d1ff5bd04272c0907fee47f15d17b307",
+        "hybrid_jitter": "a444364060dc97a4136e79f9af53de03777ed81b6ba4685359bb013ac6680b9d",
+        "hybrid_jitter_long150": "a444364060dc97a4136e79f9af53de03777ed81b6ba4685359bb013ac6680b9d",
+        "hybrid_jitter_rf19": "a444364060dc97a4136e79f9af53de03777ed81b6ba4685359bb013ac6680b9d",
+        "hybrid_jitter_rf19_long150": "a444364060dc97a4136e79f9af53de03777ed81b6ba4685359bb013ac6680b9d",
+        "no_size": "ab1cd7bb7420d398d4bc533528a94c2921ae79a1e404b3206f6dfc29744324b5",
+        "size_dropout": "ab1cd7bb7420d398d4bc533528a94c2921ae79a1e404b3206f6dfc29744324b5",
+        "wide2": "ece49731df7452a15b8d2c1687904b217dd72c73973ba9590008ad446b079c42",
+        "wide4": "77868632a5b872eef5013b85b367f7552e5176d38a1bb12340351c78564623e9",
+        "batch64": "ab1cd7bb7420d398d4bc533528a94c2921ae79a1e404b3206f6dfc29744324b5",
+        "batch256": "ab1cd7bb7420d398d4bc533528a94c2921ae79a1e404b3206f6dfc29744324b5",
+        "batch64_updates": "ab1cd7bb7420d398d4bc533528a94c2921ae79a1e404b3206f6dfc29744324b5",
+        "batch256_updates": "ab1cd7bb7420d398d4bc533528a94c2921ae79a1e404b3206f6dfc29744324b5",
+        "mask_first8": "ab1cd7bb7420d398d4bc533528a94c2921ae79a1e404b3206f6dfc29744324b5",
+        "prefix15": "ab1cd7bb7420d398d4bc533528a94c2921ae79a1e404b3206f6dfc29744324b5",
+        "prefix20": "ab1cd7bb7420d398d4bc533528a94c2921ae79a1e404b3206f6dfc29744324b5",
+        "window20": "ab1cd7bb7420d398d4bc533528a94c2921ae79a1e404b3206f6dfc29744324b5",
+        "sample_uniform15": "ab1cd7bb7420d398d4bc533528a94c2921ae79a1e404b3206f6dfc29744324b5",
+        "sample_random15": "ab1cd7bb7420d398d4bc533528a94c2921ae79a1e404b3206f6dfc29744324b5",
+        "hybrid_logitKD": "a444364060dc97a4136e79f9af53de03777ed81b6ba4685359bb013ac6680b9d",
+        "hybrid_pooledKD": "cdef8e3fd4cb12b1528eef2d92467033ec11c6a6a01540aa1f8bb5c66d7b51f9",
+        "hybrid_hierKD": "cdef8e3fd4cb12b1528eef2d92467033ec11c6a6a01540aa1f8bb5c66d7b51f9",
+        "prefix_fullstats": "d329c2fc2039261a0cd73bfac00400b372d309a6734460e4a60cec82c28dc49d"
+      },
+      "202": {
+        "baseline": "19e15947ca9c627c8eee707c738d875b9e2b99d6193d126673f1d931a98441da",
+        "embedding": "ae6a012f48b1da0c2608c725dd5c1f6cdb56904b5fb8634740c6a330e02288b0",
+        "hybrid": "e938a997ca4e68adb931ab1fcc206a8d6d2787721bd85d5607cb2a2081b52c77",
+        "embedding_jitter": "ae6a012f48b1da0c2608c725dd5c1f6cdb56904b5fb8634740c6a330e02288b0",
+        "hybrid_jitter": "e938a997ca4e68adb931ab1fcc206a8d6d2787721bd85d5607cb2a2081b52c77",
+        "hybrid_jitter_long150": "e938a997ca4e68adb931ab1fcc206a8d6d2787721bd85d5607cb2a2081b52c77",
+        "hybrid_jitter_rf19": "e938a997ca4e68adb931ab1fcc206a8d6d2787721bd85d5607cb2a2081b52c77",
+        "hybrid_jitter_rf19_long150": "e938a997ca4e68adb931ab1fcc206a8d6d2787721bd85d5607cb2a2081b52c77",
+        "no_size": "19e15947ca9c627c8eee707c738d875b9e2b99d6193d126673f1d931a98441da",
+        "size_dropout": "19e15947ca9c627c8eee707c738d875b9e2b99d6193d126673f1d931a98441da",
+        "wide2": "482c4f5a7b6bd7aa22dee45eb2a8c9e11b80019dba5268c04220cc9afd6b71c3",
+        "wide4": "f5e6b160358e377612719c724152b2b57569489b292d7ecf165a215f84297d23",
+        "batch64": "19e15947ca9c627c8eee707c738d875b9e2b99d6193d126673f1d931a98441da",
+        "batch256": "19e15947ca9c627c8eee707c738d875b9e2b99d6193d126673f1d931a98441da",
+        "batch64_updates": "19e15947ca9c627c8eee707c738d875b9e2b99d6193d126673f1d931a98441da",
+        "batch256_updates": "19e15947ca9c627c8eee707c738d875b9e2b99d6193d126673f1d931a98441da",
+        "mask_first8": "19e15947ca9c627c8eee707c738d875b9e2b99d6193d126673f1d931a98441da",
+        "prefix15": "19e15947ca9c627c8eee707c738d875b9e2b99d6193d126673f1d931a98441da",
+        "prefix20": "19e15947ca9c627c8eee707c738d875b9e2b99d6193d126673f1d931a98441da",
+        "window20": "19e15947ca9c627c8eee707c738d875b9e2b99d6193d126673f1d931a98441da",
+        "sample_uniform15": "19e15947ca9c627c8eee707c738d875b9e2b99d6193d126673f1d931a98441da",
+        "sample_random15": "19e15947ca9c627c8eee707c738d875b9e2b99d6193d126673f1d931a98441da",
+        "hybrid_logitKD": "e938a997ca4e68adb931ab1fcc206a8d6d2787721bd85d5607cb2a2081b52c77",
+        "hybrid_pooledKD": "97ab4e3551733c428aabcdb6f41d30b062f441074d8b1c8d696497a8da8df097",
+        "hybrid_hierKD": "97ab4e3551733c428aabcdb6f41d30b062f441074d8b1c8d696497a8da8df097",
+        "prefix_fullstats": "0ae7dce0555961a48dc0a690ff7bfd3eb45a238828869024318206fd51c29358"
+      },
+      "203": {
+        "baseline": "feed8cf68e23863612789ca829b3a47d1b25cc3d07caa1751bcc851a9f1c1d45",
+        "embedding": "ccd08a9535f41c1c66633532b357e676010eb52c7f9313221ac4dd826e510e06",
+        "hybrid": "3de8314453c5605929ac30f868c96ecb8b7b7e5d4081429fdeb5ce0bda43220e",
+        "embedding_jitter": "ccd08a9535f41c1c66633532b357e676010eb52c7f9313221ac4dd826e510e06",
+        "hybrid_jitter": "3de8314453c5605929ac30f868c96ecb8b7b7e5d4081429fdeb5ce0bda43220e",
+        "hybrid_jitter_long150": "3de8314453c5605929ac30f868c96ecb8b7b7e5d4081429fdeb5ce0bda43220e",
+        "hybrid_jitter_rf19": "3de8314453c5605929ac30f868c96ecb8b7b7e5d4081429fdeb5ce0bda43220e",
+        "hybrid_jitter_rf19_long150": "3de8314453c5605929ac30f868c96ecb8b7b7e5d4081429fdeb5ce0bda43220e",
+        "no_size": "feed8cf68e23863612789ca829b3a47d1b25cc3d07caa1751bcc851a9f1c1d45",
+        "size_dropout": "feed8cf68e23863612789ca829b3a47d1b25cc3d07caa1751bcc851a9f1c1d45",
+        "wide2": "369215f1a2a8f32e428bc27103433bcfdafbffd8627f4890989b99f65725317a",
+        "wide4": "a8d5f74353a4c27c3baced367edf68b8998e40ce4cb1ce44e679733a2624fae0",
+        "batch64": "feed8cf68e23863612789ca829b3a47d1b25cc3d07caa1751bcc851a9f1c1d45",
+        "batch256": "feed8cf68e23863612789ca829b3a47d1b25cc3d07caa1751bcc851a9f1c1d45",
+        "batch64_updates": "feed8cf68e23863612789ca829b3a47d1b25cc3d07caa1751bcc851a9f1c1d45",
+        "batch256_updates": "feed8cf68e23863612789ca829b3a47d1b25cc3d07caa1751bcc851a9f1c1d45",
+        "mask_first8": "feed8cf68e23863612789ca829b3a47d1b25cc3d07caa1751bcc851a9f1c1d45",
+        "prefix15": "feed8cf68e23863612789ca829b3a47d1b25cc3d07caa1751bcc851a9f1c1d45",
+        "prefix20": "feed8cf68e23863612789ca829b3a47d1b25cc3d07caa1751bcc851a9f1c1d45",
+        "window20": "feed8cf68e23863612789ca829b3a47d1b25cc3d07caa1751bcc851a9f1c1d45",
+        "sample_uniform15": "feed8cf68e23863612789ca829b3a47d1b25cc3d07caa1751bcc851a9f1c1d45",
+        "sample_random15": "feed8cf68e23863612789ca829b3a47d1b25cc3d07caa1751bcc851a9f1c1d45",
+        "hybrid_logitKD": "3de8314453c5605929ac30f868c96ecb8b7b7e5d4081429fdeb5ce0bda43220e",
+        "hybrid_pooledKD": "7aabc91426968dd5047ed00d3a9b793dc2750a8110ea93bb439233a7db3d07fc",
+        "hybrid_hierKD": "7aabc91426968dd5047ed00d3a9b793dc2750a8110ea93bb439233a7db3d07fc",
+        "prefix_fullstats": "2bd8a6ad829aa4464c3d4394f7d6e3750a733289bee60b4b73f1b7869be28b81"
+      },
+      "204": {
+        "baseline": "104ccbdb5d7ecb6e4b80fa3047b7297c35d76d686edfb6f73074a2e3e6be6519",
+        "embedding": "8f31bb3fe6b61e1d0573adbe1ac2714e7d5aa48614876d5cee9f103c403f4d3c",
+        "hybrid": "670c63923225e04a69b5320f68931456f54e918b5094c4c96f2c11ba303ee680",
+        "embedding_jitter": "8f31bb3fe6b61e1d0573adbe1ac2714e7d5aa48614876d5cee9f103c403f4d3c",
+        "hybrid_jitter": "670c63923225e04a69b5320f68931456f54e918b5094c4c96f2c11ba303ee680",
+        "hybrid_jitter_long150": "670c63923225e04a69b5320f68931456f54e918b5094c4c96f2c11ba303ee680",
+        "hybrid_jitter_rf19": "670c63923225e04a69b5320f68931456f54e918b5094c4c96f2c11ba303ee680",
+        "hybrid_jitter_rf19_long150": "670c63923225e04a69b5320f68931456f54e918b5094c4c96f2c11ba303ee680",
+        "no_size": "104ccbdb5d7ecb6e4b80fa3047b7297c35d76d686edfb6f73074a2e3e6be6519",
+        "size_dropout": "104ccbdb5d7ecb6e4b80fa3047b7297c35d76d686edfb6f73074a2e3e6be6519",
+        "wide2": "acaf552cefa4f45782b5307c14e1114d593f10df7bcf590734a30c44f7a9109b",
+        "wide4": "b636139c54cca3395ebd6ebcbf045a5bc0518b94cb8d2ddea8e4e9d95855f1f5",
+        "batch64": "104ccbdb5d7ecb6e4b80fa3047b7297c35d76d686edfb6f73074a2e3e6be6519",
+        "batch256": "104ccbdb5d7ecb6e4b80fa3047b7297c35d76d686edfb6f73074a2e3e6be6519",
+        "batch64_updates": "104ccbdb5d7ecb6e4b80fa3047b7297c35d76d686edfb6f73074a2e3e6be6519",
+        "batch256_updates": "104ccbdb5d7ecb6e4b80fa3047b7297c35d76d686edfb6f73074a2e3e6be6519",
+        "mask_first8": "104ccbdb5d7ecb6e4b80fa3047b7297c35d76d686edfb6f73074a2e3e6be6519",
+        "prefix15": "104ccbdb5d7ecb6e4b80fa3047b7297c35d76d686edfb6f73074a2e3e6be6519",
+        "prefix20": "104ccbdb5d7ecb6e4b80fa3047b7297c35d76d686edfb6f73074a2e3e6be6519",
+        "window20": "104ccbdb5d7ecb6e4b80fa3047b7297c35d76d686edfb6f73074a2e3e6be6519",
+        "sample_uniform15": "104ccbdb5d7ecb6e4b80fa3047b7297c35d76d686edfb6f73074a2e3e6be6519",
+        "sample_random15": "104ccbdb5d7ecb6e4b80fa3047b7297c35d76d686edfb6f73074a2e3e6be6519",
+        "hybrid_logitKD": "670c63923225e04a69b5320f68931456f54e918b5094c4c96f2c11ba303ee680",
+        "hybrid_pooledKD": "29ab7265df661a49038cda75f56547d8d485af74c6a0c18397343628e580a5ac",
+        "hybrid_hierKD": "29ab7265df661a49038cda75f56547d8d485af74c6a0c18397343628e580a5ac",
+        "prefix_fullstats": "3807dd31f4cad98dbe5ba8cab0a54dfdca6b1a0ba95767f792bd7487be70514f"
+      },
+      "205": {
+        "baseline": "235d9939ff86441091e2297d9587632e71c3f4ff10c9bc13f282f9235a5db9d5",
+        "embedding": "9b2bc0c171a14de4e88f5d2f60de2882b77d121eee74fbd6805a7cb761c63083",
+        "hybrid": "2af8aca3133dae65233a6f6c3f054f1e2ee008d361d0b99c40f1d244a41dd10d",
+        "embedding_jitter": "9b2bc0c171a14de4e88f5d2f60de2882b77d121eee74fbd6805a7cb761c63083",
+        "hybrid_jitter": "2af8aca3133dae65233a6f6c3f054f1e2ee008d361d0b99c40f1d244a41dd10d",
+        "hybrid_jitter_long150": "2af8aca3133dae65233a6f6c3f054f1e2ee008d361d0b99c40f1d244a41dd10d",
+        "hybrid_jitter_rf19": "2af8aca3133dae65233a6f6c3f054f1e2ee008d361d0b99c40f1d244a41dd10d",
+        "hybrid_jitter_rf19_long150": "2af8aca3133dae65233a6f6c3f054f1e2ee008d361d0b99c40f1d244a41dd10d",
+        "no_size": "235d9939ff86441091e2297d9587632e71c3f4ff10c9bc13f282f9235a5db9d5",
+        "size_dropout": "235d9939ff86441091e2297d9587632e71c3f4ff10c9bc13f282f9235a5db9d5",
+        "wide2": "81a81a7182c17de8df8126263e626392953b6c29d0d5fb3e5f2d8bc246adba02",
+        "wide4": "b6969a8cbe5db19ba80578adf1035ab30136352e50311f66a9c02245c1d267dd",
+        "batch64": "235d9939ff86441091e2297d9587632e71c3f4ff10c9bc13f282f9235a5db9d5",
+        "batch256": "235d9939ff86441091e2297d9587632e71c3f4ff10c9bc13f282f9235a5db9d5",
+        "batch64_updates": "235d9939ff86441091e2297d9587632e71c3f4ff10c9bc13f282f9235a5db9d5",
+        "batch256_updates": "235d9939ff86441091e2297d9587632e71c3f4ff10c9bc13f282f9235a5db9d5",
+        "mask_first8": "235d9939ff86441091e2297d9587632e71c3f4ff10c9bc13f282f9235a5db9d5",
+        "prefix15": "235d9939ff86441091e2297d9587632e71c3f4ff10c9bc13f282f9235a5db9d5",
+        "prefix20": "235d9939ff86441091e2297d9587632e71c3f4ff10c9bc13f282f9235a5db9d5",
+        "window20": "235d9939ff86441091e2297d9587632e71c3f4ff10c9bc13f282f9235a5db9d5",
+        "sample_uniform15": "235d9939ff86441091e2297d9587632e71c3f4ff10c9bc13f282f9235a5db9d5",
+        "sample_random15": "235d9939ff86441091e2297d9587632e71c3f4ff10c9bc13f282f9235a5db9d5",
+        "hybrid_logitKD": "2af8aca3133dae65233a6f6c3f054f1e2ee008d361d0b99c40f1d244a41dd10d",
+        "hybrid_pooledKD": "2ea0ed29b8bf61360c72e28f4e853bfd0e6b92de63915baf25fcdaa75e09a15e",
+        "hybrid_hierKD": "2ea0ed29b8bf61360c72e28f4e853bfd0e6b92de63915baf25fcdaa75e09a15e",
+        "prefix_fullstats": "f98fbfc98031e0842c77eaeb00f97b94a037eb0143a2a98f1e426502968514e4"
+      }
+    },
+    "non_google13": {
+      "201": {
+        "baseline": "becb025b4f7e62ff18c3fba9c19372331c6d12ceeb39714fb5e1484c25fab257",
+        "embedding": "3783e132339c50ded454d8d2ebb46b52d45d124f1a3f5837b6d207dd306e9a9a",
+        "hybrid": "a2cf09436e01242bac99a59a900858ff9f06cac05eecb63ab3f7753ecfae810b",
+        "embedding_jitter": "3783e132339c50ded454d8d2ebb46b52d45d124f1a3f5837b6d207dd306e9a9a",
+        "hybrid_jitter": "a2cf09436e01242bac99a59a900858ff9f06cac05eecb63ab3f7753ecfae810b",
+        "hybrid_jitter_long150": "a2cf09436e01242bac99a59a900858ff9f06cac05eecb63ab3f7753ecfae810b",
+        "wide2": "630e88cdb496d5b3dde4ac632fd5729c8d0479e45318e656567a49121eed12b9"
+      },
+      "202": {
+        "baseline": "788c88e90dc95223162e5e4accff731b77c0da97490e27b044e42214df783b61",
+        "embedding": "010ae098286aae4be086c1321cb87d328537fe3f97e5dae1e7d4cbe89ef60248",
+        "hybrid": "af07206af74abfbc237b0d07dfb23fed08edb488b9885526c67980b829945651",
+        "embedding_jitter": "010ae098286aae4be086c1321cb87d328537fe3f97e5dae1e7d4cbe89ef60248",
+        "hybrid_jitter": "af07206af74abfbc237b0d07dfb23fed08edb488b9885526c67980b829945651",
+        "hybrid_jitter_long150": "af07206af74abfbc237b0d07dfb23fed08edb488b9885526c67980b829945651",
+        "wide2": "5ca74f4ea70affcbb6e5b8fe076ab6e89ad7878c85c4a9f8191f4040bcd841d1"
+      },
+      "203": {
+        "baseline": "ecafb9277de93819f2a1a80316b0b8bd7573a042125512b624890c7b2bffedf9",
+        "embedding": "a37112aa5d9acf00e6a3740a52423dded90270bb27707c24cf3e463a534f5605",
+        "hybrid": "0a6f5d970845086bee66403549b3d3128f1c75a65e80a3a88b161320252735b6",
+        "embedding_jitter": "a37112aa5d9acf00e6a3740a52423dded90270bb27707c24cf3e463a534f5605",
+        "hybrid_jitter": "0a6f5d970845086bee66403549b3d3128f1c75a65e80a3a88b161320252735b6",
+        "hybrid_jitter_long150": "0a6f5d970845086bee66403549b3d3128f1c75a65e80a3a88b161320252735b6",
+        "wide2": "ed51fc9f4e75ab31130c72b4efe84ba547dc843124b2cc50b5acbd306b9a5c86"
+      },
+      "204": {
+        "baseline": "633e326b690e599b5e33efd7905685a20fb798cc9554a59062c81a617e75e35a",
+        "embedding": "75387b1765e15d91f44d032be184e36dc62a1b3431eca76ad3962ccc3a7bf2bf",
+        "hybrid": "c0d919d8828be3458932b7cc4eb3571b8dc13593824549ea96a0fa688445fab1",
+        "embedding_jitter": "75387b1765e15d91f44d032be184e36dc62a1b3431eca76ad3962ccc3a7bf2bf",
+        "hybrid_jitter": "c0d919d8828be3458932b7cc4eb3571b8dc13593824549ea96a0fa688445fab1",
+        "hybrid_jitter_long150": "c0d919d8828be3458932b7cc4eb3571b8dc13593824549ea96a0fa688445fab1",
+        "wide2": "3b0688bcd70f7ff8a01576fc751dcd0365305016aa3f830ccc2121abbf46207b"
+      },
+      "205": {
+        "baseline": "5dd8db252ad00688eba1364af1b2144bb5f6ea440a7dba805b628ee15f22fc6b",
+        "embedding": "e65516063e820c4d670c41efc77c41c42c7a382b0643b04b52a3e34b905c8678",
+        "hybrid": "7737c2a3a59664fa9131c07a60752b73cf3d5c085bc2721bc0e06dcb50e6f1cc",
+        "embedding_jitter": "e65516063e820c4d670c41efc77c41c42c7a382b0643b04b52a3e34b905c8678",
+        "hybrid_jitter": "7737c2a3a59664fa9131c07a60752b73cf3d5c085bc2721bc0e06dcb50e6f1cc",
+        "hybrid_jitter_long150": "7737c2a3a59664fa9131c07a60752b73cf3d5c085bc2721bc0e06dcb50e6f1cc",
+        "wide2": "b05b2656b061c28ff6f51ed65bf4daafdce98c7b362f1b2e1b9bdb3d01a1b9ca"
+      }
+    },
+    "google_included20": {
+      "201": {
+        "baseline": "ab1cd7bb7420d398d4bc533528a94c2921ae79a1e404b3206f6dfc29744324b5",
+        "embedding": "d8223c6e9d3cf7da6c49887f2b72cda9d1ff5bd04272c0907fee47f15d17b307",
+        "hybrid": "a444364060dc97a4136e79f9af53de03777ed81b6ba4685359bb013ac6680b9d",
+        "embedding_jitter": "d8223c6e9d3cf7da6c49887f2b72cda9d1ff5bd04272c0907fee47f15d17b307",
+        "hybrid_jitter": "a444364060dc97a4136e79f9af53de03777ed81b6ba4685359bb013ac6680b9d",
+        "hybrid_jitter_long150": "a444364060dc97a4136e79f9af53de03777ed81b6ba4685359bb013ac6680b9d",
+        "wide2": "ece49731df7452a15b8d2c1687904b217dd72c73973ba9590008ad446b079c42"
+      },
+      "202": {
+        "baseline": "19e15947ca9c627c8eee707c738d875b9e2b99d6193d126673f1d931a98441da",
+        "embedding": "ae6a012f48b1da0c2608c725dd5c1f6cdb56904b5fb8634740c6a330e02288b0",
+        "hybrid": "e938a997ca4e68adb931ab1fcc206a8d6d2787721bd85d5607cb2a2081b52c77",
+        "embedding_jitter": "ae6a012f48b1da0c2608c725dd5c1f6cdb56904b5fb8634740c6a330e02288b0",
+        "hybrid_jitter": "e938a997ca4e68adb931ab1fcc206a8d6d2787721bd85d5607cb2a2081b52c77",
+        "hybrid_jitter_long150": "e938a997ca4e68adb931ab1fcc206a8d6d2787721bd85d5607cb2a2081b52c77",
+        "wide2": "482c4f5a7b6bd7aa22dee45eb2a8c9e11b80019dba5268c04220cc9afd6b71c3"
+      },
+      "203": {
+        "baseline": "feed8cf68e23863612789ca829b3a47d1b25cc3d07caa1751bcc851a9f1c1d45",
+        "embedding": "ccd08a9535f41c1c66633532b357e676010eb52c7f9313221ac4dd826e510e06",
+        "hybrid": "3de8314453c5605929ac30f868c96ecb8b7b7e5d4081429fdeb5ce0bda43220e",
+        "embedding_jitter": "ccd08a9535f41c1c66633532b357e676010eb52c7f9313221ac4dd826e510e06",
+        "hybrid_jitter": "3de8314453c5605929ac30f868c96ecb8b7b7e5d4081429fdeb5ce0bda43220e",
+        "hybrid_jitter_long150": "3de8314453c5605929ac30f868c96ecb8b7b7e5d4081429fdeb5ce0bda43220e",
+        "wide2": "369215f1a2a8f32e428bc27103433bcfdafbffd8627f4890989b99f65725317a"
+      },
+      "204": {
+        "baseline": "104ccbdb5d7ecb6e4b80fa3047b7297c35d76d686edfb6f73074a2e3e6be6519",
+        "embedding": "8f31bb3fe6b61e1d0573adbe1ac2714e7d5aa48614876d5cee9f103c403f4d3c",
+        "hybrid": "670c63923225e04a69b5320f68931456f54e918b5094c4c96f2c11ba303ee680",
+        "embedding_jitter": "8f31bb3fe6b61e1d0573adbe1ac2714e7d5aa48614876d5cee9f103c403f4d3c",
+        "hybrid_jitter": "670c63923225e04a69b5320f68931456f54e918b5094c4c96f2c11ba303ee680",
+        "hybrid_jitter_long150": "670c63923225e04a69b5320f68931456f54e918b5094c4c96f2c11ba303ee680",
+        "wide2": "acaf552cefa4f45782b5307c14e1114d593f10df7bcf590734a30c44f7a9109b"
+      },
+      "205": {
+        "baseline": "235d9939ff86441091e2297d9587632e71c3f4ff10c9bc13f282f9235a5db9d5",
+        "embedding": "9b2bc0c171a14de4e88f5d2f60de2882b77d121eee74fbd6805a7cb761c63083",
+        "hybrid": "2af8aca3133dae65233a6f6c3f054f1e2ee008d361d0b99c40f1d244a41dd10d",
+        "embedding_jitter": "9b2bc0c171a14de4e88f5d2f60de2882b77d121eee74fbd6805a7cb761c63083",
+        "hybrid_jitter": "2af8aca3133dae65233a6f6c3f054f1e2ee008d361d0b99c40f1d244a41dd10d",
+        "hybrid_jitter_long150": "2af8aca3133dae65233a6f6c3f054f1e2ee008d361d0b99c40f1d244a41dd10d",
+        "wide2": "81a81a7182c17de8df8126263e626392953b6c29d0d5fb3e5f2d8bc246adba02"
+      }
+    }
+  },
+  "previous_protocol_sha256": "ef0d4073d51003b43c316ad5591eb3625577ef4805b4ba2f66bd0cc0246438a5",
+  "source_input_hashes": {
+    "experiments/2026-11-01_student_improvements/inputs/google_only20_s201.npz": "7b5267b08334672473080d81327dc8cbf7bb7db8df60ad4f5420d08263d69a27",
+    "experiments/2026-11-01_student_improvements/inputs/google_only20_s202.npz": "9d63eb89448bff7b93170e9768c9c20206d9d114d59cf88a070815d529d4631c",
+    "experiments/2026-11-01_student_improvements/inputs/google_only20_s203.npz": "f55fb852a03a43633735d0aa97a06096256ba2d7d29dccf5ec46efb116ad06d7",
+    "experiments/2026-11-01_student_improvements/inputs/google_only20_s204.npz": "a2a51601b9880f3564face8e28ebad61a5734e1497ecf96be9b534d951d0bb6f",
+    "experiments/2026-11-01_student_improvements/inputs/google_only20_s205.npz": "ede9992cf8fc11f8f8a66f7992168d44c356ab25905bcba0cf2708461aeeea60",
+    "experiments/2026-11-01_student_improvements/inputs/google_only20_validation.npz": "cb9448fec2682dee109e15de250e54c910ff9957635a18f97dba58d472d979ca",
+    "experiments/2026-11-01_student_improvements/inputs/non_google13_s201.npz": "b72e1ee79a120807c301e5a9f6e4b636b11facd104cf7367d7b5b85a9a081fa8",
+    "experiments/2026-11-01_student_improvements/inputs/non_google13_s202.npz": "1685feedaaafa095f3c0d8f7415d463012d2a90400947321e2c505f8f83ab9a4",
+    "experiments/2026-11-01_student_improvements/inputs/non_google13_s203.npz": "db9dc256555a2d7d9fbfa74fb68b7d1b7c3d46c0b783957aff2fcef8f09fefd5",
+    "experiments/2026-11-01_student_improvements/inputs/non_google13_s204.npz": "9443c1560817a12dc6b8d5cdae6f7bd1d13ec6f4ace8093729d1128ec0ab79b4",
+    "experiments/2026-11-01_student_improvements/inputs/non_google13_s205.npz": "550de03b58878aabcf3eed315d1ee45e52813112c520bba4c7867420aaf5eb36",
+    "experiments/2026-11-01_student_improvements/inputs/non_google13_validation.npz": "2c238a0e05b7fa81bc011de0a70a2f2e2203331143acef6126e9ef2d55d52f24",
+    "experiments/2026-11-01_student_improvements/inputs/google_included20_s201.npz": "a62b3ce8a4c4586d810d56b316cf2cae47df12c443e89ed820054b307b4a4fe0",
+    "experiments/2026-11-01_student_improvements/inputs/google_included20_s202.npz": "7fb60da9500f8e1b862f375b4c42736faec8a120f5d45c889fed1b0ee38e6966",
+    "experiments/2026-11-01_student_improvements/inputs/google_included20_s203.npz": "5cf44821755cc709fc547c4e6cdb9a9662b6b0bd4d9419ffc0bb8558e402efa8",
+    "experiments/2026-11-01_student_improvements/inputs/google_included20_s204.npz": "8cc35914bcd86339caa7d76c8696e81ab6737195ef52c774427fa04552c84bc9",
+    "experiments/2026-11-01_student_improvements/inputs/google_included20_s205.npz": "3e5613ced17cfa7d725b82705ba84221659e83b491888e1cf5801db5ac567d23",
+    "experiments/2026-11-01_student_improvements/inputs/google_included20_validation.npz": "f84c3874040dfb8ed57a2039429901bdb7336f493e36593d684ea26a63dbf49b"
+  },
+  "validation_overlap_correction": {
+    "google_only20": {
+      "original_rows": 3933,
+      "removed_rows": 0,
+      "removed_ids": [],
+      "retained_rows": 3933,
+      "reason": "Exclude exact PPI matches to any of the five fixed training sets before selecting new checkpoints."
+    },
+    "non_google13": {
+      "original_rows": 2600,
+      "removed_rows": 4,
+      "removed_ids": [
+        147618293,
+        137518804,
+        145141205,
+        140469699
+      ],
+      "retained_rows": 2596,
+      "reason": "Exclude exact PPI matches to any of the five fixed training sets before selecting new checkpoints."
+    },
+    "google_included20": {
+      "original_rows": 4000,
+      "removed_rows": 0,
+      "removed_ids": [],
+      "retained_rows": 4000,
+      "reason": "Exclude exact PPI matches to any of the five fixed training sets before selecting new checkpoints."
+    }
+  },
+  "kd": {
+    "teacher": "same-seed frozen existing M2",
+    "T": 1,
+    "temperature": 1,
+    "alpha": 0.5,
+    "pooled_weight": 0.1,
+    "attention_weight": 0.1,
+    "logit": "0.5 GT cross entropy + 0.5 KL(teacher || student)",
+    "pooled": "logit loss +0.1 mean(1-cosine(student64 projected448,teacher448))",
+    "hierarchical": "pooled loss +0.1 mean(sum over time of squared differences between L2-normalized first/last layer attentions)",
+    "no_augmentation": "KD uses hybrid architecture on unchanged packets; teacher and student targets are aligned",
+    "adapter": "training-only projection; exclude its parameters from deployed inference cost, retain its state for reproducibility"
+  },
+  "evaluation": {
+    "months": [
+      "202501",
+      "202504",
+      "202505"
+    ],
+    "population": "identical previous nonoverlap source-ID sets; no new test sampling for primary metrics",
+    "expected_monthly": 600,
+    "selection": "No test-month selection",
+    "robustness": "Fixed balanced at most200/class per Jan and Apr, same IDs across variants; clean, all-packet round32, random +/-16, single-valid-packet +/-16, all-size +16, size zero. Report clean and perturbed scores plus flips; no model selection on these outcomes.",
+    "mask_first8": "Report all-flow and L>8 common subset; <=8 contains no retained PPI and cannot be interpreted as meaningful post-prefix classification.",
+    "sampling": "Stored first30 only, not arbitrary sampling of full flow; ordered sampling recomputes IPT from cumulative stored intervals; cannot recover pre-clipping time."
+  },
+  "one_nn": {
+    "cohort": "google_only20",
+    "support": "same fixed200/class train,5seeds",
+    "queries": "same complete nonoverlap Jan/Apr/May",
+    "methods": [
+      "frozen public pretrained pooled448 cosine",
+      "matched M2 pooled448 cosine",
+      "old M3 pooled64 cosine",
+      "old embedding student pooled64 cosine",
+      "paper raw first10 PPI L1"
+    ],
+    "interpretation": "Only public frozen model measures pre-adaptation transfer; supervised M2/student compare already adapted representation geometry; no gradient fitting."
+  },
+  "scope_notes": [
+    "Google-only20: all26 conditions x5seeds. Other13/mixed20: seven core conditions each x5seeds.",
+    "Window20 is train random contiguous20 within stored30 and deterministic prefix20 at inference; prefix20 is the matched-observation no-augmentation control; overlapping windows remain one source flow.",
+    "First8 masking is a positional proxy, not verified QUIC handshake removal.",
+    "Width increases capacity and inference cost; same LR/epochs does not imply each architecture globally optimized.",
+    "Fixed-epoch batch comparisons change update count. Matched-update controls change observed training examples.",
+    "All evaluation months and hypotheses have been inspected; this is exploratory, not an untouched independent confirmation.",
+    "Whole-flow ordered PPI after packet30 is absent; full sequence versus whole statistics cannot be run from current files.",
+    "Legacy M2 teacher validation includes four prior exact PPI overlaps in nonGoogle; new train/validation remain cleaned. KD here is Google only.",
+    "Prefix statistics use only canonical first30 and documented exporter-inspired bins; no new information beyond existing input.",
+    "No IP/SNI/domain/QUIC metadata used as model inputs. Labels are targets only."
+  ],
+  "research_questions": {
+    "1": "Same first30-derived37 summaries vs existing full-flow37 summaries; disclose observational scope and inability to recover full PPI.",
+    "2": "Service-wise actual PPI diagnosis, prefix collisions, true-case/model disagreements and temporal variation.",
+    "3": "Batch64/128/256 at fixed50epochs and exact128-reference update budget.",
+    "4": "Frozen feature cosine1NN plus original raw10 L1 reference; compare adapted features separately.",
+    "5": "CNN widths x2/x4 with measured parameter and CPU inference cost.",
+    "6": "Hybrid CE vs logitKD vs pooled featureKD vs hierarchical attention+pooledKD.",
+    "7": "Train/eval positional first8 masking with short-flow subgroup support.",
+    "8": "Random contiguous20 window augmentation within stored first30.",
+    "9": "First15 vs uniform15 vs random15 augmentation (uniform inference).",
+    "10": "Continuous+categorical size, size jitter, size dropout, no-size control; separate clean gains and perturbation robustness.",
+    "prior_followup": "Hybrid size+jitter with150epoch budget and RF19 combinations."
+  }
+}

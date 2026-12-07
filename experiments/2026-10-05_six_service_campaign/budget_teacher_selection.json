@@ -1,0 +1,762 @@
+{
+  "seed42_n50": {
+    "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/seed42_n50_teacher_pretrained",
+    "config": {
+      "name": "seed42_n50_teacher_pretrained",
+      "role": "teacher",
+      "seed": 42,
+      "budget": 50,
+      "kind": "small",
+      "epochs": 60,
+      "batch": 64,
+      "lr": 0.004,
+      "weight_decay": 0.0,
+      "mode": "layerwise",
+      "warmup_epochs": 2,
+      "alpha": 0.0,
+      "tau": 2.0,
+      "feature_weight": 0.0,
+      "patience": 0,
+      "pretrained": true,
+      "freeze_bn": false,
+      "neck": true
+    },
+    "validation": {
+      "accuracy": 0.9666666666666667,
+      "macro_f1": 0.967304625199362,
+      "cross_entropy": 0.2149711400270462,
+      "per_class": [
+        {
+          "name": "youtube",
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1": 0.9473684210526315,
+          "support": 10
+        },
+        {
+          "name": "instagram",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 10
+        },
+        {
+          "name": "tiktok",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 10
+        },
+        {
+          "name": "snapchat",
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1": 0.9473684210526315,
+          "support": 10
+        },
+        {
+          "name": "spotify",
+          "precision": 0.8333333333333334,
+          "recall": 1.0,
+          "f1": 0.9090909090909091,
+          "support": 10
+        },
+        {
+          "name": "discord",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 10
+        }
+      ],
+      "confusion_matrix": [
+        [
+          9,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          9,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          10
+        ]
+      ]
+    },
+    "original_path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/seed42_n50_teacher_pretrained",
+    "teacher_gain_pp": 0.0,
+    "development_rows": 60,
+    "rule": "Accuracy then macro F1 then lower CE; four inherited prespecified settings, current budget development only"
+  },
+  "seed43_n50": {
+    "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/budget_teacher_seed43_n50_candidate2",
+    "config": {
+      "name": "budget_teacher_seed43_n50_candidate2",
+      "role": "teacher",
+      "seed": 43,
+      "budget": 50,
+      "kind": "small",
+      "epochs": 60,
+      "batch": 64,
+      "lr": 0.01,
+      "weight_decay": 0.0,
+      "mode": "layerwise",
+      "warmup_epochs": 2,
+      "alpha": 0.0,
+      "tau": 2.0,
+      "feature_weight": 0.0,
+      "patience": 0,
+      "pretrained": true,
+      "freeze_bn": true,
+      "neck": true,
+      "protocol": "Select teacher transfer procedure using this seed/budget development labels only"
+    },
+    "validation": {
+      "accuracy": 0.95,
+      "macro_f1": 0.9490810359231411,
+      "cross_entropy": 0.27385303378105164,
+      "per_class": [
+        {
+          "name": "youtube",
+          "precision": 0.9,
+          "recall": 0.9,
+          "f1": 0.9,
+          "support": 10
+        },
+        {
+          "name": "instagram",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 10
+        },
+        {
+          "name": "tiktok",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 10
+        },
+        {
+          "name": "snapchat",
+          "precision": 0.8888888888888888,
+          "recall": 0.8,
+          "f1": 0.8421052631578947,
+          "support": 10
+        },
+        {
+          "name": "spotify",
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1": 0.9523809523809523,
+          "support": 10
+        },
+        {
+          "name": "discord",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 10
+        }
+      ],
+      "confusion_matrix": [
+        [
+          9,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          8,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          10
+        ]
+      ]
+    },
+    "original_path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/seed43_n50_teacher_pretrained",
+    "teacher_gain_pp": 0.15808237170464867,
+    "development_rows": 60,
+    "rule": "Accuracy then macro F1 then lower CE; four inherited prespecified settings, current budget development only"
+  },
+  "seed44_n50": {
+    "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/budget_teacher_seed44_n50_candidate2",
+    "config": {
+      "name": "budget_teacher_seed44_n50_candidate2",
+      "role": "teacher",
+      "seed": 44,
+      "budget": 50,
+      "kind": "small",
+      "epochs": 60,
+      "batch": 64,
+      "lr": 0.01,
+      "weight_decay": 0.0,
+      "mode": "layerwise",
+      "warmup_epochs": 2,
+      "alpha": 0.0,
+      "tau": 2.0,
+      "feature_weight": 0.0,
+      "patience": 0,
+      "pretrained": true,
+      "freeze_bn": true,
+      "neck": true,
+      "protocol": "Select teacher transfer procedure using this seed/budget development labels only"
+    },
+    "validation": {
+      "accuracy": 0.9666666666666667,
+      "macro_f1": 0.9663299663299663,
+      "cross_entropy": 0.13276439905166626,
+      "per_class": [
+        {
+          "name": "youtube",
+          "precision": 0.8333333333333334,
+          "recall": 1.0,
+          "f1": 0.9090909090909091,
+          "support": 10
+        },
+        {
+          "name": "instagram",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 10
+        },
+        {
+          "name": "tiktok",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 10
+        },
+        {
+          "name": "snapchat",
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.8888888888888888,
+          "support": 10
+        },
+        {
+          "name": "spotify",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 10
+        },
+        {
+          "name": "discord",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 10
+        }
+      ],
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          10
+        ]
+      ]
+    },
+    "original_path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/seed44_n50_teacher_pretrained",
+    "teacher_gain_pp": 1.7388167388167286,
+    "development_rows": 60,
+    "rule": "Accuracy then macro F1 then lower CE; four inherited prespecified settings, current budget development only"
+  },
+  "seed42_n200": {
+    "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/budget_teacher_seed42_n200_candidate1",
+    "config": {
+      "name": "budget_teacher_seed42_n200_candidate1",
+      "role": "teacher",
+      "seed": 42,
+      "budget": 200,
+      "kind": "small",
+      "epochs": 60,
+      "batch": 64,
+      "lr": 0.004,
+      "weight_decay": 0.0,
+      "mode": "layerwise",
+      "warmup_epochs": 2,
+      "alpha": 0.0,
+      "tau": 2.0,
+      "feature_weight": 0.0,
+      "patience": 0,
+      "pretrained": true,
+      "freeze_bn": true,
+      "neck": true,
+      "protocol": "Select teacher transfer procedure using this seed/budget development labels only"
+    },
+    "validation": {
+      "accuracy": 0.9875,
+      "macro_f1": 0.9873838396873627,
+      "cross_entropy": 0.0799945816397667,
+      "per_class": [
+        {
+          "name": "youtube",
+          "precision": 0.975609756097561,
+          "recall": 1.0,
+          "f1": 0.9876543209876543,
+          "support": 40
+        },
+        {
+          "name": "instagram",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 40
+        },
+        {
+          "name": "tiktok",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 40
+        },
+        {
+          "name": "snapchat",
+          "precision": 1.0,
+          "recall": 0.925,
+          "f1": 0.961038961038961,
+          "support": 40
+        },
+        {
+          "name": "spotify",
+          "precision": 0.9523809523809523,
+          "recall": 1.0,
+          "f1": 0.975609756097561,
+          "support": 40
+        },
+        {
+          "name": "discord",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 40
+        }
+      ],
+      "confusion_matrix": [
+        [
+          40,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          40,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          40,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          37,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          40,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          40
+        ]
+      ]
+    },
+    "original_path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/seed42_n200_teacher_pretrained",
+    "teacher_gain_pp": 0.42858508127370243,
+    "development_rows": 240,
+    "rule": "Accuracy then macro F1 then lower CE; four inherited prespecified settings, current budget development only"
+  },
+  "seed43_n200": {
+    "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/budget_teacher_seed43_n200_candidate1",
+    "config": {
+      "name": "budget_teacher_seed43_n200_candidate1",
+      "role": "teacher",
+      "seed": 43,
+      "budget": 200,
+      "kind": "small",
+      "epochs": 60,
+      "batch": 64,
+      "lr": 0.004,
+      "weight_decay": 0.0,
+      "mode": "layerwise",
+      "warmup_epochs": 2,
+      "alpha": 0.0,
+      "tau": 2.0,
+      "feature_weight": 0.0,
+      "patience": 0,
+      "pretrained": true,
+      "freeze_bn": true,
+      "neck": true,
+      "protocol": "Select teacher transfer procedure using this seed/budget development labels only"
+    },
+    "validation": {
+      "accuracy": 0.9875,
+      "macro_f1": 0.9874980465697765,
+      "cross_entropy": 0.03641343116760254,
+      "per_class": [
+        {
+          "name": "youtube",
+          "precision": 0.9512195121951219,
+          "recall": 0.975,
+          "f1": 0.9629629629629629,
+          "support": 40
+        },
+        {
+          "name": "instagram",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 40
+        },
+        {
+          "name": "tiktok",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 40
+        },
+        {
+          "name": "snapchat",
+          "precision": 0.9743589743589743,
+          "recall": 0.95,
+          "f1": 0.9620253164556962,
+          "support": 40
+        },
+        {
+          "name": "spotify",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 40
+        },
+        {
+          "name": "discord",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 40
+        }
+      ],
+      "confusion_matrix": [
+        [
+          39,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          40,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          40,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          38,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          40,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          40
+        ]
+      ]
+    },
+    "original_path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/seed43_n200_teacher_pretrained",
+    "teacher_gain_pp": 0.0051440329218110925,
+    "development_rows": 240,
+    "rule": "Accuracy then macro F1 then lower CE; four inherited prespecified settings, current budget development only"
+  },
+  "seed44_n200": {
+    "path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/seed44_n200_teacher_pretrained",
+    "config": {
+      "name": "seed44_n200_teacher_pretrained",
+      "role": "teacher",
+      "seed": 44,
+      "budget": 200,
+      "kind": "small",
+      "epochs": 60,
+      "batch": 64,
+      "lr": 0.004,
+      "weight_decay": 0.0,
+      "mode": "layerwise",
+      "warmup_epochs": 2,
+      "alpha": 0.0,
+      "tau": 2.0,
+      "feature_weight": 0.0,
+      "patience": 0,
+      "pretrained": true,
+      "freeze_bn": false,
+      "neck": true
+    },
+    "validation": {
+      "accuracy": 0.9833333333333333,
+      "macro_f1": 0.9834290966156082,
+      "cross_entropy": 0.07728258520364761,
+      "per_class": [
+        {
+          "name": "youtube",
+          "precision": 0.9285714285714286,
+          "recall": 0.975,
+          "f1": 0.9512195121951219,
+          "support": 40
+        },
+        {
+          "name": "instagram",
+          "precision": 1.0,
+          "recall": 0.975,
+          "f1": 0.9873417721518988,
+          "support": 40
+        },
+        {
+          "name": "tiktok",
+          "precision": 0.975609756097561,
+          "recall": 1.0,
+          "f1": 0.9876543209876543,
+          "support": 40
+        },
+        {
+          "name": "snapchat",
+          "precision": 1.0,
+          "recall": 0.95,
+          "f1": 0.9743589743589743,
+          "support": 40
+        },
+        {
+          "name": "spotify",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 40
+        },
+        {
+          "name": "discord",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 40
+        }
+      ],
+      "confusion_matrix": [
+        [
+          39,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          39,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          40,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          38,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          40,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          40
+        ]
+      ]
+    },
+    "original_path": "~/Dev/캡스톤디자인/experiments/2026-10-05_six_service_campaign/results/seed44_n200_teacher_pretrained",
+    "teacher_gain_pp": 0.0,
+    "development_rows": 240,
+    "rule": "Accuracy then macro F1 then lower CE; four inherited prespecified settings, current budget development only"
+  }
+}

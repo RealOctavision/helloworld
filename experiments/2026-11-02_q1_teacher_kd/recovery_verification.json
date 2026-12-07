@@ -1,0 +1,173 @@
+{
+  "state": "verified",
+  "verified": true,
+  "checked_utc": "2026-11-02T08:10:37.615299+00:00",
+  "protocol_sha256": "a9261dd0c9616803b4c8aced89aaf40fdf13a5f201be22a786fba73ec6089699",
+  "remote_index_sha256": "798732e2567d94c64aa9dc7d49b8dfa8c3d788d406940f7876f7b585666bdbea",
+  "archives": [
+    {
+      "name": "google_q1matched5000_student_ce_e500_s301.zip",
+      "bytes": 1212390,
+      "sha256": "3a200d3556d4a58885139d8c137773421fc79696c2a1ad8097a64c59c18aef55",
+      "files": 10
+    },
+    {
+      "name": "google_q1matched5000_student_ce_e500_s302.zip",
+      "bytes": 1224051,
+      "sha256": "2cd8f427ffb9cb9e304f42c3513d077bc4e34b90388733cf992d66f06432c1e9",
+      "files": 10
+    },
+    {
+      "name": "google_q1matched5000_student_kd_e500_s301.zip",
+      "bytes": 1218174,
+      "sha256": "2120f8188dfc0fc26c9a446e8ca33881bd2134d2bcb80325c941be8f351650a7",
+      "files": 10
+    },
+    {
+      "name": "google_q1matched5000_student_kd_e500_s302.zip",
+      "bytes": 1081067,
+      "sha256": "62386a2b27717564a303e413805e6d409f68700ed88404bed1a3939cf7f4701c",
+      "files": 9
+    },
+    {
+      "name": "google_q1matched5000_teacher_e500_s301.zip",
+      "bytes": 11017081,
+      "sha256": "84ffa43405e5a5f0a720b6282a763691ffa152799b96e7a23d2dab3deb86c5e6",
+      "files": 9
+    },
+    {
+      "name": "google_q1matched5000_teacher_e500_s302.zip",
+      "bytes": 11011772,
+      "sha256": "b16b6942daa812fd639b1767828df8ddcf5366ba5a26986ab2313e0fda89d2d9",
+      "files": 9
+    },
+    {
+      "name": "operations.zip",
+      "bytes": 69907,
+      "sha256": "76239dc141f7b74592ab8e3a95d511a6783147ce1bc5ff04e47f586d9221522a",
+      "files": 25
+    }
+  ],
+  "completed_fits": 6,
+  "fits": [
+    {
+      "id": "google_q1matched5000_teacher_e500_s301",
+      "dataset": "google_q1matched5000",
+      "cohort": "google_only20",
+      "variant": "teacher",
+      "seed": 301,
+      "verified": true,
+      "stop_reason": "validation_patience",
+      "completed_epochs": 200,
+      "selected_epoch": 100,
+      "training_rows": 61941,
+      "best_sha256": "6ffedde1cf8b8c0dbced7aec00874bef7237ae57d36521549d63000076cc15ec",
+      "metrics_sha256": "b5255ea768a79d6f7fc6c0d764c0de8113fd0eca0d9a3a2692b9b9bd9e247199"
+    },
+    {
+      "id": "google_q1matched5000_student_ce_e500_s301",
+      "dataset": "google_q1matched5000",
+      "cohort": "google_only20",
+      "variant": "student_ce",
+      "seed": 301,
+      "verified": true,
+      "stop_reason": "validation_patience",
+      "completed_epochs": 310,
+      "selected_epoch": 210,
+      "training_rows": 61941,
+      "best_sha256": "5582443d01254e9d265a3b4afde78c673586e5df98a7f1afe6c7dd383018276e",
+      "metrics_sha256": "fe3fd0da6e3ba2a6b16b4c6ddbdb41ac997db87e5292dfa9c8c286f58a9db2a4"
+    },
+    {
+      "id": "google_q1matched5000_student_kd_e500_s301",
+      "dataset": "google_q1matched5000",
+      "cohort": "google_only20",
+      "variant": "student_kd",
+      "seed": 301,
+      "verified": true,
+      "stop_reason": "validation_patience",
+      "completed_epochs": 325,
+      "selected_epoch": 225,
+      "training_rows": 61941,
+      "best_sha256": "b22ba773f97def0a189176c42ae82ca53ac2b7e131963242cfeca48c9048f74a",
+      "metrics_sha256": "5afe61881938d41247f21c3ac4619f8b21eb54d105582d2560f15dbdb58ff8a7"
+    },
+    {
+      "id": "google_q1matched5000_teacher_e500_s302",
+      "dataset": "google_q1matched5000",
+      "cohort": "google_only20",
+      "variant": "teacher",
+      "seed": 302,
+      "verified": true,
+      "stop_reason": "validation_patience",
+      "completed_epochs": 200,
+      "selected_epoch": 95,
+      "training_rows": 61941,
+      "best_sha256": "9a308af285120f7fc7cb670f5820c9bc9d911d665790297bd202049aaed7d713",
+      "metrics_sha256": "73a9da47a88dca4d48247a8116a981e31def601ad3507518207571e13a059f6e"
+    },
+    {
+      "id": "google_q1matched5000_student_ce_e500_s302",
+      "dataset": "google_q1matched5000",
+      "cohort": "google_only20",
+      "variant": "student_ce",
+      "seed": 302,
+      "verified": true,
+      "stop_reason": "validation_patience",
+      "completed_epochs": 375,
+      "selected_epoch": 275,
+      "training_rows": 61941,
+      "best_sha256": "471c0715089e5b4bbddc3077e8147ad636163aaf0d8fe0244c8d3489707d3fed",
+      "metrics_sha256": "720da544034567ea57129e6f808217fb3846d1cfd0d682360cf9ad517ae980b2"
+    },
+    {
+      "id": "google_q1matched5000_student_kd_e500_s302",
+      "dataset": "google_q1matched5000",
+      "cohort": "google_only20",
+      "variant": "student_kd",
+      "seed": 302,
+      "verified": true,
+      "stop_reason": "validation_patience",
+      "completed_epochs": 270,
+      "selected_epoch": 170,
+      "training_rows": 61941,
+      "best_sha256": "d680967d1d1144469b70cb52ef4ddace8c7213307b69f2bf8167f0c8361687e9",
+      "metrics_sha256": "b011343fc32a2f6a4808815a674980476d7f902553c5d2b746b63b4ee23c7d42"
+    }
+  ],
+  "partial_fits": [],
+  "unstarted_jobs": [],
+  "planned_jobs": 6,
+  "remote_terminal": {
+    "state": "completed",
+    "reason": null,
+    "completed_fits": 6,
+    "planned_fits": 6,
+    "incomplete_or_unstarted_jobs": [],
+    "skipped_jobs": [],
+    "active_job": null,
+    "elapsed_seconds": 3555.9094092845917,
+    "deadline_unix": 1793615350.902464,
+    "finished_utc": "2026-11-02T08:06:51.817185+00:00"
+  },
+  "original_archives_preserved": true,
+  "pair_checks": [
+    {
+      "seed": 301,
+      "state": "verified",
+      "ce": "google_q1matched5000_student_ce_e500_s301",
+      "kd": "google_q1matched5000_student_kd_e500_s301",
+      "same_initial_state": true,
+      "same_data_and_augmentation_policy": true
+    },
+    {
+      "seed": 302,
+      "state": "verified",
+      "ce": "google_q1matched5000_student_ce_e500_s302",
+      "kd": "google_q1matched5000_student_kd_e500_s302",
+      "same_initial_state": true,
+      "same_data_and_augmentation_policy": true
+    }
+  ],
+  "note": "Verified recovery may be partial relative to priority queue. Only completed fits are performance results."
+}

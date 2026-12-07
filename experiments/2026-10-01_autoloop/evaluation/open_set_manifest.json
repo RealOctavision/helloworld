@@ -1,0 +1,739 @@
+{
+  "month": "202503",
+  "rows": 200000,
+  "known_rows": 100000,
+  "unknown_rows": 100000,
+  "classes": [
+    "google-ads",
+    "youtube",
+    "google-play",
+    "snapchat",
+    "apple-privaterelay",
+    "google-gstatic",
+    "facebook-graph",
+    "instagram",
+    "google-www",
+    "google-services",
+    "google-usercontent",
+    "google-calendar",
+    "google-fonts",
+    "spotify",
+    "microsoft-outlook",
+    "facebook-media",
+    "facebook-web",
+    "google-authentication",
+    "tiktok",
+    "google-safebrowsing"
+  ],
+  "codes": [
+    16,
+    14,
+    2,
+    36,
+    40,
+    4,
+    25,
+    31,
+    1,
+    3,
+    5,
+    21,
+    8,
+    48,
+    33,
+    26,
+    27,
+    6,
+    35,
+    17
+  ],
+  "label_contract": "Selected 20 app codes map to y=0..19; all other app codes map to y=-1",
+  "app_names": {
+    "0": "default-background",
+    "1": "google-www",
+    "2": "google-play",
+    "3": "google-services",
+    "4": "google-gstatic",
+    "5": "google-usercontent",
+    "6": "google-authentication",
+    "7": "google-conncheck",
+    "8": "google-fonts",
+    "9": "google-drive",
+    "10": "google-docs",
+    "11": "google-photos",
+    "12": "google-colab",
+    "13": "google-translate",
+    "14": "youtube",
+    "15": "google-hangouts",
+    "16": "google-ads",
+    "17": "google-safebrowsing",
+    "18": "google-recaptcha",
+    "19": "google-pay",
+    "20": "google-imasdk",
+    "21": "google-calendar",
+    "22": "google-autofill",
+    "23": "firebase-crashlytics",
+    "24": "chrome-remotedesktop",
+    "25": "facebook-graph",
+    "26": "facebook-media",
+    "27": "facebook-web",
+    "28": "facebook-connect",
+    "29": "facebook-rupload",
+    "30": "facebook-messenger",
+    "31": "instagram",
+    "32": "whatsapp",
+    "33": "microsoft-outlook",
+    "34": "microsoft-substrate",
+    "35": "tiktok",
+    "36": "snapchat",
+    "37": "unitygames",
+    "38": "jsdelivr",
+    "39": "cloudflare-cdnjs",
+    "40": "apple-privaterelay",
+    "41": "dns-doh",
+    "42": "uber",
+    "43": "openx",
+    "44": "connectad",
+    "45": "joinhoney",
+    "46": "dm-de",
+    "47": "revolut",
+    "48": "spotify",
+    "49": "usercentrics",
+    "50": "discord",
+    "51": "google-background",
+    "52": "facebook-background"
+  },
+  "unknown_codes": [
+    0,
+    7,
+    9,
+    10,
+    11,
+    12,
+    13,
+    15,
+    18,
+    19,
+    20,
+    22,
+    23,
+    24,
+    28,
+    29,
+    30,
+    32,
+    34,
+    37,
+    38,
+    39,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    49,
+    50,
+    51,
+    52
+  ],
+  "known_source_rows": 432067,
+  "unknown_source_rows": 308206,
+  "known_source_counts": {
+    "16": 36594,
+    "14": 52571,
+    "2": 10455,
+    "36": 49404,
+    "40": 42050,
+    "4": 13971,
+    "25": 39535,
+    "31": 42617,
+    "1": 18905,
+    "3": 14702,
+    "5": 16199,
+    "21": 20583,
+    "8": 7132,
+    "48": 15833,
+    "33": 10015,
+    "26": 10763,
+    "27": 12548,
+    "6": 6738,
+    "35": 10075,
+    "17": 1377
+  },
+  "unknown_source_counts": {
+    "0": 201673,
+    "7": 188,
+    "9": 458,
+    "10": 841,
+    "11": 352,
+    "12": 36,
+    "13": 498,
+    "15": 73,
+    "18": 845,
+    "19": 147,
+    "20": 502,
+    "22": 484,
+    "23": 1832,
+    "24": 43,
+    "28": 1074,
+    "29": 1506,
+    "30": 35,
+    "32": 1354,
+    "34": 419,
+    "37": 3837,
+    "38": 173,
+    "39": 105,
+    "41": 5155,
+    "42": 57,
+    "43": 498,
+    "44": 189,
+    "45": 23,
+    "46": 18,
+    "47": 141,
+    "49": 129,
+    "50": 3971,
+    "51": 68807,
+    "52": 12743
+  },
+  "sampled_app_counts": {
+    "0": 65557,
+    "1": 4367,
+    "2": 2385,
+    "3": 3340,
+    "4": 3230,
+    "5": 3726,
+    "6": 1565,
+    "7": 66,
+    "8": 1664,
+    "9": 149,
+    "10": 279,
+    "11": 122,
+    "12": 6,
+    "13": 172,
+    "14": 12187,
+    "15": 29,
+    "16": 8404,
+    "17": 303,
+    "18": 260,
+    "19": 54,
+    "20": 172,
+    "21": 4714,
+    "22": 166,
+    "23": 596,
+    "24": 19,
+    "25": 9257,
+    "26": 2520,
+    "27": 2953,
+    "28": 356,
+    "29": 502,
+    "30": 16,
+    "31": 9745,
+    "32": 450,
+    "33": 2306,
+    "34": 134,
+    "35": 2353,
+    "36": 11486,
+    "37": 1232,
+    "38": 59,
+    "39": 33,
+    "40": 9807,
+    "41": 1657,
+    "42": 19,
+    "43": 187,
+    "44": 59,
+    "45": 8,
+    "46": 9,
+    "47": 50,
+    "48": 3688,
+    "49": 47,
+    "50": 1271,
+    "51": 22088,
+    "52": 4176
+  },
+  "sampling": {
+    "known_seed": 20261005,
+    "unknown_seed": 20261006,
+    "method": "Uniform without replacement within each group; known rows then unknown rows",
+    "artificial_known_unknown_ratio": "50/50",
+    "known_source_fraction": 0.23144558598550688,
+    "unknown_source_fraction": 0.32445831684003557
+  },
+  "interpretation": [
+    "March known-app population was already evaluated; this is not a new temporal holdout.",
+    "The unknown-app/background population was previously unevaluated.",
+    "Artificial 50/50 sampling does not establish deployment prevalence; do not treat overall accuracy as a deployment estimate.",
+    "Novel-app/background labels are dataset annotations, not certainty about actual user traffic."
+  ],
+  "ppi_storage": "Raw original int32 PPI; evaluate with the existing runner.clip transformation",
+  "fields": {
+    "X": "int32",
+    "app": "int16",
+    "id": "uint32",
+    "date": "<U8",
+    "y": "int64"
+  },
+  "shape": [
+    200000,
+    3,
+    30
+  ],
+  "quality_unknown": {
+    "20250301": {
+      "candidates": 4578,
+      "accepted": 4578,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250302": {
+      "candidates": 5088,
+      "accepted": 5088,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250303": {
+      "candidates": 17786,
+      "accepted": 17786,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250304": {
+      "candidates": 18453,
+      "accepted": 18453,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250305": {
+      "candidates": 12125,
+      "accepted": 12125,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250306": {
+      "candidates": 14082,
+      "accepted": 14082,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250307": {
+      "candidates": 10153,
+      "accepted": 10153,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250308": {
+      "candidates": 4043,
+      "accepted": 4043,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250309": {
+      "candidates": 4573,
+      "accepted": 4573,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250310": {
+      "candidates": 16358,
+      "accepted": 16358,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250311": {
+      "candidates": 16703,
+      "accepted": 16703,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250312": {
+      "candidates": 16446,
+      "accepted": 16446,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250313": {
+      "candidates": 7172,
+      "accepted": 7172,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250314": {
+      "candidates": 4913,
+      "accepted": 4913,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250315": {
+      "candidates": 957,
+      "accepted": 957,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250316": {
+      "candidates": 1025,
+      "accepted": 1025,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250317": {
+      "candidates": 2788,
+      "accepted": 2788,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250318": {
+      "candidates": 2915,
+      "accepted": 2915,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250319": {
+      "candidates": 12968,
+      "accepted": 12968,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250320": {
+      "candidates": 14984,
+      "accepted": 14984,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250321": {
+      "candidates": 9609,
+      "accepted": 9609,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250322": {
+      "candidates": 4252,
+      "accepted": 4252,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250323": {
+      "candidates": 4857,
+      "accepted": 4857,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250324": {
+      "candidates": 16585,
+      "accepted": 16585,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250325": {
+      "candidates": 15018,
+      "accepted": 15018,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250326": {
+      "candidates": 16733,
+      "accepted": 16733,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250327": {
+      "candidates": 12470,
+      "accepted": 12470,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250328": {
+      "candidates": 11632,
+      "accepted": 11632,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250329": {
+      "candidates": 5109,
+      "accepted": 5109,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250330": {
+      "candidates": 5283,
+      "accepted": 5283,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    },
+    "20250331": {
+      "candidates": 18548,
+      "accepted": 18548,
+      "reasons": {
+        "nonfinite": 0,
+        "negative_ipt": 0,
+        "first_ipt_nonzero": 0,
+        "invalid_direction": 0,
+        "nonpositive_packet_size": 0,
+        "nonzero_padding": 0,
+        "nontrailing_padding": 0,
+        "no_observation_within_1000ms": 0
+      }
+    }
+  },
+  "source_id_overlap_with_training_and_pretraining": {
+    "domain_pretrain_train.npz": 0,
+    "domain_pretrain_validation.npz": 0,
+    "pretrain_2024.npz": 0,
+    "train_seed42.npz": 0,
+    "train_seed43.npz": 0,
+    "train_seed44.npz": 0,
+    "validation.npz": 0
+  },
+  "source_sha256": "6b323c4c53b7c9d0ec9011f895b3c5ba6b35247576e41ef19fe84ab8632810ab",
+  "source_bytes": 3544625537,
+  "source_integrity": "Source SHA was already verified during loop-data preparation; size checked again, no redundant full-file hash",
+  "source_manifest_sha256": "12719f2b9935bd71fd64abd9435f3a7823c15f52e712fbb55d91e14cffccb732",
+  "known_march_npz_sha256": "9b50d20ae650208b15ce52530c17aaff9bf72cc69578f4865d49c893a81dad56",
+  "prepare_script_sha256": "859bd65bf83d6ec1d25a6f31a1764eea8548c436bc236d0a7b9d9df00af55ff1",
+  "reused_source_sha256": {
+    "runner.py": "1628dce4089efd67b3f6fa9bf6b749e90dc04183d8388b7ede8549a39448f9b6",
+    "pilot_prepare.py": "8a1fd629672e041600f823c0fd138f5eb46c66d249f99e16a0621e36b98bc34c"
+  },
+  "npz_bytes": 11675763,
+  "npz_sha256": "69029b5d76ae117997e84a22fd20763802be5f7bd5f30421d301f8cc09545203"
+}

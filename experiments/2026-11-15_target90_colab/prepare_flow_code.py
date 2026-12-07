@@ -1,0 +1,27 @@
+"""Reuse existing training/evaluation loops in isolated full-flow scripts."""
+from pathlib import Path
+HERE=Path(__file__).resolve().parent
+s=(HERE/'train.py').read_text()
+s=s.replace('from core import *','from core import *\nfrom flow_core import FlowClassifier,infer_flow')
+s=s.replace("    p.add_argument('--warmstart')", "    p.add_argument('--warmstart')\n    p.add_argument('--stats-mode',choices=['zero','full'],default='full')\n    p.add_argument('--flow-lr',type=float,default=.0005)")
+s=s.replace("for filename in ['core.py','train.py']", "for filename in ['core.py','flow_core.py','flow_train.py']")
+s=s.replace("    train_x=np.array", "    train_stats=np.array(np.load(train_dir/'flowstats37.npy',mmap_mode='r')[ix],dtype='f4')\n    val_stats=np.load(DATA/'flowstats37.npy',mmap_mode='r')\n    train_x=np.array")
+s=s.replace("m=Classifier(a.seed,a.arm,a.readout,a.initial,a.bn_mode,a.time_mode)","m=FlowClassifier(a.seed,a.arm,a.initial,a.bn_mode,a.stats_mode)")
+s=s.replace("all(k.startswith('ordered.') for k in missing)","all(k.startswith('flow') for k in missing)")
+s=s.replace("assert (a.readout=='ordered_residual') == bool(missing)","assert missing")
+s=s.replace("opt=torch.optim.AdamW(m.parameters(),lr=a.lr,weight_decay=.01)","opt=torch.optim.AdamW([{'params':[v for k,v in m.named_parameters() if not k.startswith('flow')],'multiplier':1.}, {'params':[v for k,v in m.named_parameters() if k.startswith('flow')],'multiplier':a.flow_lr/a.lr}],lr=a.lr,weight_decay=.01)")
+s=s.replace("for f in ['core.py','train.py']", "for f in ['core.py','flow_core.py','flow_train.py']")
+s=s.replace("for group in opt.param_groups:group['lr']=lr", "for group in opt.param_groups:group['lr']=lr*group['multiplier']")
+s=s.replace("z=m(x);loss=", "z=m(x,torch.as_tensor(train_stats[rows],device=a.device));loss=")
+s=s.replace("cal=infer(m,d['X'],calix,a.device);val=infer(m,d['X'],valix,a.device)", "cal=infer_flow(m,d['X'],val_stats,calix,a.device);val=infer_flow(m,d['X'],val_stats,valix,a.device)")
+s=s.replace("train_rows=len(ix),", "observation='first30 plus entire-flow metadata' if a.stats_mode=='full' else 'first30 only, matched zero metadata control',train_rows=len(ix),")
+(HERE/'flow_train.py').write_text(s)
+
+s=(HERE/'evaluate.py').read_text().replace('from core import *','from core import *\nfrom flow_core import FlowClassifier,infer_flow')
+s=s.replace("    if c.get('architecture')=='ensemble':", "    if 'stats_mode' in c:return FlowClassifier(c['seed'],c['arm'],'scratch',c['bn_mode'],c['stats_mode'])\n    if c.get('architecture')=='ensemble':")
+s=s.replace("else:logits=infer(model,d['X'],ix,a.device)", "else:logits=infer_flow(model,d['X'],np.load(DATA/'flowstats37.npy',mmap_mode='r'),ix,a.device)")
+s=s.replace("sha(HERE/'evaluate.py')", "sha(HERE/'flow_evaluate.py')")
+(HERE/'flow_evaluate.py').write_text(s)
+s=(HERE/'calibrate_full.py').read_text().replace('from evaluate import *','from flow_evaluate import *').replace("HERE/'evaluate.py'","HERE/'flow_evaluate.py'")
+(HERE/'flow_calibrate_full.py').write_text(s)
+print('prepared isolated full-flow scripts')

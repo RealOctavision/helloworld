@@ -1,0 +1,8 @@
+{
+  "metric_cells": 224,
+  "max_difference_pp": 6.657785434072139e-12,
+  "checked_prediction_records": 5600,
+  "argmax_ties": [],
+  "independent_metrics": "sklearn f1_score & accuracy_score",
+  "inference_check": "4 pseudorandom rows per service per month per fresh student vs verified weight package"
+}

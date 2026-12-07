@@ -1,0 +1,19 @@
+{
+  "torch": "2.14.0",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "cpu": "arm64",
+  "threads": 1,
+  "interop_threads": 1,
+  "nnpack": false,
+  "device": "cpu",
+  "precision": "float32",
+  "batch": 1,
+  "workload": "resident torch.Tensor; includes model input transform + network forward; excludes disk, packet arrival and process startup. Concurrent host activity may affect wall times.",
+  "validation_ids_sha256": "1906015330828306c535c4d0fd9104484b7d894d444ba7ac5cd38c1433fa22c9",
+  "validation_samples": 128,
+  "warmup": 128,
+  "iterations_per_run": 1000,
+  "job_order": "seeded permutation",
+  "reported_size": "torch.save state_dict + architecture, excludes shared code and torch",
+  "latency_description": "per-run median and p95 of batch-1 forward; summary uses mean of the five per-run statistics"
+}

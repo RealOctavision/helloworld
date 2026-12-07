@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "scope": "Actual fit metadata expression, canonical states, real input selections; zero optimizer steps",
+  "records": [
+    {
+      "variant": "baseline",
+      "job": "google_jan200_baseline_e500_s301",
+      "initial_matches_protocol": true,
+      "meta_constructed": true,
+      "training_rows": 4000
+    },
+    {
+      "variant": "wide4",
+      "job": "google_jan200_wide4_e500_s301",
+      "initial_matches_protocol": true,
+      "meta_constructed": true,
+      "training_rows": 4000
+    },
+    {
+      "variant": "hybrid",
+      "job": "google_jan200_hybrid_e500_s301",
+      "initial_matches_protocol": true,
+      "meta_constructed": true,
+      "training_rows": 4000
+    },
+    {
+      "variant": "hybrid_jitter",
+      "job": "google_jan200_hybrid_jitter_e500_s301",
+      "initial_matches_protocol": true,
+      "meta_constructed": true,
+      "training_rows": 4000
+    },
+    {
+      "variant": "prefix_fullstats",
+      "job": "google_jan5000_prefix_fullstats_e500_s301",
+      "initial_matches_protocol": true,
+      "meta_constructed": true,
+      "training_rows": 61941
+    }
+  ],
+  "campaign_sha256": "1ae87ea01570233706c6659fbabc72a0cad04813448dd0dcedca4352d5a120ab"
+}

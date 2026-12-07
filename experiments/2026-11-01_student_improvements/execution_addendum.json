@@ -1,0 +1,23 @@
+{
+  "neural_training": "CUDA FP32 only, at most3600sec campaign",
+  "evaluation": "Local Apple GPU (MPS) inference on complete existing nonoverlap sets; CUDA training only",
+  "reason": "Colab session lost temporary uploads before any fit. Avoid retransferring254MB evaluation data; local Apple GPU is accessible with approved execution.",
+  "prediction_artifacts": "Per-input predicted labels preserved; complete logits not stored for every evaluation row. Checkpoints/IDs/labels/source arrays permit replay.",
+  "fits": 165,
+  "monthly_evaluations": 495,
+  "new_gpu_notebook": "<private-colab-link>",
+  "created_before_training": true,
+  "remote_training_fits_before_session_loss": 0,
+  "posthoc_sensitivity_probe": {
+    "models": 30,
+    "inference_conditions": 60,
+    "variants": [
+      "baseline",
+      "size_embedding"
+    ],
+    "data": "fixed same January nonoverlap subset, up to200/class",
+    "perturbation": "nearest32B rounding, at most16B; preserve DIR/IPT/padding",
+    "selection_use": false,
+    "purpose": "Check whether size embedding actually changes use of fine size distinctions, alongside clean performance."
+  }
+}

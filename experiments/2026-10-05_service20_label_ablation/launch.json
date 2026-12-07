@@ -1,0 +1,11 @@
+{
+  "pid": 56326,
+  "caffeinate_pid": 56327,
+  "python": "~/Dev/캡스톤디자인/research/2026-09-22_plan_support/.venv/bin/python",
+  "command": [
+    "~/Dev/캡스톤디자인/research/2026-09-22_plan_support/.venv/bin/python",
+    "-u",
+    "~/Dev/캡스톤디자인/experiments/2026-10-05_service20_label_ablation/run_campaign.py"
+  ],
+  "resumed_by_user_utc": "2026-10-05T13:03:33.047672+00:00"
+}

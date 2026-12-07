@@ -1,0 +1,36 @@
+{
+  "files": {
+    "experiments/2026-11-07_overnight_bridge/five_compact/PROTOCOL.md": "b6c315221a6bdb8b2c9b63724ee3a276017746e01882582c57528a7f3ad9cdb5",
+    "experiments/2026-11-07_overnight_bridge/five_compact/compress.py": "20be5c60fc01573f3694ea6a81157db6f744cb1ce7ce930f06456a9756911c57",
+    "experiments/2026-11-07_overnight_bridge/paired_five/fit.py": "4172d675dc102a003c5d6e836c666402acc0a60bb2b7d89f3dc048166618bb6b",
+    "experiments/2026-11-07_overnight_bridge/paired_five/design.json": "da16d7bc1706e77d0060a7aff2f965e336744ac8e1234329d09a67189d44944c",
+    "experiments/2026-11-07_overnight_bridge/teacher/design_lock.json": "68fb8e043ecab02339c5bd1cf5fc60e5c549803cbbd25eff6746a46dd6a221b3",
+    "experiments/2026-11-07_overnight_bridge/teacher/replicate/design_lock.json": "73c6ed29ee9e9d82cc2dc1a7b28daca2264b54de5410af55ba052cc22529cecb"
+  },
+  "primary": "rank72_KD",
+  "seeds": [
+    301,
+    302,
+    303,
+    304,
+    305
+  ],
+  "arms": [
+    "prefix2_CE",
+    "prefix2_KD",
+    "rank72_CE",
+    "rank72_KD",
+    "rank72_direct"
+  ],
+  "steps": 1700,
+  "teacher_active": {
+    "adapted_neural": 695593,
+    "public_backbone": 686613,
+    "global_raw_temporal": 582804
+  },
+  "student": {
+    "prefix2": 227592,
+    "rank72": 391304
+  },
+  "test_selects": false
+}

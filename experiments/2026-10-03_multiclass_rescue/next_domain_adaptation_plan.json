@@ -1,0 +1,46 @@
+{
+  "status": "designed_not_executed",
+  "created_utc": "2026-10-03T13:38:24.463361+00:00",
+  "question": "Does a small amount of correctly labeled native new-domain training improve classification beyond equal additional source training, without increasing unknown accepts?",
+  "basis": "Both fixed rescue variants add wrong-known and unknown accepts. Agreement does not eliminate shared errors. Preserve frozen q30, do not add more rescue exceptions.",
+  "next_immediate_action": "Prepare fresh controlled endpoint sessions with immutable train/development/test session assignment before model readout; first validate HTTP3 attribution for each service.",
+  "scope": "Small same-pipeline domain-adaptation feasibility pilot; not final cross-network or 20-class deployment validation.",
+  "existing_inputs": "All observed local35 are development evidence. Do not reuse them as an unseen test.",
+  "proposed_data": {
+    "known_services": [
+      "youtube",
+      "instagram",
+      "spotify",
+      "snapchat"
+    ],
+    "sessions_per_known_service": {
+      "train": 4,
+      "development": 2,
+      "test": 4
+    },
+    "youtube_workloads": "Balance public-video and homepage session roles across splits; keep all connections from one session together.",
+    "other_known_scope": "Unauthenticated controlled homepage endpoints, not app-wide use or Spotify playback.",
+    "unknown_test": "At least3 separately verified outside20 services x4 independent sessions; only Discord currently verified, identify and validate2 further endpoints before freezing capture manifest.",
+    "admission": "Reuse pinned disposable-browser, native-PPI and attribution checks. Preserve every exclusion reason. Never assign service truth from predictions.",
+    "split": "Session is minimum grouping; new date/environment holdout desirable. Do not claim independence between connections or seeds. No test predictions before candidates and selection rule frozen.",
+    "minimum_claim": "Counts by endpoint/workload/session. These small cells cannot establish deployment accuracy."
+  },
+  "proposed_comparison": {
+    "A": "Frozen original teacher; preserve frozen q30 as separate practical reference.",
+    "B": "Same original checkpoint +source-only continued training.",
+    "C": "Same original checkpoint +source replay mixed with new native training sessions.",
+    "first_seed": 42,
+    "training_runs": 2,
+    "initial_budget": "100 updates per trainable arm, batch64, learning rate1e-5; same optimizer, original loss, source OE budget and trainable layers across B/C. Resolve exact module names and available data before training registration.",
+    "C_known_batch": "48 source +16 native, balance native classes at the session level; B replaces native16 with source16.",
+    "selection": "Last checkpoint fixed; no early-stopping or test-driven choice. Retain raw argmax errors and all-class top-rank counts to separate classification from rejection.",
+    "gates": "First compare frozen original calibration. Any development-only recalibration must be an explicitly separate comparison using the same method for A/B/C, fixed before test.",
+    "metrics": "Known correct/wrong/reject by class and workload, unknown accepts by service, source reference regressions. No pooled deployment score.",
+    "continuation": "Repeat seeds43/44 only if the development contrast shows meaningful improvement without observed additional unknown accepts; final held-out session readout once after candidates frozen."
+  },
+  "limitations": [
+    "Official XS producer parity remains unresolved; success means adaptation to the fixed native input pipeline, not proof of producer equivalence.",
+    "Partial block/head versus full-network training is not selected yet; inspect existing model first and preregister one shared choice.",
+    "No new capture or training has been launched for this plan."
+  ]
+}

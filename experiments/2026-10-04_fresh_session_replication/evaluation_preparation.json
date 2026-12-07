@@ -1,0 +1,9 @@
+{
+  "status": "evaluator_prepared_no_model_load_or_forward",
+  "created_utc": "2026-10-04T01:35:15.480111+00:00",
+  "evaluator_sha256": "53b246d7427946bb200ea1e0056ad14df9861175967d22754eea8d57976443ad",
+  "sources_context_schema_checked": true,
+  "admission_registration_sha256": "5a4ae256ef8160ca5f65c7f93c33118ead6546ed759247514af7b8e5299e6f96",
+  "after_capture": "DownloadZIPandreceipt,verifySHA,extractintocloud_receipts,runregisteredofflineadmission,prepareevaluation_plan.draft.json,registerfinalevaluation_plan.jsonbefore--execute.",
+  "new_model_forwards": 0
+}

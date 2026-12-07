@@ -1,0 +1,43 @@
+{
+  "status": "registered_before_capture",
+  "question": "Can broader native training support across page-resource modes improve fresh native DEVELOPMENT results while retaining original source guards?",
+  "image_id": "sha256:394c5c2679ea2a2092e90e6edb07263209d6988064fbb8f2623bf993a1fc57b3",
+  "max_capture_packets": 40000,
+  "controller_sha256": {
+    "experiments/2026-10-04_native_diversity/controller_shutdown10.cjs": "277b0b10e0d5732edfa03dc07296c9658382562726e6812550382232119be272"
+  },
+  "capture_script_sha256": "dc3358b21371f7d18482bda2c6e509d27d0670f7860f2fd877047bff81c4f5f5",
+  "preparation_script_sha256": "7ee11924ead3283cec7c8de0107ee5a71cf872652df2f657f1e08ce6f5179eb6",
+  "design_path": "experiments/2026-10-04_native_diversity/design.json",
+  "design_sha256": "0222676cebce898e7035daf381a20621c6730692fcc98e7f464ccce634983c4e",
+  "outside_label_basis": "Controlled outside20 homepage services, exact mainhost, valid certificate/HTTP3 and unique tuple with empty frozen class mapping. Subresources do not inherit labels. Bing excluded from all native training.",
+  "role_policy": {
+    "old_train": "Reuse original known18 connections/16sessions and outside12connections/12sessions; pool with only new train.",
+    "old_development": "Preserved, evaluation-only; never resplit to train.",
+    "new_development": "Capture only after training recipe and data admission are fixed; no model scoring until frozen G. New development, not final test.",
+    "preflight": "All preflights, including failed attempts, excluded from train/development/test.",
+    "unit": "One admitted main endpoint per new browser session. Additional existing media connections grouped by capture session; not independent sessions.",
+    "admission": "Same exact controlled host, verified certificate/HTTP3, unique tuple and raw-prefix/exporter equivalence. Do not label subresources from main page ownership.",
+    "failures": "Preserve and exclude failures. Existing capture loss/cap retry allowed. Stop for controller failure. If any train service/mode has fewer than2 admitted new sessions, or development cell fewer than3, report incomplete planned cohort; no silent missing-cell pass."
+  },
+  "model_inference_permitted": false,
+  "registered_utc": "2026-10-03T16:32:20.654754+00:00",
+  "sessions": [
+    {
+      "id": "diversity_development_instagram_document_only_2_protocol_replacement",
+      "split": "development",
+      "service": "instagram",
+      "known": true,
+      "workload": "document_only",
+      "url": "https://www.instagram.com/",
+      "controller": "experiments/2026-10-04_native_diversity/controller_shutdown10.cjs",
+      "mode": "document_only",
+      "observation_ms": 10000
+    }
+  ],
+  "replacement_for": "diversity_development_instagram_document_only_2",
+  "reason": "Certified HTTP3 200 but QUIC port migration yielded two endpoint tuples; original frozen admission excludes the ambiguous session. No model outputs opened.",
+  "original_input_manifest_sha256": "03a84f495a5edb3271c50f025d089c30516d246cd7786752e3f57b828e9a774e",
+  "maximum_additional_sessions": 1,
+  "if_replacement_fails": "Keep cohort incomplete; no inference or additional recapture under this amendment."
+}

@@ -1,0 +1,12 @@
+{
+  "rows": 2371448,
+  "recomputed_macro_f1": 0.8980560881203827,
+  "track": "whole_flow_with_ipt",
+  "version": "new",
+  "compared": 5791,
+  "agreement": 5791,
+  "seed": 181126,
+  "included_classes": 53,
+  "selection": "4096 uniform rows plus 32 per class; duplicate indices collapsed",
+  "predictions_sha256": "b566ff2f0645c21ca65909a033d195083faca1ea2391055b573cb8c4d75f888a"
+}

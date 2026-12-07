@@ -1,0 +1,1277 @@
+{
+  "status": "descriptive_exact_input_overlap_diagnosis",
+  "completed_utc": "2026-10-04T03:14:49.449253+00:00",
+  "readiness_path": "experiments/2026-10-04_domain_selector/readiness.json",
+  "readiness_sha256": "ce6c44371b71cffb04bfffee677a7f52e09c67bff0b03fd3e15d1e84690d25ea",
+  "basis": "Existing frozen readiness identity/raw500/official-normalized comparison; only admitted observed source arrays and TRAIN labels inspected. No new model results.",
+  "counts_unit": "Number of distinct DEV row indices, not number of matching TRAIN-DEV pairs. Three seeds are not independent data replications.",
+  "per_seed": {
+    "42": {
+      "202505": {
+        "planned_rows": 512,
+        "overlapping_development_rows": 58,
+        "overlapping_known_rows": 10,
+        "overlapping_outside_rows": 48,
+        "identity_matches": 0,
+        "capture_session_matches": 0,
+        "raw500_matches": 58,
+        "normalized_matches": 58,
+        "distinct_overlapping_raw500_patterns": 13,
+        "valid_packet_count_distribution": {
+          "1": 4,
+          "2": 45,
+          "3": 2,
+          "4": 7
+        },
+        "valid_packet_count_definition": "Count of nonzero direction values in the frozen int32 raw500 (3,30) tensor; padding excluded.",
+        "DEV_rows_with_any_different_TRAIN_label": 11,
+        "DEV_rows_with_known_outside_TRAIN_disagreement": 11,
+        "patterns": [
+          {
+            "raw500_sha256": "0e058c25ff7fd5d06395abfc950555084bb18010c7ea7d79956a36c0ec3fa7f1",
+            "valid_packet_count": 4,
+            "development_rows": 1,
+            "development_indices": [
+              110
+            ],
+            "development_labels": [
+              11
+            ],
+            "matching_distinct_TRAIN_rows": 100,
+            "matching_TRAIN_labels": [
+              -1,
+              0,
+              1,
+              2,
+              5,
+              8,
+              9,
+              10,
+              11,
+              12,
+              17
+            ],
+            "matching_TRAIN_groups": [
+              0,
+              2
+            ],
+            "TRAIN_pattern_has_multiple_labels": true
+          },
+          {
+            "raw500_sha256": "2690c1a705f3b6bd604dbc7c2258037e250d2b4008dfaab50a524ac14437af04",
+            "valid_packet_count": 2,
+            "development_rows": 19,
+            "development_indices": [
+              4,
+              21,
+              36,
+              37,
+              49,
+              118,
+              194,
+              205,
+              207,
+              225,
+              239,
+              306,
+              314,
+              316,
+              351,
+              357,
+              398,
+              399,
+              496
+            ],
+            "development_labels": [
+              -1
+            ],
+            "matching_distinct_TRAIN_rows": 63,
+            "matching_TRAIN_labels": [
+              -1
+            ],
+            "matching_TRAIN_groups": [
+              2
+            ],
+            "TRAIN_pattern_has_multiple_labels": false
+          },
+          {
+            "raw500_sha256": "293d179f212e8403a2706010336874235fa2e96d520b62db833b0908fd3539dc",
+            "valid_packet_count": 2,
+            "development_rows": 1,
+            "development_indices": [
+              252
+            ],
+            "development_labels": [
+              4
+            ],
+            "matching_distinct_TRAIN_rows": 26,
+            "matching_TRAIN_labels": [
+              4
+            ],
+            "matching_TRAIN_groups": [
+              0
+            ],
+            "TRAIN_pattern_has_multiple_labels": false
+          },
+          {
+            "raw500_sha256": "3e997bb08752ece82721f2d27d7e429df3e51e9c200b63b2639a839414abfad5",
+            "valid_packet_count": 2,
+            "development_rows": 22,
+            "development_indices": [
+              20,
+              93,
+              96,
+              131,
+              133,
+              140,
+              167,
+              187,
+              204,
+              289,
+              300,
+              317,
+              331,
+              370,
+              373,
+              413,
+              429,
+              453,
+              461,
+              475,
+              504,
+              506
+            ],
+            "development_labels": [
+              -1
+            ],
+            "matching_distinct_TRAIN_rows": 84,
+            "matching_TRAIN_labels": [
+              -1
+            ],
+            "matching_TRAIN_groups": [
+              2
+            ],
+            "TRAIN_pattern_has_multiple_labels": false
+          },
+          {
+            "raw500_sha256": "528f9921aaf5eeca031b2eb7603ebfa213acb26dd0d9dea2bc16203c7dacf27b",
+            "valid_packet_count": 4,
+            "development_rows": 1,
+            "development_indices": [
+              105
+            ],
+            "development_labels": [
+              17
+            ],
+            "matching_distinct_TRAIN_rows": 29,
+            "matching_TRAIN_labels": [
+              -1,
+              0,
+              1,
+              2,
+              8,
+              9,
+              10,
+              11,
+              12,
+              17
+            ],
+            "matching_TRAIN_groups": [
+              0,
+              2
+            ],
+            "TRAIN_pattern_has_multiple_labels": true
+          },
+          {
+            "raw500_sha256": "5e656591bc4638724cb9f1e6937e979420c820502fec42e0523589c92f3c5e60",
+            "valid_packet_count": 4,
+            "development_rows": 1,
+            "development_indices": [
+              471
+            ],
+            "development_labels": [
+              -1
+            ],
+            "matching_distinct_TRAIN_rows": 8,
+            "matching_TRAIN_labels": [
+              -1,
+              1,
+              17
+            ],
+            "matching_TRAIN_groups": [
+              0,
+              2
+            ],
+            "TRAIN_pattern_has_multiple_labels": true
+          },
+          {
+            "raw500_sha256": "5f4a0d0526c15fbeccb1f93cf9b09c2ad4953bdfc41941b4eac31cdeeb71b284",
+            "valid_packet_count": 1,
+            "development_rows": 4,
+            "development_indices": [
+              175,
+              188,
+              400,
+              472
+            ],
+            "development_labels": [
+              4
+            ],
+            "matching_distinct_TRAIN_rows": 2028,
+            "matching_TRAIN_labels": [
+              -1,
+              0,
+              2,
+              4,
+              6,
+              7,
+              13,
+              14,
+              16
+            ],
+            "matching_TRAIN_groups": [
+              0,
+              2
+            ],
+            "TRAIN_pattern_has_multiple_labels": true
+          },
+          {
+            "raw500_sha256": "714932291534c4019fa93066f445a7b083b43dd3c2a8869a8b301cbd315202be",
+            "valid_packet_count": 4,
+            "development_rows": 1,
+            "development_indices": [
+              45
+            ],
+            "development_labels": [
+              -1
+            ],
+            "matching_distinct_TRAIN_rows": 14,
+            "matching_TRAIN_labels": [
+              -1,
+              1,
+              9,
+              12,
+              17
+            ],
+            "matching_TRAIN_groups": [
+              0,
+              2
+            ],
+            "TRAIN_pattern_has_multiple_labels": true
+          },
+          {
+            "raw500_sha256": "9128c84b45691817713e33cab70221deb5b90df4d8d40c132bcc58e9803f8f3a",
+            "valid_packet_count": 2,
+            "development_rows": 1,
+            "development_indices": [
+              469
+            ],
+            "development_labels": [
+              14
+            ],
+            "matching_distinct_TRAIN_rows": 405,
+            "matching_TRAIN_labels": [
+              14
+            ],
+            "matching_TRAIN_groups": [
+              0
+            ],
+            "TRAIN_pattern_has_multiple_labels": false
+          },
+          {
+            "raw500_sha256": "ac111f26aadcde7732412e546ec561c5e5d561b0b672cd33a2586d4aabdf3a18",
+            "valid_packet_count": 2,
+            "development_rows": 1,
+            "development_indices": [
+              271
+            ],
+            "development_labels": [
+              18
+            ],
+            "matching_distinct_TRAIN_rows": 4,
+            "matching_TRAIN_labels": [
+              18
+            ],
+            "matching_TRAIN_groups": [
+              0
+            ],
+            "TRAIN_pattern_has_multiple_labels": false
+          },
+          {
+            "raw500_sha256": "dc46d0d9a98684a01b6257dbb759d5e65ab9476359b6397c908e1b9b8a0869d4",
+            "valid_packet_count": 2,
+            "development_rows": 1,
+            "development_indices": [
+              457
+            ],
+            "development_labels": [
+              -1
+            ],
+            "matching_distinct_TRAIN_rows": 3,
+            "matching_TRAIN_labels": [
+              -1
+            ],
+            "matching_TRAIN_groups": [
+              2
+            ],
+            "TRAIN_pattern_has_multiple_labels": false
+          },
+          {
+            "raw500_sha256": "e73bf8bb888eacf160dc35ff1007bce1cf79d6b9241267c75f203b117cfd51ab",
+            "valid_packet_count": 3,
+            "development_rows": 2,
+            "development_indices": [
+              15,
+              286
+            ],
+            "development_labels": [
+              -1
+            ],
+            "matching_distinct_TRAIN_rows": 1,
+            "matching_TRAIN_labels": [
+              -1
+            ],
+            "matching_TRAIN_groups": [
+              2
+            ],
+            "TRAIN_pattern_has_multiple_labels": false
+          },
+          {
+            "raw500_sha256": "f436bd1950c4a601a621f1b3908e493fa271d7ed0207738f01a1d21fb55d3924",
+            "valid_packet_count": 4,
+            "development_rows": 3,
+            "development_indices": [
+              214,
+              354,
+              393
+            ],
+            "development_labels": [
+              -1,
+              1
+            ],
+            "matching_distinct_TRAIN_rows": 9,
+            "matching_TRAIN_labels": [
+              -1,
+              0,
+              1,
+              8,
+              11
+            ],
+            "matching_TRAIN_groups": [
+              0,
+              2
+            ],
+            "TRAIN_pattern_has_multiple_labels": true
+          }
+        ],
+        "ordered_DEV_input_reference": {
+          "readiness_location": "development_inputs_by_cohort.202505",
+          "input_path": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_gate_cpu_cost/202505_half_pool.npz",
+          "input_sha256": "3e99b9102ddcbd91e550ef233d72f1afa230de384386367f6be0906ea98533cd",
+          "raw500_array_sha256": "e7e5e65cfbabde2fad34ba1ed7e79dd84a3a6917ac1a79db8a43adab555268cc",
+          "normalized_array_sha256": "ad3986201c5b8f934c2fc6639a1098659e490142c1513d0ed92addeb83bb477f"
+        },
+        "matching_TRAIN_reference": {
+          "manifest_path": "experiments/2026-10-04_matched_instagram_support/runs/seed42/input_manifest.json",
+          "readiness_location": "overlap_summary.42.202505"
+        }
+      },
+      "QUIC22_Week47": {
+        "planned_rows": 512,
+        "overlapping_development_rows": 1,
+        "overlapping_known_rows": 1,
+        "overlapping_outside_rows": 0,
+        "identity_matches": 0,
+        "capture_session_matches": 0,
+        "raw500_matches": 1,
+        "normalized_matches": 1,
+        "distinct_overlapping_raw500_patterns": 1,
+        "valid_packet_count_distribution": {
+          "2": 1
+        },
+        "valid_packet_count_definition": "Count of nonzero direction values in the frozen int32 raw500 (3,30) tensor; padding excluded.",
+        "DEV_rows_with_any_different_TRAIN_label": 0,
+        "DEV_rows_with_known_outside_TRAIN_disagreement": 0,
+        "patterns": [
+          {
+            "raw500_sha256": "2bf4345d7ba592c862f0d69c61713f135537871b7f9ce243dfaad3a8b1923817",
+            "valid_packet_count": 2,
+            "development_rows": 1,
+            "development_indices": [
+              115
+            ],
+            "development_labels": [
+              14
+            ],
+            "matching_distinct_TRAIN_rows": 56,
+            "matching_TRAIN_labels": [
+              14
+            ],
+            "matching_TRAIN_groups": [
+              0
+            ],
+            "TRAIN_pattern_has_multiple_labels": false
+          }
+        ],
+        "ordered_DEV_input_reference": {
+          "readiness_location": "development_inputs_by_cohort.QUIC22_Week47",
+          "input_path": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_gate_cpu_cost/QUIC22_Week47_half_pool.npz",
+          "input_sha256": "f7ec63916caf90d5bec22ec3c6b9db8f68dcf037de10ea63e0757c292f88ee33",
+          "raw500_array_sha256": "8610bc83800cb6e4fe55cb73b9767ac74cd254f5319e4ca6c4a3b39288f8f0fe",
+          "normalized_array_sha256": "9c1e7d7d06930462a2a85f95d241884b3ffacaf5abaf962480e33f79e2f163b5"
+        },
+        "matching_TRAIN_reference": {
+          "manifest_path": "experiments/2026-10-04_matched_instagram_support/runs/seed42/input_manifest.json",
+          "readiness_location": "overlap_summary.42.QUIC22_Week47"
+        }
+      }
+    },
+    "43": {
+      "202505": {
+        "planned_rows": 512,
+        "overlapping_development_rows": 58,
+        "overlapping_known_rows": 10,
+        "overlapping_outside_rows": 48,
+        "identity_matches": 0,
+        "capture_session_matches": 0,
+        "raw500_matches": 58,
+        "normalized_matches": 58,
+        "distinct_overlapping_raw500_patterns": 13,
+        "valid_packet_count_distribution": {
+          "1": 4,
+          "2": 45,
+          "3": 2,
+          "4": 7
+        },
+        "valid_packet_count_definition": "Count of nonzero direction values in the frozen int32 raw500 (3,30) tensor; padding excluded.",
+        "DEV_rows_with_any_different_TRAIN_label": 11,
+        "DEV_rows_with_known_outside_TRAIN_disagreement": 10,
+        "patterns": [
+          {
+            "raw500_sha256": "0e058c25ff7fd5d06395abfc950555084bb18010c7ea7d79956a36c0ec3fa7f1",
+            "valid_packet_count": 4,
+            "development_rows": 1,
+            "development_indices": [
+              110
+            ],
+            "development_labels": [
+              11
+            ],
+            "matching_distinct_TRAIN_rows": 102,
+            "matching_TRAIN_labels": [
+              -1,
+              0,
+              1,
+              5,
+              8,
+              9,
+              10,
+              11,
+              12,
+              17,
+              19
+            ],
+            "matching_TRAIN_groups": [
+              0,
+              2
+            ],
+            "TRAIN_pattern_has_multiple_labels": true
+          },
+          {
+            "raw500_sha256": "2690c1a705f3b6bd604dbc7c2258037e250d2b4008dfaab50a524ac14437af04",
+            "valid_packet_count": 2,
+            "development_rows": 19,
+            "development_indices": [
+              4,
+              21,
+              36,
+              37,
+              49,
+              118,
+              194,
+              205,
+              207,
+              225,
+              239,
+              306,
+              314,
+              316,
+              351,
+              357,
+              398,
+              399,
+              496
+            ],
+            "development_labels": [
+              -1
+            ],
+            "matching_distinct_TRAIN_rows": 62,
+            "matching_TRAIN_labels": [
+              -1
+            ],
+            "matching_TRAIN_groups": [
+              2
+            ],
+            "TRAIN_pattern_has_multiple_labels": false
+          },
+          {
+            "raw500_sha256": "293d179f212e8403a2706010336874235fa2e96d520b62db833b0908fd3539dc",
+            "valid_packet_count": 2,
+            "development_rows": 1,
+            "development_indices": [
+              252
+            ],
+            "development_labels": [
+              4
+            ],
+            "matching_distinct_TRAIN_rows": 36,
+            "matching_TRAIN_labels": [
+              4
+            ],
+            "matching_TRAIN_groups": [
+              0
+            ],
+            "TRAIN_pattern_has_multiple_labels": false
+          },
+          {
+            "raw500_sha256": "3e997bb08752ece82721f2d27d7e429df3e51e9c200b63b2639a839414abfad5",
+            "valid_packet_count": 2,
+            "development_rows": 22,
+            "development_indices": [
+              20,
+              93,
+              96,
+              131,
+              133,
+              140,
+              167,
+              187,
+              204,
+              289,
+              300,
+              317,
+              331,
+              370,
+              373,
+              413,
+              429,
+              453,
+              461,
+              475,
+              504,
+              506
+            ],
+            "development_labels": [
+              -1
+            ],
+            "matching_distinct_TRAIN_rows": 85,
+            "matching_TRAIN_labels": [
+              -1
+            ],
+            "matching_TRAIN_groups": [
+              2
+            ],
+            "TRAIN_pattern_has_multiple_labels": false
+          },
+          {
+            "raw500_sha256": "528f9921aaf5eeca031b2eb7603ebfa213acb26dd0d9dea2bc16203c7dacf27b",
+            "valid_packet_count": 4,
+            "development_rows": 1,
+            "development_indices": [
+              105
+            ],
+            "development_labels": [
+              17
+            ],
+            "matching_distinct_TRAIN_rows": 26,
+            "matching_TRAIN_labels": [
+              0,
+              1,
+              5,
+              8,
+              9,
+              10,
+              11,
+              12,
+              17
+            ],
+            "matching_TRAIN_groups": [
+              0
+            ],
+            "TRAIN_pattern_has_multiple_labels": true
+          },
+          {
+            "raw500_sha256": "5e656591bc4638724cb9f1e6937e979420c820502fec42e0523589c92f3c5e60",
+            "valid_packet_count": 4,
+            "development_rows": 1,
+            "development_indices": [
+              471
+            ],
+            "development_labels": [
+              -1
+            ],
+            "matching_distinct_TRAIN_rows": 10,
+            "matching_TRAIN_labels": [
+              1,
+              17
+            ],
+            "matching_TRAIN_groups": [
+              0
+            ],
+            "TRAIN_pattern_has_multiple_labels": true
+          },
+          {
+            "raw500_sha256": "5f4a0d0526c15fbeccb1f93cf9b09c2ad4953bdfc41941b4eac31cdeeb71b284",
+            "valid_packet_count": 1,
+            "development_rows": 4,
+            "development_indices": [
+              175,
+              188,
+              400,
+              472
+            ],
+            "development_labels": [
+              4
+            ],
+            "matching_distinct_TRAIN_rows": 2052,
+            "matching_TRAIN_labels": [
+              -1,
+              4,
+              11,
+              14,
+              15,
+              16
+            ],
+            "matching_TRAIN_groups": [
+              0,
+              2
+            ],
+            "TRAIN_pattern_has_multiple_labels": true
+          },
+          {
+            "raw500_sha256": "714932291534c4019fa93066f445a7b083b43dd3c2a8869a8b301cbd315202be",
+            "valid_packet_count": 4,
+            "development_rows": 1,
+            "development_indices": [
+              45
+            ],
+            "development_labels": [
+              -1
+            ],
+            "matching_distinct_TRAIN_rows": 20,
+            "matching_TRAIN_labels": [
+              -1,
+              0,
+              1,
+              9,
+              10,
+              11,
+              12,
+              17
+            ],
+            "matching_TRAIN_groups": [
+              0,
+              2
+            ],
+            "TRAIN_pattern_has_multiple_labels": true
+          },
+          {
+            "raw500_sha256": "9128c84b45691817713e33cab70221deb5b90df4d8d40c132bcc58e9803f8f3a",
+            "valid_packet_count": 2,
+            "development_rows": 1,
+            "development_indices": [
+              469
+            ],
+            "development_labels": [
+              14
+            ],
+            "matching_distinct_TRAIN_rows": 390,
+            "matching_TRAIN_labels": [
+              14
+            ],
+            "matching_TRAIN_groups": [
+              0
+            ],
+            "TRAIN_pattern_has_multiple_labels": false
+          },
+          {
+            "raw500_sha256": "ac111f26aadcde7732412e546ec561c5e5d561b0b672cd33a2586d4aabdf3a18",
+            "valid_packet_count": 2,
+            "development_rows": 1,
+            "development_indices": [
+              271
+            ],
+            "development_labels": [
+              18
+            ],
+            "matching_distinct_TRAIN_rows": 1,
+            "matching_TRAIN_labels": [
+              18
+            ],
+            "matching_TRAIN_groups": [
+              0
+            ],
+            "TRAIN_pattern_has_multiple_labels": false
+          },
+          {
+            "raw500_sha256": "dc46d0d9a98684a01b6257dbb759d5e65ab9476359b6397c908e1b9b8a0869d4",
+            "valid_packet_count": 2,
+            "development_rows": 1,
+            "development_indices": [
+              457
+            ],
+            "development_labels": [
+              -1
+            ],
+            "matching_distinct_TRAIN_rows": 1,
+            "matching_TRAIN_labels": [
+              -1
+            ],
+            "matching_TRAIN_groups": [
+              2
+            ],
+            "TRAIN_pattern_has_multiple_labels": false
+          },
+          {
+            "raw500_sha256": "e73bf8bb888eacf160dc35ff1007bce1cf79d6b9241267c75f203b117cfd51ab",
+            "valid_packet_count": 3,
+            "development_rows": 2,
+            "development_indices": [
+              15,
+              286
+            ],
+            "development_labels": [
+              -1
+            ],
+            "matching_distinct_TRAIN_rows": 1,
+            "matching_TRAIN_labels": [
+              -1
+            ],
+            "matching_TRAIN_groups": [
+              2
+            ],
+            "TRAIN_pattern_has_multiple_labels": false
+          },
+          {
+            "raw500_sha256": "f436bd1950c4a601a621f1b3908e493fa271d7ed0207738f01a1d21fb55d3924",
+            "valid_packet_count": 4,
+            "development_rows": 3,
+            "development_indices": [
+              214,
+              354,
+              393
+            ],
+            "development_labels": [
+              -1,
+              1
+            ],
+            "matching_distinct_TRAIN_rows": 11,
+            "matching_TRAIN_labels": [
+              -1,
+              0,
+              1,
+              9,
+              10,
+              11
+            ],
+            "matching_TRAIN_groups": [
+              0,
+              2
+            ],
+            "TRAIN_pattern_has_multiple_labels": true
+          }
+        ],
+        "ordered_DEV_input_reference": {
+          "readiness_location": "development_inputs_by_cohort.202505",
+          "input_path": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_gate_cpu_cost/202505_half_pool.npz",
+          "input_sha256": "3e99b9102ddcbd91e550ef233d72f1afa230de384386367f6be0906ea98533cd",
+          "raw500_array_sha256": "e7e5e65cfbabde2fad34ba1ed7e79dd84a3a6917ac1a79db8a43adab555268cc",
+          "normalized_array_sha256": "ad3986201c5b8f934c2fc6639a1098659e490142c1513d0ed92addeb83bb477f"
+        },
+        "matching_TRAIN_reference": {
+          "manifest_path": "experiments/2026-10-04_matched_instagram_support/runs/seed43/input_manifest.json",
+          "readiness_location": "overlap_summary.43.202505"
+        }
+      },
+      "QUIC22_Week47": {
+        "planned_rows": 512,
+        "overlapping_development_rows": 1,
+        "overlapping_known_rows": 1,
+        "overlapping_outside_rows": 0,
+        "identity_matches": 0,
+        "capture_session_matches": 0,
+        "raw500_matches": 1,
+        "normalized_matches": 1,
+        "distinct_overlapping_raw500_patterns": 1,
+        "valid_packet_count_distribution": {
+          "2": 1
+        },
+        "valid_packet_count_definition": "Count of nonzero direction values in the frozen int32 raw500 (3,30) tensor; padding excluded.",
+        "DEV_rows_with_any_different_TRAIN_label": 0,
+        "DEV_rows_with_known_outside_TRAIN_disagreement": 0,
+        "patterns": [
+          {
+            "raw500_sha256": "2bf4345d7ba592c862f0d69c61713f135537871b7f9ce243dfaad3a8b1923817",
+            "valid_packet_count": 2,
+            "development_rows": 1,
+            "development_indices": [
+              115
+            ],
+            "development_labels": [
+              14
+            ],
+            "matching_distinct_TRAIN_rows": 60,
+            "matching_TRAIN_labels": [
+              14
+            ],
+            "matching_TRAIN_groups": [
+              0
+            ],
+            "TRAIN_pattern_has_multiple_labels": false
+          }
+        ],
+        "ordered_DEV_input_reference": {
+          "readiness_location": "development_inputs_by_cohort.QUIC22_Week47",
+          "input_path": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_gate_cpu_cost/QUIC22_Week47_half_pool.npz",
+          "input_sha256": "f7ec63916caf90d5bec22ec3c6b9db8f68dcf037de10ea63e0757c292f88ee33",
+          "raw500_array_sha256": "8610bc83800cb6e4fe55cb73b9767ac74cd254f5319e4ca6c4a3b39288f8f0fe",
+          "normalized_array_sha256": "9c1e7d7d06930462a2a85f95d241884b3ffacaf5abaf962480e33f79e2f163b5"
+        },
+        "matching_TRAIN_reference": {
+          "manifest_path": "experiments/2026-10-04_matched_instagram_support/runs/seed43/input_manifest.json",
+          "readiness_location": "overlap_summary.43.QUIC22_Week47"
+        }
+      }
+    },
+    "44": {
+      "202505": {
+        "planned_rows": 512,
+        "overlapping_development_rows": 58,
+        "overlapping_known_rows": 9,
+        "overlapping_outside_rows": 49,
+        "identity_matches": 0,
+        "capture_session_matches": 0,
+        "raw500_matches": 58,
+        "normalized_matches": 58,
+        "distinct_overlapping_raw500_patterns": 13,
+        "valid_packet_count_distribution": {
+          "1": 4,
+          "2": 45,
+          "3": 2,
+          "4": 7
+        },
+        "valid_packet_count_definition": "Count of nonzero direction values in the frozen int32 raw500 (3,30) tensor; padding excluded.",
+        "DEV_rows_with_any_different_TRAIN_label": 11,
+        "DEV_rows_with_known_outside_TRAIN_disagreement": 10,
+        "patterns": [
+          {
+            "raw500_sha256": "0e058c25ff7fd5d06395abfc950555084bb18010c7ea7d79956a36c0ec3fa7f1",
+            "valid_packet_count": 4,
+            "development_rows": 1,
+            "development_indices": [
+              110
+            ],
+            "development_labels": [
+              11
+            ],
+            "matching_distinct_TRAIN_rows": 132,
+            "matching_TRAIN_labels": [
+              -1,
+              0,
+              1,
+              2,
+              5,
+              8,
+              9,
+              10,
+              11,
+              12,
+              17
+            ],
+            "matching_TRAIN_groups": [
+              0,
+              2
+            ],
+            "TRAIN_pattern_has_multiple_labels": true
+          },
+          {
+            "raw500_sha256": "2690c1a705f3b6bd604dbc7c2258037e250d2b4008dfaab50a524ac14437af04",
+            "valid_packet_count": 2,
+            "development_rows": 19,
+            "development_indices": [
+              4,
+              21,
+              36,
+              37,
+              49,
+              118,
+              194,
+              205,
+              207,
+              225,
+              239,
+              306,
+              314,
+              316,
+              351,
+              357,
+              398,
+              399,
+              496
+            ],
+            "development_labels": [
+              -1
+            ],
+            "matching_distinct_TRAIN_rows": 59,
+            "matching_TRAIN_labels": [
+              -1
+            ],
+            "matching_TRAIN_groups": [
+              2
+            ],
+            "TRAIN_pattern_has_multiple_labels": false
+          },
+          {
+            "raw500_sha256": "293d179f212e8403a2706010336874235fa2e96d520b62db833b0908fd3539dc",
+            "valid_packet_count": 2,
+            "development_rows": 1,
+            "development_indices": [
+              252
+            ],
+            "development_labels": [
+              4
+            ],
+            "matching_distinct_TRAIN_rows": 41,
+            "matching_TRAIN_labels": [
+              4
+            ],
+            "matching_TRAIN_groups": [
+              0
+            ],
+            "TRAIN_pattern_has_multiple_labels": false
+          },
+          {
+            "raw500_sha256": "3e997bb08752ece82721f2d27d7e429df3e51e9c200b63b2639a839414abfad5",
+            "valid_packet_count": 2,
+            "development_rows": 22,
+            "development_indices": [
+              20,
+              93,
+              96,
+              131,
+              133,
+              140,
+              167,
+              187,
+              204,
+              289,
+              300,
+              317,
+              331,
+              370,
+              373,
+              413,
+              429,
+              453,
+              461,
+              475,
+              504,
+              506
+            ],
+            "development_labels": [
+              -1
+            ],
+            "matching_distinct_TRAIN_rows": 90,
+            "matching_TRAIN_labels": [
+              -1
+            ],
+            "matching_TRAIN_groups": [
+              2
+            ],
+            "TRAIN_pattern_has_multiple_labels": false
+          },
+          {
+            "raw500_sha256": "42956a857fe74176c022680168f4302c00260b3da86487203ce2dc5d4e0b82e0",
+            "valid_packet_count": 2,
+            "development_rows": 1,
+            "development_indices": [
+              477
+            ],
+            "development_labels": [
+              -1
+            ],
+            "matching_distinct_TRAIN_rows": 1,
+            "matching_TRAIN_labels": [
+              -1
+            ],
+            "matching_TRAIN_groups": [
+              2
+            ],
+            "TRAIN_pattern_has_multiple_labels": false
+          },
+          {
+            "raw500_sha256": "528f9921aaf5eeca031b2eb7603ebfa213acb26dd0d9dea2bc16203c7dacf27b",
+            "valid_packet_count": 4,
+            "development_rows": 1,
+            "development_indices": [
+              105
+            ],
+            "development_labels": [
+              17
+            ],
+            "matching_distinct_TRAIN_rows": 35,
+            "matching_TRAIN_labels": [
+              -1,
+              0,
+              1,
+              5,
+              8,
+              10,
+              11,
+              12,
+              17
+            ],
+            "matching_TRAIN_groups": [
+              0,
+              2
+            ],
+            "TRAIN_pattern_has_multiple_labels": true
+          },
+          {
+            "raw500_sha256": "5e656591bc4638724cb9f1e6937e979420c820502fec42e0523589c92f3c5e60",
+            "valid_packet_count": 4,
+            "development_rows": 1,
+            "development_indices": [
+              471
+            ],
+            "development_labels": [
+              -1
+            ],
+            "matching_distinct_TRAIN_rows": 6,
+            "matching_TRAIN_labels": [
+              0,
+              1,
+              10,
+              17
+            ],
+            "matching_TRAIN_groups": [
+              0
+            ],
+            "TRAIN_pattern_has_multiple_labels": true
+          },
+          {
+            "raw500_sha256": "5f4a0d0526c15fbeccb1f93cf9b09c2ad4953bdfc41941b4eac31cdeeb71b284",
+            "valid_packet_count": 1,
+            "development_rows": 4,
+            "development_indices": [
+              175,
+              188,
+              400,
+              472
+            ],
+            "development_labels": [
+              4
+            ],
+            "matching_distinct_TRAIN_rows": 2031,
+            "matching_TRAIN_labels": [
+              -1,
+              4,
+              6,
+              10,
+              11,
+              13,
+              14,
+              16
+            ],
+            "matching_TRAIN_groups": [
+              0,
+              2
+            ],
+            "TRAIN_pattern_has_multiple_labels": true
+          },
+          {
+            "raw500_sha256": "714932291534c4019fa93066f445a7b083b43dd3c2a8869a8b301cbd315202be",
+            "valid_packet_count": 4,
+            "development_rows": 1,
+            "development_indices": [
+              45
+            ],
+            "development_labels": [
+              -1
+            ],
+            "matching_distinct_TRAIN_rows": 17,
+            "matching_TRAIN_labels": [
+              -1,
+              0,
+              1,
+              9,
+              11,
+              12,
+              17
+            ],
+            "matching_TRAIN_groups": [
+              0,
+              2
+            ],
+            "TRAIN_pattern_has_multiple_labels": true
+          },
+          {
+            "raw500_sha256": "9128c84b45691817713e33cab70221deb5b90df4d8d40c132bcc58e9803f8f3a",
+            "valid_packet_count": 2,
+            "development_rows": 1,
+            "development_indices": [
+              469
+            ],
+            "development_labels": [
+              14
+            ],
+            "matching_distinct_TRAIN_rows": 364,
+            "matching_TRAIN_labels": [
+              14
+            ],
+            "matching_TRAIN_groups": [
+              0
+            ],
+            "TRAIN_pattern_has_multiple_labels": false
+          },
+          {
+            "raw500_sha256": "dc46d0d9a98684a01b6257dbb759d5e65ab9476359b6397c908e1b9b8a0869d4",
+            "valid_packet_count": 2,
+            "development_rows": 1,
+            "development_indices": [
+              457
+            ],
+            "development_labels": [
+              -1
+            ],
+            "matching_distinct_TRAIN_rows": 2,
+            "matching_TRAIN_labels": [
+              -1
+            ],
+            "matching_TRAIN_groups": [
+              2
+            ],
+            "TRAIN_pattern_has_multiple_labels": false
+          },
+          {
+            "raw500_sha256": "e73bf8bb888eacf160dc35ff1007bce1cf79d6b9241267c75f203b117cfd51ab",
+            "valid_packet_count": 3,
+            "development_rows": 2,
+            "development_indices": [
+              15,
+              286
+            ],
+            "development_labels": [
+              -1
+            ],
+            "matching_distinct_TRAIN_rows": 1,
+            "matching_TRAIN_labels": [
+              -1
+            ],
+            "matching_TRAIN_groups": [
+              2
+            ],
+            "TRAIN_pattern_has_multiple_labels": false
+          },
+          {
+            "raw500_sha256": "f436bd1950c4a601a621f1b3908e493fa271d7ed0207738f01a1d21fb55d3924",
+            "valid_packet_count": 4,
+            "development_rows": 3,
+            "development_indices": [
+              214,
+              354,
+              393
+            ],
+            "development_labels": [
+              -1,
+              1
+            ],
+            "matching_distinct_TRAIN_rows": 3,
+            "matching_TRAIN_labels": [
+              1,
+              11
+            ],
+            "matching_TRAIN_groups": [
+              0
+            ],
+            "TRAIN_pattern_has_multiple_labels": true
+          }
+        ],
+        "ordered_DEV_input_reference": {
+          "readiness_location": "development_inputs_by_cohort.202505",
+          "input_path": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_gate_cpu_cost/202505_half_pool.npz",
+          "input_sha256": "3e99b9102ddcbd91e550ef233d72f1afa230de384386367f6be0906ea98533cd",
+          "raw500_array_sha256": "e7e5e65cfbabde2fad34ba1ed7e79dd84a3a6917ac1a79db8a43adab555268cc",
+          "normalized_array_sha256": "ad3986201c5b8f934c2fc6639a1098659e490142c1513d0ed92addeb83bb477f"
+        },
+        "matching_TRAIN_reference": {
+          "manifest_path": "experiments/2026-10-04_matched_instagram_support/runs/seed44/input_manifest.json",
+          "readiness_location": "overlap_summary.44.202505"
+        }
+      },
+      "QUIC22_Week47": {
+        "planned_rows": 512,
+        "overlapping_development_rows": 1,
+        "overlapping_known_rows": 1,
+        "overlapping_outside_rows": 0,
+        "identity_matches": 0,
+        "capture_session_matches": 0,
+        "raw500_matches": 1,
+        "normalized_matches": 1,
+        "distinct_overlapping_raw500_patterns": 1,
+        "valid_packet_count_distribution": {
+          "2": 1
+        },
+        "valid_packet_count_definition": "Count of nonzero direction values in the frozen int32 raw500 (3,30) tensor; padding excluded.",
+        "DEV_rows_with_any_different_TRAIN_label": 0,
+        "DEV_rows_with_known_outside_TRAIN_disagreement": 0,
+        "patterns": [
+          {
+            "raw500_sha256": "2bf4345d7ba592c862f0d69c61713f135537871b7f9ce243dfaad3a8b1923817",
+            "valid_packet_count": 2,
+            "development_rows": 1,
+            "development_indices": [
+              115
+            ],
+            "development_labels": [
+              14
+            ],
+            "matching_distinct_TRAIN_rows": 59,
+            "matching_TRAIN_labels": [
+              14
+            ],
+            "matching_TRAIN_groups": [
+              0
+            ],
+            "TRAIN_pattern_has_multiple_labels": false
+          }
+        ],
+        "ordered_DEV_input_reference": {
+          "readiness_location": "development_inputs_by_cohort.QUIC22_Week47",
+          "input_path": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_gate_cpu_cost/QUIC22_Week47_half_pool.npz",
+          "input_sha256": "f7ec63916caf90d5bec22ec3c6b9db8f68dcf037de10ea63e0757c292f88ee33",
+          "raw500_array_sha256": "8610bc83800cb6e4fe55cb73b9767ac74cd254f5319e4ca6c4a3b39288f8f0fe",
+          "normalized_array_sha256": "9c1e7d7d06930462a2a85f95d241884b3ffacaf5abaf962480e33f79e2f163b5"
+        },
+        "matching_TRAIN_reference": {
+          "manifest_path": "experiments/2026-10-04_matched_instagram_support/runs/seed44/input_manifest.json",
+          "readiness_location": "overlap_summary.44.QUIC22_Week47"
+        }
+      }
+    }
+  },
+  "new_model_forwards": 0,
+  "new_fits": 0,
+  "new_captures": 0,
+  "reserved_inputs_opened": false,
+  "reserved_labels_opened": false,
+  "readiness_changed": false,
+  "interpretation": [
+    "The checked source IDs are disjoint, but their frozen model-input representations are not. Exact raw500 or normalized equality alone does not establish original flow/session reuse.",
+    "May collisions occupy only 1\u20134 valid packets (mostly 2); the one overlapping QUIC row in each seed has two valid packets. Short prefixes can erase distinctions needed to separate services or known/outside labels. The cause of the equality is not established from these tensors alone.",
+    "Some identical May TRAIN/DEV inputs have different labels, so the collision is also an input-ambiguity limitation, not merely repeated correctly labelled examples.",
+    "All 512 rows per source cohort remain in the registered guard comparison. No rows, weights, caches, gates or checkpoints were changed.",
+    "A result on the 59-row-excluded subset would be a post-hoc descriptive subset, not a leakage cure, an untouched holdout, or a replacement for the full512 reference. Seed-specific overlap membership must remain explicit.",
+    "All seven observed native cohorts had zero checked identity/session/raw500/normalized TRAIN overlaps in the frozen readiness audit; this is exact-equality evidence, not proof of global independence or near-duplicate absence."
+  ]
+}

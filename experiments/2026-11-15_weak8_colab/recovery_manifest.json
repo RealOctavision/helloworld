@@ -1,0 +1,48 @@
+{
+  "frozen_sha256": "548989457bd085cb180d48b5b4ed47e88c950ac76b5dcd57a22e1cb35b82f5bd",
+  "all_selected_models_and_biases_recovered": true,
+  "artifacts": [
+    {
+      "track": "first30_no_ipt",
+      "source": "runs/expanded_control_no_ipt/model.pt",
+      "destination": "assets/expanded_control_no_ipt.pt",
+      "sha256": "66a08598250bf486787d506d46376905eb48d3faa42c2150b0e3e32c2b080c94"
+    },
+    {
+      "track": "whole_flow_no_ipt",
+      "source": "runs/context_visible_no_ipt/model.pt",
+      "destination": "assets/context_visible_no_ipt.pt",
+      "sha256": "d344b67d085294957d5946a23137d223acdde71eac12e7ae76319d5783e83611"
+    },
+    {
+      "track": "whole_flow_no_ipt",
+      "source": "runs/visible_no_ipt_d9_r400_augmented/model.ubj",
+      "destination": "runs/combo_context_visible_visible_no_ipt_d9_r400_augmented/model.ubj",
+      "sha256": "1324b935e42911be129f00d7f481d4c77a8bbd5e8f4d415cc888a9c41f361494"
+    },
+    {
+      "track": "first30_with_ipt",
+      "source": "runs/context_events_first30_with_ipt/model.pt",
+      "destination": "assets/context_events_first30_with_ipt.pt",
+      "sha256": "fc31e2a799c9a7e5936781166acd2e29026b88373b7dcce6a50fa5e51f8df252"
+    },
+    {
+      "track": "whole_flow_with_ipt",
+      "source": "runs/context_stats_with_ipt/model.pt",
+      "destination": "assets/context_stats_with_ipt.pt",
+      "sha256": "3c104148fb43ec6dc999ff7e91b64c36686a8afa90fcc82cc3d7241d0a129abd"
+    },
+    {
+      "track": "whole_flow_with_ipt",
+      "source": "runs/stats_with_ipt_d9_r400_augmented/model.ubj",
+      "destination": "runs/combo_context_stats_stats_with_ipt_d9_r400_augmented/model.ubj",
+      "sha256": "bc47ce69e18fc1f4ade2f16e9dec96d69fea6e338fcfd8696960b4ed4a5beca9"
+    }
+  ],
+  "complete_evaluation_cohorts": [
+    "confirmation",
+    "natural_confirmation"
+  ],
+  "interrupted_cohort": "reference",
+  "note": "Colab session disappeared after primary and novel-pattern evaluations were recovered. Restore byte-identical aliases from earlier phase archives; no retraining or tuning."
+}

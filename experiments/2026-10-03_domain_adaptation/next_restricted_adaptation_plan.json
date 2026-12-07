@@ -1,0 +1,34 @@
+{
+  "status": "designed_not_executed",
+  "created_utc": "2026-10-03T14:06:20.959408+00:00",
+  "question": "Does limiting trainable parameters preserve the native-development gains while avoiding extra unknown acceptance at the fixed operating point?",
+  "basis": "Full-layer native substitution improved native argmax1/9->7/9 and correctaccept1/9->5/9 vs sourcecontinuation, but QUIC22unknown69/256->72/256 fails preregistered guard. All6 newlyacceptedunknowns kept sameargmax; this is observedconfidencecrossing, not proof lower-levelrepresentationdamage.",
+  "new_neural_fits": 2,
+  "arms": [
+    "B_last source-only",
+    "C_last source+native"
+  ],
+  "initial_checkpoint": "Same frozen originalseed42, not continuations ofB/C",
+  "schedule": "Reuse exact pilot_seed42/schedule.npz and native/source/OE draws withhash verification; all100steps and otherhyperparameters unchanged.",
+  "trainable_prefixes": [
+    "backbone.cnn_ppi.3.",
+    "backbone.cnn_ppi_global_pool.",
+    "backbone.mlp_shared.",
+    "backbone.classifier."
+  ],
+  "expected_trainable_parameters": 516117,
+  "training_modes": "Keep inherited Teacher options.freeze=none and same module train/dropout behavior; manually freeze parameter gradients outsideprefixes. freeze=last would additionally change dropout and is not this comparison. BN runningbuffers remain frozen.",
+  "checks": [
+    "Exactzero changes in frozenparameters andBNbuffers",
+    "Same Ainitialweights,schedule,classlabels,known/OE RNG,steps,optimizer,loss and gates",
+    "No newcalibration or testreadout",
+    "Compare B_last->C_last plus full-layerB/C; report nativeknown/unknown andeachsourcecohort separately"
+  ],
+  "decision": "Use same preregistered advancecriteria as full-layerpilot for candidate progression. No automatic adoption from development. If guardstillfails, retaintradeoff and reassessscore/representation calibration rather than claimingjointimprovement.",
+  "future_test": "Stillnotcaptured or opened; collect onlyafter finalcandidate/recipefixed.",
+  "limitations": [
+    "Adaptivefollowup onobserved development; smallcells, samephysicalnetwork.",
+    "Freezingearlyweights is a constrained-update hypothesis; it does not establish whatcaused the6confidencecrossings.",
+    "Spotify0/2developmentargmax remains unresolved despite4/4trainargmax."
+  ]
+}

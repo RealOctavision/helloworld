@@ -1,0 +1,162 @@
+{
+  "status": "frozen_before_AE_training_capture_and_admission",
+  "frozen_utc": "2026-10-04T03:49:27.155368+00:00",
+  "registry_data_path": "experiments/2026-10-04_domain_coverage/training/novelty_registry.npz",
+  "registry_data_sha256": "98d62f8029956d27a8a2abb2c11655b602f579802de4cf7fa000dded0469c619",
+  "inherited_registry_path": "experiments/2026-10-04_client_profile_shift/novelty_registry.json",
+  "inherited_registry_sha256": "a07a66ab6681489f98510aad80a227b516487aa64e482b6b3f438baab292c21d",
+  "fingerprint_contract": {
+    "raw500": "little-endian int32 contiguous bytes of one (3,30) input",
+    "normalized": "official frozen runner.clip on raw500; little-endian float32 contiguous bytes",
+    "identity": "namespace|literal ID; never compare numeric IDs across dataset namespaces"
+  },
+  "admission_order": [
+    "technical_checks",
+    "prior_capture_ID_or_PCAP",
+    "prior_raw500",
+    "prior_normalized",
+    "within_batch_capture_ID_or_PCAP",
+    "within_batch_raw500",
+    "within_batch_normalized"
+  ],
+  "within_batch_rule": "Chronological first technically and externally admissible occurrence; excluded attempts never reserve input fingerprints.",
+  "unique_raw500": 1168975,
+  "unique_normalized": 1168975,
+  "unique_namespaced_ids": 1091510,
+  "prior_capture_ids": 306,
+  "prior_pcap_hashes": 306,
+  "extension_counts": {
+    "raw500": {
+      "before": 1168954,
+      "added_unique": 21,
+      "after": 1168975
+    },
+    "normalized": {
+      "before": 1168954,
+      "added_unique": 21,
+      "after": 1168975
+    },
+    "identities": {
+      "before": 1091465,
+      "added_unique": 45,
+      "after": 1091510
+    },
+    "capture_ids": {
+      "before": 282,
+      "added_unique": 24,
+      "after": 306
+    },
+    "pcap_sha256": {
+      "before": 282,
+      "added_unique": 24,
+      "after": 306
+    }
+  },
+  "added_admission_path": "experiments/2026-10-04_client_profile_shift/admission.json",
+  "added_admitted_inputs": 21,
+  "all24_attempt_ids_and_available_pcaps_included": true,
+  "AD_training_coverage": {
+    "42": {
+      "rows": 103902,
+      "native_rows": 70,
+      "native_sessions": 68,
+      "all_selected_ids_present": true,
+      "known_full_mixture_scope_exact": true,
+      "OE_subset_of_registered_January10000": true,
+      "all_native_raw500_normalized_present": true,
+      "evidence": "AD exact reconstruction receipt plus inherited full-U-known/full-January-OE scope; native hashes checked directly. No source arrays reconstructed again."
+    },
+    "43": {
+      "rows": 103871,
+      "native_rows": 70,
+      "native_sessions": 68,
+      "all_selected_ids_present": true,
+      "known_full_mixture_scope_exact": true,
+      "OE_subset_of_registered_January10000": true,
+      "all_native_raw500_normalized_present": true,
+      "evidence": "AD exact reconstruction receipt plus inherited full-U-known/full-January-OE scope; native hashes checked directly. No source arrays reconstructed again."
+    },
+    "44": {
+      "rows": 103888,
+      "native_rows": 70,
+      "native_sessions": 68,
+      "all_selected_ids_present": true,
+      "known_full_mixture_scope_exact": true,
+      "OE_subset_of_registered_January10000": true,
+      "all_native_raw500_normalized_present": true,
+      "evidence": "AD exact reconstruction receipt plus inherited full-U-known/full-January-OE scope; native hashes checked directly. No source arrays reconstructed again."
+    }
+  },
+  "AD_observed_development_coverage": {
+    "native": {
+      "rows": 15,
+      "all_identity_raw500_normalized_present": true
+    },
+    "new_native": {
+      "rows": 17,
+      "all_identity_raw500_normalized_present": true
+    },
+    "fresh_native": {
+      "rows": 48,
+      "all_identity_raw500_normalized_present": true
+    },
+    "202505": {
+      "rows": 512,
+      "all_identity_raw500_normalized_present": true
+    },
+    "QUIC22_Week47": {
+      "rows": 512,
+      "all_identity_raw500_normalized_present": true
+    },
+    "O_cloud": {
+      "rows": 46,
+      "all_identity_raw500_normalized_present": true
+    },
+    "R_known": {
+      "rows": 24,
+      "all_identity_raw500_normalized_present": true
+    },
+    "AB_fresh": {
+      "rows": 45,
+      "all_identity_raw500_normalized_present": true
+    },
+    "AC_profile": {
+      "rows": 21,
+      "all_identity_raw500_normalized_present": true
+    }
+  },
+  "AD_new_raw_input_sources": 0,
+  "historical_arrays_reopened": false,
+  "reserved_inputs_opened": false,
+  "reserved_labels_opened": false,
+  "sources_sha256": {
+    "experiments/2026-10-04_domain_coverage/design.draft.json": "b9cb461b0db763c31e920d8e87df0599fea882802531f1beee2bd4d05f22b62a",
+    "experiments/2026-10-04_domain_coverage/prepare_novelty_registry.py": "79628ee34585a8d0a272e041fc44d005dea20e66b2fadc117d0066d3fa4c603f",
+    "experiments/2026-10-04_client_profile_shift/novelty_registry.json": "a07a66ab6681489f98510aad80a227b516487aa64e482b6b3f438baab292c21d",
+    "experiments/2026-10-04_client_profile_shift/novelty_registry.npz": "b04e95a26d355211ab060e38eec2b8c506927a4f4a93759c5b1fe5d514e41266",
+    "experiments/2026-10-04_client_profile_shift/admission.json": "b6e11276fa2b6ad6e40189c58e08b9ee61dafebec0eef5840c2f19d63713f076",
+    "experiments/2026-10-04_fresh_session_replication/novelty_registry.json": "55eba95f548508fb959a86d000b33f57ae60b102083d9e675533dca7a83f3c59",
+    "experiments/2026-10-04_client_profile_shift/admitted_data/inputs.npz": "266753cee26329ecb02659056f8cb5ad53bcedb04b2af760f7fdcfffd951b996",
+    "experiments/2026-10-04_client_profile_shift/cloud_receipts/AC_development/development_capture/capture_manifest.json": "5b0bdc0503eec9a7f9d5bc1d4034bd44e57a3552f5af7378e600868fd1939b29",
+    "experiments/2026-10-03_input_contract/replay.py": "8bf9b302a539c55118976124d61cd99c0e644a3d29acd791590f0c187bba2e19",
+    "experiments/2026-10-01_autoloop/runner.py": "1628dce4089efd67b3f6fa9bf6b749e90dc04183d8388b7ede8549a39448f9b6",
+    "experiments/2026-10-04_domain_selector/readiness.json": "ce6c44371b71cffb04bfffee677a7f52e09c67bff0b03fd3e15d1e84690d25ea",
+    "experiments/2026-10-04_matched_instagram_support/runs/seed42/input_manifest.json": "80627986dc83b76c13b71c0d1547a7c3d8a9c0bbc9f193ba990c3255bdbd9d95",
+    "experiments/2026-10-04_full_source_head/runs/seed42/feature_receipt.json": "d17c760ec9439a39fc2aee2ed222a74ac5a8b60f01fc437a461ff8038355defd",
+    "experiments/2026-10-04_native_known_coverage/admitted_data/inputs.npz": "2250cc37f147e4e152eb4b234bb8379a7a94bb4c5a277384bf47cee04b381feb",
+    "experiments/2026-10-04_native_diversity/runs/native_pool.npz": "972f77139d5223f11a3e5451289ba4cd73e1f88edec56c91538b3043075fb4e6",
+    "experiments/2026-10-04_matched_instagram_support/admitted_data/inputs.npz": "e5b8c60f5ccd7a840605a7f362f3593d0d8d43a78d4bd839142ce27bd3156698",
+    "experiments/2026-10-04_matched_instagram_support/runs/seed43/input_manifest.json": "e80e5e1d3cf884edbb44e3fb6cd050891d4cf8892c0ea69fc7988b060512551a",
+    "experiments/2026-10-04_full_source_head/runs/seed43/feature_receipt.json": "efc530f89dd6c1c8546d4c7f1b2c182615d0d53055eb9169df35393536556a4e",
+    "experiments/2026-10-04_matched_instagram_support/runs/seed44/input_manifest.json": "5d6f030f37f633d8603949338252c25a17b93697caf600f38297da7fe917c940",
+    "experiments/2026-10-04_full_source_head/runs/seed44/feature_receipt.json": "fdf8ca2870f092e3a622704ed997d26a07c45d35c4f2db37cc346838c455930c"
+  },
+  "new_model_forwards": 0,
+  "new_fits": 0,
+  "new_captures": 0,
+  "limitations": [
+    "Inherited AC union retains original observed TRAIN/DEV/N/Q/AB scope; AC21 added for TRAIN, actual AE TRAIN added for DEV.",
+    "Failures contribute available attempted IDs/PCAPs only; no missing raw fingerprint is invented.",
+    "Exact equality does not establish global novelty, near-duplicate absence, or a reserved final-test claim."
+  ]
+}

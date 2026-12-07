@@ -1,0 +1,68 @@
+{
+  "status": "registered_before_capture",
+  "registered_utc": "2026-10-03T12:43:55.287094+00:00",
+  "question": "After the player is ready, does a single visible play-button click start the requested video and yield attributable HTTP3 media connections?",
+  "services": [
+    "youtube"
+  ],
+  "conditions": [
+    "fullpage"
+  ],
+  "order": [
+    [
+      "youtube",
+      "fullpage"
+    ]
+  ],
+  "urls": {
+    "youtube": "https://www.youtube.com/watch?v=M7lc1UVf-VE"
+  },
+  "video_id": "M7lc1UVf-VE",
+  "source": "https://developers.google.com/youtube/iframe_api_reference",
+  "sampling": {
+    "sessions": 1,
+    "observation_ms": 20000,
+    "quality_retry": "At most one for measured loss/cap, before inference; preserve failures. No retry for model confidence or access restrictions.",
+    "isolation": "Fresh anonymous disposable Docker Chromium, same pinned main host IPv4, no private browser profile or login.",
+    "protocol": "Force main www.youtube.com:443 QUIC as previous probe; media uses normal negotiation. Record non-HTTP3 media as protocol outcome.",
+    "play_action": "Wait for target video readyState>=2 and a visible .ytp-large-play-button, then mute and dispatch one ordinary click via CDP Input. No repeated click or restriction bypass.",
+    "budget": "20-second observation; outer55seconds; capture40000 UDP443 packets. No GPU or new training."
+  },
+  "max_capture_packets": 40000,
+  "observation_ms": 20000,
+  "playback_admission": [
+    "At least two non-ad samples with movie_player video_id equal to target, readyState>=2, videoWidth>0, paused=false, ended=false, no video error.",
+    "Target currentTime advances >=3 seconds without backward seek between those samples.",
+    "A successful googlevideo /videoplayback media response with observed positive received data; response protocol and connection binding are checked independently.",
+    "Do not infer selected-content vs ad identity for individual media URLs solely from googlevideo hostname."
+  ],
+  "inference_admission": [
+    "Main: existing exact URL -> valid certificate -> HTTP3 2xx -> unambiguous stable tuple.",
+    "Media: CDP URL hash/protocol/status -> NetLog exact request HTTP3 stream + certificate -> stable unique tuple; host maps uniquely to frozen service class.",
+    "Capture loss zero, below cap; native PCAP and frozen exporter first-positive prefix exact before first30-or500ms conversion.",
+    "Only verified connections evaluated; nonplayback main may be reported separately as watch-page diagnostic, never as video playback."
+  ],
+  "model_protocol": "../2026-10-03_input_contract/frozen_protocol.json",
+  "model_protocol_sha256": "127d42aff765c0811c0e49ff65a637cfa31b227ef3194ed60273cdc1144521d2",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "policies": [
+    "original",
+    "temporal",
+    "cascade",
+    "q30"
+  ],
+  "new_fits": 0,
+  "threshold_changes": false,
+  "decision_rules": [
+    "Playback failure: preserve as workload/collection outcome; identify barrier before another condition.",
+    "Playback succeeds but media h2: record protocol limitation; no QUIC classification claim for that media.",
+    "Admitted main/media disagree: report connection-role sensitivity, not whole-app accuracy.",
+    "Model failures remain development evidence. No seed/gate selection or fit on this case."
+  ],
+  "previous_plan_sha256": "ff266447f6edb5fcdb307a321e261f016c278c70a62785f9526b7f609b5bb92e",
+  "basis": "Initial watch capture: 20 samples; requested video ID matched, playability OK, readyState4, frames4, but currentTime0 after early video.play was interrupted by player pause. Keep original failed attempt."
+}

@@ -1,0 +1,26 @@
+{
+  "status": "verified_before_test_upload",
+  "selection_sha256": "0881357c893b806e4061f0bd337f2a159fee9f3835b0ee96b966494989e90b5d",
+  "results_sha256": "8cb80b16de4ada4b2db164194ae5cc276885dbdae66c04b70d2c4ce96155e437",
+  "protocol_sha256": "35f13b6699b2d687742f3cf11642a44106a3293fd4072a846145bb803554f987",
+  "models": {
+    "no_ipt_s701": {
+      "best_sha256": "196af7631d07b22a7988e85574347bd77f58880cb5f54ca9874c6c459f781cbb",
+      "selected_updates": 6260
+    },
+    "no_ipt_s702": {
+      "best_sha256": "4001960ef409480a9edfb48df6d93a381d2c0d55a1ac7906d624a38bbcdeaeea",
+      "selected_updates": 7825
+    },
+    "with_ipt_s701": {
+      "best_sha256": "8c6390aeb49762c7a34f9986abc5605a7f9412078c087ddfb43c6d6cd6c28d68",
+      "selected_updates": 9077
+    },
+    "with_ipt_s702": {
+      "best_sha256": "649cce36222dfc835211a392f1a206bac365939fcc0de5d9049be76a82e94fa1",
+      "selected_updates": 12833
+    }
+  },
+  "four_validation_predictions_verified": true,
+  "paired_conditions_verified": true
+}

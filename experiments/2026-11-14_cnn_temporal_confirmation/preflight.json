@@ -1,0 +1,10 @@
+{
+  "mask_selection_and_padding_verified": true,
+  "original_M2_initial_state_identical": true,
+  "stable_gem_max_logit_difference": 1.1920928955078125e-06,
+  "CPU_MPS_max_logit_difference": 2.2649765014648438e-06,
+  "allzero_and_nonempty_backward_finite": true,
+  "april_full_baseline_ids_labels_inputs_identical": true,
+  "torch_version": "2.14.0",
+  "mps": true
+}

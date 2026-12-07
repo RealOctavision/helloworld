@@ -1,0 +1,515 @@
+{
+  "schema_version": 1,
+  "stage": "N01",
+  "status": "frozen_before_new_input_contract_model_inference",
+  "frozen_at": "2026-10-03T11:05:05.107848+00:00",
+  "purpose": "Freeze existing weights and rules for actual 500ms input-path diagnostics and future untouched labeled evaluation.",
+  "primary_candidate": {
+    "seed": 42,
+    "policy": "q30",
+    "selection": "Predeclared for engineering in this stage; do not choose seed or policy from new diagnostic/evaluation results."
+  },
+  "sensitivity_seeds": [
+    43,
+    44
+  ],
+  "new_training_fits": 0,
+  "new_calibration_fits": 0,
+  "new_threshold_searches": 0,
+  "class_order": [
+    "google-ads",
+    "youtube",
+    "google-play",
+    "snapchat",
+    "apple-privaterelay",
+    "google-gstatic",
+    "facebook-graph",
+    "instagram",
+    "google-www",
+    "google-services",
+    "google-usercontent",
+    "google-calendar",
+    "google-fonts",
+    "spotify",
+    "microsoft-outlook",
+    "facebook-media",
+    "facebook-web",
+    "google-authentication",
+    "tiktok",
+    "google-safebrowsing"
+  ],
+  "rejected_label": -1,
+  "score_definition": {
+    "probabilities": "softmax(logits / temperature) in FP32",
+    "score": "clamp(1 + sum(p_i * log(max(p_i, float64.tiny))) / log(20), 0, 1)",
+    "entropy_accumulation": "Convert FP32 probabilities to FP64 before logarithm and summation.",
+    "meaning": "1 minus normalized entropy; higher means more confident. The historical JSON key entropy names this confidence score, not raw entropy.",
+    "implementation": "experiments/2026-10-01_autoloop/run_deadline_score_probe.py::ranking_scores"
+  },
+  "policies": {
+    "original": {
+      "acceptance": "original_score >= original_accept_threshold",
+      "accepted_prediction": "argmax original logits",
+      "second_model_rows": "none"
+    },
+    "temporal": {
+      "acceptance": "temporal_score >= temporal_accept_threshold",
+      "accepted_prediction": "argmax temporal logits",
+      "second_model_rows": "none; temporal is the single model",
+      "caution": "Uses its own saved February 500ms entropy calibration; retained flows differ from original."
+    },
+    "cascade": {
+      "acceptance": "original_score >= original_accept_threshold",
+      "accepted_prediction": "argmax temporal logits for every accepted row",
+      "second_model_rows": "all rows accepted by original gate"
+    },
+    "q30": {
+      "acceptance": "original_score >= original_accept_threshold",
+      "handoff": "accepted AND original_score <= original_handoff_threshold",
+      "accepted_prediction": "temporal argmax on handoff rows, otherwise original argmax",
+      "second_model_rows": "handoff rows only"
+    }
+  },
+  "seeds": {
+    "42": {
+      "models": {
+        "original": {
+          "run_dir": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_1000ms",
+          "checkpoint_path": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_1000ms/best.pt",
+          "checkpoint_sha256": "150dfa7755058ae3fbaa80c6d429f61580c617ea290dbd3eaf77ffe2cb85075e",
+          "checkpoint_bytes": 3661447,
+          "parameters": 897641,
+          "config_source": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_1000ms/config.json",
+          "metrics_source": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_1000ms/metrics.json",
+          "class_order_source": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed42/mix25/data_manifest.json",
+          "selected_epoch": 2,
+          "train_input_ms": 1000,
+          "evaluation_input_ms": 500
+        },
+        "temporal": {
+          "run_dir": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed42/runs/seed42_n5000/Deadline_temporal50_1000ms",
+          "checkpoint_path": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed42/runs/seed42_n5000/Deadline_temporal50_1000ms/best.pt",
+          "checkpoint_sha256": "7306a68f532cc3e7209035e169b85fa2e4d06117a2ba3dd1a7ded95ff929b47d",
+          "checkpoint_bytes": 3661447,
+          "parameters": 897641,
+          "config_source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed42/runs/seed42_n5000/Deadline_temporal50_1000ms/config.json",
+          "metrics_source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed42/runs/seed42_n5000/Deadline_temporal50_1000ms/metrics.json",
+          "class_order_source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed42/data_manifest.json",
+          "selected_epoch": 4,
+          "train_input_ms": 1000,
+          "evaluation_input_ms": 500
+        }
+      },
+      "calibration": {
+        "score": "one_minus_normalized_entropy",
+        "temperature": 1.058585204378138,
+        "accept_threshold": 0.450607270898978,
+        "handoff_threshold": 0.8731788589862569,
+        "accept_operator": ">=",
+        "handoff_operator": "<=",
+        "handoff_quantile": 0.3,
+        "handoff_quantile_population": "all 4000 February known validation rows, not accepted rows",
+        "validation_handoff_fraction_of_all_known": 0.20025,
+        "validation_known_retention": 0.90025,
+        "source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline500_entropy_control/seed42/summary.json",
+        "handoff_source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_selective_route_readout/summary.json"
+      },
+      "temporal_calibration": {
+        "score": "one_minus_normalized_entropy",
+        "temperature": 0.9859456015595847,
+        "accept_threshold": 0.500868748355157,
+        "accept_operator": ">=",
+        "fit_split": "February known4000, 500ms only",
+        "validation_known_retention": 0.90025,
+        "source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_mixture_pilot/calibrations.json"
+      }
+    },
+    "43": {
+      "models": {
+        "original": {
+          "run_dir": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed43/mix25/runs/seed43_n5000/Deadline_teacher_1000ms",
+          "checkpoint_path": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed43/mix25/runs/seed43_n5000/Deadline_teacher_1000ms/best.pt",
+          "checkpoint_sha256": "75ccc8218b98adc9328ea2ca5a9610aed28f3c3a7b1c2d0bf49d7a5a500452ad",
+          "checkpoint_bytes": 3661447,
+          "parameters": 897641,
+          "config_source": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed43/mix25/runs/seed43_n5000/Deadline_teacher_1000ms/config.json",
+          "metrics_source": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed43/mix25/runs/seed43_n5000/Deadline_teacher_1000ms/metrics.json",
+          "class_order_source": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed43/mix25/data_manifest.json",
+          "selected_epoch": 16,
+          "train_input_ms": 1000,
+          "evaluation_input_ms": 500
+        },
+        "temporal": {
+          "run_dir": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed43/runs/seed43_n5000/Deadline_temporal50_1000ms",
+          "checkpoint_path": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed43/runs/seed43_n5000/Deadline_temporal50_1000ms/best.pt",
+          "checkpoint_sha256": "3922bd7d546350a2832beb0c1e03c9ab720e4ac092ac4e6d1c97bb785057569e",
+          "checkpoint_bytes": 3661447,
+          "parameters": 897641,
+          "config_source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed43/runs/seed43_n5000/Deadline_temporal50_1000ms/config.json",
+          "metrics_source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed43/runs/seed43_n5000/Deadline_temporal50_1000ms/metrics.json",
+          "class_order_source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed43/data_manifest.json",
+          "selected_epoch": 5,
+          "train_input_ms": 1000,
+          "evaluation_input_ms": 500
+        }
+      },
+      "calibration": {
+        "score": "one_minus_normalized_entropy",
+        "temperature": 1.0775446553270271,
+        "accept_threshold": 0.46732825782566656,
+        "handoff_threshold": 0.8762751175111243,
+        "accept_operator": ">=",
+        "handoff_operator": "<=",
+        "handoff_quantile": 0.3,
+        "handoff_quantile_population": "all 4000 February known validation rows, not accepted rows",
+        "validation_handoff_fraction_of_all_known": 0.20025,
+        "validation_known_retention": 0.90025,
+        "source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline500_entropy_control/seed43/summary.json",
+        "handoff_source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_selective_route_readout/summary.json"
+      },
+      "temporal_calibration": {
+        "score": "one_minus_normalized_entropy",
+        "temperature": 0.8979524377650022,
+        "accept_threshold": 0.5371060667280518,
+        "accept_operator": ">=",
+        "fit_split": "February known4000, 500ms only",
+        "validation_known_retention": 0.90025,
+        "source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_mixture_seed_confirmation/seed43/calibrations.json"
+      }
+    },
+    "44": {
+      "models": {
+        "original": {
+          "run_dir": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed44/mix25/runs/seed44_n5000/Deadline_teacher_1000ms",
+          "checkpoint_path": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed44/mix25/runs/seed44_n5000/Deadline_teacher_1000ms/best.pt",
+          "checkpoint_sha256": "71fb4f177c29395cd1d9fea78842867bb0c36dceb0b23b2db878b95be74f5023",
+          "checkpoint_bytes": 3661447,
+          "parameters": 897641,
+          "config_source": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed44/mix25/runs/seed44_n5000/Deadline_teacher_1000ms/config.json",
+          "metrics_source": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed44/mix25/runs/seed44_n5000/Deadline_teacher_1000ms/metrics.json",
+          "class_order_source": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed44/mix25/data_manifest.json",
+          "selected_epoch": 5,
+          "train_input_ms": 1000,
+          "evaluation_input_ms": 500
+        },
+        "temporal": {
+          "run_dir": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed44/runs/seed44_n5000/Deadline_temporal50_1000ms",
+          "checkpoint_path": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed44/runs/seed44_n5000/Deadline_temporal50_1000ms/best.pt",
+          "checkpoint_sha256": "37459e44d2b40af26b7faac1592742b59d0ffeb8413fffbc8d000ad7ba36e754",
+          "checkpoint_bytes": 3661447,
+          "parameters": 897641,
+          "config_source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed44/runs/seed44_n5000/Deadline_temporal50_1000ms/config.json",
+          "metrics_source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed44/runs/seed44_n5000/Deadline_temporal50_1000ms/metrics.json",
+          "class_order_source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed44/data_manifest.json",
+          "selected_epoch": 5,
+          "train_input_ms": 1000,
+          "evaluation_input_ms": 500
+        }
+      },
+      "calibration": {
+        "score": "one_minus_normalized_entropy",
+        "temperature": 1.0316904564561242,
+        "accept_threshold": 0.48220280357484846,
+        "handoff_threshold": 0.8816454409419531,
+        "accept_operator": ">=",
+        "handoff_operator": "<=",
+        "handoff_quantile": 0.3,
+        "handoff_quantile_population": "all 4000 February known validation rows, not accepted rows",
+        "validation_handoff_fraction_of_all_known": 0.20025,
+        "validation_known_retention": 0.90025,
+        "source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline500_entropy_control/seed44/summary.json",
+        "handoff_source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_selective_route_readout/summary.json"
+      },
+      "temporal_calibration": {
+        "score": "one_minus_normalized_entropy",
+        "temperature": 0.9688432976420673,
+        "accept_threshold": 0.5146189570573159,
+        "accept_operator": ">=",
+        "fit_split": "February known4000, 500ms only",
+        "validation_known_retention": 0.90025,
+        "source": "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_mixture_seed_confirmation/seed44/calibrations.json"
+      }
+    }
+  },
+  "input_contract": {
+    "shape": [
+      3,
+      30
+    ],
+    "channel_order": [
+      "IPT_ms",
+      "DIR_client_oriented",
+      "UDP_payload_bytes"
+    ],
+    "maximum_nonempty_payload_packets": 30,
+    "padding": 0,
+    "first_ipt_ms": 0,
+    "direction": {
+      "client_to_server": 1,
+      "server_to_client": -1,
+      "padding": 0
+    },
+    "deadline_us": 500000,
+    "deadline_inclusive": true,
+    "deadline_origin": "first retained payload packet; both directions belong to same bidirectional flow",
+    "forbidden_inputs": [
+      "SNI/domain label evidence",
+      "URL/app identity",
+      "IP/port identifiers as learned inputs",
+      "statistics from packets after decision time",
+      "whole-flow statistics"
+    ],
+    "integer_dataset_crop": "Existing cropped(raw,500) uses cumulative stored integer IPT before runner.clip; this cannot reconstruct raw microsecond arrival times.",
+    "pcap_crop": "Retain payload packets whose original microsecond timestamp is <= first_payload_timestamp + 500000, then encode IPT.",
+    "quantization_parity": "UNVERIFIED: PCAP converter floor(delta_us/1000) has not been proven identical to official XS dataset timestamp quantization. Keep raw microseconds and report differences; do not claim training/exporter equivalence from shape agreement.",
+    "normalization": "Reuse runner.clip and its installed Model_30pktTCNET_256_Weights.DEFAULT ppi_transform; no fitted transforms or new input features in this stage."
+  },
+  "evaluation_protocol": {
+    "primary_comparison": "Seed42 q30 versus seed42 original, same input flows, same exact original-gate acceptance mask.",
+    "other_comparisons": "Seed42 cascade and temporal standalone are fixed controls. Repeat all policies for seeds43/44 as sensitivity, without selecting the best seed.",
+    "quality_gate": {
+      "gain_metric": "accepted_known_accuracy",
+      "minimum_gain_percentage_points": 0.5,
+      "paired_session_bootstrap_95ci_lower_bound_percentage_points": "> 0",
+      "requires": "Future independently collected/labeled evaluation sessions untouched by training, calibration, input-debugging, or policy selection. Both minimum gain and positive CI lower bound must pass. Existing development PCAPs cannot pass this gate.",
+      "noninferiority": "For original/q30/cascade acceptance masks and rejection rates must match exactly by construction; no tolerance or retuning."
+    },
+    "uncertainty": {
+      "method": "Paired cluster bootstrap of independent capture/application sessions; resample identical session indices for every policy. Recompute numerator/denominator ratios for every replicate.",
+      "confidence": 0.95,
+      "replicates": 5000,
+      "random_seed": 20261003,
+      "reporting": "Report session/flow counts per service, date and environment; report per-environment/date estimates. Day/environment dependence must be disclosed. If independent session identities or sufficient cluster variation are absent, mark uncertainty inconclusive rather than using IID flow bootstrap."
+    },
+    "required_metrics": {
+      "accepted_known_accuracy": "correctly classified AND accepted known flows / accepted known flows; undefined if denominator is zero",
+      "accepted_known_risk": "incorrectly classified AND accepted known flows / accepted known flows",
+      "known_retention": "accepted known flows / all known flows",
+      "named_outside_false_accept_rate": "accepted confidently labeled services outside the 20-class vocabulary / all confidently labeled named-outside flows",
+      "all_outside_false_accept_rate": "accepted outside flows / all outside flows, only when outside identity is defensibly established; report unverified identities separately",
+      "known_all_flow_wrong_fraction": "incorrectly classified AND accepted known flows / all known flows",
+      "known_all_flow_reject_fraction": "rejected known flows / all known flows",
+      "all_flow_false_assignment_fraction": "(accepted misclassified known flows + accepted verified outside flows) / all reliably labeled flows; report composition, not a deployment prior estimate",
+      "all_flow_reject_fraction": "rejected reliably labeled flows / all reliably labeled flows; report known/outside composition",
+      "accepted_known_macro_f1": "Secondary metric on accepted known flows; report evaluated class set/support and never present a subset as complete 20-class evaluation.",
+      "handoff_fraction": "second-model rows / all flows, and separately / all known, / all outside, / accepted flows",
+      "latency": "Batch1 median and P95 for packet-feature processing, tensor transformation, first model+score/gate, conditional second model, serialization, decision wait, and total path; disclose component timing boundaries and hardware."
+    },
+    "engineering_latency_target": {
+      "batch_size": 1,
+      "compute_p95_ms_max": 5.0,
+      "scope": "Project diagnostic assumption for preprocessing plus classification on the measured host; not a user-device SLA. Report actual first-packet-to-decision time including up-to-500ms observation separately.",
+      "does_not_prove": "Live capture throughput, target deployment hardware performance, or tail latency under concurrent load."
+    },
+    "label_policy": "Validate application/session and connection evidence independently of predictions; SNI/domain only as label evidence, never as model input. URL alone or failed HTTP3 attempts are not trusted labels. Freeze service mapping before reading final predictions.",
+    "data_partition": "Existing September26 PCAPs are development smoke fixtures; no fresh accuracy/generalization claim. A new untouched session split must be reserved separately from adapter/debug data; exact input duplicates excluded across development and final sets.",
+    "no_adaptation": "No weight updates, temperature refit, threshold changes, seed selection, q50/q70 sweep, or final-label-based matched-coverage selection. Any later change becomes a new version and requires a separate untouched evaluation set.",
+    "comparison_caveat": "Temporal standalone uses different accepted rows, so its conditional accuracy must be read with retention and outside false accept. It is not an equal-coverage paired classifier replacement."
+  },
+  "known_limitations": [
+    "The selected policy follows adaptive exploration on CESNET cohorts and is not independently validated.",
+    "Both teachers were trained/selected on 1000ms input and evaluated with saved matching 500ms calibration.",
+    "Temporal continuation uses 50k January plus50k historical rows, but its shared initialization had already seen January100k; same continuation row/step count does not imply equal cumulative labeled data.",
+    "The savedPCAP replay tests causal feature construction; it is not by itself a live online timer or production capture implementation."
+  ],
+  "sources": {
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_selective_cpu_cost/plan.json": {
+      "sha256": "85f5aa5525c401d6b0e437da6219d31d651d6a69b1ea45e9cc618554980f9302",
+      "bytes": 6108
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_selective_route_readout/summary.json": {
+      "sha256": "eac05bd30f3aebf216578b74eeb18a8ffdd9af79e25cf6c5e68a511268723872",
+      "bytes": 772631
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/evaluation/open_set_manifest.json": {
+      "sha256": "0b565eaf96ffaf9414fcbd94cbc2ef43c6952a1b4ba7e98997d66e685c71c8f5",
+      "bytes": 17664
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline500_entropy_control/seed42/summary.json": {
+      "sha256": "9f3d0a1c2cdcbc7cc6de37a0776d3bed68b27c3d6c7d87b37385d8b4597158ef",
+      "bytes": 219018
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_mixture_pilot/calibrations.json": {
+      "sha256": "f6a39981f55d4ce5568127c8e2d059c438ff3df11a4de65ba389390e3f8a1eb7",
+      "bytes": 15717
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_mixture_pilot/summary.json": {
+      "sha256": "f9d66ef9ab5d39b3a89b343135f2eb5995e4c4917ec8b124545fd5dbe7add2fe",
+      "bytes": 1273756
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_1000ms/best.pt": {
+      "sha256": "150dfa7755058ae3fbaa80c6d429f61580c617ea290dbd3eaf77ffe2cb85075e",
+      "bytes": 3661447
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_1000ms/config.json": {
+      "sha256": "0efb153d4fa461aaac1d16a28c1b73b6ab3bcc333d81e7a25981b6ea4744caea",
+      "bytes": 601
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_1000ms/metrics.json": {
+      "sha256": "5cfb386ec4b37e6a81a130b7e64a9f1d2e72cfe26365f242ed3b36f2435f86cf",
+      "bytes": 9452
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed42/mix25/data_manifest.json": {
+      "sha256": "d9762b6bd6d501fa8c1eee376f28eebc4d24655c5bd436cb49872cd2d79ab2be",
+      "bytes": 1080
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed42/runs/seed42_n5000/Deadline_temporal50_1000ms/best.pt": {
+      "sha256": "7306a68f532cc3e7209035e169b85fa2e4d06117a2ba3dd1a7ded95ff929b47d",
+      "bytes": 3661447
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed42/runs/seed42_n5000/Deadline_temporal50_1000ms/config.json": {
+      "sha256": "ed1489721505eabd6a9d7c310117f8f1a5768e504791aa111106d7e10c1ca510",
+      "bytes": 604
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed42/runs/seed42_n5000/Deadline_temporal50_1000ms/metrics.json": {
+      "sha256": "28815c2f50b124a5793ba7cc455d5eea83b0fa5d31778ef467f6c61e5ab3ca48",
+      "bytes": 11090
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed42/data_manifest.json": {
+      "sha256": "827568cdc5a14a7ceab9ad03e379842d9ebb438153e50926afc6d36bf2771069",
+      "bytes": 9075
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline500_entropy_control/seed43/summary.json": {
+      "sha256": "e7e39cf9cc91999ea4674fb183e849ae7d009bfab2ac768a641fd3ddc294e233",
+      "bytes": 219039
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_mixture_seed_confirmation/seed43/calibrations.json": {
+      "sha256": "dc115a5c27bc75601c51d80a7bf5734348149610035f065f9de99ab1685f23eb",
+      "bytes": 15805
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_mixture_seed_confirmation/seed43/summary.json": {
+      "sha256": "aa1d234bfd80a757d87e2ffd507129dc46a9427592d4443efde0782d394f1602",
+      "bytes": 1240697
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed43/mix25/runs/seed43_n5000/Deadline_teacher_1000ms/best.pt": {
+      "sha256": "75ccc8218b98adc9328ea2ca5a9610aed28f3c3a7b1c2d0bf49d7a5a500452ad",
+      "bytes": 3661447
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed43/mix25/runs/seed43_n5000/Deadline_teacher_1000ms/config.json": {
+      "sha256": "edeac7438c44c9c81053f7883950676b3751a6bafd018a10ad4fe8afd78b398f",
+      "bytes": 601
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed43/mix25/runs/seed43_n5000/Deadline_teacher_1000ms/metrics.json": {
+      "sha256": "9dac1281c184a1c6d8b3b28f77faba14b2de0882440a274f512ce577356c59b5",
+      "bytes": 9705
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed43/mix25/data_manifest.json": {
+      "sha256": "87e19f1b65bac5bd388b4e68af1d30df30c6e01e77f424c009b3003757506c2c",
+      "bytes": 1080
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed43/runs/seed43_n5000/Deadline_temporal50_1000ms/best.pt": {
+      "sha256": "3922bd7d546350a2832beb0c1e03c9ab720e4ac092ac4e6d1c97bb785057569e",
+      "bytes": 3661447
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed43/runs/seed43_n5000/Deadline_temporal50_1000ms/config.json": {
+      "sha256": "d33c4f55ec58101591fa456abbaf919bc1cad27d98fb88779a4715d63baae896",
+      "bytes": 604
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed43/runs/seed43_n5000/Deadline_temporal50_1000ms/metrics.json": {
+      "sha256": "d5062d86934cc8c0d41108a0c024dd94f1a9993b33cc9f0d632ec7c11842ca1e",
+      "bytes": 11063
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed43/data_manifest.json": {
+      "sha256": "74b245ae180eb405e75538f91370512412dc83d7969f9d6aa62963eec3d92e66",
+      "bytes": 9169
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline500_entropy_control/seed44/summary.json": {
+      "sha256": "8664bee67a36ad9dc3fc03eb0b930bf8697745f3c945a698c980bb6bebada4de",
+      "bytes": 218830
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_mixture_seed_confirmation/seed44/calibrations.json": {
+      "sha256": "184a9ecdfb81be3a97dd501b4ad92fe50dc76f7b1927faeffa0410379e06d11a",
+      "bytes": 15695
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_mixture_seed_confirmation/seed44/summary.json": {
+      "sha256": "58bf96d1234888477007e03abf4a8b9f06b3cfe4942ae4cf60c185c8af403967",
+      "bytes": 1240398
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed44/mix25/runs/seed44_n5000/Deadline_teacher_1000ms/best.pt": {
+      "sha256": "71fb4f177c29395cd1d9fea78842867bb0c36dceb0b23b2db878b95be74f5023",
+      "bytes": 3661447
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed44/mix25/runs/seed44_n5000/Deadline_teacher_1000ms/config.json": {
+      "sha256": "0a0a99f60d482b96db0d2d0ecf487ea268a4d3177e2e59c0b73af472799e1ff8",
+      "bytes": 601
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed44/mix25/runs/seed44_n5000/Deadline_teacher_1000ms/metrics.json": {
+      "sha256": "895f5483e2113cafa3eae1573a4896adaf90ded08da1998c670c0a6f38aa13a7",
+      "bytes": 9729
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed44/mix25/data_manifest.json": {
+      "sha256": "e4aabe069884ef7158af4550b2409a38ea0dd9aaa3f4b3e3a501cf6bbc1643d0",
+      "bytes": 1080
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed44/runs/seed44_n5000/Deadline_temporal50_1000ms/best.pt": {
+      "sha256": "37459e44d2b40af26b7faac1592742b59d0ffeb8413fffbc8d000ad7ba36e754",
+      "bytes": 3661447
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed44/runs/seed44_n5000/Deadline_temporal50_1000ms/config.json": {
+      "sha256": "83c68b4625868bb9178554d3288c2024faa5edee4b87badf083176555f2da7bf",
+      "bytes": 604
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed44/runs/seed44_n5000/Deadline_temporal50_1000ms/metrics.json": {
+      "sha256": "13c0e74e0824acddd0e2928eed5a324d5ad3621eb2d3b64ceef722a00b6be0ba",
+      "bytes": 11036
+    },
+    "experiments/2026-10-01_autoloop/current_runtime_results/deadline_temporal_data/seed44/data_manifest.json": {
+      "sha256": "80921bc7ae0a864f267b42e41ef98a60d425107195d687989f7f92ef4bf6e021",
+      "bytes": 9169
+    },
+    "experiments/2026-10-01_autoloop/benchmark_deadline_temporal_gate.py": {
+      "sha256": "6d4fdc35dfb9c201d5896d309e63c1430b4797ac95a5b1ea83921e9256325d8b",
+      "bytes": 16810
+    },
+    "experiments/2026-10-01_autoloop/read_deadline_temporal_selective_route.py": {
+      "sha256": "0fcc0eebd52f1a5a163f163fe875d1f83cad89933081419e81a9d2f97269a4a8",
+      "bytes": 9323
+    },
+    "experiments/2026-10-01_autoloop/generalization_lab.py": {
+      "sha256": "46d088e6cba4d48dc9e00446dd51e3c924f6d6ea75ef138ab057f2f7390d707f",
+      "bytes": 18223
+    },
+    "experiments/2026-10-01_autoloop/runner.py": {
+      "sha256": "1628dce4089efd67b3f6fa9bf6b749e90dc04183d8388b7ede8549a39448f9b6",
+      "bytes": 25862
+    },
+    "experiments/2026-10-01_autoloop/teacher_lab.py": {
+      "sha256": "7d4e140fb36c69dedc82f1fcacd0325a59844bc1a9559a93674952fec3c6be90",
+      "bytes": 15567
+    },
+    "experiments/2026-10-01_autoloop/pilot_train.py": {
+      "sha256": "57c140c8f494a54f8d029aab7b133c4f6306ceeee3b8e139c6e9b3e97110c6f6",
+      "bytes": 18634
+    },
+    "experiments/2026-10-01_autoloop/run_deadline_score_probe.py": {
+      "sha256": "faea6135a039e3cbbc74cf83b7ce1162d2bc665f905acff8179801b58c480dc4",
+      "bytes": 11056
+    },
+    "experiments/2026-10-01_autoloop/run_deadline_latency_budget.py": {
+      "sha256": "b87e3d3dd95a745b5ca5dd0ba02f4da954a0732b2b15a455320a5459bba50886",
+      "bytes": 10035
+    },
+    "experiments/2026-10-01_autoloop/run_one_second_input.py": {
+      "sha256": "933d8d9731d1463c95a05279c0b21c08d255a47aab0e623496da17c31760fe79",
+      "bytes": 11699
+    },
+    "experiments/2026-10-01_autoloop/run_deadline_temporal_mixture.py": {
+      "sha256": "31953ba55312ac9e665fcebc0e53b7aed86df095df64055ba051feb7e249a913",
+      "bytes": 10984
+    },
+    "experiments/2026-10-01_autoloop/run_deadline_temporal_confirmation.py": {
+      "sha256": "a2a97d266c001f301d73eee0d58b18b6625423ecbb4cef275ad974f2d16e35c9",
+      "bytes": 11359
+    }
+  },
+  "verification": {
+    "all_referenced_files_exist": true,
+    "six_checkpoint_hashes_match_saved_training_metrics": true,
+    "seed42_checkpoint_hashes_match_cpu_plan": true,
+    "all_six_models_share_class_order": true,
+    "original_calibrations_match_saved_route_readout": true,
+    "temporal_calibrations_match_saved_model_studies": true,
+    "source_hash_algorithm": "sha256",
+    "model_count": 6
+  }
+}

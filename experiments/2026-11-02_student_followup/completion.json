@@ -1,0 +1,44 @@
+{
+  "state": "completed",
+  "completed_utc": "2026-11-01T17:22:03.662653+00:00",
+  "scope": "Frozen 200-fit student follow-up; no additional fits or unseen-month confirmation.",
+  "counts": {
+    "gpu_fits": 200,
+    "monthly_evaluations": 600,
+    "robustness_including_clean": 2400,
+    "robustness_modified_inputs_only": 2000,
+    "one_nn_evaluations": 75,
+    "cpu_benchmarked_models": 200
+  },
+  "gpu_released": true,
+  "analysis_reviewed": true,
+  "analysis_file": "~/Dev/캡스톤디자인/reports/2026-11-02_student_followup/analysis_notes.md",
+  "analysis_sha256": "90bfee43b0da6f7dfb5b40cf9011aae7e46887250ab725499680d5e4db911ddc",
+  "report": "~/Dev/캡스톤디자인/reports/2026-11-02_student_followup/report.html",
+  "ledger_updated": true,
+  "artifact_sha256": {
+    "experiments/2026-11-02_student_followup/protocol.json": "178d1f01da0ab1f417a17307719f6dd8cbe2dbef4476eb978b8fa4f35cae6a41",
+    "experiments/2026-11-02_student_followup/summary.json": "0dffd050e69b51e77e72bba4cf6e1fef7056e9eebbc042e3f0e37e1a1e63e15c",
+    "experiments/2026-11-02_student_followup/recovery_verification.json": "75350a57859c064f40fda575469b7f81cda5466a3304997332e512dca58b0fc6",
+    "experiments/2026-11-02_student_followup/runtime_release.json": "52b52be37ca31196601b15b0096d92a79ce3178c4a9c147627f319d022b2bda0",
+    "experiments/2026-11-02_student_followup/cpu_benchmark.json": "9158e3586f44182c9d36f1dab827ccdcd0a99adc9560b007df95d4a5d9b06cf3",
+    "experiments/2026-11-02_student_followup/knn/results.json": "bb28d76b18bcc28cfbc339dbc5a95a9deffe6e97c346fbdae564e0c68df4db66",
+    "experiments/2026-11-02_student_followup/knn/verification.json": "7f3f5c66452c636393ab47489999ee07ca678c0f32ff8a75986b4eb0eb306ad4",
+    "experiments/2026-11-02_student_followup/report_validation.json": "24bbc7d67c60ab9648a7dfdeef3a5ae5ab3464a7cb0b099db1f4fde9585273ae",
+    "reports/2026-11-02_student_followup/analysis_notes.md": "90bfee43b0da6f7dfb5b40cf9011aae7e46887250ab725499680d5e4db911ddc",
+    "reports/2026-11-02_student_followup/report.html": "0e8326df8e05a204f8f6450fe2da2f75c8f970c9636cb128c4304426a50ddc2d",
+    "reports/2026-11-02_student_followup/figure_index.json": "1dc0cc815d62398c7fa58fdf6b9a65291195563a037c04d46e4f3e1ce083ca76",
+    "reports/2026-10-30_midterm_research_record/same_month_evaluation_notes.md": "55ff11abdc04e6063963e7823bfb1b1176fb89d25948f4636965479b64af1893"
+  },
+  "known_unperformed": [
+    "Ordered PPI beyond packet 30 unavailable",
+    "Header-identified handshake removal unavailable; fixed-prefix masking tested",
+    "Unseen-month confirmation not performed",
+    "No live capture, deployment, school-format presentation or submission"
+  ],
+  "browser_review": {
+    "state": "blocked_by_browser_url_policy",
+    "reason": "file: protocol is not allowed. No alternative browser route attempted.",
+    "fallback": "Offline HTML local-link/anchor validation and visual inspection of representative exported figures."
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "bytes": 312576000,
+  "sha256": "3d7ea7139781c19461f1989c94d28249cf19839ff0aa8b0f1987882b2f87540c",
+  "files": {
+    "code/audit_ucdavis19.py": {
+      "bytes": 9754,
+      "sha256": "72cabbbb6dd5022d67e404b63b31db8296aa76912148f3daef0ec0ff5236b475"
+    },
+    "code/audit_ucdavis19_initial.py": {
+      "bytes": 8618,
+      "sha256": "a76aa1add12806dbaa109d4a0d9b3fa388e81eebd71b899b8577974b8f1084af"
+    },
+    "ucdavis19/audit.json": {
+      "bytes": 13735,
+      "sha256": "da519c829c29502647bfa736bbb3011bec7031c1a5d401540f44ae2743490c63"
+    },
+    "ucdavis19/audit.log": {
+      "bytes": 11377,
+      "sha256": "837d724a4dfe9b3bf1e353670931f845eb9865e85d9a427db89851042b14c7cb"
+    },
+    "ucdavis19/audit_queue.json": {
+      "bytes": 58,
+      "sha256": "8b36c9f466b4041a6ec5b85abcd72a3475411dac6639605eb98febe5a8122015"
+    },
+    "ucdavis19/download_receipts.json": {
+      "bytes": 3030,
+      "sha256": "c2fdfb2a74f3fa57a2ba163c03588088e4260c17854cf150aeafe6be9f38ef5d"
+    },
+    "ucdavis19/flow_manifest.json": {
+      "bytes": 5925039,
+      "sha256": "574423a25600b2e78a0e49795b01e442446aef39fe3ee9e03138d174a627f546"
+    },
+    "ucdavis19/initial_audit/audit.json": {
+      "bytes": 117887,
+      "sha256": "484ebf112734ddc20a49288e114496f4dd2eb6201ec6a87f003745b0b3c6b289"
+    },
+    "ucdavis19/initial_audit/audit.log": {
+      "bytes": 95003,
+      "sha256": "42c3ecaa371c1893fc65bc8dfda038b1a5bd0cb8c022e96dce94c4f86abb3a84"
+    },
+    "ucdavis19/initial_audit/audit_queue.json": {
+      "bytes": 58,
+      "sha256": "4625b7415491c0e32dcf19d075a064e3f26b6f18248dcac16637f29cf81011c2"
+    },
+    "ucdavis19/initial_audit/flow_manifest.json": {
+      "bytes": 4383307,
+      "sha256": "3bf9613f780c9b9d4287a86baa53514054ed995566090267feb6c99c1ded07a5"
+    },
+    "ucdavis19/initial_audit/inputs.npz": {
+      "bytes": 1578872,
+      "sha256": "6dcc3987648499d4321013eae713b5e42834816d58c6a1161cfab5053799d121"
+    },
+    "ucdavis19/inputs.npz": {
+      "bytes": 1836972,
+      "sha256": "428e3e3d7154b344c76797c65ef6ac90041aef91df16af8c0664e41f6809f6ba"
+    },
+    "ucdavis19/raw/Readme.txt": {
+      "bytes": 133,
+      "sha256": "67feef242ed3bc3a1546b261f0bb79aaa4829efb1ffc6d64c93d2189ae19b5b5"
+    },
+    "ucdavis19/raw/Retraining(human-triggered).zip": {
+      "bytes": 4208250,
+      "sha256": "752ef08a4d6ad5ee75396bcdb73371cce6286317ebcbabfd0bea5b29f4f33262"
+    },
+    "ucdavis19/raw/Retraining(script-triggered).zip": {
+      "bytes": 7128213,
+      "sha256": "ca032ebbb51f9ed1f4b1422c0641790cdd809fe98e5b32aa333a571155128a61"
+    },
+    "ucdavis19/raw/pretraining.zip": {
+      "bytes": 286757804,
+      "sha256": "0c87e7fb41e30144607e878822fe710e91e280f5750d85f5be1c468fda57f88e"
+    },
+    "ucdavis19/source/author_preprocess.py": {
+      "bytes": 23161,
+      "sha256": "bf99db38e78b328feb2f182ed0d37e50f8e6025172932bd9c8ff2650674bf57e"
+    },
+    "ucdavis19/source/cesnet_dataset_utils.py": {
+      "bytes": 17634,
+      "sha256": "56a01f9fb21f3b7b085d28a12e0ad7d0241ea5662353a53a8f6af4354620eb49"
+    },
+    "ucdavis19/time_diagnostic.json": {
+      "bytes": 417382,
+      "sha256": "553786444512aea005bef0f1df2db60067ab3929ba265cb1ecddfef90479c009"
+    }
+  }
+}

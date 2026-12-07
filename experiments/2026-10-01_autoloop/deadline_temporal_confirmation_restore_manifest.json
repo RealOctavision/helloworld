@@ -1,0 +1,98 @@
+{
+  "43": {
+    "name": "temporal_confirmation_seed43_restore.zip",
+    "bytes": 9590759,
+    "sha256": "19f4d5165414cef92497b681144ad8a34437e1ba3f137f89b3b85abf503df543",
+    "files": {
+      "deadline_temporal_data/seed43/train_seed43.npz": {
+        "bytes": 5844882,
+        "sha256": "7aff0ac504c6f8e5ac8d971048a3ab398788e2c44544067310b42fda5ba30ecc"
+      },
+      "deadline_temporal_data/seed43/validation.npz": {
+        "bytes": 221060,
+        "sha256": "4b271a7d9f62b0439094f1a1fd889bf37d0aef93a735054fd7a24b31f1c2e844"
+      },
+      "deadline_temporal_data/seed43/data_manifest.json": {
+        "bytes": 9169,
+        "sha256": "74b245ae180eb405e75538f91370512412dc83d7969f9d6aa62963eec3d92e66"
+      },
+      "deadline_teacher_seed_confirmation/seed43/summary.json": {
+        "bytes": 512213,
+        "sha256": "73e20e53f30c3040d12c930dc3a122753eb7f6feb6ca04dbca5e98792fe4b6ad"
+      },
+      "deadline_latency_seed_confirmation/seed43/summary.json": {
+        "bytes": 430225,
+        "sha256": "a0c6b1fc79e902c2258889d3e8952fa026e010f34f221a0b946a250dd921c2c1"
+      },
+      "deadline_staged_quic22_seed_confirmation/seed43/summary.json": {
+        "bytes": 129771,
+        "sha256": "f8d76acdc1e42517e4d45aef435de4fbc6daae11e0b5f8e92bed41075a50b61e"
+      },
+      "deadline500_entropy_control/seed43/summary.json": {
+        "bytes": 219039,
+        "sha256": "e7e39cf9cc91999ea4674fb183e849ae7d009bfab2ac768a641fd3ddc294e233"
+      },
+      "scaled_size_mixture/seed43/mix25/runs/seed43_n5000/OE_teacher_uniform01/best.pt": {
+        "bytes": 3661447,
+        "sha256": "195ba341e5611fd4cca4d95c36def294c92185514aecb6f1b0cd6896ffcbe60f"
+      },
+      "deadline_temporal_mixture_seed43_references.json": {
+        "bytes": 309901,
+        "sha256": "a8204069ff1117ce6b7f715363c406b06931cd24576f8cf2fd8afc7e37af2795"
+      },
+      "code/run_deadline_temporal_confirmation.py": {
+        "bytes": 11359,
+        "sha256": "a2a97d266c001f301d73eee0d58b18b6625423ecbb4cef275ad974f2d16e35c9"
+      }
+    },
+    "reference_sha256": "a8204069ff1117ce6b7f715363c406b06931cd24576f8cf2fd8afc7e37af2795"
+  },
+  "44": {
+    "name": "temporal_confirmation_seed44_restore.zip",
+    "bytes": 9590301,
+    "sha256": "c9afd3e10686562f8e8a2f025faa3ebd6d4e9e494faba436f43a2d900c5e635f",
+    "files": {
+      "deadline_temporal_data/seed44/train_seed44.npz": {
+        "bytes": 5845523,
+        "sha256": "afc2033a7b0c8e9386f43196d32ba73e48f16f3a4ae5513aa779e8cb656a7cb5"
+      },
+      "deadline_temporal_data/seed44/validation.npz": {
+        "bytes": 221060,
+        "sha256": "4b271a7d9f62b0439094f1a1fd889bf37d0aef93a735054fd7a24b31f1c2e844"
+      },
+      "deadline_temporal_data/seed44/data_manifest.json": {
+        "bytes": 9169,
+        "sha256": "80921bc7ae0a864f267b42e41ef98a60d425107195d687989f7f92ef4bf6e021"
+      },
+      "deadline_teacher_seed_confirmation/seed44/summary.json": {
+        "bytes": 512163,
+        "sha256": "9d687e8005849f42a15c392e43a2fb05197b4f5ff2f4d0997f1df4f728275b9c"
+      },
+      "deadline_latency_seed_confirmation/seed44/summary.json": {
+        "bytes": 429910,
+        "sha256": "bc00d502f86a659eaa559ecd494d49a11a2ced377d63cc295e87ea148abf5925"
+      },
+      "deadline_staged_quic22_seed_confirmation/seed44/summary.json": {
+        "bytes": 129612,
+        "sha256": "9dd7030d58dc00169a61908f06f6f4be909c61944a37767b2210dc92093005a4"
+      },
+      "deadline500_entropy_control/seed44/summary.json": {
+        "bytes": 218830,
+        "sha256": "8664bee67a36ad9dc3fc03eb0b930bf8697745f3c945a698c980bb6bebada4de"
+      },
+      "scaled_size_mixture/seed44/mix25/runs/seed44_n5000/OE_teacher_uniform01/best.pt": {
+        "bytes": 3661447,
+        "sha256": "33f680c7bddafb05b8ffd2726d66a5ac6352b1949c5571d91781bfea68a2e11b"
+      },
+      "deadline_temporal_mixture_seed44_references.json": {
+        "bytes": 309613,
+        "sha256": "ccab3a2d621026e7772972653bb940935ff45009db678b9bab66f9bffc1aae17"
+      },
+      "code/run_deadline_temporal_confirmation.py": {
+        "bytes": 11359,
+        "sha256": "a2a97d266c001f301d73eee0d58b18b6625423ecbb4cef275ad974f2d16e35c9"
+      }
+    },
+    "reference_sha256": "ccab3a2d621026e7772972653bb940935ff45009db678b9bab66f9bffc1aae17"
+  }
+}

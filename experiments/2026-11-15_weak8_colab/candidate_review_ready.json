@@ -1,0 +1,92 @@
+{
+  "reviewed_at": "2026-11-15T19:15:11.045773+00:00",
+  "decision": "Proceed with declared full calibration/selection, freeze before any fresh confirmation scoring; no further candidate trials in this round",
+  "candidates_reviewed": 72,
+  "top_development_probes": {
+    "no_ipt": [
+      {
+        "run": "combo_context_visible_visible_no_ipt_d9_r400_augmented",
+        "arm": "no_ipt",
+        "macro_f1": 0.8823697245014697
+      },
+      {
+        "run": "combo_expanded_data_visible_no_ipt_d9_r400_augmented",
+        "arm": "no_ipt",
+        "macro_f1": 0.8816332328172527
+      },
+      {
+        "run": "combo_context_visible_visible_no_ipt_d7_r400_augmented",
+        "arm": "no_ipt",
+        "macro_f1": 0.881252607888414
+      },
+      {
+        "run": "combo_context_stats_stats_no_ipt_d7_r400_augmented",
+        "arm": "no_ipt",
+        "macro_f1": 0.8793390093056722
+      },
+      {
+        "run": "combo_context_events_full_visible_no_ipt_d7_r400_augmented",
+        "arm": "no_ipt",
+        "macro_f1": 0.8788401545803414
+      }
+    ],
+    "with_ipt": [
+      {
+        "run": "combo_context_stats_stats_with_ipt_d9_r400_augmented",
+        "arm": "with_ipt",
+        "macro_f1": 0.8940647012074595
+      },
+      {
+        "run": "combo_context_stats_stats_with_ipt_d7_r400_augmented",
+        "arm": "with_ipt",
+        "macro_f1": 0.892234695426283
+      },
+      {
+        "run": "combo_context_visible_visible_with_ipt_d7_r400_augmented",
+        "arm": "with_ipt",
+        "macro_f1": 0.8914469001615216
+      },
+      {
+        "run": "combo_expanded_data_stats_with_ipt_d9_r400_augmented",
+        "arm": "with_ipt",
+        "macro_f1": 0.8906629680542649
+      },
+      {
+        "run": "combo_context_events_full_visible_with_ipt_d7_r400_augmented",
+        "arm": "with_ipt",
+        "macro_f1": 0.8891829155733818
+      }
+    ]
+  },
+  "recovered_archives": {
+    "events_experiments.tar.gz": {
+      "bytes": 22637454,
+      "sha256": "eddbace974b09529cd680c6385bd6927231bd548bd1bfc820ca955ba309cae48"
+    },
+    "depth_with_ipt.tar.gz": {
+      "bytes": 137232347,
+      "sha256": "7fefa7b68d0b105f68c1d03b6ed1c09461bf524e2df9aeba996b9f8704dc6677"
+    },
+    "depth_no_ipt.tar.gz": {
+      "bytes": 115601077,
+      "sha256": "d8be348e05883d9255e9f730c00d3ea32999488abbd331272b878678df9cb114"
+    },
+    "depth_metadata.tar.gz": {
+      "bytes": 40581,
+      "sha256": "5c3523dcbf4c3b4cf4218e1adb0ca05f1cdece4227762d623cd1bd1c134d089a"
+    },
+    "uniform_experiments.tar.gz": {
+      "bytes": 8764751,
+      "sha256": "2a83adb1d748dc1da481840331e4c252d1f8df7cd0adbd9fc2547d260f3beb4f"
+    }
+  },
+  "cohort_audit_sha256": "6fd41ebafe40fc6670f475958b6663b62feda879303cd531d2b6d2ce7b6f85f8",
+  "target90_demonstrated": false,
+  "notes": [
+    "Raw data expansion alone showed little benefit under matched updates.",
+    "Joint packet/context CNN plus tree helped; deeper matched trees yielded small further gains.",
+    "Uniform class sampling increased rare-class exposure but did not improve overall validation.",
+    "Novel-pattern M and natural-frequency new ORIG-row confirmations are distinct; natural cohort shares8.46% first30 size/direction patterns with historical XS validation, none with training.",
+    "No fresh confirmation predictions have been used to select models."
+  ]
+}

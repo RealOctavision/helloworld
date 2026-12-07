@@ -1,0 +1,18 @@
+{
+  "unchanged_ppi": true,
+  "multi_bit_vectors_and_per_flow_type_counts_preserved": true,
+  "padding_zero": true,
+  "shuffle_reproducible_and_split_independent": true,
+  "changed_valid_positions_fraction": 0.47115079993663866,
+  "raw_parameter_count": 695593,
+  "typed_parameter_count": 695817,
+  "initial_base_state_identical": true,
+  "initial_CPU_logit_difference": 0.0,
+  "CPU_MPS_logit_difference": 2.2649765014648438e-06,
+  "zero_type_one_step_max_state_difference": 5.820766091346741e-11,
+  "type_gradient_norm": 1.259724736213684,
+  "type_signal_after_update": 0.5328682661056519,
+  "torch_version": "2.14.0",
+  "device": "mps",
+  "completed_utc": "2026-11-14T14:35:04Z"
+}

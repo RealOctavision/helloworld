@@ -1,0 +1,6 @@
+{
+  "pid": 11689,
+  "worker": "robustness_campaign.py",
+  "started_utc": "2026-10-04T21:39:28.038124+00:00",
+  "recovery": "Resolved interpreter symlink discarded venv before import; use sys.executable to preserve venv. No fit or data artifact created by failed launch."
+}

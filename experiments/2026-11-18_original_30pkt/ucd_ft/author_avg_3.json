@@ -1,0 +1,11 @@
+{
+  "kind": "author_avg",
+  "seed": 3,
+  "split": 1,
+  "best_val_accuracy": 0.9930124223602484,
+  "test": {
+    "human": 0.8554216867469879,
+    "script": 0.9866666666666667
+  },
+  "source": "5a8aa0fc022668a991148ce0576354eaa2a775f7"
+}

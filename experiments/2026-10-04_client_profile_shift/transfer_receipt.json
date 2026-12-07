@@ -1,0 +1,17 @@
+{
+  "status": "verified_archive_downloaded_and_extracted",
+  "verified_utc": "2026-10-04T02:42:06.409061+00:00",
+  "archive_path": "experiments/2026-10-04_client_profile_shift/AC_development_capture.zip",
+  "archive_bytes": 59424428,
+  "archive_sha256": "dce5fc80e15726d68aedeb885dd415d2d64c6d13973e6add17d95f5b7c5d123b",
+  "archive_files": 211,
+  "capture_path": "experiments/2026-10-04_client_profile_shift/cloud_receipts/AC_development/development_capture",
+  "original_pid": 143339,
+  "original_exit_code": 0,
+  "registered_sessions": 24,
+  "recorded_sessions": 24,
+  "capture_quality_pass": 24,
+  "new_model_forwards": 0,
+  "browser_download_event_wait_timed_out": true,
+  "archive_download_already_completed": true
+}

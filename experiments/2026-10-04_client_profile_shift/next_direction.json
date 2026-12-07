@@ -1,0 +1,56 @@
+{
+  "status": "next_direction_selected_after_actual_AC_and_saved_oracle_results",
+  "selected_utc": "2026-10-04T02:55:39.202739+00:00",
+  "selected": "AD_train_only_B_U_domain_selector_feasibility",
+  "question": "Can a small gate using frozen TRAIN-only packet features preserve B source behavior while selecting U for native inputs, without oracle labels or DEV tuning?",
+  "rationale": [
+    "AC profile diagnostic is partial:21/24 admitted, complete known pairs are three Instagram pairs; U42/43 both profiles correct, U44 remains weak on shared fullpage strata.",
+    "The apparent AB20/24 versus AC1/9 drop for44 is confounded by cohort composition; matched AB fullpage CA1/4 and ACdesktop1/6 show existing weakness rather than proof of a new mobile collapse.",
+    "Immutable model/config/gate/inference-core identity verified; no extra training or endpoint replacement justified as a quick fix.",
+    "A/U true-label oracle exposes aggregate source complementarity but not a deployable selector. Original A alone also violates several B outside protections, so B is the natural source fallback.",
+    "TRAIN-only domain recognition is an empirical hypothesis; gate failure and native U44 errors must remain visible."
+  ],
+  "proposed_method": {
+    "frozen_candidates": [
+      "B_source_continuation",
+      "U"
+    ],
+    "gate_input": "Frozen A encoder448-dimensional packet representation only; no hostnames, IPs, cohort labels or true service labels as model inputs.",
+    "training": "Existing disjoint TRAIN caches only; source/native domain target. Source/native total weight balanced, known/outside within each domain balanced.",
+    "gate": "One L2 logistic binary gate per seed42/43/44; train-only standardization and fixed0.5 threshold; terminal fit only, no hyperparameter sweep.",
+    "routing": "Choose U when gate predicts native, otherwise B. Fixed original per-seed temperatures and acceptance gates.",
+    "planned_gate_fits": 3,
+    "planned_new_captures": 0
+  },
+  "evaluation": {
+    "source": "Each May and QUIC reference cell: B known correct-accept loss at most2 and no outside-accept increase; also report stricter CA no-loss.",
+    "native": "Compare all available fixed observed development cohorts with U, retaining each denominator and service; known raw/CA, wrong accepts and outside accepts, without choosing a seed on DEV.",
+    "AC": "Retain 21/24 and nine complete pairs; YouTube mobile remains unavailable. B AC predictions and evaluation features require new registered inference, not present yet.",
+    "latency": "Measure actual serial A-encoder gate plus selected route, including additional B encoder on B route; cache-only scoring is not a latency result."
+  },
+  "alternatives_deferred": [
+    "More unchanged homepage repeats: unlikely to resolve source protection or isolate a causal profile factor.",
+    "Mobile-specific fine-tuning from AC: these are development inputs and desktop also weak at44.",
+    "Use the label-aware oracle as a deployed rule: unavailable true labels and source/native identity.",
+    "Change thresholds or adopt seed42/43 based on AC: would select on observed development results."
+  ],
+  "prerequisites_before_execution": [
+    "Finish exact train-cache provenance and weighting/optimizer draft; freeze source hashes and plan before fits.",
+    "Keep current captures, model files, gates, original readouts and final-test boundaries immutable.",
+    "Register missing feature/model forwards and measurement scope before execution."
+  ],
+  "planned_design_path": "experiments/2026-10-04_domain_selector/design.draft.json",
+  "new_gate_fits_performed": 0,
+  "new_selector_forwards": 0,
+  "new_captures": 0,
+  "policy_adopted": false,
+  "final_test_opened": false,
+  "sources_sha256": {
+    "experiments/2026-10-04_client_profile_shift/readout.json": "a884318ea696b731517a84c9f43ed274d820f149b9b30e2914594c5d57474190",
+    "experiments/2026-10-04_client_profile_shift/admission.json": "b6e11276fa2b6ad6e40189c58e08b9ee61dafebec0eef5840c2f19d63713f076",
+    "experiments/2026-10-04_client_profile_shift/residual_diagnosis.json": "5de0b598297a446a20c4367618b3f6f7a83fa3fd7cf1ec771ff0ae0d79dc810c",
+    "experiments/2026-10-04_client_profile_shift/evaluation_parity.json": "00628f08c1afbd01a00fde6eb6e574c66e4b6288594b3f811859204d8bdd8603",
+    "experiments/2026-10-04_selection_feasibility/readout.json": "a7e080e9648eba49938f570c47ce936f4f065a0070c0f3127e2ded7b02713568",
+    "experiments/2026-10-04_selection_feasibility/analysis_plan.json": "ee06884f36187d03c66d7068bf1039e377337c56db635e9f9be94f60f0897880"
+  }
+}

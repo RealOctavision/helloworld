@@ -1,0 +1,7 @@
+{
+  "registered_utc": "2026-10-03T19:14:47.015159+00:00",
+  "source_sha256": "f4ca7565a59ecf7f29ae70d827a32dc41c293829669ec9436ebdf4d4393b81a5",
+  "preserved_failure": "tool_setup/receipt.json: missing libatk-1.0, libatk-bridge-2.0, libXcomposite, libatspi",
+  "change": "install exactly the missing official Ubuntu library packages and tcpdump before same unprivileged sandbox blank smoke; no redownload or security relaxation",
+  "before_execution": true
+}

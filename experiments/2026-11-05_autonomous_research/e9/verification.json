@@ -1,0 +1,56 @@
+{
+  "preparation_code_sha256": "347cdfb2877e03d7b948eca9bc24112c14b8fee237a399fa384945f4826ca921",
+  "formal_protocol_sha256": "846f760f77a1239930072a45f6617ee1eceeed8323467aab530f67b35969a07b",
+  "preflight_protocol_sha256": "c66e3b69fe059346ba2745461c9e861d0dc00254ec96bf223a6a97281772ea91",
+  "records": [
+    {
+      "seed": 401,
+      "backbone_tensors_exactly_public": 101,
+      "bn_buffers_exactly_public": 48,
+      "all_remaining_backbone_parameters_trainable": true,
+      "teacher_initial_sha256": "fe2e40e137f4334c2b84b985d7a9b878eaeab7d34fd71ca1cfa3a7096bee2c2c",
+      "student_initial_sha256": "73d64a7921a244f24d3f86e1034713b086c04dd22dd518c88f9afb1103cefe4a",
+      "source_id_overlap": 0,
+      "canonical_ppi_overlap": 0
+    },
+    {
+      "seed": 402,
+      "backbone_tensors_exactly_public": 101,
+      "bn_buffers_exactly_public": 48,
+      "all_remaining_backbone_parameters_trainable": true,
+      "teacher_initial_sha256": "eff99d505d00eea405ad0f2f0f0401663d1b8b72e2c1b053e4f4121e5a79f825",
+      "student_initial_sha256": "93f57a2a3c5d6c07919910c6d057268073ffad831908f8d5805235dc0ff93c59",
+      "source_id_overlap": 0,
+      "canonical_ppi_overlap": 0
+    }
+  ],
+  "validation_support": [
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    25,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40
+  ],
+  "train_rows": 3847,
+  "validation_rows": 785,
+  "full_validation_used_for_selection": false,
+  "smoke_total_optimizer_updates": 8,
+  "formal_updates": 0,
+  "bundle_crc_internal_hashes_passed": true,
+  "parent_sources_unchanged": true
+}

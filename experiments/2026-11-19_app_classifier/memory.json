@@ -1,0 +1,27 @@
+{
+  "original": {
+    "peak_after_torch_inputs_mb": 201.68704,
+    "peak_after_load_mb": 1408.36864,
+    "peak_through_first_batch_mb": 1476.231168
+  },
+  "rerank": {
+    "peak_after_torch_inputs_mb": 201.162752,
+    "peak_after_load_mb": 1492.5824,
+    "peak_through_first_batch_mb": 1579.876352
+  },
+  "accurate": {
+    "peak_after_torch_inputs_mb": 201.5232,
+    "peak_after_load_mb": 251.396096,
+    "peak_through_first_batch_mb": 268.894208
+  },
+  "distilled": {
+    "peak_after_torch_inputs_mb": 201.60512,
+    "peak_after_load_mb": 254.181376,
+    "peak_through_first_batch_mb": 272.285696
+  },
+  "compact": {
+    "peak_after_torch_inputs_mb": 201.490432,
+    "peak_after_load_mb": 214.695936,
+    "peak_through_first_batch_mb": 243.564544
+  }
+}

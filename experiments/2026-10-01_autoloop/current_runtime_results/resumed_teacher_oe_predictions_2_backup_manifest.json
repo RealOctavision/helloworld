@@ -1,0 +1,44 @@
+{
+  "part": "teacher_oe_predictions_2",
+  "bytes": 4703642,
+  "sha256": "8d9f5dc869416df0f55dc60874ca8ad2730c84bf2eb5b4f042f87ebd66a20bfe",
+  "files": {
+    "code/run_teacher_outlier_exposure.py": {
+      "bytes": 13500,
+      "sha256": "56023334dddac10f9005ef282bf5105a8e42aa10bdbe707583ba74e2b51170cc"
+    },
+    "rejector_data/data_manifest.json": {
+      "bytes": 17548,
+      "sha256": "69517085353270e71b526f4298873a78b7f0705001ade08502971fd7b04c83b0"
+    },
+    "scaled_size_mixture/seed42/mix25/runs/seed42_n5000/OE_teacher_uniform01/generalization/open_set_202503/baseline_predictions.npz": {
+      "bytes": 1544954,
+      "sha256": "195425f1b15a8b0f7d0ac0f7f4f1559700f470efb7160f7a2d3980d0f6b50a56"
+    },
+    "scaled_size_mixture/seed42/mix25/runs/seed42_n5000/OE_teacher_uniform01/generalization/open_set_202504/baseline_predictions.npz": {
+      "bytes": 1557027,
+      "sha256": "fb9187351e8dd57c690f8da9f40b8c817c0e535599b3747c6f41d7b1cfa03b53"
+    },
+    "scaled_size_mixture/seed42/mix25/runs/seed42_n5000/OE_teacher_uniform01/generalization/open_set_202505/baseline_predictions.npz": {
+      "bytes": 1562461,
+      "sha256": "4a3c9304d70d9186a925015ef910170e4ed87711d285a20ae0f2acd3f72f71c5"
+    },
+    "teacher_outlier_exposure/plan.json": {
+      "bytes": 4367,
+      "sha256": "50deda55f2c218eecdfbdf8fc9da17b550f718f814277d81bbc2404edc191792"
+    },
+    "teacher_outlier_exposure/progress.json": {
+      "bytes": 51,
+      "sha256": "1b1398e653368f940057d8150c8794d07e27522612a31ab119db176cbf297a45"
+    },
+    "teacher_outlier_exposure/summary.json": {
+      "bytes": 501986,
+      "sha256": "7f93bd6a285bed68bb6e1f2eecf1939ce91281d7372d0e44867b6c9f097b2c89"
+    }
+  },
+  "local_verification": {
+    "all_member_hashes": true,
+    "files": 8,
+    "verified_utc": "2026-10-01T09:00:09.149741+00:00"
+  }
+}

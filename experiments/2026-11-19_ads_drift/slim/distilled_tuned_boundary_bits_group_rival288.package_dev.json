@@ -1,0 +1,8 @@
+{
+  "model": "slim_distilled_tuned_boundary_bits_group_rival288",
+  "rows": 240000,
+  "sha256": "a73508cdad4dea1d224d3a59a831d3e34050090eb6a9941f60a5b2e337de428f",
+  "bytes": 837492,
+  "acc": 0.9284166666666667,
+  "f1": 0.8583142982244252
+}

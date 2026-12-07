@@ -1,0 +1,88 @@
+{
+  "created_utc": "2026-11-02T08:31:46.611285+00:00",
+  "purpose": "M2 retrained channel ablations matched to local student data",
+  "seeds": [
+    201
+  ],
+  "variants": {
+    "full": null,
+    "no_ipt": 0,
+    "no_dir": 1,
+    "no_size": 2
+  },
+  "classes": [
+    "google-www",
+    "google-play",
+    "google-services",
+    "google-gstatic",
+    "google-usercontent",
+    "google-authentication",
+    "google-fonts",
+    "google-drive",
+    "google-docs",
+    "google-photos",
+    "google-translate",
+    "youtube",
+    "google-hangouts",
+    "google-ads",
+    "google-safebrowsing",
+    "google-recaptcha",
+    "google-imasdk",
+    "google-calendar",
+    "google-autofill",
+    "firebase-crashlytics"
+  ],
+  "source_hashes": {
+    "inputs/google_only20_s201.npz": "40206da890ca3fec48de1078d30b05fb7dfa0be6657415e7eb12e9cf16632630",
+    "inputs/google_only20_s202.npz": "e76978b43fd5dad105e711c593a987c93ba6f73f558fa31e942fbde03617a1f2",
+    "inputs/google_only20_s203.npz": "6f7fe9ba53e0c79e18548b4344b7891268001c66ff413c544984e294961edbfa",
+    "inputs/google_only20_s204.npz": "51ef25c86a3b00e56bc6279eed4526a32da66034063e993e476a648b60857b2d",
+    "inputs/google_only20_s205.npz": "642de16e8dfe580cfda4555b4045c676e654171df6a90876d62634d335066c08",
+    "inputs/google_only20_validation.npz": "def310a364ada3a558910706a33279bd7a4f5aa4040f3943c850b59930d5df61"
+  },
+  "code_hashes": {
+    "experiments/2026-11-02_m2_channel_ablation_local/run_m2.py": "35147bc1a49c124a894e3cfed43c030d5c2ed716df1205ca2a813978448a27d2",
+    "experiments/2026-10-30_midterm_restart/models.py": "8e01ad21e877e7c9e54b69eb73f2283ebe1367a7a6392853d0583216dfbd16b1",
+    "experiments/2026-11-02_student_followup/campaign.py": "85f46db86330c201d761536b856355d4f25aeaabf96975438eb711880ecc1bc4",
+    "experiments/2026-11-02_student_followup/evaluate.py": "c282c84d8a579c6a8b48a4a678ba94bcd540a3d10e4615bbd50487ee3b7bda12"
+  },
+  "student_protocol_sha256": "d52f89789eebff3100b23da37a283b52f9a786b903fda4c3cab7c53b938accf2",
+  "pretrained_path": "research/2026-09-22_plan_support/models/30pktTCNET_256_CESNET_QUIC22_Week46_Domains.pth",
+  "pretrained_sha256": "dc4b3333388239ac25b8c028c922965e2333cc151dd5fad951950099e86fabc4",
+  "source_config_sha256": "f1b4de11292ae7bbd0d4a76f47deedf6f63798e8edc509e55a2a82f9ed8409fa",
+  "frozen_settings_sha256": "e8f529a9d1e080c3a5c1faba10b20b439ab6221206173258aa51e74dd4197054",
+  "device": "mps",
+  "precision": "FP32",
+  "torch_version": "2.14.0",
+  "host": "macOS-27.0.1-arm64-arm-64bit",
+  "training_month": "202501",
+  "train_rows_per_seed": 4000,
+  "validation_month": "202502",
+  "evaluation_months": [
+    "202501",
+    "202504",
+    "202505"
+  ],
+  "epochs": 50,
+  "batch_size": 128,
+  "updates": 1600,
+  "optimizer": "AdamW",
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "warmup_updates": 160,
+  "schedule": "linear warmup then cosine",
+  "parameters": 695593,
+  "init": "Public pretrained backbone; head reset with seed+20000; all variants share per-seed initialization",
+  "training_rng": "seed+30000, batch order seed*100000+epoch; reset CPU and MPS RNG for each fit",
+  "bn": "Pretrained running stats fixed, affine trainable",
+  "selection": "February natural Macro-F1, lower CE, earlier epoch",
+  "ablation": "Zero raw IPT/DIR/SIZE during training and evaluation before independent embeddings/onehot; no extra mask, as in original M2",
+  "gem": "Same trainable generalized mean evaluated in log space for every condition; no parameter/epsilon changes",
+  "limits": [
+    "MPS and historical CUDA training are not bitwise equivalent",
+    "Public pretraining observed full channels; ablation only during target fine-tuning and evaluation",
+    "M2 uses its fixed model-specific LR/BN/pretrained representation, student uses its own fixed recipe",
+    "One seed only, selected by the user for a quick pilot; no variability/significance claim",
+    "Already-inspected cohort and evaluation population; exploratory, not blind test"
+  ]
+}

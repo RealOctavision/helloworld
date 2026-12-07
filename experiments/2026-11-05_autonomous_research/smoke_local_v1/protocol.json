@@ -1,0 +1,48 @@
+{
+  "classes": [
+    "class0",
+    "class1",
+    "class2",
+    "class3",
+    "class4",
+    "class5",
+    "class6",
+    "class7",
+    "class8",
+    "class9",
+    "class10",
+    "class11",
+    "class12",
+    "class13",
+    "class14",
+    "class15",
+    "class16",
+    "class17",
+    "class18",
+    "class19"
+  ],
+  "jobs": [
+    {
+      "id": "fit",
+      "train_path": "train.npz",
+      "validation_path": "validation.npz",
+      "seed": 401,
+      "variant": "ce",
+      "max_updates": 4,
+      "warmup_updates": 1,
+      "eval_every": 2,
+      "checkpoint_every": 2,
+      "batch_size": 20,
+      "lr": 0.003,
+      "weight_decay": 0.0001,
+      "gamma": 1.0,
+      "selection_metric": "uniform_macro_f1"
+    }
+  ],
+  "deadlines": {
+    "no_new_job_utc": "2026-11-04T15:38:48.035093+00:00",
+    "training_stop_utc": "2026-11-04T15:39:48.035093+00:00",
+    "recovery_deadline_utc": "2026-11-04T15:40:48.035093+00:00"
+  },
+  "allow_cpu_smoke": true
+}

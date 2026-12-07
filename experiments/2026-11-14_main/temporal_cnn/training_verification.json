@@ -1,0 +1,26 @@
+{
+  "status": "verified_before_test_upload",
+  "selection_sha256": "0ae7eab565a7dadbb73ffdfbc4a4c7e1cb0018052c1a9a7d1feb721a8d33b8c4",
+  "results_sha256": "24bbe6e23f17cbe039a6564f925cddc16f662fcc83ad677259935fa178d1d68b",
+  "protocol_sha256": "803a5cf20e26bed9647c5597a1ac7591feb1cd5f460f1339799f0de78ec3e646",
+  "models": {
+    "no_ipt_s701": {
+      "best_sha256": "3527f2502ec4d2653b4da2ef11eb2fcdd8c18dd3b4522cc00b1aaed7846c18d3",
+      "selected_updates": 6886
+    },
+    "no_ipt_s702": {
+      "best_sha256": "08eb376162052c3b08fb77b4ec168af9f228b19e9cc6b5830b2fba7a4e9c1c14",
+      "selected_updates": 9077
+    },
+    "with_ipt_s701": {
+      "best_sha256": "f20e9abdb366ab77d147d7e7251ef67f5e1cc4bff1c1ae2894f8d2de65f6aed4",
+      "selected_updates": 4382
+    },
+    "with_ipt_s702": {
+      "best_sha256": "324855a6f97e74b6665fb9e5868f18b71c14376772e54b42d44bc9a19ba6df89",
+      "selected_updates": 7825
+    }
+  },
+  "four_validation_predictions_verified": true,
+  "paired_conditions_verified": true
+}

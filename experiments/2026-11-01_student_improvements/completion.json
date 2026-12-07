@@ -1,0 +1,24 @@
+{
+  "state": "completed",
+  "completed_utc": "2026-11-01T15:00:35.301384+00:00",
+  "training_fits": 165,
+  "training_epochs": 9750,
+  "monthly_evaluations": 495,
+  "cpu_cost_models": 165,
+  "sensitivity_models": 30,
+  "sensitivity_inferences": 60,
+  "baseline_references": 270,
+  "a100_released": true,
+  "analysis_reviewed": true,
+  "analysis_sha256": "ab2bc93cdcda94ca3444b0b2014af78ac0066d53f471fd35d80746550762c3a8",
+  "report_sha256": "39eed165adb3dcb70317c9d34b1c4788e521e781133bc70205d0809faec3eb11",
+  "report_figures": 15,
+  "primary_services": 33,
+  "validation": "original ZIP hashes, CRC, internal hashes,165 fit contracts; independent sklearn checks; near-tie exceptions documented",
+  "limits": [
+    "Post-hoc comparisons, previously inspected evaluation months",
+    "Fixed200 labels/class and shared learning recipe",
+    "Full stats use additional observations",
+    "Size rounding is a strong synthetic perturbation, not observed temporal drift"
+  ]
+}

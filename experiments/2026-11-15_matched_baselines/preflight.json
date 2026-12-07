@@ -1,0 +1,22 @@
+{
+  "checks": [
+    {
+      "arm": "no_ipt",
+      "feature_shape": [
+        128,
+        448
+      ],
+      "cached_vs_full_maxdiff": 1.3113021850585938e-06
+    },
+    {
+      "arm": "with_ipt",
+      "feature_shape": [
+        128,
+        448
+      ],
+      "cached_vs_full_maxdiff": 1.1920928955078125e-06
+    }
+  ],
+  "source_train_rows": 1307507,
+  "test_read": false
+}

@@ -1,0 +1,20 @@
+{
+  "params": {
+    "objective": "multi:softprob",
+    "num_class": 53,
+    "device": "cuda",
+    "tree_method": "hist",
+    "max_depth": 9,
+    "max_bin": 128,
+    "eta": 0.05,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "min_child_weight": 10,
+    "reg_lambda": 5,
+    "seed": 4815,
+    "nthread": 2
+  },
+  "rounds": 400,
+  "rows": 4734409,
+  "sha256": "6b72553d2873eb95aa1648fc3110d9676ba2ca5ccbe369f4608e418acb33efcb"
+}

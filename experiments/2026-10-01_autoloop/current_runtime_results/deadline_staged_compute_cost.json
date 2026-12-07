@@ -1,0 +1,519 @@
+{
+  "status": "complete",
+  "source_sha256": {
+    "evaluation/open_set_202503.npz": "69029b5d76ae117997e84a22fd20763802be5f7bd5f30421d301f8cc09545203",
+    "current_runtime_results/deadline_staged_exit/seed42_202503_predictions.npz": "b7c904de7d3aad0db5f717e6ffe02d2d4bac9e946cf5b9ad2ece22d2923a825a",
+    "current_runtime_results/deadline_staged_exit/seed43_202503_predictions.npz": "4ea3b993eef349290e50f1f8a040afcf5d8fea11da7e93a8cf991b2b72f60302",
+    "current_runtime_results/deadline_staged_exit/seed44_202503_predictions.npz": "c38735b2299a73710fe43d5d4ce809c2de87f291ea9137dd28b37f7ff651e47b",
+    "evaluation/open_set_202504.npz": "7bd5d913edf14d36706c0d97e8c72ea911ee6aa4913613a03dc6dd198b93f448",
+    "current_runtime_results/deadline_staged_exit/seed42_202504_predictions.npz": "52457d7670e26b1725a1733ff023d3a7314c137a8ac6a4cc00f1bd8a75ccf1ab",
+    "current_runtime_results/deadline_staged_exit/seed43_202504_predictions.npz": "7ac19f0b34d28c33969ddf14cd994968e40d1fffe6be0fa39d9d1b1afc81b94a",
+    "current_runtime_results/deadline_staged_exit/seed44_202504_predictions.npz": "2b77e4e9d0c1db1c1918ba48863c739a5c7e6c2e21a2c19d74dfdc83ce8713c2",
+    "evaluation/open_set_202505.npz": "9f7001ca5308429def7c4663c3ac59b594154f0c27d0fb9ad1fff1c7b73160ae",
+    "current_runtime_results/deadline_staged_exit/seed42_202505_predictions.npz": "2a95e111f4ec1ea47693222f90d5efa4531ca8247b807cf80e2f521d3293dffb",
+    "current_runtime_results/deadline_staged_exit/seed43_202505_predictions.npz": "2016cfdb1a659b4c2545dcd44128d79c2493fd2a21fea18c0561593957516fc6",
+    "current_runtime_results/deadline_staged_exit/seed44_202505_predictions.npz": "ffbb71d02ec66ac3b3379d991c44b6e141727b76a2fb073482856e6caaabde7a",
+    "current_runtime_results/cross_period_quic22/cohort_raw.npz": "f4af54208f9ae66f169e33487860e4ba622d4d105360827628b23d8a516cc232",
+    "current_runtime_results/deadline_staged_quic22/staged_predictions.npz": "a1e14bd5373fa4ba326802e62e1f577df0de18eb7d50548e12e745e466b16a3c",
+    "current_runtime_results/deadline_staged_quic22_seed_confirmation/seed43/staged_predictions.npz": "aaf26c985d1316d8423731e0089cc44943ad899654ff0d4fffc6debcc1d3dcb7",
+    "current_runtime_results/deadline_staged_quic22_seed_confirmation/seed44/staged_predictions.npz": "01146caa7729de423631624d329f99ff3cd3fc4e3e65a3192a28cfe73d39419a"
+  },
+  "rows": [
+    {
+      "seed": 42,
+      "cohort": "202503",
+      "group": "known",
+      "rows": 100000,
+      "mean_model_calls": 1.35677,
+      "partial_at250_rate": 0.66511,
+      "early_rate": 0.30834
+    },
+    {
+      "seed": 42,
+      "cohort": "202503",
+      "group": "named_outside",
+      "rows": 8179,
+      "mean_model_calls": 1.638219831275217,
+      "partial_at250_rate": 0.6426213473529772,
+      "early_rate": 0.004401516077760117
+    },
+    {
+      "seed": 42,
+      "cohort": "202503",
+      "group": "background",
+      "rows": 91821,
+      "mean_model_calls": 1.7090425937421723,
+      "partial_at250_rate": 0.7131592990710186,
+      "early_rate": 0.0041167053288463425
+    },
+    {
+      "seed": 42,
+      "cohort": "202503",
+      "group": "all_50pct_outside",
+      "rows": 200000,
+      "mean_model_calls": 1.53001,
+      "partial_at250_rate": 0.68625,
+      "early_rate": 0.15624
+    },
+    {
+      "seed": 43,
+      "cohort": "202503",
+      "group": "known",
+      "rows": 100000,
+      "mean_model_calls": 1.30697,
+      "partial_at250_rate": 0.66511,
+      "early_rate": 0.35814
+    },
+    {
+      "seed": 43,
+      "cohort": "202503",
+      "group": "named_outside",
+      "rows": 8179,
+      "mean_model_calls": 1.6407873823205772,
+      "partial_at250_rate": 0.6426213473529772,
+      "early_rate": 0.001833965032400049
+    },
+    {
+      "seed": 43,
+      "cohort": "202503",
+      "group": "background",
+      "rows": 91821,
+      "mean_model_calls": 1.7069951318325873,
+      "partial_at250_rate": 0.7131592990710186,
+      "early_rate": 0.0061641672384312955
+    },
+    {
+      "seed": 43,
+      "cohort": "202503",
+      "group": "all_50pct_outside",
+      "rows": 200000,
+      "mean_model_calls": 1.504275,
+      "partial_at250_rate": 0.68625,
+      "early_rate": 0.181975
+    },
+    {
+      "seed": 44,
+      "cohort": "202503",
+      "group": "known",
+      "rows": 100000,
+      "mean_model_calls": 1.30623,
+      "partial_at250_rate": 0.66511,
+      "early_rate": 0.35888
+    },
+    {
+      "seed": 44,
+      "cohort": "202503",
+      "group": "named_outside",
+      "rows": 8179,
+      "mean_model_calls": 1.6383420956107104,
+      "partial_at250_rate": 0.6426213473529772,
+      "early_rate": 0.004279251742266781
+    },
+    {
+      "seed": 44,
+      "cohort": "202503",
+      "group": "background",
+      "rows": 91821,
+      "mean_model_calls": 1.7061565437100445,
+      "partial_at250_rate": 0.7131592990710186,
+      "early_rate": 0.0070027553609740695
+    },
+    {
+      "seed": 44,
+      "cohort": "202503",
+      "group": "all_50pct_outside",
+      "rows": 200000,
+      "mean_model_calls": 1.50342,
+      "partial_at250_rate": 0.68625,
+      "early_rate": 0.18283
+    },
+    {
+      "seed": 42,
+      "cohort": "202504",
+      "group": "known",
+      "rows": 100000,
+      "mean_model_calls": 1.33631,
+      "partial_at250_rate": 0.64245,
+      "early_rate": 0.30614
+    },
+    {
+      "seed": 42,
+      "cohort": "202504",
+      "group": "named_outside",
+      "rows": 8455,
+      "mean_model_calls": 1.650975753991721,
+      "partial_at250_rate": 0.6539325842696629,
+      "early_rate": 0.0029568302779420462
+    },
+    {
+      "seed": 42,
+      "cohort": "202504",
+      "group": "background",
+      "rows": 91545,
+      "mean_model_calls": 1.7058823529411764,
+      "partial_at250_rate": 0.7098913102845595,
+      "early_rate": 0.004008957343383036
+    },
+    {
+      "seed": 42,
+      "cohort": "202504",
+      "group": "all_50pct_outside",
+      "rows": 200000,
+      "mean_model_calls": 1.518775,
+      "partial_at250_rate": 0.673805,
+      "early_rate": 0.15503
+    },
+    {
+      "seed": 43,
+      "cohort": "202504",
+      "group": "known",
+      "rows": 100000,
+      "mean_model_calls": 1.32747,
+      "partial_at250_rate": 0.64245,
+      "early_rate": 0.31498
+    },
+    {
+      "seed": 43,
+      "cohort": "202504",
+      "group": "named_outside",
+      "rows": 8455,
+      "mean_model_calls": 1.6510940272028385,
+      "partial_at250_rate": 0.6539325842696629,
+      "early_rate": 0.0028385570668243644
+    },
+    {
+      "seed": 43,
+      "cohort": "202504",
+      "group": "background",
+      "rows": 91545,
+      "mean_model_calls": 1.703326233000164,
+      "partial_at250_rate": 0.7098913102845595,
+      "early_rate": 0.006565077284395653
+    },
+    {
+      "seed": 43,
+      "cohort": "202504",
+      "group": "all_50pct_outside",
+      "rows": 200000,
+      "mean_model_calls": 1.51319,
+      "partial_at250_rate": 0.673805,
+      "early_rate": 0.160615
+    },
+    {
+      "seed": 44,
+      "cohort": "202504",
+      "group": "known",
+      "rows": 100000,
+      "mean_model_calls": 1.32702,
+      "partial_at250_rate": 0.64245,
+      "early_rate": 0.31543
+    },
+    {
+      "seed": 44,
+      "cohort": "202504",
+      "group": "named_outside",
+      "rows": 8455,
+      "mean_model_calls": 1.6492016558249556,
+      "partial_at250_rate": 0.6539325842696629,
+      "early_rate": 0.004730928444707274
+    },
+    {
+      "seed": 44,
+      "cohort": "202504",
+      "group": "background",
+      "rows": 91545,
+      "mean_model_calls": 1.7025288109672838,
+      "partial_at250_rate": 0.7098913102845595,
+      "early_rate": 0.007362499317275657
+    },
+    {
+      "seed": 44,
+      "cohort": "202504",
+      "group": "all_50pct_outside",
+      "rows": 200000,
+      "mean_model_calls": 1.51252,
+      "partial_at250_rate": 0.673805,
+      "early_rate": 0.161285
+    },
+    {
+      "seed": 42,
+      "cohort": "202505",
+      "group": "known",
+      "rows": 100000,
+      "mean_model_calls": 1.34856,
+      "partial_at250_rate": 0.62154,
+      "early_rate": 0.27298
+    },
+    {
+      "seed": 42,
+      "cohort": "202505",
+      "group": "named_outside",
+      "rows": 8156,
+      "mean_model_calls": 1.6494605198626777,
+      "partial_at250_rate": 0.6519127023050515,
+      "early_rate": 0.0024521824423737125
+    },
+    {
+      "seed": 42,
+      "cohort": "202505",
+      "group": "background",
+      "rows": 91844,
+      "mean_model_calls": 1.7074713644876094,
+      "partial_at250_rate": 0.7106397804973651,
+      "early_rate": 0.0031684160097556727
+    },
+    {
+      "seed": 42,
+      "cohort": "202505",
+      "group": "all_50pct_outside",
+      "rows": 200000,
+      "mean_model_calls": 1.52565,
+      "partial_at250_rate": 0.663695,
+      "early_rate": 0.138045
+    },
+    {
+      "seed": 43,
+      "cohort": "202505",
+      "group": "known",
+      "rows": 100000,
+      "mean_model_calls": 1.32973,
+      "partial_at250_rate": 0.62154,
+      "early_rate": 0.29181
+    },
+    {
+      "seed": 43,
+      "cohort": "202505",
+      "group": "named_outside",
+      "rows": 8156,
+      "mean_model_calls": 1.6500735654732712,
+      "partial_at250_rate": 0.6519127023050515,
+      "early_rate": 0.0018391368317802845
+    },
+    {
+      "seed": 43,
+      "cohort": "202505",
+      "group": "background",
+      "rows": 91844,
+      "mean_model_calls": 1.7051195505422239,
+      "partial_at250_rate": 0.7106397804973651,
+      "early_rate": 0.005520229955141327
+    },
+    {
+      "seed": 43,
+      "cohort": "202505",
+      "group": "all_50pct_outside",
+      "rows": 200000,
+      "mean_model_calls": 1.51518,
+      "partial_at250_rate": 0.663695,
+      "early_rate": 0.148515
+    },
+    {
+      "seed": 44,
+      "cohort": "202505",
+      "group": "known",
+      "rows": 100000,
+      "mean_model_calls": 1.3301,
+      "partial_at250_rate": 0.62154,
+      "early_rate": 0.29144
+    },
+    {
+      "seed": 44,
+      "cohort": "202505",
+      "group": "named_outside",
+      "rows": 8156,
+      "mean_model_calls": 1.6487248651299657,
+      "partial_at250_rate": 0.6519127023050515,
+      "early_rate": 0.0031878371750858263
+    },
+    {
+      "seed": 44,
+      "cohort": "202505",
+      "group": "background",
+      "rows": 91844,
+      "mean_model_calls": 1.704106963982405,
+      "partial_at250_rate": 0.7106397804973651,
+      "early_rate": 0.0065328165149601495
+    },
+    {
+      "seed": 44,
+      "cohort": "202505",
+      "group": "all_50pct_outside",
+      "rows": 200000,
+      "mean_model_calls": 1.514845,
+      "partial_at250_rate": 0.663695,
+      "early_rate": 0.14885
+    },
+    {
+      "seed": 42,
+      "cohort": "QUIC22_Week47",
+      "group": "known",
+      "rows": 100000,
+      "mean_model_calls": 1.63433,
+      "partial_at250_rate": 0.81876,
+      "early_rate": 0.18443
+    },
+    {
+      "seed": 42,
+      "cohort": "QUIC22_Week47",
+      "group": "named_outside",
+      "rows": 71245,
+      "mean_model_calls": 1.8029616113411469,
+      "partial_at250_rate": 0.8136711348164783,
+      "early_rate": 0.010709523475331603
+    },
+    {
+      "seed": 42,
+      "cohort": "QUIC22_Week47",
+      "group": "background",
+      "rows": 28755,
+      "mean_model_calls": 1.7708224656581464,
+      "partial_at250_rate": 0.7840027821248479,
+      "early_rate": 0.013180316466701444
+    },
+    {
+      "seed": 42,
+      "cohort": "QUIC22_Week47",
+      "group": "all_50pct_outside",
+      "rows": 200000,
+      "mean_model_calls": 1.714025,
+      "partial_at250_rate": 0.81195,
+      "early_rate": 0.097925
+    },
+    {
+      "seed": 43,
+      "cohort": "QUIC22_Week47",
+      "group": "known",
+      "rows": 100000,
+      "mean_model_calls": 1.64289,
+      "partial_at250_rate": 0.81876,
+      "early_rate": 0.17587
+    },
+    {
+      "seed": 43,
+      "cohort": "QUIC22_Week47",
+      "group": "named_outside",
+      "rows": 71245,
+      "mean_model_calls": 1.8044353989753668,
+      "partial_at250_rate": 0.8136711348164783,
+      "early_rate": 0.009235735841111656
+    },
+    {
+      "seed": 43,
+      "cohort": "QUIC22_Week47",
+      "group": "background",
+      "rows": 28755,
+      "mean_model_calls": 1.7733611545818118,
+      "partial_at250_rate": 0.7840027821248479,
+      "early_rate": 0.010641627543035994
+    },
+    {
+      "seed": 43,
+      "cohort": "QUIC22_Week47",
+      "group": "all_50pct_outside",
+      "rows": 200000,
+      "mean_model_calls": 1.719195,
+      "partial_at250_rate": 0.81195,
+      "early_rate": 0.092755
+    },
+    {
+      "seed": 44,
+      "cohort": "QUIC22_Week47",
+      "group": "known",
+      "rows": 100000,
+      "mean_model_calls": 1.64589,
+      "partial_at250_rate": 0.81876,
+      "early_rate": 0.17287
+    },
+    {
+      "seed": 44,
+      "cohort": "QUIC22_Week47",
+      "group": "named_outside",
+      "rows": 71245,
+      "mean_model_calls": 1.7953680960067373,
+      "partial_at250_rate": 0.8136711348164783,
+      "early_rate": 0.018303038809741035
+    },
+    {
+      "seed": 44,
+      "cohort": "QUIC22_Week47",
+      "group": "background",
+      "rows": 28755,
+      "mean_model_calls": 1.7747869935663363,
+      "partial_at250_rate": 0.7840027821248479,
+      "early_rate": 0.009215788558511562
+    },
+    {
+      "seed": 44,
+      "cohort": "QUIC22_Week47",
+      "group": "all_50pct_outside",
+      "rows": 200000,
+      "mean_model_calls": 1.71767,
+      "partial_at250_rate": 0.81195,
+      "early_rate": 0.09428
+    }
+  ],
+  "means": [
+    {
+      "period": "2025_March_May",
+      "group": "known",
+      "mean_model_calls": 1.3299066666666668,
+      "extra_inference_pct": 32.99066666666668,
+      "ideal_compute_limited_capacity_ratio": 0.7519324664387476
+    },
+    {
+      "period": "2025_March_May",
+      "group": "named_outside",
+      "mean_model_calls": 1.6463199662991037,
+      "extra_inference_pct": 64.63199662991038,
+      "ideal_compute_limited_capacity_ratio": 0.6074153387375731
+    },
+    {
+      "period": "2025_March_May",
+      "group": "background",
+      "mean_model_calls": 1.705625505022852,
+      "extra_inference_pct": 70.56255050228519,
+      "ideal_compute_limited_capacity_ratio": 0.5862951726830574
+    },
+    {
+      "period": "2025_March_May",
+      "group": "all_50pct_outside",
+      "mean_model_calls": 1.5153183333333333,
+      "extra_inference_pct": 51.53183333333333,
+      "ideal_compute_limited_capacity_ratio": 0.6599273419996459
+    },
+    {
+      "period": "2022_Week47",
+      "group": "known",
+      "mean_model_calls": 1.6410366666666667,
+      "extra_inference_pct": 64.10366666666667,
+      "ideal_compute_limited_capacity_ratio": 0.6093709057892267
+    },
+    {
+      "period": "2022_Week47",
+      "group": "named_outside",
+      "mean_model_calls": 1.8009217021077504,
+      "extra_inference_pct": 80.09217021077504,
+      "ideal_compute_limited_capacity_ratio": 0.5552712251896498
+    },
+    {
+      "period": "2022_Week47",
+      "group": "background",
+      "mean_model_calls": 1.7729902046020982,
+      "extra_inference_pct": 77.29902046020982,
+      "ideal_compute_limited_capacity_ratio": 0.5640189085107913
+    },
+    {
+      "period": "2022_Week47",
+      "group": "all_50pct_outside",
+      "mean_model_calls": 1.7169633333333334,
+      "extra_inference_pct": 71.69633333333334,
+      "ideal_compute_limited_capacity_ratio": 0.5824236199957677
+    }
+  ],
+  "rule": "One firstforward perflow, plus onefallbackforward iff partialat250ms and not earlyaccepted. Full30packetprefixes before250ms finish in oneforward.",
+  "limitations": [
+    "Forward counts replay saved decisions; no inference or livepacket-capture benchmark.",
+    "Inverse-call ratio is an ideal same-costperforward compute-only estimate, excludes batching, queues, capture and overhead.",
+    "50percent outside is synthetic evaluation prevalence; deployment prevalence unknown."
+  ]
+}

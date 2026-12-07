@@ -1,0 +1,12 @@
+{
+  "gpu_started_utc": "2026-11-02T07:04:10.902464+00:00",
+  "gpu_release_deadline_utc": "2026-11-02T11:04:10.902464+00:00",
+  "train_stop_utc": "2026-11-02T10:29:10.902464+00:00",
+  "max_gpu_seconds": 14400,
+  "max_compute_units": 27,
+  "preallocation_balance_cu": 75.09,
+  "observed_cu_per_hour": 6.73,
+  "clock_note": "Conservative clock starts before connection click; includes setup/recovery/release.",
+  "estimated_cu_at_4h": 26.92,
+  "monitor_stop_balance_cu": 48.09
+}

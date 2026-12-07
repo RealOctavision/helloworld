@@ -1,0 +1,45 @@
+{
+  "status": "planned_not_executed",
+  "registered_utc": "2026-10-03T12:05:35Z",
+  "question": "With the Chromium stack and controller held constant, does allowing subresources change the attributed main-connection prefix and frozen model decision?",
+  "basis": "All three fullpage Chromium inputs were rejected. Independent TShark decoded all three ClientHello messages, so missing exporter QUIC metadata alone cannot explain the PPI model result.",
+  "services": ["youtube", "instagram", "spotify"],
+  "conditions": ["document_only", "fullpage"],
+  "order": [["youtube", "document_only"], ["youtube", "fullpage"], ["instagram", "fullpage"], ["instagram", "document_only"], ["spotify", "document_only"], ["spotify", "fullpage"]],
+  "controller": {
+    "protocol": "Chrome DevTools Protocol",
+    "shared_setup": "Start on about:blank. Enable Fetch interception at Request stage in both conditions before navigation. Use identical Chromium version, flags, temporary profile policy, viewport and 10-second observation window.",
+    "document_only": "Continue only Document requests belonging to the root frame. Fail subframes and non-Document resources with BlockedByClient. Record resource type, frame identity and allow/block action without cookies or response bodies.",
+    "fullpage": "Continue every intercepted request using the same controller. This holds interception overhead common while changing the resource policy.",
+    "verification": "Record root frame identity, main-request status and protocol, loaded/blocked resource counts, and NetLog session-to-tuple proof. A request interception failure is an excluded implementation failure, not a model result."
+  },
+  "sampling": {
+    "sessions_per_condition": 1,
+    "planned_sessions": 6,
+    "purpose": "mechanism diagnostic; not a service accuracy or acceptance-rate estimate",
+    "peer": "Resolve one IPv4 per service before the pair and pin it in both conditions. Re-resolve for this new experiment rather than assuming old CDN addresses remain valid.",
+    "capture": "Fresh isolated Docker per session, tcpdump only container UDP443, 64MiB capture buffer, max12000 packets, bounded execution.",
+    "quality_retry": "At most one same-condition retry per failed capture-quality condition, decided before inference. Preserve all failed attempts; never retry to improve confidence."
+  },
+  "model_protocol": "../2026-10-03_input_contract/frozen_protocol.json",
+  "model_protocol_sha256": "127d42aff765c0811c0e49ff65a637cfa31b227ef3194ed60273cdc1144521d2",
+  "policies": ["original", "temporal", "cascade", "q30"],
+  "seed": 42,
+  "new_fits": 0,
+  "threshold_changes": false,
+  "admission": [
+    "Exact requested main URL -> QUIC session -> valid certificate -> HTTP3 2xx -> stable unambiguous client/server tuple.",
+    "No packet loss, capture count below cap, client/controller exits successfully.",
+    "Native PCAP and pstats first-positive-payload prefix match before 500ms transformation.",
+    "Use only the main attributed connection; do not label every browser connection as the top-level service.",
+    "Missing pinned-exporter QUIC extension is recorded separately and cannot override independently established protocol evidence."
+  ],
+  "readout": ["raw first30-or500ms wait", "positive payload count", "PPI difference within service", "fixed entropy score", "accepted/rejected label", "secondary handoff", "resource counts", "QUIC metadata status"],
+  "decision_rules": [
+    "Both conditions reject: move toward verified actual service operations and independent repetitions; no claim that subresource loading alone caused rejection.",
+    "Different acceptance or large prefix change within a pair: record workload sensitivity and require repeat sessions before treating it as stable.",
+    "Protocol or attribution fails: preserve as collection failure and repair collection before model comparison.",
+    "Do not lower gates or train on these diagnostic sessions and then call their scores an independent final evaluation."
+  ],
+  "reference": "https://github.com/ChromeDevTools/devtools-protocol/blob/master/pdl/domains/Fetch.pdl"
+}

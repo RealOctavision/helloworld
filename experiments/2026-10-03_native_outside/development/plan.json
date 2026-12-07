@@ -1,0 +1,338 @@
+{
+  "status": "registered_before_capture",
+  "registered_utc": "2026-10-03T14:45:42.641449+00:00",
+  "question": "Can replacing only16sourceOE slots with native outside inputs reduce outside acceptance while retaining native known gains?",
+  "image_id": "sha256:394c5c2679ea2a2092e90e6edb07263209d6988064fbb8f2623bf993a1fc57b3",
+  "max_capture_packets": 40000,
+  "controller_sha256": {
+    "experiments/2026-10-03_document_probe/controller.cjs": "75cf9a4b599762c1c750f4a1b343969e74fdd44c8ba97f0dab23341ecb22909d",
+    "experiments/2026-10-03_video_ready_probe/controller.cjs": "f2fab4e30f051c6d7e4512270f2f97e82f02f2ce6a5f7f95705661f386be7342"
+  },
+  "capture_script_sha256": "dc3358b21371f7d18482bda2c6e509d27d0670f7860f2fd877047bff81c4f5f5",
+  "preparation_script_sha256": "c284a633245990f372e0e643ee54e0c4cce190a66d3ed1a14ef1a7e6482101b1",
+  "sessions": [
+    {
+      "id": "outside_development_spotify_1",
+      "split": "development",
+      "service": "spotify",
+      "known": true,
+      "workload": "homepage",
+      "url": "https://open.spotify.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    },
+    {
+      "id": "outside_train_python_3",
+      "split": "train",
+      "service": "python",
+      "known": false,
+      "workload": "document_only",
+      "url": "https://www.python.org/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "document_only",
+      "observation_ms": 10000
+    },
+    {
+      "id": "outside_development_python_1",
+      "split": "development",
+      "service": "python",
+      "known": false,
+      "workload": "document_only",
+      "url": "https://www.python.org/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "document_only",
+      "observation_ms": 10000
+    },
+    {
+      "id": "outside_train_cloudflare_3",
+      "split": "train",
+      "service": "cloudflare",
+      "known": false,
+      "workload": "document_only",
+      "url": "https://www.cloudflare.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "document_only",
+      "observation_ms": 10000
+    },
+    {
+      "id": "outside_development_snapchat_1",
+      "split": "development",
+      "service": "snapchat",
+      "known": true,
+      "workload": "homepage",
+      "url": "https://www.snapchat.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    },
+    {
+      "id": "outside_development_discord_1",
+      "split": "development",
+      "service": "discord",
+      "known": false,
+      "workload": "document_only",
+      "url": "https://discord.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "document_only",
+      "observation_ms": 10000
+    },
+    {
+      "id": "outside_development_bing_1",
+      "split": "development",
+      "service": "bing",
+      "known": false,
+      "workload": "document_only",
+      "url": "https://www.bing.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "document_only",
+      "observation_ms": 10000
+    },
+    {
+      "id": "outside_development_cloudflare_2",
+      "split": "development",
+      "service": "cloudflare",
+      "known": false,
+      "workload": "document_only",
+      "url": "https://www.cloudflare.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "document_only",
+      "observation_ms": 10000
+    },
+    {
+      "id": "outside_development_discord_2",
+      "split": "development",
+      "service": "discord",
+      "known": false,
+      "workload": "document_only",
+      "url": "https://discord.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "document_only",
+      "observation_ms": 10000
+    },
+    {
+      "id": "outside_train_python_2",
+      "split": "train",
+      "service": "python",
+      "known": false,
+      "workload": "document_only",
+      "url": "https://www.python.org/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "document_only",
+      "observation_ms": 10000
+    },
+    {
+      "id": "outside_development_python_2",
+      "split": "development",
+      "service": "python",
+      "known": false,
+      "workload": "document_only",
+      "url": "https://www.python.org/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "document_only",
+      "observation_ms": 10000
+    },
+    {
+      "id": "outside_development_instagram_2",
+      "split": "development",
+      "service": "instagram",
+      "known": true,
+      "workload": "homepage",
+      "url": "https://www.instagram.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    },
+    {
+      "id": "outside_train_cloudflare_1",
+      "split": "train",
+      "service": "cloudflare",
+      "known": false,
+      "workload": "document_only",
+      "url": "https://www.cloudflare.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "document_only",
+      "observation_ms": 10000
+    },
+    {
+      "id": "outside_development_cloudflare_1",
+      "split": "development",
+      "service": "cloudflare",
+      "known": false,
+      "workload": "document_only",
+      "url": "https://www.cloudflare.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "document_only",
+      "observation_ms": 10000
+    },
+    {
+      "id": "outside_train_discord_2",
+      "split": "train",
+      "service": "discord",
+      "known": false,
+      "workload": "document_only",
+      "url": "https://discord.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "document_only",
+      "observation_ms": 10000
+    },
+    {
+      "id": "outside_train_python_1",
+      "split": "train",
+      "service": "python",
+      "known": false,
+      "workload": "document_only",
+      "url": "https://www.python.org/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "document_only",
+      "observation_ms": 10000
+    },
+    {
+      "id": "outside_train_python_4",
+      "split": "train",
+      "service": "python",
+      "known": false,
+      "workload": "document_only",
+      "url": "https://www.python.org/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "document_only",
+      "observation_ms": 10000
+    },
+    {
+      "id": "outside_development_snapchat_2",
+      "split": "development",
+      "service": "snapchat",
+      "known": true,
+      "workload": "homepage",
+      "url": "https://www.snapchat.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    },
+    {
+      "id": "outside_train_discord_4",
+      "split": "train",
+      "service": "discord",
+      "known": false,
+      "workload": "document_only",
+      "url": "https://discord.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "document_only",
+      "observation_ms": 10000
+    },
+    {
+      "id": "outside_development_youtube_1",
+      "split": "development",
+      "service": "youtube",
+      "known": true,
+      "workload": "homepage",
+      "url": "https://www.youtube.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    },
+    {
+      "id": "outside_development_youtube_2",
+      "split": "development",
+      "service": "youtube",
+      "known": true,
+      "workload": "video",
+      "url": "https://www.youtube.com/watch?v=wMnOo2zcjXA",
+      "controller": "experiments/2026-10-03_video_ready_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 20000
+    },
+    {
+      "id": "outside_development_instagram_1",
+      "split": "development",
+      "service": "instagram",
+      "known": true,
+      "workload": "homepage",
+      "url": "https://www.instagram.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    },
+    {
+      "id": "outside_train_discord_3",
+      "split": "train",
+      "service": "discord",
+      "known": false,
+      "workload": "document_only",
+      "url": "https://discord.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "document_only",
+      "observation_ms": 10000
+    },
+    {
+      "id": "outside_train_cloudflare_4",
+      "split": "train",
+      "service": "cloudflare",
+      "known": false,
+      "workload": "document_only",
+      "url": "https://www.cloudflare.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "document_only",
+      "observation_ms": 10000
+    },
+    {
+      "id": "outside_train_cloudflare_2",
+      "split": "train",
+      "service": "cloudflare",
+      "known": false,
+      "workload": "document_only",
+      "url": "https://www.cloudflare.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "document_only",
+      "observation_ms": 10000
+    },
+    {
+      "id": "outside_development_spotify_2",
+      "split": "development",
+      "service": "spotify",
+      "known": true,
+      "workload": "homepage",
+      "url": "https://open.spotify.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    },
+    {
+      "id": "outside_development_bing_2",
+      "split": "development",
+      "service": "bing",
+      "known": false,
+      "workload": "document_only",
+      "url": "https://www.bing.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "document_only",
+      "observation_ms": 10000
+    },
+    {
+      "id": "outside_train_discord_1",
+      "split": "train",
+      "service": "discord",
+      "known": false,
+      "workload": "document_only",
+      "url": "https://discord.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "document_only",
+      "observation_ms": 10000
+    }
+  ],
+  "session_order_seed": 2026100310,
+  "outside_label_basis": "Registered outside20 services and exact controlled mainhost, valid certificate, confirmedHTTP3 response, unique tuple and empty frozen domain mapping. Bing is excluded from newnativeOEtraining; no assertion of nonexposure in allhistorical pretraining.",
+  "split_counts": {
+    "new_outside_training_sessions": 12,
+    "new_known_development_sessions": 8,
+    "new_outside_development_sessions": 8
+  },
+  "previous_known_training": "Reuse admitted18 known connections in16sessions from the original nativeadaptation; nonewknowntraining data.",
+  "preflight_policy": "Bing preflight succeeded on protocol/input proof only and is excluded from train/development. No model inference onpreflight.",
+  "quality_policy": "Preserve failedattempts. Retry only original loss/capquality rule; no model-score based recapture. Admit mainendpoint on protocol/prefix proof; video media requires attribution/playback proof. Model outputs remain unopened until admission and executionregistration.",
+  "test_role": "Fresh development sessions, same physicalhost/network; notfinaltest. Allconnections fromsamecapture stay insamepartition.",
+  "source_sha256": {
+    "experiments/2026-10-03_recalibration/readout.json": "b60f422a7d35dff2a20fca355acc448fe3685968123dfef12d1736a232c9572b",
+    "experiments/2026-10-03_native_outside/preflight/input_manifest.json": "f0476d402d05357a0f2c6d5ab5023229142bb010ba2a07df2d1837552219ef69"
+  }
+}

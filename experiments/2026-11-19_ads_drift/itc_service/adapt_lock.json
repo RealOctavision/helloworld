@@ -1,0 +1,80 @@
+{
+  "source_setups": [
+    "A",
+    "B",
+    "E"
+  ],
+  "target_setups": [
+    "C",
+    "D"
+  ],
+  "criterion": "max pooled source leave-one-setup-out accuracy, tie supported F1",
+  "selection": "capture",
+  "choices": {
+    "frozen": {
+      "method": "frozen",
+      "setting": [
+        0
+      ],
+      "acc": 0.20608108108108109,
+      "f1": 0.1710724748072202
+    },
+    "prior": {
+      "method": "prior",
+      "setting": [
+        1.5
+      ],
+      "acc": 0.28040540540540543,
+      "f1": 0.21882501363884344
+    },
+    "knn": {
+      "method": "knn",
+      "setting": [
+        false,
+        0.0,
+        0.18,
+        0.98
+      ],
+      "acc": 0.7128378378378378,
+      "f1": 0.5463352462339142
+    },
+    "capture": {
+      "method": "capture",
+      "setting": [
+        false,
+        0.0,
+        0.075,
+        0.9
+      ],
+      "acc": 0.722972972972973,
+      "f1": 0.5641080417647892
+    },
+    "boundary": {
+      "method": "boundary",
+      "setting": [
+        true,
+        0.5,
+        0.025,
+        0.9
+      ],
+      "acc": 0.7027027027027027,
+      "f1": 0.5356525642464369
+    },
+    "linear": {
+      "method": "linear",
+      "setting": [
+        false,
+        0.0,
+        100.0,
+        0.98
+      ],
+      "acc": 0.6418918918918919,
+      "f1": 0.4432365343007758
+    }
+  },
+  "source_labels": 296,
+  "source_captures": 27,
+  "source_classes": 8,
+  "target_refit": 0,
+  "source_rows_sha256": "65dba7032fe0b8d607c33682d505d83fbae54771e5eaeb623622bbab258d0197"
+}

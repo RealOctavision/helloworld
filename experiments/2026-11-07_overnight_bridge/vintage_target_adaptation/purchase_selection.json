@@ -1,0 +1,29 @@
+{
+  "split": "purchase",
+  "membersource": "a1dc0c83cca7ecac5dfe9d4b6c32d58cd33dd561eb29cf04f848241c562e8f72",
+  "source_total": 2956240,
+  "date_eligible_before_ppi": 2857457,
+  "target": 1024,
+  "salt": 20221106001,
+  "examined_lowest_date_ranks": 2048,
+  "max_accepted_rank": 6610744274056857,
+  "selection_prefix": {
+    "n_rows": 1040,
+    "invalid": 0,
+    "any_exposure": 16,
+    "valid_exposed": 16,
+    "w47_same_id": 0,
+    "w47_same_ppi": 16,
+    "ext25_wide_ppi": 13,
+    "ext25_numeric_id_only": 80,
+    "mixed_fit_select_ppi": 2,
+    "mixed_numeric_id_only": 4
+  },
+  "remaining_assessed_ranks_unused": 1008,
+  "distinct_input_ppi_in_final": 1024,
+  "cross_release_id_matches_do_not_exclude": true,
+  "x_id_rank_row_sha": "10ff43fdef8fba909a55420a5f49d2e110d1d1cb40e228add46aca6c1d5ae9d8",
+  "model_cross_namespace_same_source_id_count": 0,
+  "utc": "2026-11-07T00:38:06.950760+00:00",
+  "target_labels_read": 0
+}

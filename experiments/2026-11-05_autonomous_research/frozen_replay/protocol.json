@@ -1,0 +1,255 @@
+{
+  "created_utc": "2026-11-04T16:03:34.223737+00:00",
+  "state": "frozen_before_execution",
+  "classes": [
+    "google-www",
+    "google-play",
+    "google-services",
+    "google-gstatic",
+    "google-usercontent",
+    "google-authentication",
+    "google-fonts",
+    "google-drive",
+    "google-docs",
+    "google-photos",
+    "google-translate",
+    "youtube",
+    "google-hangouts",
+    "google-ads",
+    "google-safebrowsing",
+    "google-recaptcha",
+    "google-imasdk",
+    "google-calendar",
+    "google-autofill",
+    "firebase-crashlytics"
+  ],
+  "seeds": [
+    401,
+    402
+  ],
+  "ratios": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "encoder": {
+    "source": "frozen_public_pretraining",
+    "checkpoint": "research/2026-09-22_plan_support/models/30pktTCNET_256_CESNET_QUIC22_Week46_Domains.pth",
+    "sha256": "dc4b3333388239ac25b8c028c922965e2333cc151dd5fad951950099e86fabc4",
+    "dimension": 448,
+    "representation": "Existing Representation(public448): pretrained global GeM pooling before feature refinement; L2 normalization.",
+    "downstream_backbone_fit": false
+  },
+  "e4_protocol_sha256": "f90b9e8befaaa324e3dc624bf03cddd450d6097f3cbdcff656fe264706a4af61",
+  "e4_verification_sha256": "1bc20c69a7de1e8f5109c5872702916e4aeb9d90bb723c4d4054acb5ffbff5ef",
+  "support_sources": {
+    "e2_january_s401": {
+      "source": "inputs/e2_january_s401.npz",
+      "sha256": "e948159dd97ee7678fb893fcefe3e3a17ef912ca31cf64f0a4b4534e00e36479",
+      "rows": 3847,
+      "class_counts": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        47,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "e2_march_s401": {
+      "source": "inputs/e2_march_s401.npz",
+      "sha256": "81957662b21176b5f31712bab1103ea54201bcbf42a354005693ffaf708bf42b",
+      "rows": 3847,
+      "class_counts": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        47,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "e2_january_s402": {
+      "source": "inputs/e2_january_s402.npz",
+      "sha256": "a70c29479313979ff3aa3ace7db358599a51975b244f093e313a9035b25e8294",
+      "rows": 3847,
+      "class_counts": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        47,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "e2_march_s402": {
+      "source": "inputs/e2_march_s402.npz",
+      "sha256": "2491909ac54dbe7e6cbda84bef1413e06b529f4ab2c4bf1daee7d2f9083776f8",
+      "rows": 3847,
+      "class_counts": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        47,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    }
+  },
+  "populations": {
+    "february_validation": {
+      "source": "experiments/2026-11-02_q1_teacher_kd/inputs/google_only20_validation.npz",
+      "source_sha256": "def310a364ada3a558910706a33279bd7a4f5aa4040f3943c850b59930d5df61",
+      "source_root": "ROOT"
+    },
+    "march_late_validation": {
+      "source": "inputs/e2_validation_march_late.npz",
+      "sha256": "c4f175c32ba386b553033aa12ee13f880b1882cce940a96f75af8b9faff7c31c",
+      "source_root": "HERE"
+    },
+    "202501": {
+      "source": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202501.npz",
+      "sha256": "df0379135bb43d366ede5ac53e4097f669845b5e09ab31ca2eeb456eab4d7c7e",
+      "source_root": "ROOT"
+    },
+    "202504": {
+      "source": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202504.npz",
+      "sha256": "a3b79fb3b318f5be3a881c8a915463ef00988e37779ae204549e9fd6f3142e39",
+      "source_root": "ROOT"
+    },
+    "202505": {
+      "source": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202505.npz",
+      "sha256": "05ab26c2fde1877e7598b147d3013cbd7e1a22d004e65ed089149e2fae16265d",
+      "source_root": "ROOT"
+    }
+  },
+  "support_policy": {
+    "total_rows": 3847,
+    "class_counts": [
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      47,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200
+    ],
+    "recent_rounding": "floor(r*n_c+0.5)",
+    "nested_sampling": "Independent Jan/March permutation per class: SeedSequence(seed,class_index,20261105,0_or1). Take first n_c-k January and first k March; increase r nests March support and removes January support.",
+    "tie": "Source-ID ascending final support; first max cosine neighbor.",
+    "conflicts": "Audit complete Jan+March source pools for exact PPI duplicates and cross-label conflicts before execution. If present, stop before any gate/readout and issue a new deterministic replacement protocol. Actual audit found none."
+  },
+  "gate": {
+    "populations": [
+      "february_validation",
+      "march_late_validation"
+    ],
+    "metric": "uniform_macro_f1",
+    "eligibility": "March validation F1 >= all-March validation F1 -0.02",
+    "loss_limit": 0.02,
+    "select": "Among eligible ratios maximize February validation F1; exact-score tie prefers higher recent fraction.",
+    "seed_specific": true,
+    "fallback": "r=1 is always eligible",
+    "future_scores_used": false
+  },
+  "readout": {
+    "populations": [
+      "202501",
+      "202504",
+      "202505"
+    ],
+    "report_all_ratios": true,
+    "selection": "Only the frozen two-development gate; all fixed ratios reported. Existing future outcomes generated this hypothesis, so this is exploratory, not blind confirmation."
+  },
+  "execution": {
+    "device": "cpu",
+    "torch_threads": 2,
+    "interop_threads": 1,
+    "nnpack_enabled": false,
+    "query_batch": 512,
+    "encoder_updates": 0,
+    "new_heads": 0,
+    "new_labels": 0
+  },
+  "code_sha256": "6d87f14937f45d3108dde6c8520940695002b1da427f4329592f369b6559dbcf",
+  "created_from": "E4 observed March-vs-January retention/recency tradeoff; new replay hypothesis.",
+  "limitations": [
+    "Twenty known services, same shared3847 support labels; extra labels were used for original period curation and validation.",
+    "Two development sets are reused from prior work, not new independent model-selection evidence.",
+    "January/April/May already inspected; all curves and gated readout are post-hoc exploratory.",
+    "January and March supports were curated as of their own label periods. This is not time alone isolated.",
+    "Support ratios rounded within each class, so actual global recent fraction differs slightly for47Hangouts.",
+    "Gate protects only March development relative to r=1, not a universal future guarantee. February is a proxy for retention, not selected on January test."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "status": "registered_metadata_adapter_before_model_readout",
+  "registered_utc": "2026-10-04T02:44:15.948800+00:00",
+  "error": "KeyError: 'novelty_registry' in prepare_plan at line145; no evaluation draft/run/model load was produced.",
+  "root_cause": "AC design pins novelty registry JSON and NPZ in sources_sha256 but omits the AB convenience mapping expected by copied evaluator.",
+  "immutable_design_sha256": "544073eec337fd0708e7a51b120a71d73a2e5e62aea1b030dfcc9df1f9f288ef",
+  "original_evaluator_sha256": "c1e7364be4fa8e09c1d2958204701affe5240a8d6023be83ec55108e9868757e",
+  "fixed_evaluator_path": "experiments/2026-10-04_client_profile_shift/evaluate_frozen_candidates_v2.py",
+  "fixed_evaluator_sha256": "b5c7e3bcf2855287e870fa59bac2d3f5a8046112c1eef2dc1b77db84619c761b",
+  "change": "Derive convenience mapping only in read_design memory from the existing registered exact source paths and hashes.",
+  "original_artifacts_unchanged": true,
+  "admission_unchanged": true,
+  "model_input_and_selection_unchanged": true,
+  "admitted_sessions": 21,
+  "new_model_forwards": 0,
+  "new_fits": 0,
+  "new_calibrations": 0,
+  "evidence_registry_pins": {
+    "experiments/2026-10-04_client_profile_shift/novelty_registry.json": "a07a66ab6681489f98510aad80a227b516487aa64e482b6b3f438baab292c21d",
+    "experiments/2026-10-04_client_profile_shift/novelty_registry.npz": "b04e95a26d355211ab060e38eec2b8c506927a4f4a93759c5b1fe5d514e41266",
+    "experiments/2026-10-04_fresh_session_replication/novelty_registry.json": "55eba95f548508fb959a86d000b33f57ae60b102083d9e675533dca7a83f3c59",
+    "experiments/2026-10-04_fresh_session_replication/novelty_registry.npz": "3c241cfd86deabb0444a05c5cbcdbf916368ae95ef5fa0a48fcbf458b8386020"
+  }
+}

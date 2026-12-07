@@ -1,0 +1,73 @@
+{
+  "status": "selected_after_AE_readout_before_AF_fit",
+  "created_utc": "2026-10-04T04:42:40.753547+00:00",
+  "stage": "AF_matched_native_cell_mass_old_support_control",
+  "decision": "Fit three fixed gates using only original AD TRAIN features, reweight native service-by-mode cells to match the actual AE TRAIN cell masses.",
+  "why": [
+    "AE recovered 15 of 16 prior AD correct-accept losses but introduced two new losses, leaving three U-correct cases routed to B.",
+    "AE changed both native feature coverage and native sampling weights. A matched-mass old-support control separates these components more usefully than another threshold sweep.",
+    "The three remaining losses already have correct accepted U predictions; no new expert training is required to diagnose these routing failures."
+  ],
+  "evidence_sha256": {
+    "design.json": "ffad32e6e32cd9cd7e75323a09a05eee8e0dadc835a15127075b59550ea46c65",
+    "readout.json": "8a8a248ba11e41c658d30cf9423a098d504a85562c2266ec0d1f6d354985d488",
+    "decision.json": "0434842f0b3990dc312dabbfe7962f4dd9f95a8f12bf907ee65878c50b6e5d40",
+    "residual_diagnosis.json": "669f525100b69744578a21c608fe42992202a5471e7d658dc849efeeecabfeb2",
+    "training/admission.json": "a3e539f6c8397591885227da82d214e8c9fd9cb0c9375ec8937b9c866d2fbbcd",
+    "development/admission.json": "8a97cb389dbad253a0c5b6ec6137b2f448c0904c53d8f5ec34c5a67a333870bf"
+  },
+  "observed_old_native": {
+    "connected_rows": 216,
+    "unique_capture_sessions": 214,
+    "seed_rows": 648,
+    "AD_correct_accepts": 319,
+    "AE_correct_accepts": 332,
+    "U_correct_accepts": 335,
+    "paired_AD_to_AE_CA_gains": 15,
+    "paired_AD_to_AE_CA_losses": 2,
+    "U_to_AE_CA_losses": 3
+  },
+  "recipe": {
+    "native_inputs": "original 70 native TRAIN feature rows / 68 sessions only",
+    "source_inputs": "unchanged original AD source TRAIN features and multiplicities",
+    "native_target_mass": "for each role/service/mode cell, sum the frozen actual AE weights of old and new TRAIN rows; redistribute to old rows within the same cell proportional to their original multiplicities",
+    "role_total_q": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "training_prerequisite": "Every positive target cell has original native support; fail before fits if not.",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "gate_parameters": 449,
+    "L2": 0.001,
+    "threshold": 0.5,
+    "solver": "unchanged AD CPU FP64 zero-init terminal LBFGS settings",
+    "new_gate_fits": 3,
+    "new_encoder_forwards": 0,
+    "new_captures": 0
+  },
+  "comparisons": {
+    "AD_to_AF": "same feature inputs with native service/mode mass redistribution; weighted moments recomputed as part of that recipe",
+    "AF_to_AE": "same target cell masses but changed within-cell features/coverage; cannot attribute exclusively to geography or sample count",
+    "development_scope": "all existing ten cohorts with cached A features and frozen B/U/AD/AE predictions; AE prospective DEV is now observed adaptive diagnostic for AF"
+  },
+  "deferred": [
+    "Expert/head training until routing mechanism is understood",
+    "Additional capture, pretraining and architecture changes",
+    "Threshold tuning to individual R losses"
+  ],
+  "constraints": {
+    "no_final_test_access": true,
+    "no_best_seed_selection": true,
+    "no_automatic_adoption": true,
+    "source_CA_OA_protection_is_not_all_error_preservation": true,
+    "source_WRONG_accepts_plus_two_vs_B_persist": true,
+    "partial_AC_21_of_24_and_AE_DEV_23_of_24_preserved": true,
+    "no_AE_or_AF_latency_claim_without_measurement": true
+  }
+}

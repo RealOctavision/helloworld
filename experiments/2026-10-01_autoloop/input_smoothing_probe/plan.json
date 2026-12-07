@@ -1,0 +1,30 @@
+{
+  "checkpoint_sha256": "80904a4d62bec12c7641bc0f3443ac393f7b6b0d0ed27e03f41f94d5929cbd4f",
+  "validation_sha256": "4b271a7d9f62b0439094f1a1fd889bf37d0aef93a735054fd7a24b31f1c2e844",
+  "source_sha256": {
+    "run_input_smoothing_probe.py": "7a7492a9895c7fa1473c22d173630ff247e287c92d1d91101ae7dbe3fd3499db",
+    "generalization_lab.py": "46d088e6cba4d48dc9e00446dd51e3c924f6d6ea75ef138ab057f2f7390d707f",
+    "runner.py": "1628dce4089efd67b3f6fa9bf6b749e90dc04183d8388b7ede8549a39448f9b6",
+    "teacher_lab.py": "7d4e140fb36c69dedc82f1fcacd0325a59844bc1a9559a93674952fec3c6be90",
+    "pilot_train.py": "57c140c8f494a54f8d029aab7b133c4f6306ceeee3b8e139c6e9b3e97110c6f6"
+  },
+  "radii": [
+    0,
+    2,
+    8,
+    32
+  ],
+  "blend": 0.25,
+  "variants": [
+    "baseline",
+    "size0.95",
+    "size1.05"
+  ],
+  "device": "cpu",
+  "torch_version": "2.14.0",
+  "rows": 4000,
+  "seed": 42,
+  "batch": 256,
+  "no_training": true,
+  "interpretation": "Exploratory February screen; no March/April/May evaluation. Same saved model and rows for every condition; no independent holdout or multi-seed claim."
+}

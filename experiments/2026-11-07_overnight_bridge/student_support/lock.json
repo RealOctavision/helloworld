@@ -1,0 +1,23 @@
+{
+  "checkpoints": {
+    "301": {
+      "original_CE": "5c6b908e4f0c23c5942f17b81182ed7a57b4b10eba453d77a00eaeda0f207fa4",
+      "original_KD": "de5e338842897c9893b536783d497eb4ecadd6ce09c72457f780f47d870e66ae",
+      "expanded_CE": "a9d304723b071bd135ae07445502cb6265ff509d95b64ac28a2ab418e45e456c",
+      "expanded_KD": "a10f74f046865beed72ccd2734ca0cad74b00812fa38a8cf6b575c277974b04a"
+    },
+    "302": {
+      "original_CE": "2504f40edbcf954405aad001355d479a2ae096aa47beab88458fdc7ebe8c7e74",
+      "original_KD": "d9a0fdb40dd6190c1efd62abdece6a14c8ff6522b1011033bd27578eb1ecc14b",
+      "expanded_CE": "3761dd2fac3072c4084e533ab6971fb5ddc4423ba83c7f0424b3b6a300c80801",
+      "expanded_KD": "ddc1e8d7832ab2b0bc15bc39b8f974d59ba7d84be2e64224d48c34f622edf35e"
+    }
+  },
+  "gates": {
+    "301": true,
+    "302": true
+  },
+  "selected": "expanded_KD",
+  "design": "365a1ee005837ccc84d4705bd80aab8f3c1901952cd7614119b34b0fb2c3f191",
+  "utc": "2026-11-06T20:58:28Z"
+}

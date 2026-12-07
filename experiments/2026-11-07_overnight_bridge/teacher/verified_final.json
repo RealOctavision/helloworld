@@ -1,0 +1,14 @@
+{
+  "weights_checked": 75,
+  "distinct_trained_cells": 25,
+  "prediction_archives_checked": 75,
+  "seed_model_population_rows_independently_rescored": 225,
+  "metric_values_checked": 675,
+  "max_absolute_difference_vs_sklearn": 3.708144902248023e-14,
+  "report_link_count": 15,
+  "report_sha256": "6c814599701c35246b88bf2b7ab8f0232221be7b399e1f1d8b9c3a1e9209166c",
+  "point_sha256": "3d8ebdcafbf2cc74b83ba8c1dcefd1568eda568375dd680b9e3f25c823b22850",
+  "script": "2347beeddf1e193098b1eb521f0dc53696fcd3dc7b00e9eb75f9ca7e33e8faf2",
+  "pre_copyedit_report_sha256": "3cde030508bd6e58544eb7ac6d73c140b4176c4e6e84ef7c0d805aef773cdbc0",
+  "copyedit": "Clarified same fitting-row count vs total label-acquisition cost; rechecked every relative link."
+}

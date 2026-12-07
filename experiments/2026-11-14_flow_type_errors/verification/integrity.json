@@ -1,0 +1,89 @@
+{
+  "jan": {
+    "n": 17257,
+    "r_share": 0.3967085820246856,
+    "f_share": 0.6027698904792258,
+    "u_share": 0.0005215274960885438,
+    "r_zr_disagree": 3,
+    "F_without_client_handshake": 134,
+    "invalid_padding_flags": 0,
+    "multiplexed_flows": 1539,
+    "source_id_label_canonical_ppi_match": true,
+    "train_id_overlap": 0,
+    "train_ppi_overlap": 0,
+    "unique_input_groups": 17184,
+    "conflicting_input_rows": 96,
+    "clean_n": 17147
+  },
+  "apr": {
+    "n": 379194,
+    "r_share": 0.18358412844085087,
+    "f_share": 0.8156932862861754,
+    "u_share": 0.0007225852729737285,
+    "r_zr_disagree": 752,
+    "F_without_client_handshake": 8011,
+    "invalid_padding_flags": 0,
+    "multiplexed_flows": 33978,
+    "source_id_label_canonical_ppi_match": true,
+    "train_id_overlap": 0,
+    "train_ppi_overlap": 14,
+    "unique_input_groups": 375590,
+    "conflicting_input_rows": 3512,
+    "clean_n": 375430
+  },
+  "201": {
+    "n": 4000,
+    "r_share": 0.3815,
+    "f_share": 0.618,
+    "u_share": 0.0005,
+    "r_zr_disagree": 0,
+    "F_without_client_handshake": 33,
+    "invalid_padding_flags": 0,
+    "multiplexed_flows": 373,
+    "source_id_label_canonical_ppi_match": true
+  },
+  "202": {
+    "n": 4000,
+    "r_share": 0.39725,
+    "f_share": 0.60275,
+    "u_share": 0.0,
+    "r_zr_disagree": 2,
+    "F_without_client_handshake": 20,
+    "invalid_padding_flags": 0,
+    "multiplexed_flows": 414,
+    "source_id_label_canonical_ppi_match": true
+  },
+  "203": {
+    "n": 4000,
+    "r_share": 0.38325,
+    "f_share": 0.61675,
+    "u_share": 0.0,
+    "r_zr_disagree": 0,
+    "F_without_client_handshake": 30,
+    "invalid_padding_flags": 0,
+    "multiplexed_flows": 398,
+    "source_id_label_canonical_ppi_match": true
+  },
+  "204": {
+    "n": 4000,
+    "r_share": 0.392,
+    "f_share": 0.60775,
+    "u_share": 0.00025,
+    "r_zr_disagree": 1,
+    "F_without_client_handshake": 29,
+    "invalid_padding_flags": 0,
+    "multiplexed_flows": 401,
+    "source_id_label_canonical_ppi_match": true
+  },
+  "205": {
+    "n": 4000,
+    "r_share": 0.394,
+    "f_share": 0.606,
+    "u_share": 0.0,
+    "r_zr_disagree": 0,
+    "F_without_client_handshake": 22,
+    "invalid_padding_flags": 0,
+    "multiplexed_flows": 426,
+    "source_id_label_canonical_ppi_match": true
+  }
+}

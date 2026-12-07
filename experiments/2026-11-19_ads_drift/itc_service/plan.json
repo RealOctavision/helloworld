@@ -1,0 +1,242 @@
+[
+  {
+    "site": "A",
+    "app": "Google Play Store",
+    "sha256": "eb9b48fe82e1a7993e73f85e8529789d80dcb4d23b55f084792c38f50b2c70cb",
+    "size": 216859332,
+    "url": "https://data.mendeley.com/public-files/datasets/ssv23kfcgs/files/e7dc41fa-786d-4a9a-afb6-9ca5aa3dc03f/file_downloaded",
+    "existing": true
+  },
+  {
+    "site": "A",
+    "app": "Instagram",
+    "sha256": "b2bc3af99d69e909fe10f42708489d3abe622f4700ea00d63f2dde076694a640",
+    "size": 531124990,
+    "url": "https://data.mendeley.com/public-files/datasets/ssv23kfcgs/files/f1a75c0e-8e0c-485d-a89f-932b3b19c645/file_downloaded",
+    "existing": true
+  },
+  {
+    "site": "A",
+    "app": "Youtube",
+    "sha256": "961102a217887edca9ea12b27759f6d0230923e165ebd9aadc719c0e39622007",
+    "size": 159648080,
+    "url": "https://data.mendeley.com/public-files/datasets/ssv23kfcgs/files/be29c18e-50de-4145-8dd5-8b48cd5d51b4/file_downloaded",
+    "existing": true
+  },
+  {
+    "site": "B",
+    "app": "Discord",
+    "sha256": "8aed73a9aaefd6823dad5fa47f585c48b9b3a690266a29b1d282e16fb58f1180",
+    "size": 2372591,
+    "url": "https://data.mendeley.com/public-files/datasets/3zggb53m4x/files/89f27102-b4eb-4ca4-998f-57f0c49c442b/file_downloaded",
+    "existing": true
+  },
+  {
+    "site": "B",
+    "app": "Google Play Store",
+    "sha256": "7ddb4c1d11e270d6361288d1ca33f4f5c345efe752c3379a8069196695b2530d",
+    "size": 5218299,
+    "url": "https://data.mendeley.com/public-files/datasets/3zggb53m4x/files/dda5b68b-3a5a-4062-8b23-cbf1a58e6023/file_downloaded",
+    "existing": true
+  },
+  {
+    "site": "B",
+    "app": "Instagram",
+    "sha256": "1a4fa9c7bd5ab92773a60bc1058061d3d4ef98904d89fc99af389e7bd74ead5b",
+    "size": 133790863,
+    "url": "https://data.mendeley.com/public-files/datasets/3zggb53m4x/files/31280a9e-13e3-469b-9565-9ab6db412bc0/file_downloaded",
+    "existing": true
+  },
+  {
+    "site": "B",
+    "app": "Snapchat",
+    "sha256": "1ca04fbb0106982f71dbe1b95b77f1d7dc01e70f2f3b2e8f89c7e84ceb157312",
+    "size": 88364658,
+    "url": "https://data.mendeley.com/public-files/datasets/3zggb53m4x/files/dc15ae75-c8c7-4945-af75-bec9afedd611/file_downloaded",
+    "existing": true
+  },
+  {
+    "site": "B",
+    "app": "Spotify",
+    "sha256": "33771ab6d33db85d50b18fcd063c4ca6105defdb70f702740b4f893fa9dc1016",
+    "size": 43883671,
+    "url": "https://data.mendeley.com/public-files/datasets/3zggb53m4x/files/e2ca1dca-0dbb-4a76-a350-8626016ab8ba/file_downloaded",
+    "existing": true
+  },
+  {
+    "site": "B",
+    "app": "Youtube",
+    "sha256": "169461039be6cc0f1008929d3305af08479e334a0611e7c35688b78df232c2a1",
+    "size": 102577847,
+    "url": "https://data.mendeley.com/public-files/datasets/3zggb53m4x/files/00e116a9-3b62-41c0-a904-2417b8c16a07/file_downloaded",
+    "existing": true
+  },
+  {
+    "site": "C",
+    "app": "Gmail",
+    "sha256": "b8b7ccba1187a8ad775ae0ea2c5432433d929a9104ad0ab741401d9da08aa9fc",
+    "size": 38897945,
+    "url": "https://data.mendeley.com/public-files/datasets/gp8r347j38/files/e060ef4c-5298-4457-8d2d-ee22b4a4fa68/file_downloaded",
+    "existing": false
+  },
+  {
+    "site": "C",
+    "app": "Google Play Store",
+    "sha256": "6be854dd62e7296b7431ae79a407248fc80878822038de47b2e885a58abb8bcd",
+    "size": 144038330,
+    "url": "https://data.mendeley.com/public-files/datasets/gp8r347j38/files/7c9df48a-babd-47df-b2ef-fdab18290d30/file_downloaded",
+    "existing": false
+  },
+  {
+    "site": "C",
+    "app": "Memrise",
+    "sha256": "9b5718798a599615fbf6d8e86cc140ddae564884cb4f1ef17d79243eb7131235",
+    "size": 30686593,
+    "url": "https://data.mendeley.com/public-files/datasets/gp8r347j38/files/36246b3a-211d-4b24-ad15-23f82ab81578/file_downloaded",
+    "existing": false
+  },
+  {
+    "site": "C",
+    "app": "Mencherz",
+    "sha256": "812733a3d7b90c53fb8c891a65f42cfb39522b71a679f4a9d8240a6812710886",
+    "size": 1139033,
+    "url": "https://data.mendeley.com/public-files/datasets/gp8r347j38/files/e9383333-0243-460e-8534-fee84a914b62/file_downloaded",
+    "existing": false
+  },
+  {
+    "site": "C",
+    "app": "Quiz Of Kings",
+    "sha256": "82bdc012ce58877ea6e18fc608ebb6e6d7df61fb5ab27d5c45be403e5cbf1eec",
+    "size": 14572920,
+    "url": "https://data.mendeley.com/public-files/datasets/gp8r347j38/files/19a23bcf-53f4-47bf-9f1b-0d0b6a550c06/file_downloaded",
+    "existing": false
+  },
+  {
+    "site": "C",
+    "app": "Shaypur",
+    "sha256": "680c272f6e2d9a9a06439772c650b6dcb8a2fce62aa83fddab1049711bda4cc8",
+    "size": 22267123,
+    "url": "https://data.mendeley.com/public-files/datasets/gp8r347j38/files/1b0dde0a-41ac-4256-97b2-f027658e1041/file_downloaded",
+    "existing": false
+  },
+  {
+    "site": "C",
+    "app": "Tapsi",
+    "sha256": "7163bf2d7a2b5a7354ff4e204b8437cace96d1772ec8800d89b2894d6f6bf055",
+    "size": 47129483,
+    "url": "https://data.mendeley.com/public-files/datasets/gp8r347j38/files/4a551cb4-0142-465d-848f-befc4c7a9f5c/file_downloaded",
+    "existing": false
+  },
+  {
+    "site": "C",
+    "app": "Youtube",
+    "sha256": "8cdbf50ee883890fe3a8ee3407bd67868fb878e4b396385a3b008ec52a709229",
+    "size": 204638232,
+    "url": "https://data.mendeley.com/public-files/datasets/gp8r347j38/files/dfa13ecc-bfd6-427b-a96f-7dd5594c356f/file_downloaded",
+    "existing": false
+  },
+  {
+    "site": "D",
+    "app": "Gmail",
+    "sha256": "22087a81c805da6b43697bca21c12aacb04c49f61aa84c440ee25fe1df550ffa",
+    "size": 85565242,
+    "url": "https://data.mendeley.com/public-files/datasets/mcmf627yh5/files/3a6c0762-d5e0-4785-8ddf-b7079d17592e/file_downloaded",
+    "existing": false
+  },
+  {
+    "site": "D",
+    "app": "Google Play Store",
+    "sha256": "0dbc977bb73b81616a242b6f93f7373abcb27f3d3867be0d1678541be5c52651",
+    "size": 451131205,
+    "url": "https://data.mendeley.com/public-files/datasets/mcmf627yh5/files/84735e6b-3853-4a43-bf48-a0da0485a795/file_downloaded",
+    "existing": false
+  },
+  {
+    "site": "D",
+    "app": "Memrise",
+    "sha256": "489b24af33218665ab78daf6b73f0da5f0d1eb5e3fb376c6bd1a8c7e95902b6d",
+    "size": 30607944,
+    "url": "https://data.mendeley.com/public-files/datasets/mcmf627yh5/files/c5c09490-214d-4be7-bf2a-a06c25e96894/file_downloaded",
+    "existing": false
+  },
+  {
+    "site": "D",
+    "app": "Mencherz",
+    "sha256": "81e260d804d5bbd6f46fe41d41303730b910b031f90586dec5d1de007a4170cb",
+    "size": 2908699,
+    "url": "https://data.mendeley.com/public-files/datasets/mcmf627yh5/files/a546075c-7132-4586-9697-47e1ed942185/file_downloaded",
+    "existing": false
+  },
+  {
+    "site": "D",
+    "app": "Quiz Of Kings",
+    "sha256": "35b8fdaaac7bc4d6645d3453192362f241f4aecfb43dd6ffb9d1a2cec34025d9",
+    "size": 39283488,
+    "url": "https://data.mendeley.com/public-files/datasets/mcmf627yh5/files/01ac9280-3faf-4f25-8ad0-89eba0f377c1/file_downloaded",
+    "existing": false
+  },
+  {
+    "site": "D",
+    "app": "Shaypur",
+    "sha256": "8f5012d43c0bf87ca07794bd10c86cdf3424ee3197179e36edada519ba1cd03d",
+    "size": 12521363,
+    "url": "https://data.mendeley.com/public-files/datasets/mcmf627yh5/files/a66bb672-c68a-4c53-9493-faf6e7912529/file_downloaded",
+    "existing": false
+  },
+  {
+    "site": "D",
+    "app": "Tapsi",
+    "sha256": "0fc998e8f0f4092744ca6de70616721d89c2b49b31e01f49b880af183efcb3e3",
+    "size": 9703653,
+    "url": "https://data.mendeley.com/public-files/datasets/mcmf627yh5/files/b2c6192e-dfbc-453b-be8c-92c33b08471d/file_downloaded",
+    "existing": false
+  },
+  {
+    "site": "D",
+    "app": "Youtube",
+    "sha256": "96e45f6d8e7817956589b87b5aec5a8788d841735fb30444b5b51f03260daf85",
+    "size": 296749631,
+    "url": "https://data.mendeley.com/public-files/datasets/mcmf627yh5/files/018e6351-db15-4704-b294-6ba1ce73181b/file_downloaded",
+    "existing": false
+  },
+  {
+    "site": "E",
+    "app": "Google Play Store",
+    "sha256": "29a5016753ca405395cf14969ef36fd3163fdc2a2470f69b01a5d3aacfd9dfec",
+    "size": 3310240,
+    "url": "https://data.mendeley.com/public-files/datasets/gdtnnfyr7s/files/656acaea-518e-4575-9fbc-fc57d8cddf54/file_downloaded",
+    "existing": true
+  },
+  {
+    "site": "E",
+    "app": "Instagram",
+    "sha256": "050a33b0af833f2016e3584059a152ba813fb589931336dfbdf20bfebb5c9b46",
+    "size": 65238741,
+    "url": "https://data.mendeley.com/public-files/datasets/gdtnnfyr7s/files/a6ad6f0e-9b9c-476f-9418-eb5d494c5c33/file_downloaded",
+    "existing": true
+  },
+  {
+    "site": "E",
+    "app": "Snapchat",
+    "sha256": "2e8a0cc63ffcf9c1006743b423fee47dc05d475d54b59d4bbc8d519862ec182f",
+    "size": 60458147,
+    "url": "https://data.mendeley.com/public-files/datasets/gdtnnfyr7s/files/a8bbc3a9-c66e-4bbf-a181-baa582d0d1a6/file_downloaded",
+    "existing": true
+  },
+  {
+    "site": "E",
+    "app": "Spotify",
+    "sha256": "b56bf60204ef1b762a0b35165690cf82c2c9c8861dc632d17f7bcdc0daf86e57",
+    "size": 33887684,
+    "url": "https://data.mendeley.com/public-files/datasets/gdtnnfyr7s/files/138d95d5-1cab-44a2-8c4f-ea366d9187f5/file_downloaded",
+    "existing": true
+  },
+  {
+    "site": "E",
+    "app": "Youtube",
+    "sha256": "b9006cdc8b0f9322daffd96567163a46e258c3584726452ad20c0baa6e0c24f8",
+    "size": 67564447,
+    "url": "https://data.mendeley.com/public-files/datasets/gdtnnfyr7s/files/4f36dfe5-9f20-4ede-b04d-04237edf14ac/file_downloaded",
+    "existing": true
+  }
+]

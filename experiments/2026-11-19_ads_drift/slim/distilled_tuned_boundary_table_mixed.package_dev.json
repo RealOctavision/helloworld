@@ -1,0 +1,8 @@
+{
+  "model": "slim_distilled_tuned_boundary_table_mixed",
+  "rows": 240000,
+  "sha256": "f7ad3a079eddb152b4b7212f944301819394e02ec4530670d56531a6a1827d82",
+  "bytes": 2144701,
+  "acc": 0.9366791666666666,
+  "f1": 0.8894413132428093
+}

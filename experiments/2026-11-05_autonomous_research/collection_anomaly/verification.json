@@ -1,0 +1,19 @@
+{
+  "verified": true,
+  "raw_class_sums_match_day_totals": true,
+  "google_class_sums_match_google_totals": true,
+  "all375012_raw_rows_valid_under_existing_flags": true,
+  "all_ppi_len_matches": true,
+  "all_first_timestamps_hour_quantized": true,
+  "no_nonfinite_or_negative_timestamp_durations": true,
+  "all18_APP_enum_definitions_equal": true,
+  "raw_cache_checks": {
+    "all_raw_valid_google_ids_match_audit_cache": true,
+    "all_raw_google_ppi_equal_cached": true,
+    "all_raw_class_counts_match_cache": true,
+    "all_source_google_valid_counts_equal_original_e1_counts": true
+  },
+  "source_stat_unchanged": true,
+  "source_full_SHA_recomputed": false,
+  "scope": "Aggregate recalculation from saved diagnostic outputs plus metadata-only enum inspection; no second raw-field read."
+}

@@ -1,0 +1,84 @@
+{
+  "status": "draft_before_any_AF_fit",
+  "stage": "AF_matched_cell_mass_old_support_control",
+  "created_utc": "2026-10-04T04:47:07.288292+00:00",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "question": "With original old TRAIN support fixed, does matching the actual AE native service-mode mass explain the AD-to-AE routing change?",
+  "trigger": "AE protects source B and retains its partial fresh cohort, but existing native retention still fails; separate native reweighting from newly added support before modifying experts.",
+  "contrast": {
+    "AD_vs_AF": "Same original U TRAIN inputs; change only native per-service-mode total weights to actual AE targets, with standardization recomputed by the unchanged TRAIN-only rule.",
+    "AF_vs_AE": "Same source inputs/weights and native role/service-mode total mass; AF has original70 native rows, AE has93 including23 fresh rows. Within-cell empirical support/distribution differs, so this is a matched-weight diagnostic, not an unconditional causal proof.",
+    "not_a_sweep": true
+  },
+  "training": {
+    "old_native_rows": 70,
+    "old_native_capture_sessions": 68,
+    "AE_reference_native_rows": 93,
+    "AE_reference_native_capture_sessions": 91,
+    "AE_new_known_rows": 12,
+    "AE_new_outside_rows": 11,
+    "new_native_input_rows": 0,
+    "formula": "For native cell c=(role,service,mode), AE_mass_c=sum of actual AE multiplicities; AF_m_i=U_m_i*AE_mass_c/sum_U_m_in_cell for old rows i in c. Source roles0/2 remain byte-exact. q_i=.25*AF_m_i/sum_AF_m_in_role.",
+    "all_new_cells_must_have_old_support": true,
+    "preserve_old_within_cell_relative_weights": true,
+    "role_total_weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "native_role_multiplicity_sum": 1600,
+    "standardization": "Recompute TRAIN-only weighted FP64 population mean/std on original frozen-A features with AF q; zero std ->1.",
+    "initialization": "449 affine gate parameters all zero, original A448D feature bank fixed.",
+    "L2_coefficient": 0.001,
+    "gate_cut": 0.5,
+    "selection": "logit>=0 -> U; otherwise B",
+    "optimizer": {
+      "lr": 1.0,
+      "max_iter": 500,
+      "max_eval": 1000,
+      "tolerance_grad": 1e-06,
+      "tolerance_change": 1e-10,
+      "history_size": 20,
+      "line_search_fn": "strong_wolfe"
+    },
+    "runtime": "CPU1 FP64 deterministic; no encoder/model factory/checkpoint loading.",
+    "model_selection": "Sole terminal LBFGS iterate; caps do not prove convergence."
+  },
+  "scope": {
+    "gate_fits": 3,
+    "new_encoder_forwards": 0,
+    "new_captures": 0,
+    "new_expert_fits": 0,
+    "new_calibrations": 0,
+    "DEV_weight_threshold_or_model_tuning": false,
+    "reserved_finaltest_opened": false,
+    "policy_adopted": false
+  },
+  "evaluation": {
+    "cohorts": "Same 10 already-observed AD/AE cohorts, actual admitted denominators including AE23/24 and AC21/24. Frozen B/U outputs and A features reused; no new encoder inference.",
+    "primary_source_guards": "Unchanged AD/AE per-seed May/QUIC protection: correct accepts>=B and outside accepts<=B. Report known wrong accepts and their delta vs B separately; a CA/OA pass is not preservation of every error type.",
+    "primary_native_guards": "Per seed/cohort: raw correct>=U, correct accepts>=U, wrong accepts<=U, outside accepts<=U. No aggregate cancellation.",
+    "comparisons": "Paired AD->AF and AF->AE gate routes and CA/raw/WA/OA transitions; report R-known remaining routing failures. No model/weight choice from observed scores.",
+    "source_overlap_limit": "Keep all512 source reference rows. Existing May58 andQUIC1 perseed exact TRAIN-input overlaps remain disclosed; IDs are disjoint but input representations are not. Any nonoverlap subset is descriptive, not a leakage cure or new holdout.",
+    "no_finaltest_or_adoption": true
+  },
+  "registration": "Root freezes exact design and training plan source hashes before the three fixed fits. This is execution registration under existing authorization, not a new user permission request.",
+  "sources_sha256": {
+    "experiments/2026-10-04_domain_coverage/design.json": "ffad32e6e32cd9cd7e75323a09a05eee8e0dadc835a15127075b59550ea46c65",
+    "experiments/2026-10-04_domain_coverage/training_plan.json": "c6e0550aaf728f3c974508ddbe827dd5bccedb0e59c9c6618f85ee2e927b867d",
+    "experiments/2026-10-04_domain_coverage/runs/prepared_training_plan.json": "047106a71fe78770fcbfc4d72cf5c0356435253ac2a6ad58f35d9e9b437b0582",
+    "experiments/2026-10-04_domain_coverage/runs/summary.json": "1570ed09587c4a5e3beebc8d1f510e48b57b3e07d9a91d6c6e583992ba78917e",
+    "experiments/2026-10-04_domain_coverage/decision.json": "0434842f0b3990dc312dabbfe7962f4dd9f95a8f12bf907ee65878c50b6e5d40",
+    "experiments/2026-10-04_domain_selector/design.json": "7be9d32e526092713c6ac9f28cbd5eb600b9e93fab96be5285990e7463c8903d",
+    "experiments/2026-10-04_domain_selector/decision.json": "a9d53b258b069e5992501dec1d332fab974a44a915726eb284162dcb04817e28"
+  },
+  "not_executed": {
+    "new_AF_gate_fits": 0,
+    "new_AF_model_forwards": 0
+  }
+}

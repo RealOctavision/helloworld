@@ -1,0 +1,119 @@
+{
+  "rows": [
+    {
+      "track": "first30_no_ipt",
+      "version": "new",
+      "rows": 4096,
+      "reference_agreement": 1.0,
+      "mismatches": 0,
+      "mismatch_offsets": [],
+      "cpu_seconds": 0.39085891598369926,
+      "flows_per_second": 10479.484623476834,
+      "single_flow_cpu_median_ms": 0.6375625380314887,
+      "single_flow_cpu_p95_ms": 1.005233736941591,
+      "single_flow_repetitions": 32,
+      "no_ipt_counterfactual_exact": true
+    },
+    {
+      "track": "first30_no_ipt",
+      "version": "legacy",
+      "rows": 4096,
+      "reference_agreement": 1.0,
+      "mismatches": 0,
+      "mismatch_offsets": [],
+      "cpu_seconds": 0.3640997080365196,
+      "flows_per_second": 11249.665708573342,
+      "single_flow_cpu_median_ms": 0.6496250280179083,
+      "single_flow_cpu_p95_ms": 1.0542770440224558,
+      "single_flow_repetitions": 32,
+      "no_ipt_counterfactual_exact": true
+    },
+    {
+      "track": "whole_flow_no_ipt",
+      "version": "new",
+      "rows": 4096,
+      "reference_agreement": 1.0,
+      "mismatches": 0,
+      "mismatch_offsets": [],
+      "cpu_seconds": 0.955769875086844,
+      "flows_per_second": 4285.550430879427,
+      "single_flow_cpu_median_ms": 3.847375453915447,
+      "single_flow_cpu_p95_ms": 4.0808793099131435,
+      "single_flow_repetitions": 32,
+      "no_ipt_counterfactual_exact": true
+    },
+    {
+      "track": "whole_flow_no_ipt",
+      "version": "legacy",
+      "rows": 4096,
+      "reference_agreement": 1.0,
+      "mismatches": 0,
+      "mismatch_offsets": [],
+      "cpu_seconds": 0.7802518750540912,
+      "flows_per_second": 5249.586871823978,
+      "single_flow_cpu_median_ms": 3.060187038499862,
+      "single_flow_cpu_p95_ms": 3.2408793980721384,
+      "single_flow_repetitions": 32,
+      "no_ipt_counterfactual_exact": true
+    },
+    {
+      "track": "first30_with_ipt",
+      "version": "new",
+      "rows": 4096,
+      "reference_agreement": 1.0,
+      "mismatches": 0,
+      "mismatch_offsets": [],
+      "cpu_seconds": 0.3898794580018148,
+      "flows_per_second": 10505.811260209905,
+      "single_flow_cpu_median_ms": 0.8039795211516321,
+      "single_flow_cpu_p95_ms": 0.8928957919124514,
+      "single_flow_repetitions": 32
+    },
+    {
+      "track": "first30_with_ipt",
+      "version": "legacy",
+      "rows": 4096,
+      "reference_agreement": 1.0,
+      "mismatches": 0,
+      "mismatch_offsets": [],
+      "cpu_seconds": 0.3620697919977829,
+      "flows_per_second": 11312.736081625615,
+      "single_flow_cpu_median_ms": 0.7610829779878259,
+      "single_flow_cpu_p95_ms": 0.8626105729490519,
+      "single_flow_repetitions": 32
+    },
+    {
+      "track": "whole_flow_with_ipt",
+      "version": "new",
+      "rows": 4096,
+      "reference_agreement": 1.0,
+      "mismatches": 0,
+      "mismatch_offsets": [],
+      "cpu_seconds": 0.9240265419939533,
+      "flows_per_second": 4432.773101042377,
+      "single_flow_cpu_median_ms": 4.139166499953717,
+      "single_flow_cpu_p95_ms": 4.3071186053566635,
+      "single_flow_repetitions": 32
+    },
+    {
+      "track": "whole_flow_with_ipt",
+      "version": "legacy",
+      "rows": 4096,
+      "reference_agreement": 0.999755859375,
+      "mismatches": 1,
+      "mismatch_offsets": [
+        3560
+      ],
+      "cpu_seconds": 0.8010957500664517,
+      "flows_per_second": 5112.996791782047,
+      "single_flow_cpu_median_ms": 3.2839165651239455,
+      "single_flow_cpu_p95_ms": 3.6412081215530634,
+      "single_flow_repetitions": 32
+    }
+  ],
+  "device": "cpu",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "torch": "2.14.0",
+  "data": "first4096 fixed M novel-pattern confirmation rows, exact IDs/PPI/flowstats matched to local public source; no fitting",
+  "note": "CPU versus recovered Colab GPU predictions; investigate any prediction mismatch before release. Timing is a local batch measurement, not end-to-end network latency."
+}

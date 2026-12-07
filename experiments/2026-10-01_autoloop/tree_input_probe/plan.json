@@ -1,0 +1,39 @@
+{
+  "models": [
+    "statistics",
+    "packet_and_statistics"
+  ],
+  "seed": 42,
+  "budget": 1000,
+  "parameters": {
+    "learning_rate": 0.1,
+    "max_iter": 200,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 20,
+    "l2_regularization": 1.0,
+    "early_stopping": true,
+    "scoring": "loss",
+    "n_iter_no_change": 20,
+    "random_state": 42,
+    "categorical_features": null
+  },
+  "feature_counts": [
+    16,
+    106
+  ],
+  "device": "cpu",
+  "threads": 2,
+  "sklearn_version": "1.9.1",
+  "data_sha256": {
+    "train_seed42.npz": "98aaf386285f33474a346c537998f9650de673cf15e260164b982183504bb315",
+    "validation.npz": "4b271a7d9f62b0439094f1a1fd889bf37d0aef93a735054fd7a24b31f1c2e844"
+  },
+  "source_sha256": {
+    "run_tree_input_probe.py": "417c1fefcf66cc6670c26c8c3adb2ab55455bca7b7c385ca6f11f8c9893fc10d",
+    "runner.py": "1628dce4089efd67b3f6fa9bf6b749e90dc04183d8388b7ede8549a39448f9b6",
+    "pilot_train.py": "57c140c8f494a54f8d029aab7b133c4f6306ceeee3b8e139c6e9b3e97110c6f6"
+  },
+  "selection": "Same histogram gradient boosting classifier and January rows; February logloss early stopping; evaluate returned estimator",
+  "interpretation": "Changes only tree input representation within this pair. Different learner from earlier LightGBM M0, so no isolated input-effect comparison against that older model.",
+  "limits": "One seed and one budget; exploratory February result; packet features contain only observed IPT/DIR/SIZE, no SNI or IDs."
+}

@@ -1,0 +1,22 @@
+{
+  "status": "source_transfer_prepared_not_executed",
+  "design_sha256": "bfd67cbc03a854e85f65f2e1ca0b0f5debb3d6f50c8142488c8e02a095589cca",
+  "runner_sha256": "9f9062d75a89e6ff931bdca94236abedcc0d16cb73636948ad34247ac094adeb",
+  "controller_sha256": "3e49d70caa32f6773df723b55ce358a2d61ccd01466722e8ae754d292610cb38",
+  "preflight_only_bundle": true,
+  "builder_sha256": "c3d49b2e81283980d9f0c247749615728341c2b7dcdd228fcf0eed4e41e40fa3",
+  "payload_sha256": "9a960df30ca49b4d620417d1d42023f0b668ffa392037d05ef2a51cf51a9e130",
+  "payload_bytes": 89932,
+  "compressed_bytes": 19350,
+  "colab_cell_sha256": "bb58a76bba38a1e2fad345733908de7afce9fdab66cbbc84abcfaa59e474d5c1",
+  "colab_transfer_html_sha256": "660d40cc8a2f37b1bd81b3f2b8442c2afd1b703f347df1ecdbb06511dc86f887",
+  "existing_remote_dependency_sha256": {
+    "O_development/run_cloud_development.py": "2b836242947e69ead5745c90188012f2f6f3324d229c00ae2cc6d3f30761a6b1",
+    "O_development/controller_deadline.cjs": "38be3941bd933f457eac3e794e93c21e593e6c196791c7906ac69a50112eec5b",
+    "preflight_capture/plan.json": "8f9aba3b0061ab7205e89c8a69980aed2ffb12f5c470f630881793c930b49227",
+    "run_cloud_preflight.py": "2c1c31ee479ba991922240f384ecf7241c29097b40eae5a4d0c037fc46c5e7b4",
+    "sandbox_cdp_smoke_v2.cjs": "daa3d48e5effd23585c5e5ce75fa55aaf74fdfeaad3b5c7fb7600359e577bf5f"
+  },
+  "new_capture_attempts": 0,
+  "model_forwards": 0
+}

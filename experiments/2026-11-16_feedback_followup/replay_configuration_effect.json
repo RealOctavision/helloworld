@@ -1,0 +1,31 @@
+{
+  "initial": "first30_no_ipt",
+  "final": "whole_flow_with_ipt",
+  "scope": "fixed historical predictions of the actual replay configuration; differences include time information and model design",
+  "cohorts": {
+    "natural_confirmation": {
+      "rows": 3141375,
+      "wrong_to_right": 89257,
+      "right_to_wrong": 45430,
+      "both_right": 2825765,
+      "both_wrong": 180923,
+      "initial_f1": 0.8548516450090907,
+      "final_f1": 0.8830210838110732,
+      "initial_share_tv": 0.020046635629302468,
+      "final_share_tv": 0.011938402769487884,
+      "net_correct": 43827
+    },
+    "confirmation": {
+      "rows": 3988457,
+      "wrong_to_right": 112864,
+      "right_to_wrong": 57794,
+      "both_right": 3611344,
+      "both_wrong": 206455,
+      "initial_f1": 0.8669983175130087,
+      "final_f1": 0.894755430026016,
+      "initial_share_tv": 0.016243875764487388,
+      "final_share_tv": 0.009222614158808784,
+      "net_correct": 55070
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "bootstrap": 2000,
+  "domains": [
+    "school_full",
+    "historical_common"
+  ],
+  "sample_unit": "recorded calendar day",
+  "days_sampled_with_replacement": true,
+  "conditional_on_observed_months_and_fixed_training_seeds": true,
+  "procedure": "recompute each seed's F1 on pooled resampled day confusions; then average paired differences over five seeds",
+  "inference_interval": "unadjusted exploratory paired day percentile 95%; not a five-seed or external-environment interval",
+  "class_order": [
+    "youtube",
+    "instagram",
+    "tiktok",
+    "snapchat",
+    "spotify",
+    "discord",
+    "google-www",
+    "google-play",
+    "google-services",
+    "google-gstatic",
+    "google-usercontent",
+    "google-authentication",
+    "google-fonts",
+    "google-drive",
+    "google-docs",
+    "google-translate",
+    "google-ads",
+    "google-safebrowsing",
+    "google-imasdk",
+    "google-calendar"
+  ],
+  "official_kpi": "4월 school_full natural Macro-F1, 5-seed mean M2 - B_oldKD <= 2pp AND 695593 / deployed student parameters >= 5; May secondary"
+}

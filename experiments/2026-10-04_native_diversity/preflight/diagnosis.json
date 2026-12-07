@@ -1,0 +1,13 @@
+{
+  "status": "excluded_controller_shutdown_timeout",
+  "capture_sessions_attempted": 1,
+  "remaining_not_attempted": 3,
+  "HTTP3_root_status": 200,
+  "observed_ms": 10001.842,
+  "captured": 37651,
+  "dropped": 0,
+  "fetch_acknowledged": 128,
+  "error": "Graceful browser shutdown timed out; SIGKILL; truncated NetLog",
+  "next_change": "Only browser-close wait3s to10s; no model outputs used",
+  "next_plan": "experiments/2026-10-04_native_diversity/preflight_shutdown10/plan.json"
+}

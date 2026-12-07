@@ -1,0 +1,11 @@
+{
+  "original_forward_exact": true,
+  "independent_numpy_pool_error": 0.0,
+  "CPU_MPS_feature_max_error": 2.47955322265625e-05,
+  "coalescence_padding_empty_groups_segments_verified": true,
+  "shuffled_multisets_and_presence_preserved": true,
+  "frozen_parameters_and_eval_mode": true,
+  "two_epoch_head_seconds": 0.041969708050601184,
+  "initial_head_error": 1.9073486328125e-05,
+  "no_target_data_read": true
+}

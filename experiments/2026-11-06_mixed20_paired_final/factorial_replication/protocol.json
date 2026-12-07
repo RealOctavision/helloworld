@@ -1,0 +1,75 @@
+{
+  "batch_size": 128,
+  "epochs": 50,
+  "warmup": 5,
+  "updates": 1600,
+  "optimizer": "AdamW lr=.003 wd=.0001; 5-epoch linear warmup then cosine to zero; FP32",
+  "kd": "0.5 ground-truth CE + 0.5 KL(teacher||student), T=1, no augmentation/no unlabeled flows",
+  "initialization": "torch manual_seed(10000 + seed); identical per seed across all arms",
+  "order": "randperm with generator seed*100000+zero-based epoch; last partial batch 32",
+  "selection": "February natural Macro-F1, lower GT CE, then earlier epoch. Exactly 50 completed epochs per fit.",
+  "model": "8D size embeddings + log IPT + direction, shared 3x masked 3-wide ReLU CNN 32/64/64; readout 256\u219264\u219220",
+  "parameters": 49308,
+  "utc": "2026-11-06T15:25:31.013113+00:00",
+  "seeds": [
+    206,
+    207,
+    208,
+    209,
+    210
+  ],
+  "arms": [
+    "A_CE",
+    "A_oldKD",
+    "B_CE",
+    "B_oldKD"
+  ],
+  "input_source": {
+    "206": {
+      "source": "2a0b25f52bc9bd210f7345d51134c270804d5075fb70cb7cf1a47f9794c54f92",
+      "checkpoint": "684cef7986d3b48f31e56b06e63cf269d94268950eea0a1d390b5bb2f7a52a6b",
+      "logits": "048d0f4f73de1700e5e3fe86a6b7b89968989e8a33963a5b15bbc3f8b236a8aa",
+      "joined_train": "3786b762011dacd3daf4af7324d0faf459e3752def24fbea1037f0946a375c6c"
+    },
+    "207": {
+      "source": "1bf2c1045d348714e759f76d54e104bf8e9181dbaf671c0df93f92f549328f63",
+      "checkpoint": "1066e0c1ea8087355ef93da4e3b33d7bf7a769639ff5d361e00818eb262919e6",
+      "logits": "8660cdf1a11eba8a3edbc76d383a3ebbbf863845e8328c3b0a3863a5e8f8a1e9",
+      "joined_train": "5a4a5fd521411b88f38fc97fa3083b564db0c2d00cf0fea3b788d12de7cf385c"
+    },
+    "208": {
+      "source": "e1ef5217d4205a42d17b9792f9796e776b76253aaf95027fbf30a4fc707c5b94",
+      "checkpoint": "8c86c2bba8d73d908cf3a8ceb824b5f5fab71ca57b570f7460ffc37228f0f5e0",
+      "logits": "db0fcf88dd1e33067a7f8a7fc29329f60099197d1a82f36ea09a96f2a19da331",
+      "joined_train": "2cacb3fd09e9426fe998ed96109e577955e9c17d817497464c3b0e464486b492"
+    },
+    "209": {
+      "source": "2a4110b3abe156caf2dac2cc67cbfbd68d9b3e0a5dc4074c96f419464a00f8a0",
+      "checkpoint": "fb3d47836b0d432a590693854e5c43877f083cbd421f38e69eeb90299b1fefc3",
+      "logits": "196e978a70eef6f88a8b94dbabe2922c6b43db78d3682cd4fc08174e22120d9b",
+      "joined_train": "95fcb8803c70731312e6323cd16a82461c0c7b3bde1875e533acb697d25568d3"
+    },
+    "210": {
+      "source": "a12b3a61506cf3e83b41dc18b570885f8ceb4086de0fd4ab713fb611f9ca62f1",
+      "checkpoint": "e79b7935da72d2673829990f1e4703916c1d8bce2b9cdd5c23543fbfd956ac92",
+      "logits": "afd15749c1438eabe1f497add88503758d408210ccc539056fea1507e64c873f",
+      "joined_train": "7d24162b7e7e282fa7fb047445ecfbc8c8f3f017c2e875064cbf3c603efce81a"
+    }
+  },
+  "source_m2_lock": "768b2fd0c0f3cf2b11351445b486c690f578706340b5b578cb84ba0672366bcd",
+  "original_primary": "b559eab54afd918c56a740fca28c0bcd5f504f98e3ac0c4e5b508e56c194dd0f",
+  "code_sha256": {
+    "model.py": "4b59d6ccb9fa7837f4ec4d73a1ba75701ab72d365635d8bf49539d07ce7b96db",
+    "fit.py": "dd0d4e026671c6c2dd33440ddb146182b218815f39939daf1c58b9f024863f7b",
+    "freeze.py": "a6bd51c7a588775c0f4d891d92bc98a9f6722d3dd84aa92f3076678385b2e55f"
+  },
+  "inputs": {
+    "google_included20_validation.npz": "f84c3874040dfb8ed57a2039429901bdb7336f493e36593d684ea26a63dbf49b",
+    "google_included20_s210.npz": "7d24162b7e7e282fa7fb047445ecfbc8c8f3f017c2e875064cbf3c603efce81a",
+    "google_included20_s207.npz": "5a4a5fd521411b88f38fc97fa3083b564db0c2d00cf0fea3b788d12de7cf385c",
+    "google_included20_s206.npz": "3786b762011dacd3daf4af7324d0faf459e3752def24fbea1037f0946a375c6c",
+    "google_included20_s208.npz": "2cacb3fd09e9426fe998ed96109e577955e9c17d817497464c3b0e464486b492",
+    "google_included20_s209.npz": "95fcb8803c70731312e6323cd16a82461c0c7b3bde1875e533acb697d25568d3"
+  },
+  "scope": "Requested 2x2 replication, after 201\u2013205 experiment. Same full fitness implementation and original primary school Apr/May rows. Evaluate all 20 runs only after checkpoint lock; no recipe search. Report 4 simple effects (B minus A within each CE/KD, KD minus CE within each A/B), factorial interaction and marginal effects, per-seed results, crossed seed/date intervals, separately from the original 201\u2013205. Local CPU M2 and distinct training IDs change together; without claiming a pure seed/hardware effect."
+}

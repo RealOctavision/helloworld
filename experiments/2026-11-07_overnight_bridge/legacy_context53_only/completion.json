@@ -1,0 +1,26 @@
+{
+  "posthoc_readout": true,
+  "candidate_selection": false,
+  "rows": 163441,
+  "seeds": [
+    501,
+    502
+  ],
+  "sha_original_guard": "dc65e44fcb8d763944bb1bb3c1c41460731a5527bd0c30c7a8044329a0682ede",
+  "sha_cutoff_1p5": "eec7348d48ab4ef72648ebfda98d25db6d0e6e5a41fb0c5172bce9ce3e19de29",
+  "primary_family_unedited": true,
+  "programs": {
+    "packet_teacher.py": "0a0b97c5e2ff2437107498ffedff6695343de91e7fce51e4ebcefb96e2487741",
+    "context_join.py": "e06e1fb6b73125b186d1af5f5968cad338e48900db8b26c877429bb379c0ec95",
+    "assess.py": "a671533122ffa26ae455f9ec8b21ead10d631d4d4abb74c92b2c25549fc6ed33"
+  },
+  "outputs": {
+    "ppi_s501.json": "02d9ac3446acd7abf5cee8d4363ad62464b3da7507207be591e41b46b87e5cdf",
+    "ppi_s502.json": "31e9f2345ba579ad448f134b63f73541475a7251756b0942a09a13394440d351",
+    "join_receipt.json": "6f06397fbd217d9fc54a1e96a7a58c5e9f68acb04df70d7bd68bfcb2b1ffa56b",
+    "scores.csv": "2126fe85ca70942a762aaf6581e0186d34d6a1878d6d4f0ec1fa13547117c686",
+    "coverage.csv": "cb53d774e85da910ba2c7c9dfed61dbe4c4fca3679a6bd12b712fceac9460810",
+    "fp_by_source.csv": "8eba01fb62c84ce21f0e3d430b5c642c12f45185ae8703970373e8a15a87c459",
+    "paired_intervals.csv": "9694d6d64a4ce10909abc4a26944247c4f83d89cad90371c1f6942792595c017"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "status": "registered_before_capture",
+  "registered_utc": "2026-10-03T14:41:52.774966+00:00",
+  "purpose": "Check an additional outside20 endpoint for bounded certifiedHTTP3 input admission only; no model readout or data selection by model scores. This preflight stays excluded from subsequent training/development.",
+  "image_id": "sha256:394c5c2679ea2a2092e90e6edb07263209d6988064fbb8f2623bf993a1fc57b3",
+  "max_capture_packets": 40000,
+  "controller_sha256": {
+    "experiments/2026-10-03_document_probe/controller.cjs": "75cf9a4b599762c1c750f4a1b343969e74fdd44c8ba97f0dab23341ecb22909d"
+  },
+  "outside_label_basis": "Bing is outside the frozen20 endpoint labels; require exact controlled www.bing.com host, valid certificate, confirmedHTTP3, unique tuple and empty frozen domain mapping.",
+  "sessions": [
+    {
+      "id": "preflight_bing_1",
+      "split": "preflight",
+      "service": "bing",
+      "known": false,
+      "workload": "document_only",
+      "url": "https://www.bing.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "mode": "document_only",
+      "observation_ms": 10000
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "completed_epochs": 12,
+  "saved_best_epoch": 6,
+  "saved_encoder_finite": true,
+  "saved_gem_exponents": {
+    "cnn_ppi_global_pool.0.p": [
+      6.7403178215026855
+    ]
+  },
+  "limitation": "Saved best checkpoint only; the terminal failing parameters, inputs and gradients were not saved."
+}

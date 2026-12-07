@@ -1,0 +1,83 @@
+{
+  "cohort": "already examined original M reference",
+  "rows": 4327793,
+  "all_mux_positive": 401285,
+  "all_mux_positive_pct": 9.272278041024604,
+  "services": {
+    "usercentrics": {
+      "rows": 1328,
+      "wrong_rows": 693,
+      "wrong_mux_positive": 53,
+      "wrong_mux_positive_pct": 7.6479076479076475,
+      "correct_rows": 635,
+      "correct_mux_positive": 65,
+      "correct_mux_positive_pct": 10.236220472440944
+    },
+    "google-imasdk": {
+      "rows": 4929,
+      "wrong_rows": 2531,
+      "wrong_mux_positive": 292,
+      "wrong_mux_positive_pct": 11.53694192018965,
+      "correct_rows": 2398,
+      "correct_mux_positive": 189,
+      "correct_mux_positive_pct": 7.8815679733110935
+    },
+    "google-drive": {
+      "rows": 3783,
+      "wrong_rows": 1870,
+      "wrong_mux_positive": 406,
+      "wrong_mux_positive_pct": 21.711229946524064,
+      "correct_rows": 1913,
+      "correct_mux_positive": 58,
+      "correct_mux_positive_pct": 3.0318870883429168
+    },
+    "facebook-messenger": {
+      "rows": 598,
+      "wrong_rows": 235,
+      "wrong_mux_positive": 48,
+      "wrong_mux_positive_pct": 20.425531914893615,
+      "correct_rows": 363,
+      "correct_mux_positive": 17,
+      "correct_mux_positive_pct": 4.683195592286501
+    },
+    "google-translate": {
+      "rows": 6641,
+      "wrong_rows": 2312,
+      "wrong_mux_positive": 361,
+      "wrong_mux_positive_pct": 15.614186851211073,
+      "correct_rows": 4329,
+      "correct_mux_positive": 239,
+      "correct_mux_positive_pct": 5.520905520905521
+    },
+    "joinhoney": {
+      "rows": 355,
+      "wrong_rows": 103,
+      "wrong_mux_positive": 7,
+      "wrong_mux_positive_pct": 6.796116504854369,
+      "correct_rows": 252,
+      "correct_mux_positive": 25,
+      "correct_mux_positive_pct": 9.920634920634921
+    },
+    "google-docs": {
+      "rows": 5249,
+      "wrong_rows": 1790,
+      "wrong_mux_positive": 494,
+      "wrong_mux_positive_pct": 27.59776536312849,
+      "correct_rows": 3459,
+      "correct_mux_positive": 144,
+      "correct_mux_positive_pct": 4.163052905464007
+    },
+    "google-fonts": {
+      "rows": 71543,
+      "wrong_rows": 16197,
+      "wrong_mux_positive": 2607,
+      "wrong_mux_positive_pct": 16.095573254306352,
+      "correct_rows": 55346,
+      "correct_mux_positive": 5041,
+      "correct_mux_positive_pct": 9.10815596429733
+    }
+  },
+  "used_for_prediction": false,
+  "warning": "Extractor-defined counter; current code consults SNI and CID relationships. Not evidence of HTTP/3 stream coalescing or a causal explanation.",
+  "elapsed": 80.77032479201443
+}

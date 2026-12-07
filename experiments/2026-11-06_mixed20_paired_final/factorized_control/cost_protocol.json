@@ -1,0 +1,16 @@
+{
+  "validation_ids_sha256": "1906015330828306c535c4d0fd9104484b7d894d444ba7ac5cd38c1433fa22c9",
+  "validation_samples": 128,
+  "warmup": 128,
+  "iterations_per_run": 1000,
+  "workload": "resident torch.Tensor; includes model input transform + network forward; excludes disk, packet arrival and process startup. Concurrent host activity may affect wall times.",
+  "device": "cpu",
+  "precision": "float32",
+  "batch": 1,
+  "threads": 1,
+  "interop_threads": 1,
+  "nnpack": false,
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "torch": "2.14.0",
+  "size": "Each compact checkpoint is directly deployable; M2 package reserializes only the original deployable state and architecture."
+}

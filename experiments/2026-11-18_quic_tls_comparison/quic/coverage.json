@@ -1,0 +1,15 @@
+{
+  "absent_from_split": {
+    "train": [],
+    "val": [
+      "uber"
+    ],
+    "test": []
+  },
+  "raw_ppi_shape": [
+    3,
+    30
+  ],
+  "raw_enum_values_outside_training": [],
+  "published_services_outside_training": []
+}

@@ -1,0 +1,270 @@
+{
+  "stage": "Q_browser_preflight",
+  "status": "registered_before_any_Q_browser_capture",
+  "created_utc": "2026-10-03T21:13:05.361513+00:00",
+  "question": "Can two originalknownservicesabsentfromnativeadaptation be captured/labeled withthefixedbrowserinputcontract?",
+  "sessions": [
+    {
+      "id": "Q_browser_preflight_google-www_document_only_1",
+      "session_id": "Q_browser_preflight_google-www_document_only_1",
+      "split": "preflight",
+      "service": "google-www",
+      "known": true,
+      "expected_class_index": 8,
+      "url": "https://www.google.com/",
+      "host": "www.google.com",
+      "mode": "document_only",
+      "workload": "document_only",
+      "observation_ms": 10000,
+      "model_inference_permitted": false,
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "www.google.com",
+        "raw_candidates": [
+          "google-background",
+          "google-www"
+        ],
+        "matches": [
+          {
+            "tag": "google-www",
+            "category": "Other services and APIs",
+            "pattern": "www.google.com"
+          },
+          {
+            "tag": "google-background",
+            "category": "default",
+            "pattern": "*.google.com"
+          }
+        ],
+        "service_candidates": [
+          "google-www"
+        ],
+        "background_candidates": [
+          "google-background"
+        ],
+        "resolved_tag": "google-www",
+        "status": "unique_explicit_service"
+      }
+    },
+    {
+      "id": "Q_browser_preflight_google-www_fullpage_1",
+      "session_id": "Q_browser_preflight_google-www_fullpage_1",
+      "split": "preflight",
+      "service": "google-www",
+      "known": true,
+      "expected_class_index": 8,
+      "url": "https://www.google.com/",
+      "host": "www.google.com",
+      "mode": "fullpage",
+      "workload": "homepage",
+      "observation_ms": 10000,
+      "model_inference_permitted": false,
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "www.google.com",
+        "raw_candidates": [
+          "google-background",
+          "google-www"
+        ],
+        "matches": [
+          {
+            "tag": "google-www",
+            "category": "Other services and APIs",
+            "pattern": "www.google.com"
+          },
+          {
+            "tag": "google-background",
+            "category": "default",
+            "pattern": "*.google.com"
+          }
+        ],
+        "service_candidates": [
+          "google-www"
+        ],
+        "background_candidates": [
+          "google-background"
+        ],
+        "resolved_tag": "google-www",
+        "status": "unique_explicit_service"
+      }
+    },
+    {
+      "id": "Q_browser_preflight_youtube_document_only_1",
+      "session_id": "Q_browser_preflight_youtube_document_only_1",
+      "split": "preflight",
+      "service": "youtube",
+      "known": true,
+      "expected_class_index": 1,
+      "url": "https://www.youtube.com/",
+      "host": "www.youtube.com",
+      "mode": "document_only",
+      "workload": "document_only",
+      "observation_ms": 10000,
+      "model_inference_permitted": false,
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "www.youtube.com",
+        "raw_candidates": [
+          "youtube"
+        ],
+        "matches": [
+          {
+            "tag": "youtube",
+            "category": "Streaming media",
+            "pattern": "*.youtube.com"
+          }
+        ],
+        "service_candidates": [
+          "youtube"
+        ],
+        "background_candidates": [],
+        "resolved_tag": "youtube",
+        "status": "unique_explicit_service"
+      }
+    },
+    {
+      "id": "Q_browser_preflight_youtube_fullpage_1",
+      "session_id": "Q_browser_preflight_youtube_fullpage_1",
+      "split": "preflight",
+      "service": "youtube",
+      "known": true,
+      "expected_class_index": 1,
+      "url": "https://www.youtube.com/",
+      "host": "www.youtube.com",
+      "mode": "fullpage",
+      "workload": "homepage",
+      "observation_ms": 10000,
+      "model_inference_permitted": false,
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "www.youtube.com",
+        "raw_candidates": [
+          "youtube"
+        ],
+        "matches": [
+          {
+            "tag": "youtube",
+            "category": "Streaming media",
+            "pattern": "*.youtube.com"
+          }
+        ],
+        "service_candidates": [
+          "youtube"
+        ],
+        "background_candidates": [],
+        "resolved_tag": "youtube",
+        "status": "unique_explicit_service"
+      }
+    },
+    {
+      "id": "Q_browser_preflight_facebook-web_document_only_1",
+      "session_id": "Q_browser_preflight_facebook-web_document_only_1",
+      "split": "preflight",
+      "service": "facebook-web",
+      "known": true,
+      "expected_class_index": 16,
+      "url": "https://www.facebook.com/",
+      "host": "www.facebook.com",
+      "mode": "document_only",
+      "workload": "document_only",
+      "observation_ms": 10000,
+      "model_inference_permitted": false,
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "www.facebook.com",
+        "raw_candidates": [
+          "facebook-background",
+          "facebook-web"
+        ],
+        "matches": [
+          {
+            "tag": "facebook-web",
+            "category": "Social",
+            "pattern": "www.facebook.com"
+          },
+          {
+            "tag": "facebook-background",
+            "category": "default",
+            "pattern": "*.facebook.com"
+          }
+        ],
+        "service_candidates": [
+          "facebook-web"
+        ],
+        "background_candidates": [
+          "facebook-background"
+        ],
+        "resolved_tag": "facebook-web",
+        "status": "unique_explicit_service"
+      }
+    },
+    {
+      "id": "Q_browser_preflight_facebook-web_fullpage_1",
+      "session_id": "Q_browser_preflight_facebook-web_fullpage_1",
+      "split": "preflight",
+      "service": "facebook-web",
+      "known": true,
+      "expected_class_index": 16,
+      "url": "https://www.facebook.com/",
+      "host": "www.facebook.com",
+      "mode": "fullpage",
+      "workload": "homepage",
+      "observation_ms": 10000,
+      "model_inference_permitted": false,
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "www.facebook.com",
+        "raw_candidates": [
+          "facebook-background",
+          "facebook-web"
+        ],
+        "matches": [
+          {
+            "tag": "facebook-web",
+            "category": "Social",
+            "pattern": "www.facebook.com"
+          },
+          {
+            "tag": "facebook-background",
+            "category": "default",
+            "pattern": "*.facebook.com"
+          }
+        ],
+        "service_candidates": [
+          "facebook-web"
+        ],
+        "background_candidates": [
+          "facebook-background"
+        ],
+        "resolved_tag": "facebook-web",
+        "status": "unique_explicit_service"
+      }
+    }
+  ],
+  "controller_sha256": "38be3941bd933f457eac3e794e93c21e593e6c196791c7906ac69a50112eec5b",
+  "label_contract_version": "Q_explicit_service_before_background_v1",
+  "cohort_role": "preflight_only",
+  "all_preflight_excluded_from": [
+    "train",
+    "development",
+    "finaltest"
+  ],
+  "attempts_per_cell": 1,
+  "model_inference_permitted": false,
+  "new_model_forwards": 0,
+  "new_fits": 0,
+  "calibrations": 0,
+  "source_inputs_sha256": {
+    "experiments/2026-10-04_independent_environment_development/run_cloud_development.py": "2b836242947e69ead5745c90188012f2f6f3324d229c00ae2cc6d3f30761a6b1",
+    "experiments/2026-10-04_independent_environment_development/controller_deadline.cjs": "38be3941bd933f457eac3e794e93c21e593e6c196791c7906ac69a50112eec5b",
+    "experiments/2026-10-04_independent_environment_probe/prepare_cloud_preflight.py": "c51b99eecd6095a0a0faa2a6d8f67f48446aa4a71ca929e61ce33e7aece01d92",
+    "experiments/2026-10-04_known_endpoint_readiness/label_contract.py": "601885e5239e5d2b6e232f0583c082d5f7d79122b245b54849a6626288babdb5",
+    "experiments/2026-10-04_known_endpoint_readiness/design.json": "c36a8385f212d754c21b4a1894cf0c08f6ed71f92f6b9cf64fec62aa2225dda4",
+    "experiments/2026-10-04_known_endpoint_readiness/readout.json": "c5e36cd75993eee21c74549c4df8dcac498d03c2d3bbc9808e2e7b88f50731b6",
+    "experiments/2026-10-03_input_contract/frozen_protocol.json": "127d42aff765c0811c0e49ff65a637cfa31b227ef3194ed60273cdc1144521d2",
+    "experiments/2026-10-04_known_endpoint_readiness/run_browser_preflight.py": "199fcd71fc92945e0edf29041ec140f1e97708a515267b86ad5bfcacd14bcb2a"
+  },
+  "admission": "Unchanged exactmain HTTP3/200 verifiedcertificate uniquehost/peer+captureloss/cap/10s+raw500msprefix; separatelyversionedexplicitservicebeforebackground labeling only forQ. Noqualityorperformanceselection.",
+  "next_step": "Ifatleasttwoaddedknownservicespass, registerfreshfixedmodeldevelopmentcohort beforecapture. Nevermodelscoresforthese6feasibilitysessions.",
+  "registered_utc": "2026-10-03T21:15:58.401022+00:00"
+}

@@ -1,0 +1,42 @@
+{
+  "asof": "2026-11-07T00:14:35.145917+00:00",
+  "historical_only": true,
+  "panels": [
+    "XS202504",
+    "XS202505"
+  ],
+  "files": {
+    "RESULTS.md": "4343109beda6691d5cacd4525e442801434ae1bcd4b25c8539f750586cf60126",
+    "PROVENANCE.md": "28cba7dd3b7bcc14e2c69d76b14fb0d98a63af8eb77723ce7cc0df9693680e2d",
+    "CI.md": "a7f6eafdc78925f88827613b44505cdfcbe13f2f43857c522c1f3694d35729a2",
+    "PLAN.md": "554d621f7f441a529ecba31e42e526d192e65f1ccf136b4f04997fd23b004360",
+    "order.json": "01c5d3faf39d34280924cc171616eed6bf57888f8b811f678280011aabcf1529",
+    "purchases.json": "a9e227ee1d57558cb318637a5d67d644f866e198a8c2907cfb557dd0bdcc378f",
+    "scoring.json": "a49ceebf1849095b88c3778d5e5652304a023b42183f77e32095e8522a15c475",
+    "CI.py": "78f9cf093d3bc8f4af63454228ca79f6a8b703914f7f502ca849c45c4567287e",
+    "intervals.csv": "ba72cf0330a408223aafb47f95ae58ca56183eaaf9509a08b5cad33721e809a2",
+    "common.py": "ac04860b70f058bb74031df3b37b6e19b42a3e13c851d8653cdab2d043e7041b",
+    "acquire.py": "2bb4011442f25dc5f16d71b0ff7618292ab1c115e3ef2cbf9ba074950e5f9dd9",
+    "score.py": "8a823f77d7bff03cb4d08fa5c63babfff3c2172098e3ea1340f190beb475eb0c",
+    "service_rows.csv": "ea913008784ab9f1a2c239b83008db3ddd48106e3ea2c74c1741819bbca9c56b",
+    "scores.csv": "e07a2374fbeed21476fbd5916d892e73a287b36c324c09f5bc8ac5577a2099f1"
+  },
+  "gates_passed": 8,
+  "conditions": 8,
+  "positive_draws": 38,
+  "paired_draws": 40,
+  "rows_performed": {
+    "scores": 48,
+    "service_rows": 2544,
+    "intervals": 1344
+  },
+  "may_sensitive_event": {
+    "raw_population_weight": 74.424,
+    "old_fp_count": 1,
+    "new_fp_count_per_salt": 0,
+    "observed_true": 24,
+    "old_new_true_positives": 20,
+    "origin": "default-background",
+    "old_prediction": "joinhoney"
+  }
+}

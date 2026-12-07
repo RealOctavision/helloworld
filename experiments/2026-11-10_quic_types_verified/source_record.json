@@ -1,0 +1,19 @@
+{
+  "source_sha256_current": "6b323c4c53b7c9d0ec9011f895b3c5ba6b35247576e41ef19fe84ab8632810ab",
+  "source_bytes": 3544625537,
+  "current_public_commit": "ee200bcef5ae23648089bbf6c2fad90c3ae6a5b3",
+  "may2025_public_commit": "0798224a3ca875402b7600f19e7610b9737aaf51",
+  "actual_collection_commit": "not disclosed in dataset record",
+  "files": {
+    "sources/202505_QUIC.md": "398d3da2bd4fbdfa846966fe1a3f8b5d4ecd547e351340c2a80ddde444984024",
+    "sources/202505_pstats.cpp": "4257238ed2ce9766f2537d589eb3eb5824deb1a1674f83efcf6f38a5162435b5",
+    "sources/202505_quic.cpp": "dd579dc8863f450dc25644c71220fdad8cb41e7b9a4678650e6c4a590d30a9b0",
+    "sources/202505_quic_parser.cpp": "3f209d32d01d58a26d1edcadb8ec5ff3c6c1e42dfa3e7873e54ae063b8ead349",
+    "sources/202505_quic_parser.hpp": "166976899e7fa61df09cd1b1f0ea906ff7e1070058144b45effa83decdbb874b",
+    "sources/current_pstats.cpp": "4257238ed2ce9766f2537d589eb3eb5824deb1a1674f83efcf6f38a5162435b5",
+    "sources/current_quic.cpp": "1401c3eb9b96c76f4837aff27293bd3b8ff17766f8c3018eb4faaa2e0af4d30f",
+    "sources/current_quic.hpp": "1997239d615fb6341b42fe44b0d9bb39fb54199eea0d09953c15d0c0be896382",
+    "sources/current_quic_parser.cpp": "3f209d32d01d58a26d1edcadb8ec5ff3c6c1e42dfa3e7873e54ae063b8ead349",
+    "sources/current_quic_parser.hpp": "166976899e7fa61df09cd1b1f0ea906ff7e1070058144b45effa83decdbb874b"
+  }
+}

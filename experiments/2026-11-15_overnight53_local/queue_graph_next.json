@@ -1,0 +1,4 @@
+[
+  ["--name","graph_medium10k_with_ipt_s815","--arm","with_ipt","--architecture","packet_graph","--initial","public","--source","medium","--cap","10000","--steps","24000","--eval-every","6000","--lr","0.0005","--device","cpu","--threads","2"],
+  ["--name","graphchrono_medium10k_no_ipt_s815","--arm","no_ipt","--architecture","packet_graph","--graph-mode","chronological","--initial","public","--source","medium","--cap","10000","--steps","24000","--eval-every","6000","--lr","0.0005","--device","cpu","--threads","2"]
+]

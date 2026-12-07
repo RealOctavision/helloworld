@@ -1,0 +1,10 @@
+{
+  "registered_utc": "2026-10-03T19:25:39.049164+00:00",
+  "source_sha256": "daa3d48e5effd23585c5e5ce75fa55aaf74fdfeaad3b5c7fb7600359e577bf5f",
+  "before_execution": true,
+  "why": "v1 lifecyclepassed0 but sandboxbodyread at interactive onlyheading; require complete and substantive body within same4s limit",
+  "public_navigations": 0,
+  "captures": 0,
+  "sandbox_disabling_flags": [],
+  "preserved_prior": "sandbox_cdp_smoke/sandbox_cdp_smoke.json"
+}

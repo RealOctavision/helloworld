@@ -1,0 +1,20 @@
+{
+  "selection": {
+    "rows": 3990508,
+    "ids_sha": "b9c99999a50027c6cd98753cfdb11b4db4b2c7bdcadb025530a1a9357338b9e8",
+    "groups_sha": "e71169fb33b1e47a59cfec06b263c64753f0fa29f18d2e9c67f127f95b06f647"
+  },
+  "confirmation": {
+    "rows": 3988457,
+    "ids_sha": "4c7131a842aaa8591f1027fc5747486cca26546b7f1a326d9b870c374c98446e",
+    "groups_sha": "556b15d85d5da88f95ebcc21f7391eae6ec520e457e0df2ea10167611230462f"
+  },
+  "train30000": {
+    "rows": 1307507,
+    "ids_sha": "fba3f987c5768197707f050596934204670a1bb536c8371c2829d8031e550e69"
+  },
+  "train100000": {
+    "rows": 3388608,
+    "ids_sha": "b91c54979d6e64d2eb02c56a247b8f5786dc15c356954a689cc0f0b35a9b0525"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "files_screened": 33,
+  "files_in_archive": 146,
+  "counts": {
+    "udp_flows": 306,
+    "quic_marked_flows": 46,
+    "quic_short": 34,
+    "nonexact_quic": 1
+  },
+  "kept": 11,
+  "by_app": {
+    "com.android.vending:instant_app_installer": {
+      "flows": 1,
+      "capture_count": 1,
+      "device_count": 1
+    },
+    "com.google.android.youtube": {
+      "flows": 1,
+      "capture_count": 1,
+      "device_count": 1
+    },
+    "com.google.android.youtube.player": {
+      "flows": 1,
+      "capture_count": 1,
+      "device_count": 1
+    },
+    "com.snapchat.android": {
+      "flows": 8,
+      "capture_count": 1,
+      "device_count": 1
+    }
+  },
+  "decision": "No multiclass train/validation/heldout-device split feasible in screened subset; not a statement that all archive QUIC is unusable",
+  "selection": "25 chronologically earliest eligible captures completed, one smallest missing-package representative, plus prior downloaded YouTube representative; 33 total, 16 package-name groups"
+}

@@ -1,0 +1,65 @@
+{
+  "purpose": "Development comparison of non-temporal 10 vs all 16 first30 statistics",
+  "seeds": [
+    701,
+    702
+  ],
+  "train_per_class": 2000,
+  "validation_per_class": 200,
+  "max_rounds": 500,
+  "early_stopping_patience": 30,
+  "selection": "validation Macro-F1, then lower CE, then earlier iteration",
+  "settings": {
+    "objective": "multiclass",
+    "num_class": 20,
+    "metric": "None",
+    "learning_rate": 0.05,
+    "num_leaves": 31,
+    "min_data_in_leaf": 20,
+    "lambda_l2": 1.0,
+    "num_threads": 1,
+    "deterministic": true,
+    "force_col_wise": true,
+    "verbosity": -1
+  },
+  "features": {
+    "no_ipt": [
+      "packet_count",
+      "forward_count",
+      "reverse_count",
+      "direction_changes",
+      "size_mean",
+      "size_std",
+      "size_min",
+      "size_max",
+      "size_sum",
+      "size_median"
+    ],
+    "with_ipt": [
+      "packet_count",
+      "forward_count",
+      "reverse_count",
+      "direction_changes",
+      "size_mean",
+      "size_std",
+      "size_min",
+      "size_max",
+      "size_sum",
+      "size_median",
+      "ipt_mean",
+      "ipt_std",
+      "ipt_min",
+      "ipt_max",
+      "ipt_sum",
+      "ipt_median"
+    ]
+  },
+  "test_scores": "Not calculated; no test inputs loaded",
+  "timing_invariance_check": true,
+  "label_manifest_sha256": "e6faa7e2b0f03bcd29c8a55a7544be6cd0c4e478b7a3fa034baf9af3d0a19261",
+  "code_hashes": {
+    "runner": "8ca9f0408a998fc6b1a9d8fb4199eb7d9a6fbacf2806ff81f8e44696d8eab633",
+    "models": "8e01ad21e877e7c9e54b69eb73f2283ebe1367a7a6392853d0583216dfbd16b1",
+    "training": "e25568e097d4b1d04465123554e3f54c18e971aa6030b51b04bdf336438fc955"
+  }
+}

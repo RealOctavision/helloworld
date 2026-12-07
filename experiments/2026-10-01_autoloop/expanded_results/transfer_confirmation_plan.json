@@ -1,0 +1,42 @@
+{
+  "configs": [
+    {
+      "name": "Transfer_public_control",
+      "model": "M2",
+      "seed": 42,
+      "budget": 200,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null,
+      "tap": "pooled",
+      "bn_freeze": true,
+      "bn_affine_freeze": false,
+      "schedule": "cosine",
+      "freeze": "none",
+      "max_epochs": 120,
+      "patience": 20,
+      "batch": 256
+    },
+    {
+      "name": "Transfer_P_domain_public",
+      "model": "M2",
+      "seed": 42,
+      "budget": 200,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null,
+      "tap": "pooled",
+      "bn_freeze": true,
+      "bn_affine_freeze": false,
+      "schedule": "cosine",
+      "freeze": "none",
+      "max_epochs": 120,
+      "patience": 20,
+      "batch": 256,
+      "encoder_path": "/content/quic_autoloop_20261001/expanded/pretraining/P_domain_public/encoder.pt"
+    }
+  ],
+  "reason": "Confirm strongest February transfer against matched public initialization"
+}

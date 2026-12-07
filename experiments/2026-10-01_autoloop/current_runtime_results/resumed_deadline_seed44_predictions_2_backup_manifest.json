@@ -1,0 +1,53 @@
+{
+  "part": "deadline_seed44_predictions_2",
+  "bytes": 4737487,
+  "sha256": "8346d6bed0ee0a066100220e7684cdaaf695b92115bc2386e1e27094a52270da",
+  "files": {
+    "code/run_deadline_teacher_seed_confirmation.py": {
+      "bytes": 12945,
+      "sha256": "4a72a3a99b27e2f7c1858287b22ca7cd246f44331f1827de51718ca592ea4337"
+    },
+    "deadline_teacher_seed_confirmation/plan.json": {
+      "bytes": 144485,
+      "sha256": "7463c9c7121e40055d6f9e19e4705b6ac2047d452eea5e6765912551bc9936dc"
+    },
+    "deadline_teacher_seed_confirmation/seed44/Deadline_teacher_1000ms/202503/metrics.json": {
+      "bytes": 36123,
+      "sha256": "db7a4cec7af722f53e115058f842ace0a05c7c468a2e213df479db0a80d2664f"
+    },
+    "deadline_teacher_seed_confirmation/seed44/Deadline_teacher_1000ms/202503/predictions.npz": {
+      "bytes": 1538448,
+      "sha256": "5dd59748f828f8582fe0c153552f5ce49f0b3da794328dfbb4332f6d0295db72"
+    },
+    "deadline_teacher_seed_confirmation/seed44/Deadline_teacher_1000ms/202504/metrics.json": {
+      "bytes": 36240,
+      "sha256": "4ad9d1058dde40569c3d04d37432c71c65331432bebf40635611e6b1673456aa"
+    },
+    "deadline_teacher_seed_confirmation/seed44/Deadline_teacher_1000ms/202504/predictions.npz": {
+      "bytes": 1554146,
+      "sha256": "d63f855a3d70361f1e967f49dc3d1d2b8a0e6cb914aff3561b8aa983d1ef4b94"
+    },
+    "deadline_teacher_seed_confirmation/seed44/Deadline_teacher_1000ms/202505/metrics.json": {
+      "bytes": 36175,
+      "sha256": "659409a4cbce1fb5fc5584af9ae5acb7ae9715e6929272aa5515230eafdd38b0"
+    },
+    "deadline_teacher_seed_confirmation/seed44/Deadline_teacher_1000ms/202505/predictions.npz": {
+      "bytes": 1558908,
+      "sha256": "162f635d3856ccdf2f2b291ed19cd19fc2986389ed0c813e7ca39b7f62b848f6"
+    },
+    "deadline_teacher_seed_confirmation/seed44/preparation.json": {
+      "bytes": 11387,
+      "sha256": "fc4421423ed3989aff2df54c1a4d034002fd29742c9b90e8ea7e98296b87df91"
+    },
+    "deadline_teacher_seed_confirmation/seed44/summary.json": {
+      "bytes": 512163,
+      "sha256": "9d687e8005849f42a15c392e43a2fb05197b4f5ff2f4d0997f1df4f728275b9c"
+    }
+  },
+  "local_verification": {
+    "all_member_hashes": true,
+    "files": 10,
+    "checkpoint_count": 0,
+    "prediction_count": 3
+  }
+}

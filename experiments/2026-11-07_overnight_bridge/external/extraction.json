@@ -1,0 +1,1073 @@
+{
+  "source": "75803a32966e5d270903e81e4f3d1130d17647702d3e09614bd9e40959628593",
+  "extraction_lock": "4588f93a593c23d86aafc1736744513793ded1c3d0161f01ff7062f20a5ac077",
+  "sample": "5907ab2fe5bccc03c7c0a8f55a59a97164241fa32df52e942730b40f982b05f1",
+  "receipts": [
+    {
+      "capture": 0,
+      "session": 0,
+      "site": "Qom",
+      "archive": "94223c61-5a5d-42c3-b733-7f4b8c7ca1d8",
+      "bytes": 87281183,
+      "sha256": "aa51093d9ff367759f8fa9491af64e9bf9bd5725d7c7519cf0e1ae84a8074e63",
+      "packets": 106791,
+      "udp443": 9331,
+      "tuples": 28,
+      "reasons": {
+        "missing_clienthello_sni": 28
+      },
+      "status": "processed"
+    },
+    {
+      "capture": 1,
+      "session": 0,
+      "site": "Qom",
+      "archive": "94223c61-5a5d-42c3-b733-7f4b8c7ca1d8",
+      "bytes": 7681298,
+      "sha256": "652b1ef4103ea4d786ab3b8d32ac64ce73d59813ebc30dcc03281322cbbbbd50",
+      "packets": 11507,
+      "udp443": 0,
+      "tuples": 0,
+      "reasons": {},
+      "status": "processed"
+    },
+    {
+      "capture": 2,
+      "session": 0,
+      "site": "Qom",
+      "archive": "94223c61-5a5d-42c3-b733-7f4b8c7ca1d8",
+      "bytes": 3864249,
+      "sha256": "1b428f7eb3733e059a2234c5edd4ba32a9d913093c31969a439a5545e83cc2aa",
+      "packets": 11407,
+      "udp443": 10,
+      "tuples": 2,
+      "reasons": {
+        "missing_clienthello_sni": 2
+      },
+      "status": "processed"
+    },
+    {
+      "capture": 3,
+      "session": 1,
+      "site": "Qom",
+      "archive": "5106fa3e-8acc-4b1d-b6ca-369396a3b77a",
+      "bytes": 21353474,
+      "sha256": "cb2e6beebb68937f3f6aa5b26ef0b11f9c7fa6124292965cefd5c8477ea5be43",
+      "packets": 34778,
+      "udp443": 470,
+      "tuples": 108,
+      "reasons": {
+        "unidirectional_prefix": 107,
+        "missing_clienthello_sni": 1
+      },
+      "status": "processed"
+    },
+    {
+      "capture": 4,
+      "session": 1,
+      "site": "Qom",
+      "archive": "5106fa3e-8acc-4b1d-b6ca-369396a3b77a",
+      "bytes": 33054886,
+      "sha256": "5bf521ecf38eef5fcd89613eda5b4a82e4fa8c63916574564cc4e86e5366c852",
+      "packets": 37360,
+      "udp443": 0,
+      "tuples": 0,
+      "reasons": {},
+      "status": "processed"
+    },
+    {
+      "capture": 5,
+      "session": 1,
+      "site": "Qom",
+      "archive": "5106fa3e-8acc-4b1d-b6ca-369396a3b77a",
+      "bytes": 15382967,
+      "sha256": "beddbdf0bfabf58f20db511b4885aba6c2ea4a9688c251b145d8853b2547df09",
+      "packets": 18317,
+      "udp443": 0,
+      "tuples": 0,
+      "reasons": {},
+      "status": "processed"
+    },
+    {
+      "capture": 6,
+      "session": 2,
+      "site": "Qom",
+      "archive": "9fe73213-1787-4e2b-a83e-cbf28dcc1c04",
+      "bytes": 14923680,
+      "sha256": "c0a8cc10224af1e98b4a6a2350f26f08b9907fce29d77e41634bd216244d39c6",
+      "packets": 17519,
+      "udp443": 12795,
+      "tuples": 42,
+      "reasons": {
+        "first_not_client_initial": 15,
+        "missing_clienthello_sni": 27
+      },
+      "status": "processed"
+    },
+    {
+      "capture": 7,
+      "session": 2,
+      "site": "Qom",
+      "archive": "9fe73213-1787-4e2b-a83e-cbf28dcc1c04",
+      "bytes": 25887534,
+      "sha256": "899cebc2528a98df12f673cdba13aa3bf44f66ce464fb0e92343f3efd0ee3d6d",
+      "packets": 43523,
+      "udp443": 554,
+      "tuples": 16,
+      "reasons": {
+        "missing_clienthello_sni": 16
+      },
+      "status": "processed"
+    },
+    {
+      "capture": 8,
+      "session": 2,
+      "site": "Qom",
+      "archive": "9fe73213-1787-4e2b-a83e-cbf28dcc1c04",
+      "bytes": 23239829,
+      "sha256": "9bfa29f943ba4aef5d429254259d4936eadfb9345cdcb1d927d3ca1f3ef67943",
+      "packets": 42027,
+      "udp443": 0,
+      "tuples": 0,
+      "reasons": {},
+      "status": "processed"
+    },
+    {
+      "capture": 9,
+      "session": 3,
+      "site": "Qom",
+      "archive": "77438dad-a125-4723-a284-8df1c6bef929",
+      "bytes": 50159579,
+      "sha256": "e11be17d3a2c4907f246b3397a3c81742ed8c932d749cbc283bbdc8bd12a2b3b",
+      "packets": 56677,
+      "udp443": 38403,
+      "tuples": 24,
+      "reasons": {
+        "first_not_client_initial": 24
+      },
+      "status": "processed"
+    },
+    {
+      "capture": 10,
+      "session": 3,
+      "site": "Qom",
+      "archive": "77438dad-a125-4723-a284-8df1c6bef929",
+      "bytes": 480566,
+      "sha256": "2722d1d2561d5c285ee8fdb29604ef1ff5ff19bcda3db9b96fe34cb78eda619d",
+      "packets": 2511,
+      "udp443": 0,
+      "tuples": 0,
+      "reasons": {},
+      "status": "processed"
+    },
+    {
+      "capture": 11,
+      "session": 3,
+      "site": "Qom",
+      "archive": "77438dad-a125-4723-a284-8df1c6bef929",
+      "bytes": 47993562,
+      "sha256": "6b5f14c3ef27a07d5518a7f7eb812115251c15dad15f765ea7194548c4e52d79",
+      "packets": 92362,
+      "udp443": 0,
+      "tuples": 0,
+      "reasons": {},
+      "status": "processed"
+    },
+    {
+      "capture": 12,
+      "session": 4,
+      "site": "Baghdad",
+      "archive": "53e5a789-cf08-4285-b867-f4f77038190c",
+      "bytes": 7403165,
+      "sha256": "13d734fa2540db7db638212f530dce91b49dda9a4267559f9b692f08a2bf53ed",
+      "packets": 11148,
+      "udp443": 34,
+      "tuples": 1,
+      "reasons": {
+        "eligible": 1
+      },
+      "status": "processed"
+    },
+    {
+      "capture": 13,
+      "session": 4,
+      "site": "Baghdad",
+      "archive": "53e5a789-cf08-4285-b867-f4f77038190c",
+      "bytes": 114019,
+      "sha256": "057c8c87266b9b2a4afac52da278ed705bdef9b7ecfd1c18159670fba9e712bd",
+      "packets": 404,
+      "udp443": 0,
+      "tuples": 0,
+      "reasons": {},
+      "status": "processed"
+    },
+    {
+      "capture": 14,
+      "session": 4,
+      "site": "Baghdad",
+      "archive": "53e5a789-cf08-4285-b867-f4f77038190c",
+      "bytes": 58549839,
+      "sha256": "717a22febbd83b05f6c1dba343c72b546a949653b2c1fd9d3e0e58c903f7339e",
+      "packets": 67301,
+      "udp443": 36399,
+      "tuples": 54,
+      "reasons": {
+        "missing_clienthello_sni": 54
+      },
+      "status": "processed"
+    },
+    {
+      "capture": 15,
+      "session": 5,
+      "site": "Baghdad",
+      "archive": "7d8df3f5-a883-41e0-a35b-0732ecd24cd9",
+      "bytes": 9569194,
+      "sha256": "821917d7142c497df93615b2bb22517ee806342e4f7bd831a8538f8ae7a94e39",
+      "packets": 10146,
+      "udp443": 7628,
+      "tuples": 12,
+      "reasons": {
+        "missing_clienthello_sni": 10,
+        "first_not_client_initial": 2
+      },
+      "status": "processed"
+    },
+    {
+      "capture": 16,
+      "session": 5,
+      "site": "Baghdad",
+      "archive": "7d8df3f5-a883-41e0-a35b-0732ecd24cd9",
+      "bytes": 59899620,
+      "sha256": "1eace750b6c63d96e3acc85335059a9c0a78724d4f162b00169f5b1cf2f63daf",
+      "packets": 52743,
+      "udp443": 51749,
+      "tuples": 9,
+      "reasons": {
+        "missing_h3_offer": 8,
+        "first_not_client_initial": 1
+      },
+      "status": "processed"
+    },
+    {
+      "capture": 17,
+      "session": 6,
+      "site": "Baghdad",
+      "archive": "812a81e3-cae1-4695-89d5-1c605ee619e7",
+      "bytes": 19593377,
+      "sha256": "f1c4d004af352ac1991c3d5d153a25536fcd8c8ae1322fe67db7d0c2a3b58206",
+      "packets": 25783,
+      "udp443": 21,
+      "tuples": 1,
+      "reasons": {
+        "missing_clienthello_sni": 1
+      },
+      "status": "processed"
+    },
+    {
+      "capture": 18,
+      "session": 6,
+      "site": "Baghdad",
+      "archive": "812a81e3-cae1-4695-89d5-1c605ee619e7",
+      "bytes": 9859616,
+      "sha256": "b598200943021e6137599eac708060ebdbcc9b4aa704c924b286c8bded68e920",
+      "packets": 13863,
+      "udp443": 4946,
+      "tuples": 40,
+      "reasons": {
+        "missing_clienthello_sni": 36,
+        "first_not_client_initial": 4
+      },
+      "status": "processed"
+    },
+    {
+      "capture": 19,
+      "session": 6,
+      "site": "Baghdad",
+      "archive": "812a81e3-cae1-4695-89d5-1c605ee619e7",
+      "bytes": 4887377,
+      "sha256": "e316187137fbf6f1d619c3a8a2e3af6fdc6125a3bb351bafda3311f9f7fa5daa",
+      "packets": 5689,
+      "udp443": 4954,
+      "tuples": 16,
+      "reasons": {
+        "missing_clienthello_sni": 6,
+        "first_not_client_initial": 10
+      },
+      "status": "processed"
+    },
+    {
+      "capture": 20,
+      "session": 7,
+      "site": "Baghdad",
+      "archive": "1fa0e4cf-7e52-480f-baf4-1fcfed1afc9a",
+      "bytes": 2128656,
+      "sha256": "af5422ad48694c3b14594dfb94a6bd2fd3719585937c524841e1e937db348238",
+      "packets": 3834,
+      "udp443": 894,
+      "tuples": 16,
+      "reasons": {
+        "missing_clienthello_sni": 14,
+        "first_not_client_initial": 2
+      },
+      "status": "processed"
+    },
+    {
+      "capture": 21,
+      "session": 7,
+      "site": "Baghdad",
+      "archive": "1fa0e4cf-7e52-480f-baf4-1fcfed1afc9a",
+      "bytes": 17095150,
+      "sha256": "29966eeedad0604b08f0a7b35c290a6fbd671f20d8d2558811f8d343ad820345",
+      "packets": 26046,
+      "udp443": 14274,
+      "tuples": 89,
+      "reasons": {
+        "missing_clienthello_sni": 89
+      },
+      "status": "processed"
+    },
+    {
+      "capture": 22,
+      "session": 7,
+      "site": "Baghdad",
+      "archive": "1fa0e4cf-7e52-480f-baf4-1fcfed1afc9a",
+      "bytes": 16978441,
+      "sha256": "706a94ac812796217b5c6659ab0eebc127de9e0b0974450d5c3cae4491b7c48e",
+      "packets": 18934,
+      "udp443": 0,
+      "tuples": 0,
+      "reasons": {},
+      "status": "processed"
+    },
+    {
+      "capture": 23,
+      "session": 7,
+      "site": "Baghdad",
+      "archive": "1fa0e4cf-7e52-480f-baf4-1fcfed1afc9a",
+      "bytes": 36962784,
+      "sha256": "61b587d399d64ba16b45b85504941d694e459fde954d578e7ecfb7c65d8685ce",
+      "packets": 34646,
+      "udp443": 34236,
+      "tuples": 55,
+      "reasons": {
+        "missing_clienthello_sni": 51,
+        "first_not_client_initial": 4
+      },
+      "status": "processed"
+    },
+    {
+      "capture": 24,
+      "session": 8,
+      "site": "Baghdad",
+      "archive": "ccfed743-cf22-4a1a-b3e7-7428baa8237f",
+      "bytes": 32895742,
+      "sha256": "dc598dc9f3a4318044be6fed77cc5bef3b9fdd42b3159032cf7e18e72ded7b6e",
+      "packets": 37796,
+      "udp443": 189,
+      "tuples": 11,
+      "reasons": {
+        "missing_clienthello_sni": 11
+      },
+      "status": "processed"
+    },
+    {
+      "capture": 25,
+      "session": 8,
+      "site": "Baghdad",
+      "archive": "ccfed743-cf22-4a1a-b3e7-7428baa8237f",
+      "bytes": 5501881,
+      "sha256": "186ecf47adff553fa0472f1ccbc504bac92bc55a2b227dbcfd2d22977b050b3e",
+      "packets": 6858,
+      "udp443": 155,
+      "tuples": 4,
+      "reasons": {
+        "missing_clienthello_sni": 4
+      },
+      "status": "processed"
+    },
+    {
+      "capture": 26,
+      "session": 8,
+      "site": "Baghdad",
+      "archive": "ccfed743-cf22-4a1a-b3e7-7428baa8237f",
+      "bytes": 11784830,
+      "sha256": "af6c2a2822bfea4abaefc8ea03a0426f41c565485c4c31ac5eecc3273ef674a5",
+      "packets": 14245,
+      "udp443": 0,
+      "tuples": 0,
+      "reasons": {},
+      "status": "processed"
+    },
+    {
+      "capture": 27,
+      "session": 9,
+      "site": "Baghdad",
+      "archive": "3612cab2-4712-423e-b2eb-1745d76e501d",
+      "bytes": 2340373,
+      "sha256": "29dd81f27609dc3e16f9c03bf5eda8de589fb0598b474bc64a6626922cfea208",
+      "packets": 4394,
+      "udp443": 55,
+      "tuples": 2,
+      "reasons": {
+        "first_not_client_initial": 2
+      },
+      "status": "processed"
+    },
+    {
+      "capture": 28,
+      "session": 9,
+      "site": "Baghdad",
+      "archive": "3612cab2-4712-423e-b2eb-1745d76e501d",
+      "bytes": 2410843,
+      "sha256": "1dad21a5cd5a83188fba76eea2bf742abc82b34f025802c707561d1cca9bde7c",
+      "packets": 4061,
+      "udp443": 1561,
+      "tuples": 23,
+      "reasons": {
+        "missing_clienthello_sni": 23
+      },
+      "status": "processed"
+    },
+    {
+      "capture": 29,
+      "session": 9,
+      "site": "Baghdad",
+      "archive": "3612cab2-4712-423e-b2eb-1745d76e501d",
+      "bytes": 2669767,
+      "sha256": "aa8dea31205377f14538eecfeffb92d66e991ad67a96fb505add3bdf4fc0e1df",
+      "packets": 3596,
+      "udp443": 0,
+      "tuples": 0,
+      "reasons": {},
+      "status": "processed"
+    },
+    {
+      "capture": 30,
+      "session": 10,
+      "site": "Baghdad",
+      "archive": "b9b78ad1-4311-44e3-9134-efbe220c0432",
+      "bytes": 11411542,
+      "sha256": "a5aebf1be5deec9eb988a479bd9d4c2ee276878f10d393c0d91d303118369cd0",
+      "packets": 17060,
+      "udp443": 0,
+      "tuples": 0,
+      "reasons": {},
+      "status": "processed"
+    },
+    {
+      "capture": 31,
+      "session": 10,
+      "site": "Baghdad",
+      "archive": "b9b78ad1-4311-44e3-9134-efbe220c0432",
+      "bytes": 1062737,
+      "sha256": "4217ac3cdbba062a19902a99883a91c16ae7ba8f5d3a1f35ab58211c39483732",
+      "packets": 2128,
+      "udp443": 867,
+      "tuples": 15,
+      "reasons": {
+        "missing_clienthello_sni": 15
+      },
+      "status": "processed"
+    },
+    {
+      "capture": 32,
+      "session": 10,
+      "site": "Baghdad",
+      "archive": "b9b78ad1-4311-44e3-9134-efbe220c0432",
+      "bytes": 6752146,
+      "sha256": "69cfc82ab0cf54c858c80405f776c3669712a0568383c0473f364a931485bdce",
+      "packets": 7671,
+      "udp443": 6480,
+      "tuples": 20,
+      "reasons": {
+        "first_not_client_initial": 4,
+        "missing_clienthello_sni": 16
+      },
+      "status": "processed"
+    },
+    {
+      "capture": 33,
+      "session": 11,
+      "site": "Baghdad",
+      "archive": "9ae13670-3c56-4748-ab40-2ac7a01275cd",
+      "bytes": 5857056,
+      "sha256": "488f80f08960a4661f3192c3c71a6e6c13b180331a2a0774e0edb0d6573d9a64",
+      "packets": 8187,
+      "udp443": 153,
+      "tuples": 2,
+      "reasons": {
+        "first_not_client_initial": 2
+      },
+      "status": "processed"
+    },
+    {
+      "capture": 34,
+      "session": 11,
+      "site": "Baghdad",
+      "archive": "9ae13670-3c56-4748-ab40-2ac7a01275cd",
+      "bytes": 73434,
+      "sha256": "87a16aa3cd38c52ff8bd68488186c1fb954b1c3571a8c53877e39f3dbc106a52",
+      "packets": 160,
+      "udp443": 30,
+      "tuples": 1,
+      "reasons": {
+        "missing_clienthello_sni": 1
+      },
+      "status": "processed"
+    },
+    {
+      "capture": 35,
+      "session": 11,
+      "site": "Baghdad",
+      "archive": "9ae13670-3c56-4748-ab40-2ac7a01275cd",
+      "bytes": 12163291,
+      "sha256": "25d6efa76a96c0af797e271a8fb648e8e03ec98b8b305036a47348857b6a30bf",
+      "packets": 12869,
+      "udp443": 12131,
+      "tuples": 21,
+      "reasons": {
+        "missing_clienthello_sni": 12,
+        "first_not_client_initial": 9
+      },
+      "status": "processed"
+    },
+    {
+      "capture": 36,
+      "session": 12,
+      "site": "Tehran",
+      "archive": "47887b56-d3c1-494f-b4fa-9fa3f1b857c1",
+      "bytes": 56341914,
+      "sha256": "ceaa2f0a72b87156d0029bc7fddd0fc7c846357c29c2710b84f89c6b80107a1d",
+      "packets": 71926,
+      "udp443": 14018,
+      "tuples": 48,
+      "reasons": {
+        "first_not_client_initial": 1,
+        "missing_clienthello_sni": 47
+      },
+      "status": "processed"
+    },
+    {
+      "capture": 37,
+      "session": 12,
+      "site": "Tehran",
+      "archive": "47887b56-d3c1-494f-b4fa-9fa3f1b857c1",
+      "bytes": 38187919,
+      "sha256": "5094cc420d2a0b970e0a65356d587d456728cd8e9bd401a2c59c52dd4883b0d4",
+      "packets": 44829,
+      "udp443": 0,
+      "tuples": 0,
+      "reasons": {},
+      "status": "processed"
+    },
+    {
+      "capture": 38,
+      "session": 12,
+      "site": "Tehran",
+      "archive": "47887b56-d3c1-494f-b4fa-9fa3f1b857c1",
+      "bytes": 24393788,
+      "sha256": "7be3a92c65192f68513066d6c5f38e8645bbedcd0a1b3b2c8a35f43e799a29e4",
+      "packets": 35322,
+      "udp443": 0,
+      "tuples": 0,
+      "reasons": {},
+      "status": "processed"
+    },
+    {
+      "capture": 39,
+      "session": 13,
+      "site": "Tehran",
+      "archive": "9d561c30-cf6d-45a2-b996-e548113e13f3",
+      "bytes": 3219935,
+      "sha256": "417f697be8440ec5fa05944f21eff15e1ca8f6636e1a1ca8672cfd96a633faae",
+      "packets": 6473,
+      "udp443": 291,
+      "tuples": 9,
+      "reasons": {
+        "missing_clienthello_sni": 9
+      },
+      "status": "processed"
+    },
+    {
+      "capture": 40,
+      "session": 13,
+      "site": "Tehran",
+      "archive": "9d561c30-cf6d-45a2-b996-e548113e13f3",
+      "bytes": 16674015,
+      "sha256": "0e295bd7e7aa4855b691611a34b5645ef409066dba1ee897889bc9b345095d4c",
+      "packets": 18682,
+      "udp443": 0,
+      "tuples": 0,
+      "reasons": {},
+      "status": "processed"
+    },
+    {
+      "capture": 41,
+      "session": 13,
+      "site": "Tehran",
+      "archive": "9d561c30-cf6d-45a2-b996-e548113e13f3",
+      "bytes": 10440730,
+      "sha256": "afaf3eb47a486f559fd38960a6c66623e4c0ead36529c76561dd3603770f536a",
+      "packets": 13173,
+      "udp443": 0,
+      "tuples": 0,
+      "reasons": {},
+      "status": "processed"
+    },
+    {
+      "capture": 42,
+      "session": 14,
+      "site": "Tehran",
+      "archive": "d9009174-aeef-4ac5-bb73-4aa9eff47c43",
+      "bytes": 37378228,
+      "sha256": "d5281fcb8a6aa0a557b060d7cb6ff226bf646e0d9216f6a11688bf80c27f8cca",
+      "packets": 40550,
+      "udp443": 0,
+      "tuples": 0,
+      "reasons": {},
+      "status": "processed"
+    },
+    {
+      "capture": 43,
+      "session": 14,
+      "site": "Tehran",
+      "archive": "d9009174-aeef-4ac5-bb73-4aa9eff47c43",
+      "bytes": 6534724,
+      "sha256": "722803f7a379dd103d311d415b2c736ef1d7ccce8a1353339e7ea37613729063",
+      "packets": 11136,
+      "udp443": 3334,
+      "tuples": 31,
+      "reasons": {
+        "missing_clienthello_sni": 23,
+        "first_not_client_initial": 8
+      },
+      "status": "processed"
+    },
+    {
+      "capture": 44,
+      "session": 14,
+      "site": "Tehran",
+      "archive": "d9009174-aeef-4ac5-bb73-4aa9eff47c43",
+      "bytes": 66014168,
+      "sha256": "27c9242731a2efd33b9134496d2ba604b90f90ce5afc58d414477ccf558f7ecb",
+      "packets": 80424,
+      "udp443": 0,
+      "tuples": 0,
+      "reasons": {},
+      "status": "processed"
+    },
+    {
+      "capture": 45,
+      "session": 15,
+      "site": "Tehran",
+      "archive": "360bb390-81b6-479d-b58b-e6d418c3581b",
+      "bytes": 24147543,
+      "sha256": "a08e625cd692fb68046a68705ad5ac628d4a56c9dd8216e3572ae07d5ceda890",
+      "packets": 37348,
+      "udp443": 459,
+      "tuples": 13,
+      "reasons": {
+        "missing_clienthello_sni": 13
+      },
+      "status": "processed"
+    },
+    {
+      "capture": 46,
+      "session": 15,
+      "site": "Tehran",
+      "archive": "360bb390-81b6-479d-b58b-e6d418c3581b",
+      "bytes": 15436329,
+      "sha256": "4f294d4ef34f6b638fa787693616b6213461c833b7721b78a172fa0450ba28ab",
+      "packets": 18580,
+      "udp443": 0,
+      "tuples": 0,
+      "reasons": {},
+      "status": "processed"
+    },
+    {
+      "capture": 47,
+      "session": 15,
+      "site": "Tehran",
+      "archive": "360bb390-81b6-479d-b58b-e6d418c3581b",
+      "bytes": 1148118,
+      "sha256": "d14cdd75d66a25a96af83704fe171ee9ad5382c42f3c9840c630398f048d6714",
+      "packets": 5090,
+      "udp443": 0,
+      "tuples": 0,
+      "reasons": {},
+      "status": "processed"
+    },
+    {
+      "capture": 48,
+      "session": 16,
+      "site": "Tehran",
+      "archive": "668458db-b31d-4d15-8db9-af935b92af3f",
+      "bytes": 63570876,
+      "sha256": "e1ae0fd66bf9307ad23ada27d0d1600a9cc9bf62692291951a96ed46ab85e009",
+      "packets": 69936,
+      "udp443": 438,
+      "tuples": 13,
+      "reasons": {
+        "missing_clienthello_sni": 13
+      },
+      "status": "processed"
+    },
+    {
+      "capture": 49,
+      "session": 16,
+      "site": "Tehran",
+      "archive": "668458db-b31d-4d15-8db9-af935b92af3f",
+      "bytes": 1802639,
+      "sha256": "72224afa8dfad625fd12c53a7f0ffb493fcac6c9d3fe3e09f5073a564d5a97df",
+      "packets": 3117,
+      "udp443": 0,
+      "tuples": 0,
+      "reasons": {},
+      "status": "processed"
+    },
+    {
+      "capture": 50,
+      "session": 16,
+      "site": "Tehran",
+      "archive": "668458db-b31d-4d15-8db9-af935b92af3f",
+      "bytes": 5567915,
+      "sha256": "b17446852b8e1913d752d9686ffb50787a2f4c1852a5ffa27526477ca12c00b4",
+      "packets": 12783,
+      "udp443": 1490,
+      "tuples": 10,
+      "reasons": {
+        "missing_clienthello_sni": 8,
+        "first_not_client_initial": 2
+      },
+      "status": "processed"
+    },
+    {
+      "capture": 51,
+      "session": 17,
+      "site": "Tehran",
+      "archive": "65cd4546-d182-4fb2-9d3d-b943ec2fa70e",
+      "bytes": 435138,
+      "sha256": "d49b1b9ca9da2b64679596259414cbe8b71f4ff3e09f26ff4642a0a3f77273ac",
+      "packets": 1310,
+      "udp443": 21,
+      "tuples": 1,
+      "reasons": {
+        "missing_clienthello_sni": 1
+      },
+      "status": "processed"
+    },
+    {
+      "capture": 52,
+      "session": 17,
+      "site": "Tehran",
+      "archive": "65cd4546-d182-4fb2-9d3d-b943ec2fa70e",
+      "bytes": 881917,
+      "sha256": "95f189be62c820587eca292ddbf350ad7368a0940f9df8d5a208861d1a6777bd",
+      "packets": 2189,
+      "udp443": 0,
+      "tuples": 0,
+      "reasons": {},
+      "status": "processed"
+    },
+    {
+      "capture": 53,
+      "session": 17,
+      "site": "Tehran",
+      "archive": "65cd4546-d182-4fb2-9d3d-b943ec2fa70e",
+      "bytes": 13826519,
+      "sha256": "d9e27ff411c8baf69da393f92e08379684483d2ec5a4d8c18b291eba5e90633b",
+      "packets": 16418,
+      "udp443": 0,
+      "tuples": 0,
+      "reasons": {},
+      "status": "processed"
+    }
+  ],
+  "statuses": {
+    "processed": 54
+  },
+  "reasons": {
+    "missing_clienthello_sni": 531,
+    "unidirectional_prefix": 107,
+    "first_not_client_initial": 90,
+    "eligible": 1,
+    "missing_h3_offer": 8
+  },
+  "hello_exclusions": {
+    "ech_including_grease": 531
+  },
+  "dedup": {
+    "identical_beyond_first": 0
+  },
+  "overlap": {
+    "legacy": {
+      "input_rows": 1,
+      "excluded_rows_any_reference": 0,
+      "retained_rows": 1,
+      "external_rows_matching_by_source": {
+        "train_s201": 0,
+        "train_s202": 0,
+        "train_s203": 0,
+        "train_s204": 0,
+        "train_s205": 0,
+        "val_feb": 0,
+        "april_full": 0,
+        "may_full": 0,
+        "train_s206": 0,
+        "train_s207": 0,
+        "train_s208": 0,
+        "train_s209": 0,
+        "train_s210": 0,
+        "S_May": 0,
+        "Tong2018": 0,
+        "socket2026": 0,
+        "VisQUIC_demo": 0,
+        "VisQUIC_archive": 0,
+        "W47_mixed20": 0
+      },
+      "criterion": "Exact 360-byte canonical int32 little-endian (3,30) PPI: IPT clipped to [0,65000], byte length to [1,1500], positions with direction=0 masked to zero; labels ignored.",
+      "references": {
+        "train_s201": {
+          "path": "experiments/2026-10-30_midterm_restart/prepared/google_included20/main_seed201.npz",
+          "file_sha256": "5c9fe647c2eb203605b0344e69455d45357457b64016a6169b25fdd8a8897880",
+          "reference_rows": 4000,
+          "selection": "rank<200"
+        },
+        "train_s202": {
+          "path": "experiments/2026-10-30_midterm_restart/prepared/google_included20/main_seed202.npz",
+          "file_sha256": "eddbe9d99ccf42106737b44959aa852d8d72f3a64f01e7b236cbacd283564bd2",
+          "reference_rows": 4000,
+          "selection": "rank<200"
+        },
+        "train_s203": {
+          "path": "experiments/2026-10-30_midterm_restart/prepared/google_included20/main_seed203.npz",
+          "file_sha256": "c25c2fb849ca5a3d97aaf72cdca00c8eacd84099213d8c208b2721fb272296a1",
+          "reference_rows": 4000,
+          "selection": "rank<200"
+        },
+        "train_s204": {
+          "path": "experiments/2026-10-30_midterm_restart/prepared/google_included20/main_seed204.npz",
+          "file_sha256": "16f48079a0a50a3e9e2f9f320ad712119e2c04d779fd6a21ff57201c8c6c1cee",
+          "reference_rows": 4000,
+          "selection": "rank<200"
+        },
+        "train_s205": {
+          "path": "experiments/2026-10-30_midterm_restart/prepared/google_included20/main_seed205.npz",
+          "file_sha256": "ba4c321d5bf52d6d313fd0cf2a0d8f471ac18a2d95eeca62e0d7cb74bfd4268e",
+          "reference_rows": 4000,
+          "selection": "rank<200"
+        },
+        "val_feb": {
+          "path": "experiments/2026-10-30_midterm_restart/prepared/google_included20/validation.npz",
+          "file_sha256": "3f1cb8962708e63066d1b28d0e08197a3687471df6c05f9e9641af81895c6c8a",
+          "reference_rows": 4000,
+          "selection": "all"
+        },
+        "april_full": {
+          "path": "experiments/2026-10-30_midterm_restart/prepared/google_included20/evaluation_202504.npz",
+          "file_sha256": "bf5400036b15ac7975cf21f536e53bfdfe94ae84c23f64c1715abaff426bda46",
+          "reference_rows": 379194,
+          "selection": "all"
+        },
+        "may_full": {
+          "path": "experiments/2026-10-30_midterm_restart/prepared/google_included20/evaluation_202505.npz",
+          "file_sha256": "47b64f3964d374b6c6ba97fbcd150696990249b92d4dd5a7ec1ed6bb5a044bcf",
+          "reference_rows": 365258,
+          "selection": "all"
+        },
+        "train_s206": {
+          "path": "experiments/2026-11-06_mixed20_paired_final/factorized_control/new_seed_replication/inputs/s206.npz",
+          "file_sha256": "2a0b25f52bc9bd210f7345d51134c270804d5075fb70cb7cf1a47f9794c54f92",
+          "reference_rows": 4000,
+          "selection": "all"
+        },
+        "train_s207": {
+          "path": "experiments/2026-11-06_mixed20_paired_final/factorized_control/new_seed_replication/inputs/s207.npz",
+          "file_sha256": "1bf2c1045d348714e759f76d54e104bf8e9181dbaf671c0df93f92f549328f63",
+          "reference_rows": 4000,
+          "selection": "all"
+        },
+        "train_s208": {
+          "path": "experiments/2026-11-06_mixed20_paired_final/factorized_control/new_seed_replication/inputs/s208.npz",
+          "file_sha256": "e1ef5217d4205a42d17b9792f9796e776b76253aaf95027fbf30a4fc707c5b94",
+          "reference_rows": 4000,
+          "selection": "all"
+        },
+        "train_s209": {
+          "path": "experiments/2026-11-06_mixed20_paired_final/factorized_control/new_seed_replication/inputs/s209.npz",
+          "file_sha256": "2a4110b3abe156caf2dac2cc67cbfbd68d9b3e0a5dc4074c96f419464a00f8a0",
+          "reference_rows": 4000,
+          "selection": "all"
+        },
+        "train_s210": {
+          "path": "experiments/2026-11-06_mixed20_paired_final/factorized_control/new_seed_replication/inputs/s210.npz",
+          "file_sha256": "a12b3a61506cf3e83b41dc18b570885f8ceb4086de0fd4ab713fb611f9ca62f1",
+          "reference_rows": 4000,
+          "selection": "all"
+        },
+        "S_May": {
+          "path": "experiments/2026-11-06_mixed20_paired_final/review/replication/S_May.npz",
+          "file_sha256": "277cb0c8c960cd2fc74d10addae7e102f9016710311d456b352a1acd587d4a3b",
+          "reference_rows": 65270,
+          "selection": "all"
+        },
+        "Tong2018": {
+          "path": "experiments/2026-11-06_mixed20_paired_final/review/replication/Tong2018.npz",
+          "file_sha256": "d33750c7572ab2bfa695a42f56dc3929ecb0587e505843f0306be9a639d9b6f1",
+          "reference_rows": 92,
+          "selection": "all"
+        },
+        "socket2026": {
+          "path": "experiments/2026-11-06_mixed20_paired_final/review/replication/socket2026.npz",
+          "file_sha256": "c928d0b41bbdbac5731b86f2e929949e1f26b306399ae0f3d58ebf40a65a4e25",
+          "reference_rows": 24,
+          "selection": "all"
+        },
+        "VisQUIC_demo": {
+          "path": "experiments/2026-11-06_mixed20_paired_final/review/external_new_source/sample.npz",
+          "file_sha256": "176915014f63cb1db51fefa8f2d5a3b39aa2ffe9f7867315bba3f16a2b37113f",
+          "reference_rows": 17,
+          "selection": "all"
+        },
+        "VisQUIC_archive": {
+          "path": "experiments/2026-11-06_mixed20_paired_final/review/external_new_source/archive_extension/sample.npz",
+          "file_sha256": "79aee1f7ffb98d1237b50b8439d77f2aa580adaa75e954e3beea5676e37e71e7",
+          "reference_rows": 204,
+          "selection": "all"
+        },
+        "W47_mixed20": {
+          "path": "experiments/2026-10-01_autoloop/current_runtime_results/cross_period_quic22/cohort_raw.npz",
+          "file_sha256": "f4af54208f9ae66f169e33487860e4ba622d4d105360827628b23d8a516cc232",
+          "reference_rows": 100631,
+          "selection": "all 20 matching classes before overlap removal",
+          "app_codes": [
+            15,
+            34,
+            44,
+            45,
+            101,
+            106,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            13,
+            17,
+            18,
+            21,
+            22
+          ]
+        }
+      },
+      "not_checked": "Public pretraining raw inputs, shared user/device/session identity."
+    },
+    "additional_hits": {
+      "XS_and_53_model_lineage": 0,
+      "ITC-Net-Blend-60": 0,
+      "side_experiments/2026-11-05_temporal_robustness/mixed20/history_202406.npz": 0,
+      "side_experiments/2026-11-05_temporal_robustness/mixed20/history_202408.npz": 0,
+      "side_experiments/2026-11-05_temporal_robustness/mixed20/history_202410.npz": 0,
+      "side_experiments/2026-11-05_temporal_robustness/mixed20/recent_301.npz": 0,
+      "side_experiments/2026-11-05_temporal_robustness/mixed20/recent_302.npz": 0,
+      "side_experiments/2026-11-05_temporal_robustness/mixed20/val_202407.npz": 0,
+      "side_experiments/2026-11-05_temporal_robustness/mixed20/val_202411.npz": 0,
+      "side_experiments/2026-11-05_temporal_robustness/mixed20/val_202503.npz": 0,
+      "side_experiments/2026-11-06_specificity53/new_records/new_202503.npz": 0,
+      "side_experiments/2026-11-06_specificity53/new_records/new_202504.npz": 0,
+      "side_experiments/2026-11-06_specificity53/new_records/new_202505.npz": 0,
+      "side_experiments/2026-11-06_specificity53/unused_may/s_202505.npz": 0,
+      "side_experiments/2026-11-06_overnight53/evaluation/secondary_sample/medium_202504.npz": 0,
+      "side_experiments/2026-11-06_overnight53/evaluation/secondary_sample/medium_202505.npz": 0,
+      "side_experiments/2026-11-06_drift_followup/fresh_negatives/negative_202504.npz": 0,
+      "side_experiments/2026-11-06_drift_followup/fresh_negatives/negative_202505.npz": 0
+    },
+    "additional_references": {
+      "XS_and_53_model_lineage": {
+        "rows": 13776481,
+        "sha256": "390a3676b4c4edbc16f7b64912eff4b80a968d63daf6f6d8fdf6596073547ff9"
+      },
+      "ITC-Net-Blend-60": {
+        "rows": 37,
+        "sha256": "13b13f9bdbca502aab86e654eae5523d9263b3b73abd0f2c4abf4e2022013b68"
+      },
+      "side_experiments/2026-11-05_temporal_robustness/mixed20/history_202406.npz": {
+        "rows": 22751,
+        "sha256": "aef7d069785f30a279e7384d095784f9e52f9910b6dc5b9adb7b7c4b90f95231"
+      },
+      "side_experiments/2026-11-05_temporal_robustness/mixed20/history_202408.npz": {
+        "rows": 22634,
+        "sha256": "13cfc3199d123dab13edcc0e3c6a668d45724b4c09cc9a5856613c3acc1f990a"
+      },
+      "side_experiments/2026-11-05_temporal_robustness/mixed20/history_202410.npz": {
+        "rows": 22717,
+        "sha256": "2529a5501bd4ec8b27cf8a9a232cdb9a704607c57767ef07108aac83b2528854"
+      },
+      "side_experiments/2026-11-05_temporal_robustness/mixed20/recent_301.npz": {
+        "rows": 47956,
+        "sha256": "2fcd091ab509d05941d05b991eb799686c2921de1af1c5e534c879ac100e5fa9"
+      },
+      "side_experiments/2026-11-05_temporal_robustness/mixed20/recent_302.npz": {
+        "rows": 47956,
+        "sha256": "47a680209fd078ac1b4f138d7e37bd663d16292499e7cf5d23588f354cdf9e21"
+      },
+      "side_experiments/2026-11-05_temporal_robustness/mixed20/val_202407.npz": {
+        "rows": 10000,
+        "sha256": "f988846228e0192e7988326d35d049733a8f1fa25864c67a8eed701cca746d5a"
+      },
+      "side_experiments/2026-11-05_temporal_robustness/mixed20/val_202411.npz": {
+        "rows": 10000,
+        "sha256": "f2e5c1946b13128495017d8cdcbc50e43c4c75730cb1dfa912093a94fa445477"
+      },
+      "side_experiments/2026-11-05_temporal_robustness/mixed20/val_202503.npz": {
+        "rows": 87145,
+        "sha256": "2fbb7c07722891e5c47d3cdd4fb8df295219a829eb249b5a39e4093c4d3306c9"
+      },
+      "side_experiments/2026-11-06_specificity53/new_records/new_202503.npz": {
+        "rows": 116103,
+        "sha256": "f7afdbdc5071e3d38e50b1721a1b9c154eb2417623e8b867e9ff9b39820de7c9"
+      },
+      "side_experiments/2026-11-06_specificity53/new_records/new_202504.npz": {
+        "rows": 100000,
+        "sha256": "d47c0f54610b3f70994d3905d5ee08f139b2f8dba475ea8529d935be55e60d7f"
+      },
+      "side_experiments/2026-11-06_specificity53/new_records/new_202505.npz": {
+        "rows": 100000,
+        "sha256": "a56ad7af143209bbdc358b4261de810cf4709802e1a49d5f28609c1b288f5315"
+      },
+      "side_experiments/2026-11-06_specificity53/unused_may/s_202505.npz": {
+        "rows": 129327,
+        "sha256": "820e28a8aca5b72139630b47c81a7b67a78f1e88188fdc43d0091f54acdb339e"
+      },
+      "side_experiments/2026-11-06_overnight53/evaluation/secondary_sample/medium_202504.npz": {
+        "rows": 46778,
+        "sha256": "d79e3d0fe4e810be8b0bb2bcf0b2f960156933c575bd32ac47e08a10d58e0de9"
+      },
+      "side_experiments/2026-11-06_overnight53/evaluation/secondary_sample/medium_202505.npz": {
+        "rows": 45685,
+        "sha256": "0752a58e07f9592fc7503ac307fb20667ae61fd358f4a3be0c464437d8c33a3b"
+      },
+      "side_experiments/2026-11-06_drift_followup/fresh_negatives/negative_202504.npz": {
+        "rows": 50000,
+        "sha256": "975e420e01eba96f70a365a5bea757bf1d34a64bae99260c1cb65b9f2ce1689d"
+      },
+      "side_experiments/2026-11-06_drift_followup/fresh_negatives/negative_202505.npz": {
+        "rows": 50000,
+        "sha256": "f72f1eff3d27da274d038ed0ef36cf929b5727fda1520140596e257fe080132c"
+      }
+    }
+  },
+  "retained": 1,
+  "represented": 1,
+  "sites": {
+    "Qom": {},
+    "Baghdad": {
+      "youtube": 1
+    },
+    "Tehran": {}
+  }
+}

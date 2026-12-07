@@ -1,0 +1,21 @@
+{
+  "files": {
+    "experiments/2026-10-01_autoloop/current_runtime_results/cross_period_quic22/archive_members.json": "2c87f7c122c30931bd69c73dcb3ffbdf226310ed5b641857bfc9ccce0b75df8b",
+    "experiments/2026-10-01_autoloop/current_runtime_results/cross_period_quic22/archive_tail.bin": "b248c0a84fad46c114b24404fa2391f0f7dea403765b7141374f12b893e08a3a",
+    "experiments/2026-10-01_autoloop/current_runtime_results/cross_period_quic22/zenodo_record.json": "a3e5fe322a3604df889830f5fdb747d5dcc8a6c496b05f1283ca5716a13ffec0",
+    "experiments/2026-10-01_autoloop/current_runtime_results/cross_period_quic22/servicemap.csv": "90041edb9cb760265ca8fcdaaa3b1ed6138c7a4c44d3f07b2f063b75776cc5c3",
+    "experiments/2026-10-01_autoloop/current_runtime_results/cross_period_quic22/cohort_raw.npz": "f4af54208f9ae66f169e33487860e4ba622d4d105360827628b23d8a516cc232",
+    "experiments/2026-11-07_overnight_bridge/student_support/portable/classes.json": "d0a81e98c72eaa1d270901d685379361f7e88442e1f8b5a72b25eb312f24b206",
+    "experiments/2026-11-07_overnight_bridge/earlier_release_only/exposure_sources.csv": "5cbd44896a370a4c753797ce0c30bf38204e18e4abbc2bf42bf5c99860ceb41a",
+    "side_experiments/2026-11-06_overnight53/evaluation/secondary_index/index_manifest.json": "1bd5aef38698cc00609f172312f7f674212dff29b04159ba2639d644eaf192e5",
+    "experiments/2026-11-07_overnight_bridge/vintage_target_adaptation/PROTOCOL.md": "60c01b75c06d78ef9f2de3751be02fc4e1c208dcfa62e44ad36a22531a0733ff",
+    "experiments/2026-11-07_overnight_bridge/vintage_target_adaptation/score_spec.md": "8d4eae8f5d63607669d43a93670eab1f898f2b41fa1d6b70668d9de94ec21470",
+    "experiments/2026-11-07_overnight_bridge/teacher/extended/deployment/champion_301.zip": "a02580dce1492051828416b1ae80e9d9e96ae0111c342d36447423becbc5613b",
+    "experiments/2026-11-07_overnight_bridge/student_support/portable/student_301.pt": "d07a159d4bfa921bf955a71313e9e93c0b40553fb95f1a8fabb7ec9788d698da",
+    "experiments/2026-11-07_overnight_bridge/teacher/extended/deployment/champion_302.zip": "85d85e5f6311fdd7996383e14ba2c8e1b4f8e011b21a91641b1b72e8011efd5f",
+    "experiments/2026-11-07_overnight_bridge/student_support/portable/student_302.pt": "c77af437ba7236074934904cfdeb0531b5830d1ad8bffe4cd065ac9793148023"
+  },
+  "protocol": "60c01b75c06d78ef9f2de3751be02fc4e1c208dcfa62e44ad36a22531a0733ff",
+  "score_spec": "8d4eae8f5d63607669d43a93670eab1f898f2b41fa1d6b70668d9de94ec21470",
+  "utc": "2026-11-07T00:33:23.833370+00:00"
+}

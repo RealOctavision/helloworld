@@ -1,0 +1,16 @@
+{
+  "binding": {
+    "checkpoint_sha256": "fe7c603ceec98bc35a9fdd3d2961ba4dc0138fcd3c95fa6a41710cb50b74eb83",
+    "train_sha256": "c7cac6e8e1bf29336974d89881f407c8a9958f7663f4c692f0fc027a2bfd3c03",
+    "packets": 30,
+    "classes": [
+      "youtube",
+      "instagram",
+      "tiktok",
+      "snapchat",
+      "spotify",
+      "discord"
+    ]
+  },
+  "sha256": "755deea459d240bade5ae768086246a0b6bdc593532f2a006a248712ac9b2bac"
+}

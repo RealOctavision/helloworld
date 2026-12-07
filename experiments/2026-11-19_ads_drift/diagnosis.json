@@ -1,0 +1,570 @@
+{
+  "rows": 2371448,
+  "labels": [
+    "default-background",
+    "google-www",
+    "google-play",
+    "google-services",
+    "google-gstatic",
+    "google-usercontent",
+    "google-authentication",
+    "google-conncheck",
+    "google-fonts",
+    "google-drive",
+    "google-docs",
+    "google-photos",
+    "google-colab",
+    "google-translate",
+    "youtube",
+    "google-hangouts",
+    "google-ads",
+    "google-safebrowsing",
+    "google-recaptcha",
+    "google-pay",
+    "google-imasdk",
+    "google-calendar",
+    "google-autofill",
+    "firebase-crashlytics",
+    "chrome-remotedesktop",
+    "facebook-graph",
+    "facebook-media",
+    "facebook-web",
+    "facebook-connect",
+    "facebook-rupload",
+    "facebook-messenger",
+    "instagram",
+    "whatsapp",
+    "microsoft-outlook",
+    "microsoft-substrate",
+    "tiktok",
+    "snapchat",
+    "unitygames",
+    "jsdelivr",
+    "cloudflare-cdnjs",
+    "apple-privaterelay",
+    "dns-doh",
+    "uber",
+    "openx",
+    "connectad",
+    "joinhoney",
+    "dm-de",
+    "revolut",
+    "spotify",
+    "usercentrics",
+    "discord",
+    "google-background",
+    "facebook-background"
+  ],
+  "three": 26674,
+  "all_six": 31887,
+  "confusions": [
+    {
+      "truth": "google-ads",
+      "pred": "default-background",
+      "errors": {
+        "n": 10902,
+        "quantiles": {
+          "visible_packets": [
+            22.0,
+            28.0,
+            30.0
+          ],
+          "total_packets": [
+            22.0,
+            28.0,
+            50.0
+          ],
+          "duration_s": [
+            0.06238129884004593,
+            0.11067349836230278,
+            23.018473815917968
+          ],
+          "bytes": [
+            10284.400000000001,
+            13164.5,
+            27936.299999999996
+          ],
+          "large_prefix_packets": [
+            6.0,
+            8.0,
+            15.0
+          ],
+          "outgoing_byte_share": [
+            0.22245111763477327,
+            0.4063614457845688,
+            0.4825738430023193
+          ],
+          "direction_switches": [
+            7.0,
+            10.0,
+            14.0
+          ]
+        },
+        "full30": 0.37882957255549443,
+        "at_most10": 0.009906439185470555,
+        "large100": 0.005778756191524491
+      },
+      "correct_same_truth": {
+        "n": 214547,
+        "quantiles": {
+          "visible_packets": [
+            17.0,
+            29.0,
+            30.0
+          ],
+          "total_packets": [
+            17.0,
+            29.0,
+            156.0
+          ],
+          "duration_s": [
+            0.06988400220870972,
+            0.33211299777030945,
+            27.008584594726557
+          ],
+          "bytes": [
+            6560.0,
+            12913.0,
+            102326.59999999989
+          ],
+          "large_prefix_packets": [
+            3.0,
+            7.0,
+            15.0
+          ],
+          "outgoing_byte_share": [
+            0.10697690546512605,
+            0.3994302749633789,
+            0.5869091510772705
+          ],
+          "direction_switches": [
+            7.0,
+            11.0,
+            16.0
+          ]
+        },
+        "full30": 0.48101348422490176,
+        "at_most10": 0.009177476263942167,
+        "large100": 0.14966883713125795
+      },
+      "length": {
+        "2-9": {
+          "support": 1438,
+          "errors": 69,
+          "rate": 0.04798331015299027
+        },
+        "10-19": {
+          "support": 46952,
+          "errors": 633,
+          "rate": 0.013481853808144487
+        },
+        "20-29": {
+          "support": 74357,
+          "errors": 6070,
+          "rate": 0.08163320198501822
+        },
+        "30": {
+          "support": 111341,
+          "errors": 4130,
+          "rate": 0.037093254057355335
+        }
+      }
+    },
+    {
+      "truth": "google-background",
+      "pred": "google-ads",
+      "errors": {
+        "n": 9248,
+        "quantiles": {
+          "visible_packets": [
+            13.0,
+            28.0,
+            30.0
+          ],
+          "total_packets": [
+            13.0,
+            28.0,
+            93.0
+          ],
+          "duration_s": [
+            0.06189120002090931,
+            4.99947452545166,
+            45.950328063964875
+          ],
+          "bytes": [
+            5360.0,
+            11454.5,
+            36809.3
+          ],
+          "large_prefix_packets": [
+            2.0,
+            5.0,
+            13.0
+          ],
+          "outgoing_byte_share": [
+            0.22262544333934786,
+            0.44901424646377563,
+            0.6682931125164032
+          ],
+          "direction_switches": [
+            6.0,
+            12.0,
+            17.0
+          ]
+        },
+        "full30": 0.4695069204152249,
+        "at_most10": 0.046929065743944634,
+        "large100": 0.08974913494809689
+      },
+      "correct_same_truth": {
+        "n": 348418,
+        "quantiles": {
+          "visible_packets": [
+            19.0,
+            30.0,
+            30.0
+          ],
+          "total_packets": [
+            19.0,
+            31.0,
+            99.0
+          ],
+          "duration_s": [
+            0.09822700172662735,
+            0.4499165117740631,
+            23.017885208129883
+          ],
+          "bytes": [
+            7261.0,
+            14302.0,
+            57806.19999999995
+          ],
+          "large_prefix_packets": [
+            3.0,
+            8.0,
+            16.0
+          ],
+          "outgoing_byte_share": [
+            0.18774798661470415,
+            0.4141522943973541,
+            0.6273681879043579
+          ],
+          "direction_switches": [
+            8.0,
+            11.0,
+            15.0
+          ]
+        },
+        "full30": 0.5634927012955703,
+        "at_most10": 0.002585974318203996,
+        "large100": 0.09974226360291374
+      },
+      "length": {
+        "2-9": {
+          "support": 1039,
+          "errors": 229,
+          "rate": 0.22040423484119345
+        },
+        "10-19": {
+          "support": 46368,
+          "errors": 2453,
+          "rate": 0.05290286404416839
+        },
+        "20-29": {
+          "support": 118336,
+          "errors": 2224,
+          "rate": 0.01879394267171444
+        },
+        "30": {
+          "support": 214025,
+          "errors": 4342,
+          "rate": 0.020287349608690573
+        }
+      }
+    },
+    {
+      "truth": "default-background",
+      "pred": "google-ads",
+      "errors": {
+        "n": 6524,
+        "quantiles": {
+          "visible_packets": [
+            18.0,
+            29.0,
+            30.0
+          ],
+          "total_packets": [
+            18.0,
+            29.0,
+            53.0
+          ],
+          "duration_s": [
+            0.06290309876203537,
+            0.11759050190448761,
+            23.018688583374022
+          ],
+          "bytes": [
+            6815.900000000001,
+            13049.0,
+            34810.4
+          ],
+          "large_prefix_packets": [
+            3.0,
+            8.0,
+            15.0
+          ],
+          "outgoing_byte_share": [
+            0.18754175156354905,
+            0.40506744384765625,
+            0.5329125463962555
+          ],
+          "direction_switches": [
+            7.0,
+            11.0,
+            14.0
+          ]
+        },
+        "full30": 0.4291845493562232,
+        "at_most10": 0.014714898835070508,
+        "large100": 0.030809319435928878
+      },
+      "correct_same_truth": {
+        "n": 325179,
+        "quantiles": {
+          "visible_packets": [
+            19.0,
+            30.0,
+            30.0
+          ],
+          "total_packets": [
+            19.0,
+            31.0,
+            136.0
+          ],
+          "duration_s": [
+            0.06694000214338303,
+            0.34267500042915344,
+            40.19718017578127
+          ],
+          "bytes": [
+            8461.0,
+            14968.0,
+            63795.600000000035
+          ],
+          "large_prefix_packets": [
+            4.0,
+            8.0,
+            15.0
+          ],
+          "outgoing_byte_share": [
+            0.17431027293205262,
+            0.36845284700393677,
+            0.5594564199447633
+          ],
+          "direction_switches": [
+            6.0,
+            10.0,
+            14.0
+          ]
+        },
+        "full30": 0.5590182637870219,
+        "at_most10": 0.006491809126665621,
+        "large100": 0.12741597704648824
+      },
+      "length": {
+        "2-9": {
+          "support": 1405,
+          "errors": 62,
+          "rate": 0.04412811387900356
+        },
+        "10-19": {
+          "support": 37200,
+          "errors": 768,
+          "rate": 0.02064516129032258
+        },
+        "20-29": {
+          "support": 113943,
+          "errors": 2894,
+          "rate": 0.025398664244402902
+        },
+        "30": {
+          "support": 190582,
+          "errors": 2800,
+          "rate": 0.014691838683611253
+        }
+      }
+    }
+  ],
+  "overlap": {
+    "first8_width64": {
+      "bins": 140542,
+      "multilabel_rows": 2057732,
+      "empirical_minimum_errors": 906638,
+      "pairs": [
+        {
+          "pair": [
+            "google-ads",
+            "default-background"
+          ],
+          "mixed_with_predicted_label": 10452,
+          "any_conflict": 10562,
+          "shared_any": 10599
+        },
+        {
+          "pair": [
+            "google-background",
+            "google-ads"
+          ],
+          "mixed_with_predicted_label": 7602,
+          "any_conflict": 8069,
+          "shared_any": 8223
+        },
+        {
+          "pair": [
+            "default-background",
+            "google-ads"
+          ],
+          "mixed_with_predicted_label": 5744,
+          "any_conflict": 5955,
+          "shared_any": 6090
+        }
+      ]
+    },
+    "first30_width64": {
+      "bins": 2075854,
+      "multilabel_rows": 78176,
+      "empirical_minimum_errors": 30428,
+      "pairs": [
+        {
+          "pair": [
+            "google-ads",
+            "default-background"
+          ],
+          "mixed_with_predicted_label": 2941,
+          "any_conflict": 2965,
+          "shared_any": 3243
+        },
+        {
+          "pair": [
+            "google-background",
+            "google-ads"
+          ],
+          "mixed_with_predicted_label": 643,
+          "any_conflict": 737,
+          "shared_any": 967
+        },
+        {
+          "pair": [
+            "default-background",
+            "google-ads"
+          ],
+          "mixed_with_predicted_label": 998,
+          "any_conflict": 1039,
+          "shared_any": 1468
+        }
+      ]
+    },
+    "exact_signed_30": {
+      "bins": 2362963,
+      "multilabel_rows": 2054,
+      "empirical_minimum_errors": 998,
+      "pairs": [
+        {
+          "pair": [
+            "google-ads",
+            "default-background"
+          ],
+          "mixed_with_predicted_label": 60,
+          "any_conflict": 60,
+          "shared_any": 86
+        },
+        {
+          "pair": [
+            "google-background",
+            "google-ads"
+          ],
+          "mixed_with_predicted_label": 28,
+          "any_conflict": 35,
+          "shared_any": 51
+        },
+        {
+          "pair": [
+            "default-background",
+            "google-ads"
+          ],
+          "mixed_with_predicted_label": 5,
+          "any_conflict": 8,
+          "shared_any": 22
+        }
+      ]
+    },
+    "exact_signed_and_timing": {
+      "bins": 2371446,
+      "multilabel_rows": 0,
+      "empirical_minimum_errors": 0,
+      "pairs": [
+        {
+          "pair": [
+            "google-ads",
+            "default-background"
+          ],
+          "mixed_with_predicted_label": 0,
+          "any_conflict": 0,
+          "shared_any": 0
+        },
+        {
+          "pair": [
+            "google-background",
+            "google-ads"
+          ],
+          "mixed_with_predicted_label": 0,
+          "any_conflict": 0,
+          "shared_any": 0
+        },
+        {
+          "pair": [
+            "default-background",
+            "google-ads"
+          ],
+          "mixed_with_predicted_label": 0,
+          "any_conflict": 0,
+          "shared_any": 0
+        }
+      ]
+    },
+    "all_canonical_inputs": {
+      "bins": 2371448,
+      "multilabel_rows": 0,
+      "empirical_minimum_errors": 0,
+      "pairs": [
+        {
+          "pair": [
+            "google-ads",
+            "default-background"
+          ],
+          "mixed_with_predicted_label": 0,
+          "any_conflict": 0,
+          "shared_any": 0
+        },
+        {
+          "pair": [
+            "google-background",
+            "google-ads"
+          ],
+          "mixed_with_predicted_label": 0,
+          "any_conflict": 0,
+          "shared_any": 0
+        },
+        {
+          "pair": [
+            "default-background",
+            "google-ads"
+          ],
+          "mixed_with_predicted_label": 0,
+          "any_conflict": 0,
+          "shared_any": 0
+        }
+      ]
+    }
+  }
+}

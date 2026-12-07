@@ -1,0 +1,299 @@
+{
+  "created_utc": "2026-11-04T15:44:27.665027+00:00",
+  "state": "frozen_before_execution",
+  "classes": [
+    "google-www",
+    "google-play",
+    "google-services",
+    "google-gstatic",
+    "google-usercontent",
+    "google-authentication",
+    "google-fonts",
+    "google-drive",
+    "google-docs",
+    "google-photos",
+    "google-translate",
+    "youtube",
+    "google-hangouts",
+    "google-ads",
+    "google-safebrowsing",
+    "google-recaptcha",
+    "google-imasdk",
+    "google-calendar",
+    "google-autofill",
+    "firebase-crashlytics"
+  ],
+  "seeds": [
+    401,
+    402
+  ],
+  "support": {
+    "e2_january_s401": {
+      "source": "inputs/e2_january_s401.npz",
+      "sha256": "e948159dd97ee7678fb893fcefe3e3a17ef912ca31cf64f0a4b4534e00e36479",
+      "rows": 3847,
+      "class_counts": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        47,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "e2_march_s401": {
+      "source": "inputs/e2_march_s401.npz",
+      "sha256": "81957662b21176b5f31712bab1103ea54201bcbf42a354005693ffaf708bf42b",
+      "rows": 3847,
+      "class_counts": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        47,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "e2_q1mix_s401": {
+      "source": "inputs/e2_q1mix_s401.npz",
+      "sha256": "bd63721dd7a1b88242313ebc79ecbf8b51b9500febee70c407da5ca6f44bd9ae",
+      "rows": 3847,
+      "class_counts": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        47,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "e2_january_s402": {
+      "source": "inputs/e2_january_s402.npz",
+      "sha256": "a70c29479313979ff3aa3ace7db358599a51975b244f093e313a9035b25e8294",
+      "rows": 3847,
+      "class_counts": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        47,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "e2_march_s402": {
+      "source": "inputs/e2_march_s402.npz",
+      "sha256": "2491909ac54dbe7e6cbda84bef1413e06b529f4ab2c4bf1daee7d2f9083776f8",
+      "rows": 3847,
+      "class_counts": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        47,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "e2_q1mix_s402": {
+      "source": "inputs/e2_q1mix_s402.npz",
+      "sha256": "b59b86b2735292e1807e0289d68129b8763d6f03f52d30a48298cc64a96a8a47",
+      "rows": 3847,
+      "class_counts": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        47,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    }
+  },
+  "populations": {
+    "march_late_validation": {
+      "source": "inputs/e2_validation_march_late.npz",
+      "sha256": "c4f175c32ba386b553033aa12ee13f880b1882cce940a96f75af8b9faff7c31c",
+      "source_root": "HERE"
+    },
+    "202501": {
+      "source": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202501.npz",
+      "sha256": "df0379135bb43d366ede5ac53e4097f669845b5e09ab31ca2eeb456eab4d7c7e",
+      "source_root": "ROOT"
+    },
+    "202504": {
+      "source": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202504.npz",
+      "sha256": "a3b79fb3b318f5be3a881c8a915463ef00988e37779ae204549e9fd6f3142e39",
+      "source_root": "ROOT"
+    },
+    "202505": {
+      "source": "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202505.npz",
+      "sha256": "05ab26c2fde1877e7598b147d3013cbd7e1a22d004e65ed089149e2fae16265d",
+      "source_root": "ROOT"
+    }
+  },
+  "data_manifest_sha256": "00be4feafe87eeaf2a43bc15761381029355f6b419cd2defc3451efb3213fd9e",
+  "data_verification_sha256": "a327d8f4f514a1fc82478e0e54f9d5e3acdd05e691aa4f1d4650508184464567",
+  "encoder": {
+    "source": "frozen_public_pretraining",
+    "checkpoint": "research/2026-09-22_plan_support/models/30pktTCNET_256_CESNET_QUIC22_Week46_Domains.pth",
+    "sha256": "dc4b3333388239ac25b8c028c922965e2333cc151dd5fad951950099e86fabc4",
+    "dimension": 448,
+    "representation": "Existing Representation(public448): pretrained global GeM pooling before feature refinement; L2 normalization.",
+    "downstream_backbone_fit": false
+  },
+  "nearest": {
+    "metric": "cosine dot product of L2-normalized public448",
+    "support_order": "ascending source ID; torch.max chooses first exact tie",
+    "k": 1
+  },
+  "linear": {
+    "kind": "sklearn LogisticRegression multinomial lbfgs",
+    "C": 1.0,
+    "class_weight": "balanced",
+    "solver": "lbfgs",
+    "max_iter": 2000,
+    "tol": 1e-05,
+    "fit_intercept": true,
+    "random_state": "same support seed",
+    "normalization": "L2-normalized public448; no fitted feature scaling",
+    "search": false
+  },
+  "execution": {
+    "device": "cpu",
+    "torch_intraop_threads": 2,
+    "torch_interop_threads": 1,
+    "nnpack": false,
+    "blas_threads": 2,
+    "encoding_batch": 256,
+    "nearest_batch": 512,
+    "linear_batch": 4096,
+    "tf32": false
+  },
+  "selection": "No candidate selection: both fixed 1-NN and fixed C=1 linear head are reported for every support set. March validation is descriptive; April/May never choose hyperparameters.",
+  "benchmarks": {
+    "queries": "first5 per class in common March validation,100fixed flows",
+    "warmup": 10,
+    "rounds": 2,
+    "threads": 2,
+    "measure": [
+      "encoder_and_normalization",
+      "resident_search_1nn",
+      "resident_linear_head",
+      "end_to_end_encoder_plus_each_predictor"
+    ],
+    "exclude": [
+      "packet collection",
+      "disk IO",
+      "cache load",
+      "support encoding from query time"
+    ]
+  },
+  "code_sha256": {
+    "experiments/2026-11-05_autonomous_research/frozen_update.py": "2fdaa1e69cc75c1ccd3fa4dbad96bdf7553335465eec1a0245ed1bed37fef6c3",
+    "experiments/2026-11-02_student_followup/knn_evaluation.py": "8f4c18351228ac8cc1c97f2aa47b9c9e38eecdca1a0a85bc18254904ad68b27e",
+    "experiments/2026-11-02_student_followup/teacher_features.py": "bfea1d6c53c8af065f3e4cef3740d59f6d764857e5b02db2528a07c4bfbd970c",
+    "experiments/2026-10-30_midterm_restart/models.py": "8e01ad21e877e7c9e54b69eb73f2283ebe1367a7a6392853d0583216dfbd16b1",
+    "experiments/2026-10-30_midterm_restart/data.py": "9bfcaced8696fe9e4dd348e493a6a7931038753517e5620beb203731ac4734a4"
+  },
+  "backend_attempt_record": "frozen_update/backend_attribute_attempt/attempt_status.json; corrected before any query/readout",
+  "serialization_repair_record": "frozen_update/serialization_repair_attempt/attempt_status.json; class_support field rename, no method change",
+  "environment": {
+    "actual_nnpack_enabled": false,
+    "python": "3.12.14",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "torch": "2.14.0",
+    "numpy": "2.5.3",
+    "sklearn": "1.9.1",
+    "logistic_regression_signature": "(penalty='deprecated', *, C=1.0, l1_ratio=0.0, dual=False, tol=0.0001, fit_intercept=True, intercept_scaling=1, class_weight=None, random_state=None, solver='lbfgs', max_iter=100, verbose=0, warm_start=False, n_jobs=None)"
+  },
+  "limitations": [
+    "All periods inspected previously; exploratory and input-aware separation, not a new independent test.",
+    "Class counts are shared: nineteen services200 plus Hangouts47,3847total. Validation55,089 natural flows includes25Hangouts.",
+    "Full-label period curation and common validation labels exceed gradient/support label counts; not a claim of3847 total label accesses.",
+    "January/March/Q1 pools have period-specific label curation; Q1 support is month-balanced subject to availability.",
+    "Public448 encoder inference cost remains for both methods;1-NN additionally retains support embeddings.",
+    "A single fixed linear-head hyperparameter is not an optimized linear-probe upper bound."
+  ]
+}

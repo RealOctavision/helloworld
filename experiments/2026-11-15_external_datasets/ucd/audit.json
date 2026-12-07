@@ -1,0 +1,131 @@
+{
+  "rejected": [
+    [
+      "pretrain",
+      "pretraining/Google Doc/GoogleDoc-1025.txt",
+      "negative_time_or_size_over1500"
+    ],
+    [
+      "pretrain",
+      "pretraining/Google Doc/GoogleDoc-1050.txt",
+      "negative_time_or_size_over1500"
+    ],
+    [
+      "pretrain",
+      "pretraining/Google Doc/GoogleDoc-233.txt",
+      "negative_time_or_size_over1500"
+    ],
+    [
+      "pretrain",
+      "pretraining/Google Drive/GoogleDrive-1539.txt",
+      "negative_time_or_size_over1500"
+    ],
+    [
+      "pretrain",
+      "pretraining/Google Drive/GoogleDrive-463.txt",
+      "negative_time_or_size_over1500"
+    ],
+    [
+      "pretrain",
+      "pretraining/Youtube/Youtube-152.txt",
+      "negative_time_or_size_over1500"
+    ],
+    [
+      "pretrain",
+      "pretraining/Youtube/Youtube-546.txt",
+      "negative_time_or_size_over1500"
+    ],
+    [
+      "pretrain",
+      "pretraining/Youtube/Youtube-773.txt",
+      "negative_time_or_size_over1500"
+    ],
+    [
+      "pretrain",
+      "pretraining/Youtube/Youtube-997.txt",
+      "negative_time_or_size_over1500"
+    ]
+  ],
+  "counts": {
+    "pretrain": {
+      "Google Doc": 1218,
+      "Google Drive": 1632,
+      "Google Music": 592,
+      "Google Search": 1915,
+      "Youtube": 1073
+    },
+    "script": {
+      "Google Doc": 30,
+      "Google Drive": 30,
+      "Google Music": 30,
+      "Google Search": 30,
+      "Youtube": 30
+    },
+    "human": {
+      "Google Doc": 15,
+      "Google Drive": 18,
+      "Google Music": 15,
+      "Google Search": 15,
+      "Youtube": 20
+    }
+  },
+  "days": {
+    "pretrain": {
+      "2018-06-03": 42,
+      "2018-06-02": 265,
+      "2018-06-04": 108,
+      "2018-05-31": 430,
+      "2018-06-01": 336,
+      "2018-06-05": 37,
+      "2018-04-04": 983,
+      "2018-04-03": 1374,
+      "2018-04-05": 928,
+      "2018-06-22": 169,
+      "2018-06-20": 161,
+      "2018-06-21": 262,
+      "2018-04-02": 962,
+      "2018-04-06": 373
+    },
+    "script": {
+      "2018-06-01": 8,
+      "2018-05-31": 10,
+      "2018-06-04": 2,
+      "2018-06-03": 3,
+      "2018-06-02": 7,
+      "2018-04-03": 22,
+      "2018-04-04": 21,
+      "2018-04-05": 24,
+      "2018-06-20": 6,
+      "2018-06-22": 8,
+      "2018-06-21": 16,
+      "2018-04-02": 15,
+      "2018-04-06": 8
+    },
+    "human": {
+      "2018-07-26": 30,
+      "2018-03-23": 15,
+      "2018-03-21": 23,
+      "2018-03-27": 15
+    }
+  },
+  "overlaps": {
+    "pretrain_script": {
+      "id": 0,
+      "input_hash": 0,
+      "sd_hash": 1,
+      "day": 13
+    },
+    "pretrain_human": {
+      "id": 0,
+      "input_hash": 0,
+      "sd_hash": 0,
+      "day": 0
+    },
+    "script_human": {
+      "id": 0,
+      "input_hash": 0,
+      "sd_hash": 0,
+      "day": 0
+    }
+  }
+}

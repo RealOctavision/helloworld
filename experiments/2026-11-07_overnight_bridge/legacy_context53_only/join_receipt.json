@@ -1,0 +1,23 @@
+{
+  "rows": 163441,
+  "days": 30,
+  "class_count": 53,
+  "source_sha": "1807a014e21e7de26ff2d344aed6b0e030f8916dc31db40099e279bd491b8628",
+  "s_april_sha": "e9a7f1d436c9789c2e96bcc0d0ce61b542f8bd5afa3cebf4cd6e7f9708c0be6e",
+  "n_original_rows_verified": 163441,
+  "checked_fields": [
+    "ID",
+    "APP",
+    "TIME_FIRST UTC date",
+    "TIME_FIRST and TIME_LAST UTC month",
+    "canonical PPI"
+  ],
+  "sha_all_30_compressed_ranges_verified": true,
+  "stored_destination_tokens": 0,
+  "mismatches_vs_count_rule": 0,
+  "joined_sha": "c2e6f983d55a6de2b35c610228be37c95a3e5a3909cbbfd45a41a21360890d41",
+  "program_sha": "e06e1fb6b73125b186d1af5f5968cad338e48900db8b26c877429bb379c0ec95",
+  "gate_sha": "dc65e44fcb8d763944bb1bb3c1c41460731a5527bd0c30c7a8044329a0682ede",
+  "veto_token_sha": "c86e299a09fd6bbc66ea5a581918262dec901e45404246953ddd1bc884f9a03c",
+  "original_specialist_sha": "52d43a98c88d2b78ae52883d887807fb7b707b25536b26881b164637c57ed739"
+}

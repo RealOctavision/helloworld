@@ -1,0 +1,239 @@
+{
+  "tasks": [
+    {
+      "args": [
+        "campaign.py",
+        "e01"
+      ],
+      "status": "failed",
+      "returncode": 1,
+      "seconds": 86.13842450100015
+    },
+    {
+      "args": [
+        "campaign.py",
+        "e06"
+      ],
+      "status": "not_started_failed_parity_or_e01"
+    },
+    {
+      "args": [
+        "campaign.py",
+        "e07"
+      ],
+      "status": "not_started_failed_parity_or_e01"
+    },
+    {
+      "args": [
+        "campaign.py",
+        "tree",
+        "--kind",
+        "packet"
+      ],
+      "status": "complete",
+      "returncode": 0,
+      "seconds": 459.9286838539997
+    },
+    {
+      "args": [
+        "temporal.py",
+        "prepare"
+      ],
+      "status": "complete",
+      "returncode": 0,
+      "seconds": 244.474206074
+    },
+    {
+      "args": [
+        "temporal.py",
+        "train",
+        "--kind",
+        "first30",
+        "--arm",
+        "with_ipt"
+      ],
+      "status": "complete",
+      "returncode": 0,
+      "seconds": 455.990357999
+    },
+    {
+      "args": [
+        "temporal.py",
+        "train",
+        "--kind",
+        "whole",
+        "--arm",
+        "with_ipt"
+      ],
+      "status": "complete",
+      "returncode": 0,
+      "seconds": 537.576903096
+    },
+    {
+      "args": [
+        "campaign.py",
+        "paired",
+        "--kind",
+        "baseline",
+        "--seed",
+        "9311"
+      ],
+      "status": "complete",
+      "returncode": 0,
+      "seconds": 237.21137898999996
+    },
+    {
+      "args": [
+        "campaign.py",
+        "paired",
+        "--kind",
+        "capacity",
+        "--seed",
+        "9311"
+      ],
+      "status": "complete",
+      "returncode": 0,
+      "seconds": 362.8209658329997
+    },
+    {
+      "args": [
+        "campaign.py",
+        "paired",
+        "--kind",
+        "joint",
+        "--seed",
+        "9311"
+      ],
+      "status": "complete",
+      "returncode": 0,
+      "seconds": 332.8607483620008
+    },
+    {
+      "args": [
+        "campaign.py",
+        "paired",
+        "--kind",
+        "baseline",
+        "--seed",
+        "9312"
+      ],
+      "status": "complete",
+      "returncode": 0,
+      "seconds": 282.03444413500074
+    },
+    {
+      "args": [
+        "campaign.py",
+        "paired",
+        "--kind",
+        "capacity",
+        "--seed",
+        "9312"
+      ],
+      "status": "complete",
+      "returncode": 0,
+      "seconds": 407.2961196690003
+    },
+    {
+      "args": [
+        "campaign.py",
+        "paired",
+        "--kind",
+        "joint",
+        "--seed",
+        "9312"
+      ],
+      "status": "complete",
+      "returncode": 0,
+      "seconds": 330.699682079
+    },
+    {
+      "args": [
+        "campaign.py",
+        "paired",
+        "--kind",
+        "baseline",
+        "--seed",
+        "9313"
+      ],
+      "status": "complete",
+      "returncode": 0,
+      "seconds": 309.07020147599997
+    },
+    {
+      "args": [
+        "campaign.py",
+        "paired",
+        "--kind",
+        "capacity",
+        "--seed",
+        "9313"
+      ],
+      "status": "complete",
+      "returncode": 0,
+      "seconds": 386.231106792
+    },
+    {
+      "args": [
+        "campaign.py",
+        "paired",
+        "--kind",
+        "joint",
+        "--seed",
+        "9313"
+      ],
+      "status": "complete",
+      "returncode": 0,
+      "seconds": 272.03724495500046
+    },
+    {
+      "args": [
+        "campaign.py",
+        "tree",
+        "--kind",
+        "raw"
+      ],
+      "status": "complete",
+      "returncode": 0,
+      "seconds": 402.1531089380005
+    },
+    {
+      "args": [
+        "campaign.py",
+        "tree",
+        "--kind",
+        "stats"
+      ],
+      "status": "complete",
+      "returncode": 0,
+      "seconds": 289.6091191400001
+    },
+    {
+      "args": [
+        "temporal.py",
+        "train",
+        "--kind",
+        "first30",
+        "--arm",
+        "no_ipt"
+      ],
+      "status": "complete",
+      "returncode": 0,
+      "seconds": 4.126148504000412
+    },
+    {
+      "args": [
+        "temporal.py",
+        "train",
+        "--kind",
+        "whole",
+        "--arm",
+        "no_ipt"
+      ],
+      "status": "complete",
+      "returncode": 0,
+      "seconds": 389.96889844
+    }
+  ],
+  "elapsed": 6301.657391001
+}

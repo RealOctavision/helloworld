@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "archived_prediction_rows": 9753,
+  "streamed_flows": 24,
+  "stream_and_batch_match": true,
+  "truth_hidden_until_end": true,
+  "stale_and_out_of_order_rejected": true,
+  "review_audit_persisted": true,
+  "local_http_boundaries": true,
+  "policy_sha256": "a758ae3bb5fb0ab23da362e3a695a884f1bc8d400149ec7d073bdb845e160443"
+}

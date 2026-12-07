@@ -1,0 +1,166 @@
+{
+  "bytes": 654461,
+  "sha256": "90268f86b855ee51e93f67b63f01a7d5da66b4ffb19b74f1c192628df477d657",
+  "files": {
+    "code/run_ucdavis19_crossover.py": {
+      "bytes": 5290,
+      "sha256": "ce473de580e06b17dd271b1d756a83e9569bd7709be691f617d4cb1ff994c6c0"
+    },
+    "code/run_ucdavis19_head_policy.py": {
+      "bytes": 6100,
+      "sha256": "4ee1a3110d1d3167473b0662ab806ecee3a610f6cd228a5a96f774af9fb0eb71"
+    },
+    "ucdavis19_crossover/clean_frozen_X_1s_on_X_1s.npz": {
+      "bytes": 11775,
+      "sha256": "60be00bfa1bc9bd5b4697a35981b74e67b34fab1ca1c6b26a797805f293290ad"
+    },
+    "ucdavis19_crossover/clean_frozen_X_1s_on_X_prefix.npz": {
+      "bytes": 11828,
+      "sha256": "c31ac58e36ad59eef2a483187218a1de00d5a29d1e5b13e29cf63e5da0bba7d0"
+    },
+    "ucdavis19_crossover/clean_frozen_X_prefix_on_X_1s.npz": {
+      "bytes": 11779,
+      "sha256": "8e60b25336e5b9fdeaa0f3c35ffa7a2bc3633ec88618cf32604e1ae17f18ddba"
+    },
+    "ucdavis19_crossover/clean_frozen_X_prefix_on_X_prefix.npz": {
+      "bytes": 11787,
+      "sha256": "69c39deaefface7b80aa165da2f9ac2580448ff36fccfb7c861651357ba3e6f3"
+    },
+    "ucdavis19_crossover/clean_trainable_X_1s_on_X_1s.npz": {
+      "bytes": 11789,
+      "sha256": "154a0bca0fa3143cb644fe353a47fb03d9d7217a34e2491e7b8efde5389c2a39"
+    },
+    "ucdavis19_crossover/clean_trainable_X_1s_on_X_prefix.npz": {
+      "bytes": 11826,
+      "sha256": "41a9cb91f87373c8dea9c7f439ca277ee60d72fb932ca4969c032450189e6f7c"
+    },
+    "ucdavis19_crossover/clean_trainable_X_prefix_on_X_1s.npz": {
+      "bytes": 11811,
+      "sha256": "ed3283cfa2ecc7ef24a60ecdba49a782105b174e9b2308a53f3b7078044d2358"
+    },
+    "ucdavis19_crossover/clean_trainable_X_prefix_on_X_prefix.npz": {
+      "bytes": 11816,
+      "sha256": "390b5e18d4013331dc0c8e25f6d1bf5993e908d793fa2aa86e67d72d9657b3d1"
+    },
+    "ucdavis19_crossover/plan.json": {
+      "bytes": 664,
+      "sha256": "e542f2fb3279b7f8182758d9e34223adc2991735d1e8abcc352a441a0c133e69"
+    },
+    "ucdavis19_crossover/public_refined_X_1s_on_X_1s.npz": {
+      "bytes": 11553,
+      "sha256": "48e12acd94dacd509bff37c2d14244e2fe7c570bebe9831c5a2f3d5cbc33ebb4"
+    },
+    "ucdavis19_crossover/public_refined_X_1s_on_X_prefix.npz": {
+      "bytes": 11663,
+      "sha256": "be543bb12c696e7dabdb17f386946e7b25dea856af2960dc6da1ce70010e44ae"
+    },
+    "ucdavis19_crossover/public_refined_X_prefix_on_X_1s.npz": {
+      "bytes": 11614,
+      "sha256": "ddf0d00fd3dadd8ab49cdf345b27b0f77b007b06415281bd608b4d202b691dbe"
+    },
+    "ucdavis19_crossover/public_refined_X_prefix_on_X_prefix.npz": {
+      "bytes": 11636,
+      "sha256": "6852aa62974a04e089a016aa872e289f5ba3da2d9a43201973c545d465de23dd"
+    },
+    "ucdavis19_crossover/raw_linear_X_1s_on_X_1s.npz": {
+      "bytes": 11792,
+      "sha256": "88e0d8d037e292aa4c095d878a9fe05029b4265471b097e22932b35af5d4b267"
+    },
+    "ucdavis19_crossover/raw_linear_X_1s_on_X_prefix.npz": {
+      "bytes": 11821,
+      "sha256": "a7dc2bd06c7a458fab7c0805f4f5d92e56713666367f77859319308cde46fdc2"
+    },
+    "ucdavis19_crossover/raw_linear_X_prefix_on_X_1s.npz": {
+      "bytes": 11772,
+      "sha256": "84396a33b44cca5de3f85063e6fa374545355efa15011d1d6ea5ab228c5686e7"
+    },
+    "ucdavis19_crossover/raw_linear_X_prefix_on_X_prefix.npz": {
+      "bytes": 11803,
+      "sha256": "a462864be18ca8891a5a9fe3d87ee5f97d574207f96507ee0534ac32aaa30b01"
+    },
+    "ucdavis19_crossover/summary.json": {
+      "bytes": 141463,
+      "sha256": "2625cfa233f155aa50ca050e1bb6488eefccfa7424bf9769dff84fb45376c84c"
+    },
+    "ucdavis19_crossover/teacher_1000ms_X_1s_on_X_1s.npz": {
+      "bytes": 11558,
+      "sha256": "2781d7a7abc07578b82efaf48ba4d3fcd876dd028978f112abbafa66427548c5"
+    },
+    "ucdavis19_crossover/teacher_1000ms_X_1s_on_X_prefix.npz": {
+      "bytes": 11667,
+      "sha256": "b2edda6366513f76de465bedb71a98ede1a417e17aed21c87c9d7f3d98376e38"
+    },
+    "ucdavis19_crossover/teacher_1000ms_X_prefix_on_X_1s.npz": {
+      "bytes": 11594,
+      "sha256": "4332afdda743533bf9e96361b5701daeb1804567aeda764b0c22cabbff8e51b4"
+    },
+    "ucdavis19_crossover/teacher_1000ms_X_prefix_on_X_prefix.npz": {
+      "bytes": 11623,
+      "sha256": "04b8302fbcc7c02aba0e6b58cf0da720cb5ec8f0e1779a8f8dc50f772a3dd328"
+    },
+    "ucdavis19_crossover.log": {
+      "bytes": 40987,
+      "sha256": "0a8115597aa9df57bd82630da2d3bebeeb15e70cf4227216344150130b203ce5"
+    },
+    "ucdavis19_crossover_queue.json": {
+      "bytes": 58,
+      "sha256": "78a375d73823cabd236a0096f653e74eef9715cc13fed929872090abfa05faa7"
+    },
+    "ucdavis19_head_policy/first30_cv_head.npz": {
+      "bytes": 24621,
+      "sha256": "ee668c25ef914c3cc43f70b5881a30d2b2cf2db58795ad92838df74102006ffb"
+    },
+    "ucdavis19_head_policy/first30_cv_predictions.npz": {
+      "bytes": 6782,
+      "sha256": "b49776aa983aff15fc83b422239b577a8988638a826843dd36dd35faf4dc8c27"
+    },
+    "ucdavis19_head_policy/mix50_cv_head.npz": {
+      "bytes": 24768,
+      "sha256": "12f045981be0bcec2cdd51f67955c37e431b6c3057d7c7cad59a6ea084130705"
+    },
+    "ucdavis19_head_policy/mix50_cv_predictions.npz": {
+      "bytes": 6740,
+      "sha256": "8fcc506d58a8392bd2c63661462c21d369bab76cfc6a8bd1007d9a62c3714f3a"
+    },
+    "ucdavis19_head_policy/one_second_cv_head.npz": {
+      "bytes": 24798,
+      "sha256": "05487130c736970e07cd92e73c39647e31234ecaa3d707c4875a59339cf1ae03"
+    },
+    "ucdavis19_head_policy/one_second_cv_predictions.npz": {
+      "bytes": 6727,
+      "sha256": "d2a47c110a8f4c660331f49849cfb5582f652dd3df796f82b9e0467f134635f5"
+    },
+    "ucdavis19_head_policy/plan.json": {
+      "bytes": 2196,
+      "sha256": "fe04e627f0fa94219077dd610a79a046a4650911016cddb2ce8f94c326ba711b"
+    },
+    "ucdavis19_head_policy/predictions.npz": {
+      "bytes": 11527,
+      "sha256": "bad2191a3204a06a2936514f4136c84a9767e11455494e7d07484eeabfd9e094"
+    },
+    "ucdavis19_head_policy/selected_head.npz": {
+      "bytes": 24807,
+      "sha256": "8c77c27525d710c339cc97367685d9dbaba9ef6aed10859e93f8fbde080a17d3"
+    },
+    "ucdavis19_head_policy/selection.json": {
+      "bytes": 3121,
+      "sha256": "6ef208c26649dc948a4605b8639420fffc2032824700e0cf05323f6dfad01de7"
+    },
+    "ucdavis19_head_policy/split.npz": {
+      "bytes": 341392,
+      "sha256": "1741c039f2805f3811186b907e3ea232d9f9dde6bc2446e682cf2e5841d33631"
+    },
+    "ucdavis19_head_policy/summary.json": {
+      "bytes": 10049,
+      "sha256": "1ad0b8a353174fb1def0e0c277ec4c4c69d0466eaa4b0c58bda0d9f186d5ecfc"
+    },
+    "ucdavis19_head_policy.log": {
+      "bytes": 6632,
+      "sha256": "5ec172cfc8424515e5f5b624818a5922dab5cf0897461cd3b430bd86ffb32e6a"
+    },
+    "ucdavis19_head_policy_queue.json": {
+      "bytes": 58,
+      "sha256": "87794812d7c6fb7e5a403057564e487a45868912f7b3ad19ab361fe667c21f19"
+    }
+  }
+}

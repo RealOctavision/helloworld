@@ -1,0 +1,32 @@
+[
+  {
+    "file": "visquic_sample0.pcap",
+    "bytes": 153700,
+    "sha256": "de9fa583394522f3a3da34e6f3ddf458fb7e58f4df1c14504162e994c620577d",
+    "format": "pcapng",
+    "linktype": 1,
+    "counts": {
+      "packets": 248,
+      "udp_packets": 248,
+      "recognized_quic_long_header_packets": 16
+    },
+    "versions": {
+      "00000001": 16
+    }
+  },
+  {
+    "file": "visquic_sample1.pcap",
+    "bytes": 50584,
+    "sha256": "d9d0e3a1a14ddbc29b787654a94e4e1a4f31aafcb997bda73195c94d89d600e9",
+    "format": "pcapng",
+    "linktype": 1,
+    "counts": {
+      "packets": 76,
+      "udp_packets": 76,
+      "recognized_quic_long_header_packets": 12
+    },
+    "versions": {
+      "00000001": 12
+    }
+  }
+]

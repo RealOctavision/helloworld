@@ -1,0 +1,29 @@
+{
+  "stage": "deadline_frozen_quic22",
+  "status": "planned",
+  "new_fits": 0,
+  "new_test_forwards": 3,
+  "validation_replays": 3,
+  "references": {
+    "deadline_frozen_public": {
+      "summary_sha256": "7759f8114c432e68edff3dbb65eb5de1e792e37645c6c12a3f3e618f03515e67",
+      "checkpoint_sha256": "636c2c02aa7c8089a713d182f7692ae55b8edccf38af3a35f8b9f0531750c2d6"
+    },
+    "deadline_frozen_teacher": {
+      "summary_sha256": "693deaafb17e1606e6b71d6c48a5dcfb569f0f413bc1e4b668de895a2e248aa4",
+      "checkpoint_sha256": "cb268def46e72bc6b5238a4afa180cca411a5a49d185369f9b9aca069d45f957"
+    },
+    "deadline_frozen_public_pooled": {
+      "summary_sha256": "01207f6b7323cc84e0595f22f49570634219a3ece086dab56423071ad701c389",
+      "checkpoint_sha256": "2ec784ecb4bdf6ced7ea424cf0907cbc9d7431e005176dc85894135d7dfe617d"
+    }
+  },
+  "cohort_sha256": "f4af54208f9ae66f169e33487860e4ba622d4d105360827628b23d8a516cc232",
+  "protocol": "Existing1000ms frozen public-refined/public-pooled/adaptedteacher-refined C1 linear heads trained on same January2025 known100k rows. Original February temperatures/thresholds. Same fixed QUIC22 200000 cohort; compare savedcurrentteacher1s anchor. No additionalfitting, selection or tuning.",
+  "reason": "Deadline tuning retains cross-period accuracy deficit. Determine whether keeping public representations provides a useful alternative on oldperiod, with adaptedteacherlinearhead as control.",
+  "limitations": [
+    "Observed reverse-period same CESNET organization; not independenttest.",
+    "Public versus adapted representation shares head training protocol, but teacher representation already incorporates OE; not isolated causal analysis of any one adaptation step.",
+    "Outside classes may be pretraining exposed; no novelty claim."
+  ]
+}

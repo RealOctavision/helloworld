@@ -1,0 +1,16 @@
+{
+  "session": "capstone-revision-20261118",
+  "gpu": "NVIDIA L4",
+  "terminated": true,
+  "status_after_stop": "session not found",
+  "active_assignments": 0,
+  "usage_rate_per_hour": 0,
+  "starting_balance_compute_units": 61.58,
+  "ending_balance_compute_units": 56.21,
+  "observed_balance_difference_compute_units": 5.37,
+  "new_credits_purchased": false,
+  "recovery_manifest": "recovery_verified.json",
+  "recovered_files": 183,
+  "fresh_input_hashes_verified": true,
+  "closeout_recorded_at": "2026-11-18T03:56:41.285163+09:00"
+}

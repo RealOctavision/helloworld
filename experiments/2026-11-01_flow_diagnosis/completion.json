@@ -1,0 +1,15 @@
+{
+  "completed": true,
+  "scope": "Read-only raw-data census and frozen-checkpoint diagnostic research; no new training",
+  "report": "reports/2026-11-01_flow_diagnosis/report.html",
+  "verification": "reports/2026-11-01_flow_diagnosis/verification.json",
+  "verified_at": "2026-11-01T21:43:16.370818+09:00",
+  "not_available": "Ordered packet sequences beyond first30; whole-flow aggregate statistics only.",
+  "source_flows": 6267394,
+  "stored_packets": 156077809,
+  "services": 33,
+  "actual_examples": 197,
+  "new_training_fits": 0,
+  "gpu_started": false,
+  "summary_is_posthoc": true
+}

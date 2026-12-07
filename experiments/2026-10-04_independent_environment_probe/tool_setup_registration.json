@@ -1,0 +1,18 @@
+{
+  "registered_utc": "2026-10-03T19:10:28.255899+00:00",
+  "stage": "N0c_tool_setup_and_actual_sandbox_blank_smoke",
+  "source_sha256": "a2c680229c2bcff721606a96fd08ba15670352126777aa52622e4c1dbad21574",
+  "before_execution": true,
+  "source": "setup_cloud_tools.py",
+  "official_download_url": "https://storage.googleapis.com/chrome-for-testing-public/154.0.8037.92/linux64/chrome-linux64.zip",
+  "installation_scope": "fresh authorized Colab runtime; official Ubuntu tcpdump and task-local official Google Chrome; no local machine installation",
+  "smoke": "uid/gid65534, no supplementary groups, fresh isolated profile, about:blank only, no browser sandbox disabling flags",
+  "timeout_seconds": {
+    "apt_update": 180,
+    "apt_install": 180,
+    "smoke": 30
+  },
+  "new_capture_sessions": 0,
+  "model_forwards": 0,
+  "security_settings_changed": false
+}

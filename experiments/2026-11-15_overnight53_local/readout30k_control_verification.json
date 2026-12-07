@@ -1,0 +1,60 @@
+{
+  "comparisons": [
+    {
+      "runs": [
+        "public_trainbn_medium30k_no_ipt_s815",
+        "public_trainbn_mlp_medium30k_no_ipt_s815"
+      ],
+      "matching": [
+        "train_indices_sha256",
+        "train_manifest_sha256",
+        "steps",
+        "batch",
+        "seed",
+        "device",
+        "threads",
+        "initial",
+        "lr",
+        "bn_mode",
+        "public_sha256",
+        "complete.batch_order_sha256"
+      ],
+      "readouts": [
+        "linear",
+        "mlp"
+      ],
+      "parameters": [
+        710410,
+        816074
+      ]
+    },
+    {
+      "runs": [
+        "public_trainbn_medium30k_with_ipt_s815",
+        "public_trainbn_mlp_medium30k_with_ipt_s815"
+      ],
+      "matching": [
+        "train_indices_sha256",
+        "train_manifest_sha256",
+        "steps",
+        "batch",
+        "seed",
+        "device",
+        "threads",
+        "initial",
+        "lr",
+        "bn_mode",
+        "public_sha256",
+        "complete.batch_order_sha256"
+      ],
+      "readouts": [
+        "linear",
+        "mlp"
+      ],
+      "parameters": [
+        710410,
+        816074
+      ]
+    }
+  ]
+}

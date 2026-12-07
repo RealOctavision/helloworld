@@ -1,0 +1,20 @@
+{
+  "bootstrap_seed_base": 2026110770,
+  "draws": 1000,
+  "inference_panels": [
+    "val202409",
+    "val202411",
+    "xs_202504",
+    "xs_202505",
+    "fresh_s_may"
+  ],
+  "script_sha256": "e8975ef114e4aaf6c6002d251140e4e8362929226b4945e57e823235ca3f2002",
+  "output_hashes": {
+    "scores.csv": "062e0d0fb7c76deab6f96b8906ef577124ef5d3f0d15030739980a829b9ea028",
+    "services.csv": "b5ed59f4b00448e157f373a0b2fd1324f46d180496553f4d0d6d47f048ba1e53",
+    "paired.csv": "615eda8048279e650f576149b74da1c248713f6370bac4302393ab95026538d3",
+    "month_interaction.csv": "4fea3aa4674460a0f35a6e63369bad263f22d5450a6de44093868f22711fd21a",
+    "EVALUATION.md": "e16b13f438bc59541f61f93e7362d9564fdcb449d05d38a67e47b4ffbb0ff72e",
+    "evaluation.json": "18541aa7818e3cd09ad31b87ae07992ced52d1dcafbafea4c53eecc7481a25d0"
+  }
+}

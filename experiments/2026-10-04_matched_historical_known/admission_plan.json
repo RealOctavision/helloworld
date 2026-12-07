@@ -1,0 +1,512 @@
+{
+  "status": "registered_before_Z_pool_selection",
+  "registered_utc": "2026-10-04T00:30:23.358495+00:00",
+  "design_basis_path": "experiments/2026-10-04_matched_historical_known/design.draft.json",
+  "design_sha256": "4c5e9ebe8bcf4fc1daf45f80207c5e5f31882581c36bf73a3fac48ee2f7e5b65",
+  "preparer_sha256": "e3e9098736abbde18d619ccd020b3238ada7ca53ba4da57cde581118717c78da",
+  "candidate_path": "experiments/2026-10-01_autoloop/data/domain_pretrain_train.npz",
+  "inherited_Y_admission_plan_path": "experiments/2026-10-04_matched_historical_oe/admission_plan.json",
+  "inherited_Y_admission_plan_sha256": "e712d49cb42d8c25c062618911ecb7b9303a57b5e90648934914d703a8bfcd2c",
+  "selection": {
+    "planned_historical_rows_per_class": 200,
+    "planned_historical_rows": 4000,
+    "total_known_rows_per_seed": 100000,
+    "known_rows_per_class": 5000,
+    "replaced_fraction": 0.04,
+    "rationale": "One bounded all-20-class contrast; 200 is below half of the smallest pre-exclusion historical class pool (450), leaving admission headroom. Not selected by evaluation outputs and no fraction grid.",
+    "candidate_rng": "PCG64(20261005), APP numeric ascending, source IDs sorted before permutation; one common 200-ID set perAPP across all3seeds",
+    "slot_rng": "For seed s, PCG64(2026100500+s), APP numeric ascending; sample50 original SIZE-mask positions and150 original unmasked positions perAPP from canonical input indices sorted ascending; order selected200 positions ascending for crossseed candidate assignment",
+    "augmentation": "Replace raw X only at200 designated slots perclass, retaining original y/order. Reapply exact original mixture(raw,budget=5000): full100000 length, all labels, mask and per-position SIZE factors unchanged. Assert all96000 untouched actual augmented/cropped/clipped inputs byte-exact and full25000mask exact.",
+    "collision_policy": "Before final registration use exact current/evaluation ID+raw500+clipped scope extended fromY, also fixedYoutside pool. For each common historical candidate, check base raw500/clipped and actual assigned transformed input in eachseed; accept only if all3 pass. Skip deterministic candidate on any collision, preserving200commonIDs and internal uniqueness perseed; no prediction-based selection.",
+    "shortage": "Record deficits and stop materialization; revise before any features/fit, never borrow validation or relax exclusions."
+  },
+  "input_exclusions": [
+    {
+      "path": "experiments/2026-10-01_autoloop/data/domain_pretrain_validation.npz",
+      "role": "validation",
+      "key": "X",
+      "id_key": "id",
+      "namespace": "CESNET-QUICEXT-25",
+      "transform": "crop500",
+      "seed": null
+    },
+    {
+      "path": "experiments/2026-10-01_autoloop/data/validation.npz",
+      "role": "validation",
+      "key": "X",
+      "id_key": "id",
+      "namespace": "CESNET-QUICEXT-25",
+      "transform": "crop500",
+      "seed": null
+    },
+    {
+      "path": "pilot/data/split_seed42.npz",
+      "role": "pilot_validation",
+      "key": "X_val",
+      "id_key": "id_val",
+      "namespace": "CESNET-QUICEXT-25",
+      "transform": "crop500",
+      "seed": null
+    },
+    {
+      "path": "experiments/2026-10-01_autoloop/evaluation/open_set_202503.npz",
+      "role": "observed_source_reference",
+      "key": "X",
+      "id_key": "id",
+      "namespace": "CESNET-QUICEXT-25",
+      "transform": "crop500",
+      "seed": null
+    },
+    {
+      "path": "experiments/2026-10-01_autoloop/evaluation/open_set_202504.npz",
+      "role": "observed_source_reference",
+      "key": "X",
+      "id_key": "id",
+      "namespace": "CESNET-QUICEXT-25",
+      "transform": "crop500",
+      "seed": null
+    },
+    {
+      "path": "experiments/2026-10-01_autoloop/evaluation/open_set_202505.npz",
+      "role": "observed_source_reference",
+      "key": "X",
+      "id_key": "id",
+      "namespace": "CESNET-QUICEXT-25",
+      "transform": "crop500",
+      "seed": null
+    },
+    {
+      "path": "experiments/2026-10-01_autoloop/historical_open_set/cohort.npz",
+      "role": "observed_historical_reference",
+      "key": "X",
+      "id_key": "id",
+      "namespace": "CESNET-QUICEXT-25",
+      "transform": "crop500",
+      "seed": null
+    },
+    {
+      "path": "experiments/2026-10-01_autoloop/current_runtime_results/cross_period_quic22/cohort_raw.npz",
+      "role": "observed_source_reference",
+      "key": "X",
+      "id_key": "id",
+      "namespace": "CESNET-QUIC22",
+      "transform": "crop500",
+      "seed": null
+    },
+    {
+      "path": "experiments/2026-10-01_autoloop/data/train_seed42.npz",
+      "role": "current_U_source_known",
+      "key": "X",
+      "id_key": "id",
+      "namespace": "CESNET-QUICEXT-25",
+      "transform": "U_mixture500",
+      "seed": 42
+    },
+    {
+      "path": "experiments/2026-10-01_autoloop/data/train_seed43.npz",
+      "role": "current_U_source_known",
+      "key": "X",
+      "id_key": "id",
+      "namespace": "CESNET-QUICEXT-25",
+      "transform": "U_mixture500",
+      "seed": 43
+    },
+    {
+      "path": "experiments/2026-10-01_autoloop/data/train_seed44.npz",
+      "role": "current_U_source_known",
+      "key": "X",
+      "id_key": "id",
+      "namespace": "CESNET-QUICEXT-25",
+      "transform": "U_mixture500",
+      "seed": 44
+    },
+    {
+      "path": "experiments/2026-10-01_autoloop/rejector_data/january_rejector_train.npz",
+      "role": "current_January_source_OE",
+      "key": "X",
+      "id_key": "id",
+      "namespace": "CESNET-QUICEXT-25",
+      "transform": "January_OE500",
+      "seed": null
+    },
+    {
+      "path": "experiments/2026-10-03_domain_adaptation/preflight/inputs.npz",
+      "role": "early_native_preflight",
+      "key": "X",
+      "id_key": null,
+      "namespace": "native_capture",
+      "transform": "already_raw500",
+      "seed": null
+    },
+    {
+      "path": "experiments/2026-10-03_domain_adaptation/python_preflight/inputs.npz",
+      "role": "early_native_preflight",
+      "key": "X",
+      "id_key": null,
+      "namespace": "native_capture",
+      "transform": "already_raw500",
+      "seed": null
+    },
+    {
+      "path": "experiments/2026-10-03_domain_adaptation/outside_preflight/inputs.npz",
+      "role": "early_native_preflight",
+      "key": "X",
+      "id_key": null,
+      "namespace": "native_capture",
+      "transform": "already_raw500",
+      "seed": null
+    },
+    {
+      "path": "experiments/2026-10-03_native_outside/preflight/inputs.npz",
+      "role": "early_native_preflight",
+      "key": "X",
+      "id_key": null,
+      "namespace": "native_capture",
+      "transform": "already_raw500",
+      "seed": null
+    },
+    {
+      "path": "experiments/2026-10-03_domain_adaptation/admitted_data/inputs.npz",
+      "role": "native_TRAIN_and_development",
+      "key": "X",
+      "id_key": null,
+      "namespace": "native_capture",
+      "transform": "already_raw500",
+      "seed": null
+    },
+    {
+      "path": "experiments/2026-10-03_native_outside/development/inputs.npz",
+      "role": "native_TRAIN_and_development",
+      "key": "X",
+      "id_key": null,
+      "namespace": "native_capture",
+      "transform": "already_raw500",
+      "seed": null
+    },
+    {
+      "path": "experiments/2026-10-04_native_diversity/runs/native_pool.npz",
+      "role": "current_native_TRAIN",
+      "key": "X",
+      "id_key": null,
+      "namespace": "native_capture",
+      "transform": "already_raw500",
+      "seed": null
+    },
+    {
+      "path": "experiments/2026-10-04_native_diversity/admitted_development/inputs.npz",
+      "role": "native_development",
+      "key": "X",
+      "id_key": null,
+      "namespace": "native_capture",
+      "transform": "already_raw500",
+      "seed": null
+    },
+    {
+      "path": "experiments/2026-10-04_native_diversity/development/inputs.npz",
+      "role": "original_native_development_attempts",
+      "key": "X",
+      "id_key": null,
+      "namespace": "native_capture",
+      "transform": "already_raw500",
+      "seed": null
+    },
+    {
+      "path": "experiments/2026-10-04_native_diversity/development_replacement/inputs.npz",
+      "role": "native_development_replacement",
+      "key": "X",
+      "id_key": null,
+      "namespace": "native_capture",
+      "transform": "already_raw500",
+      "seed": null
+    },
+    {
+      "path": "experiments/2026-10-04_native_diversity/preflight_shutdown10/inputs.npz",
+      "role": "native_preflight",
+      "key": "X",
+      "id_key": null,
+      "namespace": "native_capture",
+      "transform": "already_raw500",
+      "seed": null
+    },
+    {
+      "path": "experiments/2026-10-04_independent_environment_probe/preflight_admission/inputs.npz",
+      "role": "N_preflight",
+      "key": "X",
+      "id_key": null,
+      "namespace": "native_capture",
+      "transform": "already_raw500",
+      "seed": null
+    },
+    {
+      "path": "experiments/2026-10-04_known_endpoint_readiness/browser_preflight_admission/inputs.npz",
+      "role": "Q_preflight",
+      "key": "X",
+      "id_key": null,
+      "namespace": "native_capture",
+      "transform": "already_raw500",
+      "seed": null
+    },
+    {
+      "path": "experiments/2026-10-04_independent_environment_development/admitted_data/inputs.npz",
+      "role": "O_native_development",
+      "key": "X",
+      "id_key": null,
+      "namespace": "native_capture",
+      "transform": "already_raw500",
+      "seed": null
+    },
+    {
+      "path": "experiments/2026-10-04_known_retention_development/admitted_data/inputs.npz",
+      "role": "R_native_development",
+      "key": "X",
+      "id_key": null,
+      "namespace": "native_capture",
+      "transform": "already_raw500",
+      "seed": null
+    },
+    {
+      "path": "experiments/2026-10-04_native_known_coverage/admitted_data/inputs.npz",
+      "role": "S_native_TRAIN",
+      "key": "X",
+      "id_key": null,
+      "namespace": "native_capture",
+      "transform": "already_raw500",
+      "seed": null
+    },
+    {
+      "path": "experiments/2026-10-04_matched_instagram_support/admitted_data/inputs.npz",
+      "role": "U_native_TRAIN",
+      "key": "X",
+      "id_key": null,
+      "namespace": "native_capture",
+      "transform": "already_raw500",
+      "seed": null
+    },
+    {
+      "path": "experiments/2026-10-03_input_contract/results/youtube_500ms.npy",
+      "role": "early_scored_native_fixture",
+      "key": "X",
+      "id_key": null,
+      "namespace": "native_capture",
+      "transform": "already_raw500_npy",
+      "seed": null
+    },
+    {
+      "path": "experiments/2026-10-03_input_contract/results/instagram_500ms.npy",
+      "role": "early_scored_native_fixture",
+      "key": "X",
+      "id_key": null,
+      "namespace": "native_capture",
+      "transform": "already_raw500_npy",
+      "seed": null
+    },
+    {
+      "path": "experiments/2026-10-03_input_contract/results/spotify_500ms.npy",
+      "role": "early_scored_native_fixture",
+      "key": "X",
+      "id_key": null,
+      "namespace": "native_capture",
+      "transform": "already_raw500_npy",
+      "seed": null
+    },
+    {
+      "path": "experiments/2026-10-03_input_contract/results/snapchat_500ms.npy",
+      "role": "early_scored_native_fixture",
+      "key": "X",
+      "id_key": null,
+      "namespace": "native_capture",
+      "transform": "already_raw500_npy",
+      "seed": null
+    },
+    {
+      "path": "experiments/2026-10-03_input_contract/results/discord_500ms.npy",
+      "role": "early_scored_native_fixture",
+      "key": "X",
+      "id_key": null,
+      "namespace": "native_capture",
+      "transform": "already_raw500_npy",
+      "seed": null
+    },
+    {
+      "path": "experiments/2026-10-04_independent_environment_probe/duration_exclusion_diagnostic.json",
+      "role": "excluded_N_preflight_duration_diagnostic",
+      "key": "X",
+      "id_key": null,
+      "namespace": "native_capture",
+      "transform": "prefix_receipt_raw500",
+      "seed": null
+    },
+    {
+      "path": "experiments/2026-10-04_matched_historical_oe/admitted_data/inputs.npz",
+      "role": "fixed_Y_source_outside_TRAIN",
+      "key": "X",
+      "id_key": "source_id",
+      "namespace": "CESNET-QUICEXT-25",
+      "transform": "already_raw500",
+      "seed": null
+    }
+  ],
+  "id_exclusions": [
+    {
+      "path": "experiments/2026-10-01_autoloop/data/domain_pretrain_validation.npz",
+      "key": "id",
+      "namespace": "CESNET-QUICEXT-25",
+      "role": "validation"
+    },
+    {
+      "path": "experiments/2026-10-01_autoloop/data/validation.npz",
+      "key": "id",
+      "namespace": "CESNET-QUICEXT-25",
+      "role": "February known validation"
+    },
+    {
+      "path": "experiments/2026-10-01_autoloop/evaluation/open_set_202503.npz",
+      "key": "id",
+      "namespace": "CESNET-QUICEXT-25",
+      "role": "observed March reference/development"
+    },
+    {
+      "path": "experiments/2026-10-01_autoloop/evaluation/open_set_202504.npz",
+      "key": "id",
+      "namespace": "CESNET-QUICEXT-25",
+      "role": "observed April reference/development"
+    },
+    {
+      "path": "experiments/2026-10-01_autoloop/evaluation/open_set_202505.npz",
+      "key": "id",
+      "namespace": "CESNET-QUICEXT-25",
+      "role": "observed May reference/development"
+    },
+    {
+      "path": "experiments/2026-10-01_autoloop/february_holdout/february_reserved.npz",
+      "key": "id",
+      "namespace": "CESNET-QUICEXT-25",
+      "role": "reserved February set; metadata IDs only"
+    },
+    {
+      "path": "pilot/data/split_seed42.npz",
+      "key": "id_val",
+      "namespace": "CESNET-QUICEXT-25",
+      "role": "pilot validation"
+    },
+    {
+      "path": "experiments/2026-10-01_autoloop/ensemble_historical_exclusions.json",
+      "key": "matched_ids",
+      "namespace": "CESNET-QUICEXT-25",
+      "role": "Previously observed historical exact-input development exclusion list"
+    },
+    {
+      "path": "experiments/2026-10-01_autoloop/historical_open_set/cohort.npz",
+      "key": "id",
+      "namespace": "CESNET-QUICEXT-25",
+      "role": "observed_historical_reference"
+    }
+  ],
+  "known_class_mapping_path": "experiments/2026-10-01_autoloop/data_manifest.json",
+  "APP_names_path": "experiments/2026-10-01_autoloop/rejector_data/data_manifest.json",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "historical_per_class": 200,
+  "historical_total": 4000,
+  "candidate_rng_seed": 20261005,
+  "slot_rng_seed_base": 2026100500,
+  "selection_order": "Numeric APP ascending. Canonical January input indices sorted within class: independently permute masked then unmasked indices using per-seed PCG64(2026100500+seed), take50 and150, concatenate and sort200 slots. Historical eligible same-APP IDs sorted then permuted using one PCG64(20261005) stream. Candidate accepted rank j maps to sorted slot j in each seed. Any base or any-seed variant collision rejects that candidate for all3seeds without advancing slot rank or updating seen sets.",
+  "transformed_check": "Apply original FP32 SIZE factor at the actual full100000 slot only if its original mixture mask is true, then canonical r.cropped(raw,500) and official runner.clip; verify final whole-pool mixture produces exactly these variants.",
+  "collision_rule": "Historical base raw500 and clipped inputs, plus each of3 actual assigned variants, must be disjoint from every registered current/observed raw500 and clipped input. Same-namespace forbidden IDs include heldout and current inputs. Selected historical bases internally unique by raw500 OR clipped; actual variants internally unique perseed by raw500 OR clipped. No retroactive deletion of January baseline duplicates; no base-to-variant uniqueness rule across different seeds.",
+  "output_contract": {
+    "per_seed": "admitted_data/seed{seed}/inputs.npz and input_manifest.json",
+    "X": "Only4000 replacements, int32 raw500 after actual per-position SIZE transform; do not recrop",
+    "order": "canonical January full-known input_index ascending",
+    "keys": [
+      "X",
+      "y",
+      "app",
+      "source_id",
+      "id",
+      "date",
+      "input_index",
+      "size_augmented",
+      "size_factor"
+    ],
+    "unchanged": "Reconstruct full100000 mixture; assert original96000 augmented/raw500/clipped inputs, labels, mask and full per-position factor vector exact."
+  },
+  "shortage": "Write admission.json with quotas/rejections and stop without materializing inputs. Never relax quota or use validation.",
+  "sources_sha256": {
+    "experiments/2026-10-01_autoloop/current_runtime_results/cross_period_quic22/cohort_manifest.json": "d3995641d0ec34930ca8d5ccfd32e1facb89e928135376c800c2e2124d2d50b2",
+    "experiments/2026-10-01_autoloop/current_runtime_results/cross_period_quic22/cohort_raw.npz": "f4af54208f9ae66f169e33487860e4ba622d4d105360827628b23d8a516cc232",
+    "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed43/mix25/train_seed43.npz": "142f3ebd642bf966467d8aec53be3182d151f0874de795b99edbc5bb7a95b847",
+    "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed44/mix25/train_seed44.npz": "44a5ac4f0e1c8af0acfc199414e0c647ce225413bfe7fff99011dad133a50a3f",
+    "experiments/2026-10-01_autoloop/data/domain_pretrain_train.npz": "607a1be80005105865b092c8e9186215a9a34bb42d2b78c838a4e11a7cd44360",
+    "experiments/2026-10-01_autoloop/data/domain_pretrain_validation.npz": "6451e7009fe59f949d576d377575b4b386548525eb332cf4c514102f016327c3",
+    "experiments/2026-10-01_autoloop/data/train_seed42.npz": "98aaf386285f33474a346c537998f9650de673cf15e260164b982183504bb315",
+    "experiments/2026-10-01_autoloop/data/train_seed43.npz": "1c1792374d6d21f9830d61ab7e6f5346b0917ed80f834628b4373d2cda6556af",
+    "experiments/2026-10-01_autoloop/data/train_seed44.npz": "7db4898a380ae4e28f0616bae33e038a5b2268471317b01db6dfc81639ba0551",
+    "experiments/2026-10-01_autoloop/data/validation.npz": "4b271a7d9f62b0439094f1a1fd889bf37d0aef93a735054fd7a24b31f1c2e844",
+    "experiments/2026-10-01_autoloop/data_manifest.json": "12719f2b9935bd71fd64abd9435f3a7823c15f52e712fbb55d91e14cffccb732",
+    "experiments/2026-10-01_autoloop/ensemble_historical_exclusions.json": "7d766a0a5f0c466a17ecfc952d9fbca59ffb762aec283f65723f0053b01689cc",
+    "experiments/2026-10-01_autoloop/evaluation/open_set_202503.npz": "69029b5d76ae117997e84a22fd20763802be5f7bd5f30421d301f8cc09545203",
+    "experiments/2026-10-01_autoloop/evaluation/open_set_202504.npz": "7bd5d913edf14d36706c0d97e8c72ea911ee6aa4913613a03dc6dd198b93f448",
+    "experiments/2026-10-01_autoloop/evaluation/open_set_202505.npz": "9f7001ca5308429def7c4663c3ac59b594154f0c27d0fb9ad1fff1c7b73160ae",
+    "experiments/2026-10-01_autoloop/february_holdout/february_reserved.npz": "b87dc56c89be538d1a9bc79c0cc3239a2360f35e677488eafac1f1d246734298",
+    "experiments/2026-10-01_autoloop/historical_open_set/cohort.npz": "8985f76ecefb1df47c998fe2c949af9134f4d1971cfb824b1de9efcc02d22c16",
+    "experiments/2026-10-01_autoloop/rejector_data/data_manifest.json": "69517085353270e71b526f4298873a78b7f0705001ade08502971fd7b04c83b0",
+    "experiments/2026-10-01_autoloop/rejector_data/january_rejector_train.npz": "34afcb804469b51fff4a37eb0ccc7db31cea218873b6ad4eb3223e89aca74e37",
+    "experiments/2026-10-01_autoloop/run_deadline_latency_budget.py": "b87e3d3dd95a745b5ca5dd0ba02f4da954a0732b2b15a455320a5459bba50886",
+    "experiments/2026-10-01_autoloop/run_one_second_input.py": "933d8d9731d1463c95a05279c0b21c08d255a47aab0e623496da17c31760fe79",
+    "experiments/2026-10-01_autoloop/run_scaled_size_mixture.py": "0df636050b876b3da7c419560a53b626dc4d616945ba925499f123b45bb488e8",
+    "experiments/2026-10-01_autoloop/run_size_augmentation.py": "77fc7bf9bf1886b653e74e9ff12a40503d7ab59ac0797ba7d33bdc6355987ed8",
+    "experiments/2026-10-01_autoloop/runner.py": "1628dce4089efd67b3f6fa9bf6b749e90dc04183d8388b7ede8549a39448f9b6",
+    "experiments/2026-10-03_domain_adaptation/admitted_data/inputs.npz": "c610d34ddec7374a7dc2848fa6088ddc44e78b8c5f8adeb645944a3d5929b278",
+    "experiments/2026-10-03_domain_adaptation/outside_preflight/inputs.npz": "e28f0bb61b8fa84d249f601cb5b06ec9a7296c8185ecb17352c002981ea28948",
+    "experiments/2026-10-03_domain_adaptation/preflight/inputs.npz": "ffed292df352cad8fb2362fbd34576cd90fa5873cf6e42b1844a1fe2fec0aa71",
+    "experiments/2026-10-03_domain_adaptation/python_preflight/inputs.npz": "2a9d0323ed41ba1a72eb6f6052523ce677d86d58943f18495069d2dd6a0fd67b",
+    "experiments/2026-10-03_domain_adaptation/train_pilot.py": "3d9f435cc72d74ddfd3f4469c1bd51a2938f73b55bdc1d9a3736b1017bc2ac18",
+    "experiments/2026-10-03_input_contract/results/discord_500ms.npy": "1ee35ba6f5819cd223da915d10e243933678100102fc2a702bbfc9b70227f524",
+    "experiments/2026-10-03_input_contract/results/instagram_500ms.npy": "297fd038fdeb0f49a6a264962f5bc7c7986b8813e09e04861517c10c33288e1d",
+    "experiments/2026-10-03_input_contract/results/snapchat_500ms.npy": "a9b09dd6c5d99523b0f0d2a48b8bd867d8c6d04c523f54e6e6c612259e9785d9",
+    "experiments/2026-10-03_input_contract/results/spotify_500ms.npy": "59991c2c24d813130b72f31e09351c868ab3fd776cd7ace78a07b208fc728759",
+    "experiments/2026-10-03_input_contract/results/youtube_500ms.npy": "34894cf738464470c83f2f57948ad6f44934ca8375b5cd1ed1803ccdacbcaff8",
+    "experiments/2026-10-03_native_outside/development/inputs.npz": "017e68e5ac3ac66997a065b9cfa41751944ab33ec94d0adf409eb03c9b153f45",
+    "experiments/2026-10-03_native_outside/preflight/inputs.npz": "23a65881799d0872c11830bea7231c62dc8d136fe3e761650a66d0954172db1b",
+    "experiments/2026-10-04_frozen_feature_fit/execution_plan.json": "c2af0e2730cc3149f6f72fb7ee9a189a95aae240e42f97972b6b59ae4ed38486",
+    "experiments/2026-10-04_full_source_head/runs/seed42/feature_receipt.json": "d17c760ec9439a39fc2aee2ed222a74ac5a8b60f01fc437a461ff8038355defd",
+    "experiments/2026-10-04_full_source_head/runs/seed43/feature_receipt.json": "efc530f89dd6c1c8546d4c7f1b2c182615d0d53055eb9169df35393536556a4e",
+    "experiments/2026-10-04_full_source_head/runs/seed44/feature_receipt.json": "fdf8ca2870f092e3a622704ed997d26a07c45d35c4f2db37cc346838c455930c",
+    "experiments/2026-10-04_independent_environment_development/admitted_data/inputs.npz": "a73f526fdc755932cbbb62c1145a23a76ce9c161959abb2ce71bee2e16b9aba2",
+    "experiments/2026-10-04_independent_environment_probe/duration_exclusion_diagnostic.json": "916f3016b62c994435959aa6bfb9f88238bdc783f726fe5c4b5428c6ace90381",
+    "experiments/2026-10-04_independent_environment_probe/preflight_admission/inputs.npz": "17360f561a0dbf3b702abf7ceebfdd1cb298d82211dc80fec65604e6d34eb31d",
+    "experiments/2026-10-04_known_endpoint_readiness/browser_preflight_admission/inputs.npz": "6ce3b0a460c6cdb03c504129a6c30ffee537baedc8e73d99dbdb2d9330a2db77",
+    "experiments/2026-10-04_known_retention_development/admitted_data/inputs.npz": "f48c4bd8ab77495fb538a71633638492105400d4f9d84c5848f83c0505fd9e35",
+    "experiments/2026-10-04_matched_historical_oe/design.draft.json": "03d7f1a1de095560730a0696c8f9e85d17cfd425be3dc3b8d9144648f6514799",
+    "experiments/2026-10-04_matched_historical_oe/prepare_training_inputs.py": "af287ff6bfd1fb4aa5992a288f1cf5420e5663847092ce9aac2d0fe84cad73c1",
+    "experiments/2026-10-04_matched_instagram_support/admitted_data/inputs.npz": "e5b8c60f5ccd7a840605a7f362f3593d0d8d43a78d4bd839142ce27bd3156698",
+    "experiments/2026-10-04_native_diversity/admitted_development/inputs.npz": "c29b41df0eb5d63981f018e589782ca0a1e2e1ae72c45d45d97ce0f55de9e763",
+    "experiments/2026-10-04_native_diversity/development/inputs.npz": "ffc726fe2b916738a14b63ef58f18294b3c2acc18bbb8fc3be5b6f83a69b21b0",
+    "experiments/2026-10-04_native_diversity/development_replacement/inputs.npz": "1bae6e3cc7b86a00a067f31f1f0f93b5780bca2435f7b651eb2b70529b9b39e9",
+    "experiments/2026-10-04_native_diversity/preflight_shutdown10/inputs.npz": "25997045e752805f5576ff836c50d3c5076d543902c7b580fc037b6d40b78664",
+    "experiments/2026-10-04_native_diversity/runs/native_pool.npz": "972f77139d5223f11a3e5451289ba4cd73e1f88edec56c91538b3043075fb4e6",
+    "experiments/2026-10-04_native_known_coverage/admitted_data/inputs.npz": "2250cc37f147e4e152eb4b234bb8379a7a94bb4c5a277384bf47cee04b381feb",
+    "experiments/2026-10-04_outside_data_scope/audit.json": "5999e3816058ecdb4f28f15d948c7156edfa5a4e7086894d97f61eb18a2e31c3",
+    "pilot/data/split_seed42.npz": "c7b1347333e96827d5b6fe1771bbf0baf62a384d2562dba2482360a26321b9fd",
+    "research/2026-09-22_plan_support/.venv/lib/python3.12/site-packages/cesnet_models/transforms.py": "8034422581347477b3dce79c4671ed3c045dd2005a7b72c5c0d000e5b94e4bd3",
+    "experiments/2026-10-04_matched_historical_known/prepare_training_inputs.py": "e3e9098736abbde18d619ccd020b3238ada7ca53ba4da57cde581118717c78da",
+    "experiments/2026-10-04_matched_historical_known/design.draft.json": "4c5e9ebe8bcf4fc1daf45f80207c5e5f31882581c36bf73a3fac48ee2f7e5b65",
+    "experiments/2026-10-04_matched_historical_oe/admission_plan.json": "e712d49cb42d8c25c062618911ecb7b9303a57b5e90648934914d703a8bfcd2c",
+    "experiments/2026-10-04_matched_historical_oe/admission.json": "f80e573ce0b1777153a362f2ed0105329903b4ca1ed0b9ad6208a3ba220d2d93",
+    "experiments/2026-10-04_matched_historical_oe/admitted_data/inputs.npz": "33a0be2c5c05ede8386964ad85e785511cdad6293a17c7c2c7082061f2f9e656",
+    "experiments/2026-10-04_matched_historical_oe/admitted_data/input_manifest.json": "a3df6f213acabd0146ff275ee7bcf9d5c1ee39ca8aea4097ab8d902e29edf570"
+  },
+  "new_model_forwards": 0,
+  "new_feature_forwards": 0,
+  "new_fits": 0,
+  "limitations": [
+    "Historical rows already used in representation TRAIN; no globally unseen claim.",
+    "Exact-input scope is enumerated, not exhaustive near-duplicates or every past synthetic stress variant.",
+    "Current U known SIZE25% variants for all3seeds are explicitly reconstructed and checked, extending the older exclusion list.",
+    "Reserved February is checked only by IDs and existing hash; reserved input values/outcomes are never loaded.",
+    "Existing representation TRAIN exposure retained; current known labels use APP mapping, never historical y_domain or y."
+  ]
+}

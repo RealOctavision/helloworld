@@ -1,0 +1,507 @@
+{
+  "model": "slim_distilled_tuned_boundary_bits_groups_codes_scale_margin",
+  "trained_external_rows": 0,
+  "classification_outputs": 53,
+  "sets": {
+    "all": {
+      "accuracy": 0.13821138211382114,
+      "f1_supported": 0.09896402233897149,
+      "support": 12,
+      "correct": 119,
+      "true_as_pred": {
+        "google-www": {
+          "rows": 35,
+          "correct": 1
+        },
+        "google-play": {
+          "rows": 193,
+          "correct": 20
+        },
+        "google-services": {
+          "rows": 6,
+          "correct": 0
+        },
+        "google-gstatic": {
+          "rows": 36,
+          "correct": 0
+        },
+        "google-usercontent": {
+          "rows": 195,
+          "correct": 5
+        },
+        "google-authentication": {
+          "rows": 1,
+          "correct": 0
+        },
+        "google-fonts": {
+          "rows": 5,
+          "correct": 0
+        },
+        "youtube": {
+          "rows": 154,
+          "correct": 23
+        },
+        "google-ads": {
+          "rows": 100,
+          "correct": 33
+        },
+        "google-safebrowsing": {
+          "rows": 4,
+          "correct": 0
+        },
+        "snapchat": {
+          "rows": 32,
+          "correct": 1
+        },
+        "google-background": {
+          "rows": 100,
+          "correct": 36
+        }
+      },
+      "control_accuracy": 0.16144018583042974,
+      "control_f1_supported": 0.1175562605154789,
+      "captures": 58,
+      "rows": 861,
+      "paired_capture95_pp": [
+        [
+          -4.094821162444113,
+          -0.6990903755868562
+        ],
+        [
+          -3.4776093707802356,
+          -0.20824246601241234
+        ]
+      ],
+      "delta_accuracy_pp": -2.32288037166086,
+      "delta_f1_pp": -1.8592238176507416
+    },
+    "new_CD": {
+      "accuracy": 0.12212389380530973,
+      "f1_supported": 0.10161778516189433,
+      "support": 11,
+      "correct": 69,
+      "true_as_pred": {
+        "google-www": {
+          "rows": 31,
+          "correct": 1
+        },
+        "google-play": {
+          "rows": 135,
+          "correct": 14
+        },
+        "google-services": {
+          "rows": 6,
+          "correct": 0
+        },
+        "google-gstatic": {
+          "rows": 23,
+          "correct": 0
+        },
+        "google-usercontent": {
+          "rows": 161,
+          "correct": 3
+        },
+        "google-authentication": {
+          "rows": 1,
+          "correct": 0
+        },
+        "google-fonts": {
+          "rows": 5,
+          "correct": 0
+        },
+        "youtube": {
+          "rows": 74,
+          "correct": 12
+        },
+        "google-ads": {
+          "rows": 46,
+          "correct": 11
+        },
+        "google-safebrowsing": {
+          "rows": 4,
+          "correct": 0
+        },
+        "google-background": {
+          "rows": 79,
+          "correct": 28
+        }
+      },
+      "control_accuracy": 0.13805309734513274,
+      "control_f1_supported": 0.12024712955553697,
+      "captures": 31,
+      "rows": 565,
+      "paired_capture95_pp": [
+        [
+          -3.709495765808365,
+          0.0
+        ],
+        [
+          -3.8963409652874903,
+          0.06663207077337384
+        ]
+      ],
+      "delta_accuracy_pp": -1.592920353982301,
+      "delta_f1_pp": -1.8629344393642637
+    },
+    "exact_only": {
+      "accuracy": 0.15426997245179064,
+      "f1_supported": 0.10177258295897183,
+      "support": 12,
+      "correct": 112,
+      "true_as_pred": {
+        "google-www": {
+          "rows": 35,
+          "correct": 1
+        },
+        "google-play": {
+          "rows": 128,
+          "correct": 16
+        },
+        "google-services": {
+          "rows": 6,
+          "correct": 0
+        },
+        "google-gstatic": {
+          "rows": 36,
+          "correct": 0
+        },
+        "google-usercontent": {
+          "rows": 130,
+          "correct": 3
+        },
+        "google-authentication": {
+          "rows": 1,
+          "correct": 0
+        },
+        "google-fonts": {
+          "rows": 5,
+          "correct": 0
+        },
+        "youtube": {
+          "rows": 151,
+          "correct": 22
+        },
+        "google-ads": {
+          "rows": 100,
+          "correct": 33
+        },
+        "google-safebrowsing": {
+          "rows": 4,
+          "correct": 0
+        },
+        "snapchat": {
+          "rows": 31,
+          "correct": 1
+        },
+        "google-background": {
+          "rows": 99,
+          "correct": 36
+        }
+      },
+      "control_accuracy": 0.18319559228650137,
+      "control_f1_supported": 0.12182482506295844,
+      "captures": 57,
+      "rows": 726,
+      "paired_capture95_pp": [
+        [
+          -4.792315262122026,
+          -1.0815700628426268
+        ],
+        [
+          -3.582300167444375,
+          -0.3184935058698383
+        ]
+      ],
+      "delta_accuracy_pp": -2.892561983471073,
+      "delta_f1_pp": -2.005224210398661
+    },
+    "A": {
+      "accuracy": 0.15942028985507245,
+      "f1_supported": 0.16637490268152288,
+      "support": 7,
+      "correct": 22,
+      "true_as_pred": {
+        "google-www": {
+          "rows": 2,
+          "correct": 0
+        },
+        "google-play": {
+          "rows": 31,
+          "correct": 3
+        },
+        "google-gstatic": {
+          "rows": 12,
+          "correct": 0
+        },
+        "google-usercontent": {
+          "rows": 20,
+          "correct": 2
+        },
+        "youtube": {
+          "rows": 39,
+          "correct": 7
+        },
+        "google-ads": {
+          "rows": 26,
+          "correct": 6
+        },
+        "google-background": {
+          "rows": 8,
+          "correct": 4
+        }
+      },
+      "control_accuracy": 0.18115942028985507,
+      "control_f1_supported": 0.17273370886816267,
+      "captures": 8,
+      "rows": 138,
+      "paired_capture95_pp": [
+        [
+          -8.108108108108109,
+          4.651162790697675
+        ],
+        [
+          -6.021600661362558,
+          4.698650387512283
+        ]
+      ],
+      "delta_accuracy_pp": -2.173913043478262,
+      "delta_f1_pp": -0.6358806186639782
+    },
+    "B": {
+      "accuracy": 0.14545454545454545,
+      "f1_supported": 0.14696728893986744,
+      "support": 7,
+      "correct": 8,
+      "true_as_pred": {
+        "google-www": {
+          "rows": 1,
+          "correct": 0
+        },
+        "google-play": {
+          "rows": 16,
+          "correct": 2
+        },
+        "google-usercontent": {
+          "rows": 6,
+          "correct": 0
+        },
+        "youtube": {
+          "rows": 16,
+          "correct": 1
+        },
+        "google-ads": {
+          "rows": 8,
+          "correct": 4
+        },
+        "snapchat": {
+          "rows": 2,
+          "correct": 0
+        },
+        "google-background": {
+          "rows": 6,
+          "correct": 1
+        }
+      },
+      "control_accuracy": 0.21818181818181817,
+      "control_f1_supported": 0.1930719656283566,
+      "captures": 7,
+      "rows": 55,
+      "paired_capture95_pp": [
+        [
+          -11.475409836065575,
+          -2.1276595744680855
+        ],
+        [
+          -8.438670833554038,
+          0.023809523809517747
+        ]
+      ],
+      "delta_accuracy_pp": -7.2727272727272725,
+      "delta_f1_pp": -4.610467668848917
+    },
+    "C": {
+      "accuracy": 0.10247349823321555,
+      "f1_supported": 0.10239711484142563,
+      "support": 9,
+      "correct": 29,
+      "true_as_pred": {
+        "google-www": {
+          "rows": 26,
+          "correct": 1
+        },
+        "google-play": {
+          "rows": 59,
+          "correct": 5
+        },
+        "google-gstatic": {
+          "rows": 14,
+          "correct": 0
+        },
+        "google-usercontent": {
+          "rows": 81,
+          "correct": 2
+        },
+        "google-fonts": {
+          "rows": 1,
+          "correct": 0
+        },
+        "youtube": {
+          "rows": 37,
+          "correct": 5
+        },
+        "google-ads": {
+          "rows": 26,
+          "correct": 4
+        },
+        "google-safebrowsing": {
+          "rows": 1,
+          "correct": 0
+        },
+        "google-background": {
+          "rows": 38,
+          "correct": 12
+        }
+      },
+      "control_accuracy": 0.12367491166077739,
+      "control_f1_supported": 0.11401816208128977,
+      "captures": 16,
+      "rows": 283,
+      "paired_capture95_pp": [
+        [
+          -4.519662833081951,
+          0.0
+        ],
+        [
+          -3.518575989009697,
+          1.193141718694172
+        ]
+      ],
+      "delta_accuracy_pp": -2.1201413427561837,
+      "delta_f1_pp": -1.1621047239864137
+    },
+    "D": {
+      "accuracy": 0.14184397163120568,
+      "f1_supported": 0.11806979935322182,
+      "support": 11,
+      "correct": 40,
+      "true_as_pred": {
+        "google-www": {
+          "rows": 5,
+          "correct": 0
+        },
+        "google-play": {
+          "rows": 76,
+          "correct": 9
+        },
+        "google-services": {
+          "rows": 6,
+          "correct": 0
+        },
+        "google-gstatic": {
+          "rows": 9,
+          "correct": 0
+        },
+        "google-usercontent": {
+          "rows": 80,
+          "correct": 1
+        },
+        "google-authentication": {
+          "rows": 1,
+          "correct": 0
+        },
+        "google-fonts": {
+          "rows": 4,
+          "correct": 0
+        },
+        "youtube": {
+          "rows": 37,
+          "correct": 7
+        },
+        "google-ads": {
+          "rows": 20,
+          "correct": 7
+        },
+        "google-safebrowsing": {
+          "rows": 3,
+          "correct": 0
+        },
+        "google-background": {
+          "rows": 41,
+          "correct": 16
+        }
+      },
+      "control_accuracy": 0.1524822695035461,
+      "control_f1_supported": 0.1407738486648099,
+      "captures": 15,
+      "rows": 282,
+      "paired_capture95_pp": [
+        [
+          -4.635686528497408,
+          1.1838235294117627
+        ],
+        [
+          -5.872752506113619,
+          -0.15401649007464224
+        ]
+      ],
+      "delta_accuracy_pp": -1.0638297872340412,
+      "delta_f1_pp": -2.2704049311588093
+    },
+    "E": {
+      "accuracy": 0.1941747572815534,
+      "f1_supported": 0.15480769230769229,
+      "support": 8,
+      "correct": 20,
+      "true_as_pred": {
+        "google-www": {
+          "rows": 1,
+          "correct": 0
+        },
+        "google-play": {
+          "rows": 11,
+          "correct": 1
+        },
+        "google-gstatic": {
+          "rows": 1,
+          "correct": 0
+        },
+        "google-usercontent": {
+          "rows": 8,
+          "correct": 0
+        },
+        "youtube": {
+          "rows": 25,
+          "correct": 3
+        },
+        "google-ads": {
+          "rows": 20,
+          "correct": 12
+        },
+        "snapchat": {
+          "rows": 30,
+          "correct": 1
+        },
+        "google-background": {
+          "rows": 7,
+          "correct": 3
+        }
+      },
+      "control_accuracy": 0.23300970873786409,
+      "control_f1_supported": 0.1915885688255955,
+      "captures": 12,
+      "rows": 103,
+      "paired_capture95_pp": [
+        [
+          -6.598849263943603,
+          -1.0752688172043001
+        ],
+        [
+          -8.015002762438288,
+          -0.8870375723469793
+        ]
+      ],
+      "delta_accuracy_pp": -3.883495145631069,
+      "delta_f1_pp": -3.678087651790321
+    }
+  }
+}

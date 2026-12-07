@@ -1,0 +1,8 @@
+{
+  "model": "slim_distilled_transfer_calibrated",
+  "rows": 240000,
+  "sha256": "1f026311241745dd8d63894e99381ed051d8003dba1bf6fa5c6adb3a5d516734",
+  "bytes": 1920545,
+  "acc": 0.9361708333333333,
+  "f1": 0.8877224385222203
+}

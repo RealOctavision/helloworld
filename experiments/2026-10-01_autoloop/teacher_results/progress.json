@@ -1,0 +1,32 @@
+{
+  "status": "teacher_stage_complete",
+  "selected": {
+    "config": {
+      "name": "T_refined_bn1_cosine_lr0.001",
+      "model": "M2",
+      "seed": 42,
+      "budget": 200,
+      "lr": 0.001,
+      "alpha": 0.5,
+      "tau": 2.0,
+      "drop": null,
+      "tap": "refined",
+      "bn_freeze": true,
+      "bn_affine_freeze": false,
+      "schedule": "cosine",
+      "freeze": "none",
+      "max_epochs": 120,
+      "patience": 20,
+      "batch": 128
+    },
+    "mean": 0.8178071105688608,
+    "sd": 0.003741033485885926,
+    "seeds": [
+      0.8208939589455866,
+      0.8188807184526837,
+      0.8136466543083122
+    ]
+  },
+  "next_stage": "data_scale_and_representation_pretraining",
+  "updated_unix": 1790805295.045733
+}

@@ -1,0 +1,600 @@
+{
+  "status": "independent_initial_decode_complete",
+  "version": "TShark (Wireshark) 4.4.18.",
+  "rows": [
+    {
+      "folder": "youtube_curl",
+      "client": "curl",
+      "service": "youtube",
+      "clienthello_bytes_including_header": 1505,
+      "fragment_count": 2,
+      "sni": "www.youtube.com",
+      "key_share_groups": [
+        "4588",
+        "29"
+      ],
+      "key_share_bytes": [
+        "1216",
+        "32"
+      ],
+      "full_contiguous_coverage_after_two_datagrams": true,
+      "datagrams": [
+        {
+          "frame": 1,
+          "ranges_in_wire_order": [
+            {
+              "offset": 0,
+              "length": 1158,
+              "end": 1158
+            }
+          ],
+          "descending_offset_steps": 0,
+          "exceeds_existing_copy_capacity": []
+        },
+        {
+          "frame": 2,
+          "ranges_in_wire_order": [
+            {
+              "offset": 1158,
+              "length": 347,
+              "end": 1505
+            }
+          ],
+          "descending_offset_steps": 0,
+          "exceeds_existing_copy_capacity": [
+            {
+              "offset": 1158,
+              "length": 347,
+              "end": 1505,
+              "copied_at_most": 341
+            }
+          ]
+        }
+      ],
+      "exporter_has_quic_extension": true,
+      "exporter_parsed_clienthello": 0
+    },
+    {
+      "folder": "instagram_chromium_fullpage",
+      "client": "chromium_fullpage",
+      "service": "instagram",
+      "clienthello_bytes_including_header": 1881,
+      "fragment_count": 15,
+      "sni": "www.instagram.com",
+      "key_share_groups": [
+        "4588",
+        "29"
+      ],
+      "key_share_bytes": [
+        "1216",
+        "32"
+      ],
+      "full_contiguous_coverage_after_two_datagrams": true,
+      "datagrams": [
+        {
+          "frame": 3,
+          "ranges_in_wire_order": [
+            {
+              "offset": 1154,
+              "length": 68,
+              "end": 1222
+            },
+            {
+              "offset": 1023,
+              "length": 39,
+              "end": 1062
+            },
+            {
+              "offset": 35,
+              "length": 25,
+              "end": 60
+            },
+            {
+              "offset": 1222,
+              "length": 193,
+              "end": 1415
+            },
+            {
+              "offset": 0,
+              "length": 15,
+              "end": 15
+            },
+            {
+              "offset": 1415,
+              "length": 466,
+              "end": 1881
+            },
+            {
+              "offset": 18,
+              "length": 9,
+              "end": 27
+            },
+            {
+              "offset": 15,
+              "length": 1,
+              "end": 16
+            },
+            {
+              "offset": 16,
+              "length": 2,
+              "end": 18
+            },
+            {
+              "offset": 1062,
+              "length": 92,
+              "end": 1154
+            },
+            {
+              "offset": 27,
+              "length": 8,
+              "end": 35
+            },
+            {
+              "offset": 60,
+              "length": 20,
+              "end": 80
+            }
+          ],
+          "descending_offset_steps": 6,
+          "exceeds_existing_copy_capacity": [
+            {
+              "offset": 1415,
+              "length": 466,
+              "end": 1881,
+              "copied_at_most": 84
+            }
+          ]
+        },
+        {
+          "frame": 4,
+          "ranges_in_wire_order": [
+            {
+              "offset": 693,
+              "length": 330,
+              "end": 1023
+            },
+            {
+              "offset": 80,
+              "length": 86,
+              "end": 166
+            },
+            {
+              "offset": 166,
+              "length": 527,
+              "end": 693
+            }
+          ],
+          "descending_offset_steps": 1,
+          "exceeds_existing_copy_capacity": []
+        }
+      ],
+      "exporter_has_quic_extension": false,
+      "exporter_parsed_clienthello": null
+    },
+    {
+      "folder": "instagram_curl",
+      "client": "curl",
+      "service": "instagram",
+      "clienthello_bytes_including_header": 1507,
+      "fragment_count": 2,
+      "sni": "www.instagram.com",
+      "key_share_groups": [
+        "4588",
+        "29"
+      ],
+      "key_share_bytes": [
+        "1216",
+        "32"
+      ],
+      "full_contiguous_coverage_after_two_datagrams": true,
+      "datagrams": [
+        {
+          "frame": 1,
+          "ranges_in_wire_order": [
+            {
+              "offset": 0,
+              "length": 1158,
+              "end": 1158
+            }
+          ],
+          "descending_offset_steps": 0,
+          "exceeds_existing_copy_capacity": []
+        },
+        {
+          "frame": 2,
+          "ranges_in_wire_order": [
+            {
+              "offset": 1158,
+              "length": 349,
+              "end": 1507
+            }
+          ],
+          "descending_offset_steps": 0,
+          "exceeds_existing_copy_capacity": [
+            {
+              "offset": 1158,
+              "length": 349,
+              "end": 1507,
+              "copied_at_most": 341
+            }
+          ]
+        }
+      ],
+      "exporter_has_quic_extension": true,
+      "exporter_parsed_clienthello": 0
+    },
+    {
+      "folder": "spotify_curl",
+      "client": "curl",
+      "service": "spotify",
+      "clienthello_bytes_including_header": 1506,
+      "fragment_count": 2,
+      "sni": "open.spotify.com",
+      "key_share_groups": [
+        "4588",
+        "29"
+      ],
+      "key_share_bytes": [
+        "1216",
+        "32"
+      ],
+      "full_contiguous_coverage_after_two_datagrams": true,
+      "datagrams": [
+        {
+          "frame": 1,
+          "ranges_in_wire_order": [
+            {
+              "offset": 0,
+              "length": 1158,
+              "end": 1158
+            }
+          ],
+          "descending_offset_steps": 0,
+          "exceeds_existing_copy_capacity": []
+        },
+        {
+          "frame": 2,
+          "ranges_in_wire_order": [
+            {
+              "offset": 1158,
+              "length": 348,
+              "end": 1506
+            }
+          ],
+          "descending_offset_steps": 0,
+          "exceeds_existing_copy_capacity": [
+            {
+              "offset": 1158,
+              "length": 348,
+              "end": 1506,
+              "copied_at_most": 341
+            }
+          ]
+        }
+      ],
+      "exporter_has_quic_extension": true,
+      "exporter_parsed_clienthello": 0
+    },
+    {
+      "folder": "spotify_chromium_fullpage",
+      "client": "chromium_fullpage",
+      "service": "spotify",
+      "clienthello_bytes_including_header": 1948,
+      "fragment_count": 23,
+      "sni": "open.spotify.com",
+      "key_share_groups": [
+        "4588",
+        "29"
+      ],
+      "key_share_bytes": [
+        "1216",
+        "32"
+      ],
+      "full_contiguous_coverage_after_two_datagrams": true,
+      "datagrams": [
+        {
+          "frame": 3,
+          "ranges_in_wire_order": [
+            {
+              "offset": 76,
+              "length": 2,
+              "end": 78
+            },
+            {
+              "offset": 1054,
+              "length": 773,
+              "end": 1827
+            },
+            {
+              "offset": 28,
+              "length": 9,
+              "end": 37
+            },
+            {
+              "offset": 69,
+              "length": 5,
+              "end": 74
+            },
+            {
+              "offset": 1827,
+              "length": 121,
+              "end": 1948
+            },
+            {
+              "offset": 51,
+              "length": 3,
+              "end": 54
+            },
+            {
+              "offset": 57,
+              "length": 10,
+              "end": 67
+            },
+            {
+              "offset": 54,
+              "length": 3,
+              "end": 57
+            },
+            {
+              "offset": 67,
+              "length": 2,
+              "end": 69
+            },
+            {
+              "offset": 74,
+              "length": 2,
+              "end": 76
+            },
+            {
+              "offset": 37,
+              "length": 14,
+              "end": 51
+            },
+            {
+              "offset": 0,
+              "length": 28,
+              "end": 28
+            }
+          ],
+          "descending_offset_steps": 5,
+          "exceeds_existing_copy_capacity": [
+            {
+              "offset": 1054,
+              "length": 773,
+              "end": 1827,
+              "copied_at_most": 445
+            },
+            {
+              "offset": 1827,
+              "length": 121,
+              "end": 1948,
+              "copied_at_most": 0
+            }
+          ]
+        },
+        {
+          "frame": 4,
+          "ranges_in_wire_order": [
+            {
+              "offset": 78,
+              "length": 62,
+              "end": 140
+            },
+            {
+              "offset": 598,
+              "length": 21,
+              "end": 619
+            },
+            {
+              "offset": 619,
+              "length": 244,
+              "end": 863
+            },
+            {
+              "offset": 597,
+              "length": 1,
+              "end": 598
+            },
+            {
+              "offset": 419,
+              "length": 173,
+              "end": 592
+            },
+            {
+              "offset": 140,
+              "length": 191,
+              "end": 331
+            },
+            {
+              "offset": 863,
+              "length": 191,
+              "end": 1054
+            },
+            {
+              "offset": 595,
+              "length": 1,
+              "end": 596
+            },
+            {
+              "offset": 592,
+              "length": 3,
+              "end": 595
+            },
+            {
+              "offset": 331,
+              "length": 88,
+              "end": 419
+            },
+            {
+              "offset": 596,
+              "length": 1,
+              "end": 597
+            }
+          ],
+          "descending_offset_steps": 6,
+          "exceeds_existing_copy_capacity": []
+        }
+      ],
+      "exporter_has_quic_extension": false,
+      "exporter_parsed_clienthello": null
+    },
+    {
+      "folder": "youtube_chromium_fullpage_retry64",
+      "client": "chromium_fullpage",
+      "service": "youtube",
+      "clienthello_bytes_including_header": 1946,
+      "fragment_count": 16,
+      "sni": "www.youtube.com",
+      "key_share_groups": [
+        "4588",
+        "29"
+      ],
+      "key_share_bytes": [
+        "1216",
+        "32"
+      ],
+      "full_contiguous_coverage_after_two_datagrams": true,
+      "datagrams": [
+        {
+          "frame": 3,
+          "ranges_in_wire_order": [
+            {
+              "offset": 1941,
+              "length": 5,
+              "end": 1946
+            },
+            {
+              "offset": 1923,
+              "length": 15,
+              "end": 1938
+            },
+            {
+              "offset": 1938,
+              "length": 3,
+              "end": 1941
+            },
+            {
+              "offset": 6,
+              "length": 4,
+              "end": 10
+            },
+            {
+              "offset": 10,
+              "length": 54,
+              "end": 64
+            },
+            {
+              "offset": 1352,
+              "length": 21,
+              "end": 1373
+            },
+            {
+              "offset": 70,
+              "length": 10,
+              "end": 80
+            },
+            {
+              "offset": 1373,
+              "length": 550,
+              "end": 1923
+            },
+            {
+              "offset": 64,
+              "length": 6,
+              "end": 70
+            },
+            {
+              "offset": 0,
+              "length": 6,
+              "end": 6
+            },
+            {
+              "offset": 1055,
+              "length": 297,
+              "end": 1352
+            }
+          ],
+          "descending_offset_steps": 5,
+          "exceeds_existing_copy_capacity": [
+            {
+              "offset": 1941,
+              "length": 5,
+              "end": 1946,
+              "copied_at_most": 0
+            },
+            {
+              "offset": 1923,
+              "length": 15,
+              "end": 1938,
+              "copied_at_most": 0
+            },
+            {
+              "offset": 1938,
+              "length": 3,
+              "end": 1941,
+              "copied_at_most": 0
+            },
+            {
+              "offset": 1373,
+              "length": 550,
+              "end": 1923,
+              "copied_at_most": 126
+            }
+          ]
+        },
+        {
+          "frame": 4,
+          "ranges_in_wire_order": [
+            {
+              "offset": 937,
+              "length": 28,
+              "end": 965
+            },
+            {
+              "offset": 80,
+              "length": 857,
+              "end": 937
+            },
+            {
+              "offset": 965,
+              "length": 87,
+              "end": 1052
+            },
+            {
+              "offset": 1053,
+              "length": 2,
+              "end": 1055
+            },
+            {
+              "offset": 1052,
+              "length": 1,
+              "end": 1053
+            }
+          ],
+          "descending_offset_steps": 2,
+          "exceeds_existing_copy_capacity": []
+        }
+      ],
+      "exporter_has_quic_extension": false,
+      "exporter_parsed_clienthello": null
+    }
+  ],
+  "new_captures": 0,
+  "new_fits": 0,
+  "source_sha256": {
+    "initials_readout.json": "16c657da437e232cc36a4f59e7bf07430d46d61ca0e44b0f8cb34e90f5f68a92",
+    "readout.json": "81846e13343ac00c42a943d88009204e100e421909d4d00da487c7f226f3a5d0",
+    "summarize_initials.py": "a833922f0659bd79a41473d69a0a551db90c8096a53f9a12a60a0e1829729616"
+  },
+  "findings": [
+    "All six main-flow ClientHello messages independently reassembled from first two client datagrams with expected SNI.",
+    "Browser messages contain many shuffled CRYPTO frames and are 1881–1948 bytes; curl messages use two sequential fragments and are 1505–1507 bytes.",
+    "Both clients offer the same two recorded key-share groups. A crypto algorithm mismatch alone is not established.",
+    "Missing exporter metadata is separate from model rejection; PPI input parity was already verified.",
+    "Source-level buffer/cursor and cross-datagram issues require a runtime causal probe before calling the precise failure confirmed."
+  ],
+  "references": [
+    "https://www.wireshark.org/docs/dfref/q/quic.html",
+    "https://www.wireshark.org/docs/dfref/t/tls.html"
+  ]
+}

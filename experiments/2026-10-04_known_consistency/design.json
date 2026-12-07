@@ -1,0 +1,46 @@
+{
+  "status": "designed_before_F_training",
+  "created_utc": "2026-10-03T15:40:53.302719+00:00",
+  "question": "With known-source consistency fixed at its E strength, does removing outside-source consistency reduce outside acceptance while retaining recovered known acceptance?",
+  "motivation": "Eimprovedsourcecorrectaccepts inall6seed/cohortcells butincreasedoutsideacceptsin4. CachedBtargets are nonuniform; Edoesnotidentifywhichanchorcomponentcausedchanges.",
+  "planned_seeds": [
+    42,
+    43,
+    44
+  ],
+  "new_neural_fits": 3,
+  "new_calibrations": 0,
+  "changed_variable": {
+    "name": "remove_only_outside_consistency",
+    "temperature": 2.0,
+    "coefficient": 0.5,
+    "source_known_rows": 48,
+    "source_outside_rows": 0,
+    "objective": "knownCE64+.1uniformOE64+.5*(2**2)*mean48known KL(B || F)",
+    "equivalence": "E=.5*T²*KLknown48+.5*T²*KLoutside48. Fkeepsfirsttermidenticallyweighted anddropssecond; do notrenormalizeknowntermto1."
+  },
+  "unchanged": [
+    "SameoriginalA,exactD/Einputsschedules,100steps,fullweightsAdamW1e-5WD1e-4,BNbuffersfrozen,trainingdropoutstream.",
+    "Same originalperseedT/gate,last100only,no developmentcheckpoint/thresholdsearch.",
+    "SourceoutsideuniformOE andnativeoutsideOE unchanged;nativeknown/nativeoutside unanchored.",
+    "ReuseexactE cachedBtargets,indexarrays andBcheckpoint; no newtargetforwards."
+  ],
+  "comparison": "FvsE isconditional effectofoutsideanchorremovalwhenknownanchor ispresent, notallfactorialinteractions orproofoutsideanchor alonecausedallpastfailure.",
+  "component_value_criterion": {
+    "per_seed": "VersusE,sourceunknown mustnotincrease separatelyMay/QUIC;sourcecorrectaccept lossatmost1 each;nativeknownold/newcorrectaccept andargmax lossatmost1 each;localunknown no worse eachold6/newOE6/Bing2.",
+    "aggregate": "Allperseedconditionsplus strictsourceunknown decreaseinatleastoneofthe6seed/cohortcells."
+  },
+  "candidate_criterion": "ReuseoriginalBprojectguardandDpreservationguardfromEdesign withoutloosening; allthreeprojectguards+allDpreservation+atleastoneprevious43/44sourceguardrecovery+componentvalue requiredbeforecandidatefreezeeligibility. AllD/Efailuresremain.",
+  "if_fail": "Do not run coefficient/temperature grids onthisdevelopmentset. Usefailuretypes todesign broadernative trainingdata anda separateunobserveddevelopmentblock; finalteststillclosed.",
+  "sources": {
+    "experiments/2026-10-04_source_consistency/plan.json": "cb2fbda3e1c852c67c98c2d1f0d89e5691b5a6d2d6137a073d3b199bde44a4e5",
+    "experiments/2026-10-04_source_consistency/readout.json": "54ee99aba9023e539a96610b9d36af6a2150ae304e5a61c84af7be5dc67baa6f",
+    "experiments/2026-10-04_source_consistency/decision.json": "2faf8d688d0f63333c563452f7912217a93eeb207ece5ad7fd89b26718c79f8c",
+    "experiments/2026-10-04_source_consistency/target_and_flip_diagnosis.json": "dd22ef9e1785d3b37ecfb0561c6fadf69696f979bb0a709a3d9c22bff8fc97b8"
+  },
+  "limits": [
+    "Sameobserved32nativeconnections; no newindependentsamples.",
+    "Btargetscouldpreserveerrors;cachedtargets aretrainingdraws,notheldoutFAR.",
+    "Oneconditionalablation,notoptimizedcoefficient orcompletefactorialexperiment."
+  ]
+}

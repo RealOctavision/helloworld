@@ -1,0 +1,13 @@
+{
+  "rules": {
+    "forward_sum1320_late3": "11~30번에서 인접한 정방향 두 패킷이 각각129B 이상이고 합1320B인 창이3개 이상. 창끼리 겹칠 수 있음.",
+    "periodic5sec_short": "유효10개 이하,4500~5500ms 간격2개 이상,모든 유효SIZE가 첫SIZE와 같음.",
+    "discord_prefix": "첫7개 DIR×SIZE가 [1250,1~128,-1200,-52,-24,-24,-49].",
+    "snap_prefix": "첫4개 DIR×SIZE가 [1250,-1250,-1250,-129~-999].",
+    "meta_prefix": "첫12개 [1200,-1232,-1232,-1100~-1232,-80,1200,42,73,-39,-112,-272,34].",
+    "spotify_unity_prefix": "첫12개 [1200,-1200,-1200,-1200,1200,39,-180~-300,39,73,-502,-121,31].",
+    "google_common4": "어느 위치든 [-613,(-121 또는 -137),31,(50 또는54)] 다음에 양수 패킷이 연속함. 첫 발견 위치의 다음 SIZE를 요약.",
+    "autofill_like_prefix": "첫8개 [1250,1~128,129~999,-1250,-700~-900,-129~-300,-24,-22]."
+  },
+  "method": "Fixed post-hoc numerical motifs; present/absent conditional performance is association, not proof of causal feature use."
+}

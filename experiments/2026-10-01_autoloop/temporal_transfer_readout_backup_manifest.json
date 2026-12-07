@@ -1,0 +1,58 @@
+{
+  "bytes": 5569127,
+  "sha256": "231ce3d7688042da588d2bd1525c5b9aa849f2f84aa21eb858e3363f8dd71e2a",
+  "files": {
+    "code/run_temporal_transfer_readout.py": {
+      "bytes": 8856,
+      "sha256": "5a497d6efc105839787e2e2c16df8dcad49c26cbf11a8c5fa25045f0ceb76aba"
+    },
+    "temporal_transfer_readout/202503_predictions.npz": {
+      "bytes": 1266001,
+      "sha256": "6ff936ddb3b5474a35c25aed6f2f1bddf12d1d7ce9975825d68d27c0ea24eeaf"
+    },
+    "temporal_transfer_readout/202504_predictions.npz": {
+      "bytes": 1267312,
+      "sha256": "6a336c593c9aaeac8034315b6b8a5ed7ef4d7c558fb6f3a06ed1b89ffe0a8239"
+    },
+    "temporal_transfer_readout/202505_predictions.npz": {
+      "bytes": 1266410,
+      "sha256": "758fbfe36c607b61fc4166c5549288c680ef181bfddf5ebe5ef86a1e3172536a"
+    },
+    "temporal_transfer_readout/QUIC22_Week47_predictions.npz": {
+      "bytes": 1658079,
+      "sha256": "6deac51bf7a3435880cf2fa508ec6083c43d38661214eac88936947cd9e4fdf5"
+    },
+    "temporal_transfer_readout/evaluated_inputs.json": {
+      "bytes": 452232,
+      "sha256": "d0004a52c20750fca5248f209c172dd1fd5f0301e7fb0ae9619446a670b40adf"
+    },
+    "temporal_transfer_readout/means.csv": {
+      "bytes": 1044,
+      "sha256": "501d2882bb1d0ae3cab5e40aaecd4e7dec831c5d2960791d0325ba3ce4f0e721"
+    },
+    "temporal_transfer_readout/plan.json": {
+      "bytes": 2007,
+      "sha256": "ea5eb434954e08b6e862375ebf43e0bd2e6ffe95723320e551b724cad2fd52ac"
+    },
+    "temporal_transfer_readout/progress.json": {
+      "bytes": 52,
+      "sha256": "8630bb71c6cbf32384892f856da0efaac48d9b3f39e2a2888bb4a3d2816bcd6d"
+    },
+    "temporal_transfer_readout/summary.json": {
+      "bytes": 544224,
+      "sha256": "10b13d65037b4eeba2188e8faa1b2a2de03d7c340f5fe18703a9d4344b917a9e"
+    },
+    "temporal_transfer_readout.log": {
+      "bytes": 8498,
+      "sha256": "af2c66a2582b10b258bbbd455314bfc1ee6217226fde6880df5885258e44d252"
+    },
+    "temporal_transfer_readout_process.json": {
+      "bytes": 59,
+      "sha256": "ae274ad9178ed2be599cc9fe536ac5e820f600bb0d15fac262965abab281ec24"
+    },
+    "temporal_transfer_readout_references.json": {
+      "bytes": 10142,
+      "sha256": "0b0d20a21fada127b7aeb168163ec22bf3da5850e217fd41fc357da09c646c82"
+    }
+  }
+}

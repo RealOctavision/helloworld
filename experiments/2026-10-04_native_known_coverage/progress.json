@@ -1,0 +1,40 @@
+{
+  "status": "S_training_evaluation_attribution_complete",
+  "registered_sessions": 8,
+  "design_sha256": "0ab0af9672636936871b6405a60dcf26c0a8614e91ae07264b0d0291176cc314",
+  "capture_runner_sha256": "0251388a71c462156444e05e00c89312e27972169c415e2950f11f87f1c97456",
+  "colab_cell": "BVqsGnlByFOv",
+  "execution": 33,
+  "new_fits": 3,
+  "new_model_forward_batches": 501,
+  "new_calibrations": 0,
+  "started_observed_utc": "2026-10-03T22:00:44.713389+00:00",
+  "new_capture_sessions": 8,
+  "admitted_sessions": 8,
+  "training_plan_sha256": "d111f5d052c2ac794bd7ad409a5d5e4d193c2852fb242777ec035ce8dabe11ef",
+  "zip_sha256": "6f3cd514ff437c646eb35c809f3afeaa0df0d6365588e0ca221009db8e8251e8",
+  "no_capture_or_tensor_overlap_with_N_Q_O_R": true,
+  "completed_training_utc": "2026-10-03T22:08:17.443080+00:00",
+  "new_feature_forward_rows": 24,
+  "new_feature_forward_batches": 3,
+  "new_development_forward_rows": 3522,
+  "training_summary_sha256": "cfa00e77762b7e9b36e3f6a0092431bee6c59787f3759cb5a01d8adc87bf5be1",
+  "completed_evaluation_utc": "2026-10-03T22:13:25.174198+00:00",
+  "new_evaluation_forward_batches": 498,
+  "readout_sha256": "42e8ffc2cb52e886f47be81a5ee696ca177609553fa3e6f05add848189ac0dd0",
+  "decision_sha256": "dff021fcf55e81cc0fbecde5b9a251c788043a074de1fd7ea9e7bf5071663e03",
+  "diagnostic_success": false,
+  "colab_verified_summary": {
+    "cell": "4mO81CvS1_V7",
+    "execution": 35,
+    "url": "<private-colab-link>",
+    "display_only_local_readout": true
+  },
+  "confusion_attribution": {
+    "path": "experiments/2026-10-04_native_known_coverage/confusion_attribution.json",
+    "sha256": "d08e4203875b06a31c86b5f446605914b21717b4cb897cffa3fb98388a9e930e",
+    "new_fits": 0,
+    "new_model_forwards": 0
+  },
+  "model_forward_batch_scope": "S feature extraction plus S development evaluation; excludes reused cached references."
+}

@@ -1,0 +1,134 @@
+{
+  "status": "restricted_pair_and_score_diagnosis_complete",
+  "completed_utc": "2026-10-03T14:24:23.243140+00:00",
+  "headline_ko": "학습 범위 제한은 외부 오수락을 줄였지만 새 환경의 회복도 줄였다.",
+  "decision_ko": "제한 학습도 원래 다음 단계 진입 기준을 통과하지 못했다.",
+  "reason_ko": "새 환경 개발 정답 수락은 1/9→2/9로 1개만 늘었고, 순증가는 Instagram 한 클래스뿐이었다. 5월 참조 정답 수락은 183/256→180/256으로 3개 줄어 허용한 2개 감소를 넘었다. 2022년 대상 밖 오수락은 71/256→69/256으로 줄었지만 이를 상쇄하는 종합 통과는 아니었다.",
+  "next_ko": "전체 학습 B와 C에 기존 February 온도 보정과 알려진 입력 90% 유지 규칙을 똑같이 적용하는 소규모 진단을 준비한다. 보정 데이터와 현재 학습·개발 입력의 분리를 먼저 확인한다. 이미 본 개발 점수에서 찾은 임계값은 쓰지 않는다. 과거 February 자료도 미관측 최종 검증으로 부르지 않는다.",
+  "original_advance_decisions": {
+    "B_to_C": {
+      "before": "B",
+      "after": "C",
+      "original_criteria": {
+        "purpose": "Decide whether to repeatseeds before opening anytest; not deployment adoption.",
+        "native_development": "C gains at least2 fixed-gate correctknown accepts over B and ungatedcorrect count is not lower; netfixed-gate gains occur in at least2knownendpointclasses.",
+        "unknown": "C has no more unknownaccepts thanB separately on local6,May256 andQUIC22_256.",
+        "source_forgetting": "C correctknownaccepts not morethan2belowB separatelyonMay256andQUIC22_256.",
+        "if_pass": "Repeatcommon recipe seeds43/44, then freeze candidate andcollectnewheldouttest.",
+        "if_fail": "Preservefailedtradeoffs and inspect class/role errors before defining one changedtrainingvariable. Nohyperparametergrid onthese development sessions."
+      },
+      "checks": {
+        "native_correct_accept_gain_at_least_two": true,
+        "native_argmax_not_lower": true,
+        "native_net_correct_accept_gains_in_at_least_two_classes": true,
+        "unknown_no_increase_in_each_cohort": false,
+        "source_correct_accept_loss_at_most_two_in_each_cohort": true
+      },
+      "passed": false,
+      "native_correct_accept_delta": 4,
+      "native_argmax_delta": 6,
+      "native_per_class_correct_accept_deltas": {
+        "instagram": 1,
+        "snapchat": 1,
+        "spotify": 0,
+        "youtube": 2
+      },
+      "unknown_accept_deltas": {
+        "native_development": 0,
+        "202505": -1,
+        "QUIC22_Week47": 3
+      },
+      "source_correct_accept_deltas": {
+        "202505": -1,
+        "QUIC22_Week47": 3
+      },
+      "interpretation": "Progression to seed confirmation only; never deployment adoption or final test validation."
+    },
+    "B_last_to_C_last": {
+      "before": "B_last",
+      "after": "C_last",
+      "original_criteria": {
+        "purpose": "Decide whether to repeatseeds before opening anytest; not deployment adoption.",
+        "native_development": "C gains at least2 fixed-gate correctknown accepts over B and ungatedcorrect count is not lower; netfixed-gate gains occur in at least2knownendpointclasses.",
+        "unknown": "C has no more unknownaccepts thanB separately on local6,May256 andQUIC22_256.",
+        "source_forgetting": "C correctknownaccepts not morethan2belowB separatelyonMay256andQUIC22_256.",
+        "if_pass": "Repeatcommon recipe seeds43/44, then freeze candidate andcollectnewheldouttest.",
+        "if_fail": "Preservefailedtradeoffs and inspect class/role errors before defining one changedtrainingvariable. Nohyperparametergrid onthese development sessions."
+      },
+      "checks": {
+        "native_correct_accept_gain_at_least_two": false,
+        "native_argmax_not_lower": true,
+        "native_net_correct_accept_gains_in_at_least_two_classes": false,
+        "unknown_no_increase_in_each_cohort": true,
+        "source_correct_accept_loss_at_most_two_in_each_cohort": false
+      },
+      "passed": false,
+      "native_correct_accept_delta": 1,
+      "native_argmax_delta": 3,
+      "native_per_class_correct_accept_deltas": {
+        "instagram": 1,
+        "snapchat": 0,
+        "spotify": 0,
+        "youtube": 0
+      },
+      "unknown_accept_deltas": {
+        "native_development": 0,
+        "202505": 0,
+        "QUIC22_Week47": -2
+      },
+      "source_correct_accept_deltas": {
+        "202505": -3,
+        "QUIC22_Week47": 1
+      },
+      "interpretation": "Progression to seed confirmation only; never deployment adoption or final test validation."
+    }
+  },
+  "original_failures_preserved": true,
+  "seed_confirmation_started": false,
+  "test_readout_performed": false,
+  "policy_adopted": false,
+  "additional_neural_fits": 2,
+  "total_native_adaptation_neural_fits": 4,
+  "diagnosis": {
+    "full_candidate_joint_feasible_on_observed_scores": true,
+    "restricted_candidate_joint_feasible_on_observed_scores": false,
+    "adopted_threshold": null,
+    "auroc": {
+      "native_development": {
+        "A": 0.6851851851851852,
+        "B": 0.7222222222222222,
+        "C": 0.8888888888888888,
+        "B_last": 0.7222222222222222,
+        "C_last": 0.8148148148148148
+      },
+      "202505": {
+        "A": 0.9277801513671875,
+        "B": 0.9271087646484375,
+        "C": 0.9195556640625,
+        "B_last": 0.927581787109375,
+        "C_last": 0.9256591796875
+      },
+      "QUIC22_Week47": {
+        "A": 0.812896728515625,
+        "B": 0.810394287109375,
+        "C": 0.80670166015625,
+        "B_last": 0.8107147216796875,
+        "C_last": 0.807525634765625
+      }
+    }
+  },
+  "limitations": [
+    "Only seed42, same previously observed development set, same physical host/network.",
+    "A same100step comparison does not prove frozen early layers are intrinsically necessary or cannot adapt with a different budget.",
+    "Global score calibration cannot change wrong argmax; fullC Spotify remains rank4/5 on development despite4/4 argmaxcorrect training.",
+    "FullC known/unknown score ranking also slightly worsened in reference sets; this is not merely a uniform confidence shift.",
+    "New native/source official input producer parity and independent final test remain unresolved."
+  ],
+  "sources_sha256": {
+    "plan.json": "1d21d17b022e0e7c1e72cfc02914ea57d1acedbfb03f252ff5a1aae6b5ee385d",
+    "runs/summary.json": "5e682f167735969a031ae9520d36cdd5523c99165caa532a1ff52de55d5eeff8",
+    "readout.json": "afb845f637b282ae0de4ce1889dd4c9f893349cd50cb4364272fb277b4c4234f",
+    "score_diagnosis.py": "8d92a15b85fc598d7d1120d159ce81f326c55e7bd49975f8d87cfefde2e0d4fd",
+    "score_diagnosis.json": "6b4568dace24f6a52ff24f89d1ffc6e3b4a286ea9a874f571f296d4fe9b20ac6"
+  }
+}

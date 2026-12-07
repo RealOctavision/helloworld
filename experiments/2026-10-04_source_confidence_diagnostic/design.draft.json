@@ -1,0 +1,63 @@
+{
+  "status": "draft_before_any_new_head_scoring",
+  "stage": "V_source_outside_training_confidence_diagnostic",
+  "created_utc": "2026-10-03T22:52:03.741462+00:00",
+  "question": "On existing source TRAIN negatives, does preserving B class distributions conflict with uniform OE, and where does U exceed B confidence?",
+  "motivation": "U recovers four of five Instagram errors while source outside guards remain failed; prior E/F full-network outside KL had tradeoffs, so do not repeat it blindly. A also overaccepts relative to B on references.",
+  "scope": "TRAIN-only paired analysis on intersection of existing U source-OE cached feature rows and E cached B source-outside target indices; no new data or parameter fit.",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "join_rules": [
+    "Verify E target logits belong to per-seed B checkpoints and exact recorded TRAIN raw500 indices; exclude known target columns.",
+    "Join canonical source negative row indices/IDs/input hashes with U group2 features; assert all labels outside and split TRAIN.",
+    "Report unmatched rows and coverage; never represent intersection as all source TRAIN data.",
+    "Check repeated B target indices for logit differences; report max difference and use an outcome-independent per-index mean if nonidentical.",
+    "Record FP32 cached encoder features, target dtype/batch and new head scoring dtype; no exact end-to-end equivalence claim from head-only scores."
+  ],
+  "planned_outputs": [
+    "B/U confidence and uniform-OE loss summaries on matched unique TRAIN negatives, both unweighted and U training-weighted.",
+    "Fixed original per-seed policy paired accepts/rejects and class distribution; no threshold selection.",
+    "Compare prior E/F design and recorded outcomes before proposing any new loss."
+  ],
+  "planned_work": {
+    "new_captures": 0,
+    "new_fits": 0,
+    "new_calibrations": 0,
+    "new_encoder_forwards": 0,
+    "new_head_scoring": "Required for U on joined training features; exact rows/batches must be registered after cache/input identity check and before scoring."
+  },
+  "prohibited": [
+    "Development O/R or source references used as TRAIN targets",
+    "New threshold/coefficient grid",
+    "Selection of favorable seeds",
+    "Model or policy adoption",
+    "Final-test access"
+  ],
+  "execution_state": "Not executed; current turn only inspected existing B cache shapes and source filenames.",
+  "sources_sha256": {
+    "experiments/2026-10-04_matched_instagram_support/readout.json": "d916f92f6eebc4eef08db0d3c591feedb2f7d3dc99817dff22461323b5e6a6d9",
+    "experiments/2026-10-04_matched_instagram_support/source_outside_attribution.json": "3f753d0b116dff093eebd07d82ed394d8118982ad4d8cb49c31bb864ffcb1b61",
+    "experiments/2026-10-04_source_consistency/plan.json": "cb2fbda3e1c852c67c98c2d1f0d89e5691b5a6d2d6137a073d3b199bde44a4e5",
+    "experiments/2026-10-04_source_consistency/target_and_flip_diagnosis.json": "dd22ef9e1785d3b37ecfb0561c6fadf69696f979bb0a709a3d9c22bff8fc97b8",
+    "experiments/2026-10-04_known_consistency/design.json": "a1770f421e9748fe72b9ff79946aa303bc3be18aed7b2d07bee30b2d071784f9",
+    "experiments/2026-10-04_known_consistency/decision.json": "0fb536266f5bb99107b4487485dc137e4bd260fe01beba6ff1fe904cc677558f",
+    "experiments/2026-10-04_matched_instagram_support/runs/seed42/features.npz": "a90a39e3b5f266e155003dacf232b83f179c18116dc248b82c7854314ce7598d",
+    "experiments/2026-10-04_matched_instagram_support/runs/seed42/input_manifest.json": "80627986dc83b76c13b71c0d1547a7c3d8a9c0bbc9f193ba990c3255bdbd9d95",
+    "experiments/2026-10-04_matched_instagram_support/runs/seed42/terminal_head.pt": "6a80aecc12a9fd75ca0fcec4c4de6fb18f66b4d61fd0385e827ddf1d6979bafa",
+    "experiments/2026-10-04_source_consistency/runs/seed42/source_targets.npz": "c58acd0310e25b79b01b1142e66162c6c403bf4feadcf715d6e54ce346f9b932",
+    "experiments/2026-10-04_source_consistency/runs/seed42/summary.json": "efcf5e7cc6d858fed4199cea9d3bc55cecd7c7f7f7d423a35ee18e36ed429b6d",
+    "experiments/2026-10-04_matched_instagram_support/runs/seed43/features.npz": "8efdfbd4e07275c5e63ead9bee4fca3b0c674cd1b4ad2a706b6553e42694c3e6",
+    "experiments/2026-10-04_matched_instagram_support/runs/seed43/input_manifest.json": "e80e5e1d3cf884edbb44e3fb6cd050891d4cf8892c0ea69fc7988b060512551a",
+    "experiments/2026-10-04_matched_instagram_support/runs/seed43/terminal_head.pt": "9cde966e7a108cd2e105455edf0b6098f81b54fa3a1b7c26afe82d9b0b1b3007",
+    "experiments/2026-10-04_source_consistency/runs/seed43/source_targets.npz": "35aaf3625db4044aef5766b0b1368490845de90b7d0dc6a369fce87461a79be8",
+    "experiments/2026-10-04_source_consistency/runs/seed43/summary.json": "6c31d4c5b4f75629ab9529a6595e6b4b8e0cf2c810e2306d769de282d7c7f4db",
+    "experiments/2026-10-04_matched_instagram_support/runs/seed44/features.npz": "c27ca317d3d3706306c782105e3c72bf6007c6d724e4d1ddcc492c7ec6e2e399",
+    "experiments/2026-10-04_matched_instagram_support/runs/seed44/input_manifest.json": "5d6f030f37f633d8603949338252c25a17b93697caf600f38297da7fe917c940",
+    "experiments/2026-10-04_matched_instagram_support/runs/seed44/terminal_head.pt": "088abca8b7b53ab61574f91613a9a409b485414142a9eb8a65363ab67bd8b84d",
+    "experiments/2026-10-04_source_consistency/runs/seed44/source_targets.npz": "0223116661fcae333c5ff49e4c8296088a7a229246ceea2909b0400a90eff195",
+    "experiments/2026-10-04_source_consistency/runs/seed44/summary.json": "2e022ae8b973bdff1aea8446af3acfe07d289ede0a8c392e6f078a682702ea09"
+  }
+}

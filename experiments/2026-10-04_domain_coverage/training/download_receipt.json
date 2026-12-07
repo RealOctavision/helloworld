@@ -1,0 +1,14 @@
+{
+  "status": "downloaded_and_verified",
+  "utc": "2026-10-04T04:14:29.699012+00:00",
+  "process_returncode": 0,
+  "registered_sessions": 24,
+  "recorded_sessions": 24,
+  "capture_quality_pass": 24,
+  "archive": "experiments/2026-10-04_domain_coverage/cloud_receipts/AE_training_capture.zip",
+  "sha256": "2e44fed369d14a957c9d959bedd6678cf400d66f6ab3cfab158f9702133ee752",
+  "bytes": 102168437,
+  "extracted_files": 212,
+  "browser_download_event_timed_out_but_file_present_and_hash_exact": true,
+  "new_model_forwards": 0
+}

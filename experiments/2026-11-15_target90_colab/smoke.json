@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "arm": "no_ipt",
+      "max_abs_initial_difference": 0.0
+    },
+    {
+      "arm": "with_ipt",
+      "max_abs_initial_difference": 0.0
+    }
+  ],
+  "device": "NVIDIA L4",
+  "torch": "2.14.1+cu130"
+}

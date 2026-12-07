@@ -1,0 +1,11 @@
+{
+  "bytes": 822777,
+  "sha256": "f18ec267a7616aca9e146a98418f69d346f722ebaca6712b600eee6af0fd9069",
+  "base_and_head_bytes": 807129,
+  "original_base_and_head_bytes": 842175,
+  "identical_internal_model_data": true,
+  "verified_n": 112,
+  "sample_n": 4,
+  "requires": "NumPy and CPU PyTorch, supplied past local predictions",
+  "model": "slim_distilled_tuned_boundary_bits_groups_codes_scale_margin"
+}

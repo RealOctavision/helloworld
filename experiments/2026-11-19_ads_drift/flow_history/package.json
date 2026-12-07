@@ -1,0 +1,19 @@
+{
+  "bytes": 54520,
+  "sha256": "8a09061337caf6e451c9376050fb59489da82ec241e0fdb6990c7428cfd3a522",
+  "verified": {
+    "teacher_record": 112,
+    "teacher_predict": 112,
+    "student_record": 112,
+    "student_predict": 112,
+    "student_predict_guard": 112,
+    "compact_record": 112,
+    "compact_predict": 112,
+    "compact_predict_guard": 112
+  },
+  "history_rows": 2014,
+  "example_rows": 112,
+  "peak_28day_records": 369175,
+  "typical_28day_records": 214205,
+  "bare_25bytes_peak": 9229375
+}

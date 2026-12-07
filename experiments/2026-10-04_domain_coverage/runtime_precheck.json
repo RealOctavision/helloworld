@@ -1,0 +1,17 @@
+{
+  "status": "Colab_preparation_only_no_AE_capture_or_forward",
+  "observed_utc": "2026-10-04T03:51:27.330506+00:00",
+  "notebook_url": "<private-colab-link>",
+  "cell_id": "nJM5-N7xCWzX",
+  "AC_previous_process_returncode": 0,
+  "root_exists": true,
+  "AE_scope_exists": false,
+  "tools": {
+    "python3": "/usr/bin/python3",
+    "node": "/tools/node/bin/node",
+    "tcpdump": "/usr/bin/tcpdump",
+    "tshark": ""
+  },
+  "controller_candidate": "O_development/controller_deadline.cjs",
+  "source": "Colab executed cell output read through browser UI; collector will separately verify pinned binaries and sandbox receipt."
+}

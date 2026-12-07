@@ -1,0 +1,121 @@
+{
+ "mean": {
+  "overlap": 0.18616666666666667,
+  "top_errors": 7.666666666666667,
+  "unc_errors": 123.0,
+  "top_mis_removed": 0.45024027003519773,
+  "unc_mis_removed": 0.7264797630835678,
+  "top_median_rank": 249.5,
+  "unc_median_rank": 1943.5
+ },
+ "months": [
+  {
+   "overlap": 0.206,
+   "top_errors": 8,
+   "unc_errors": 128,
+   "top_mis_removed": 0.6940202498996043,
+   "unc_mis_removed": 0.8511164218279242,
+   "top_median_rank": 249.5,
+   "unc_median_rank": 1615.5
+  },
+  {
+   "overlap": 0.194,
+   "top_errors": 12,
+   "unc_errors": 143,
+   "top_mis_removed": 0.3903768094113459,
+   "unc_mis_removed": 0.7290019667500784,
+   "top_median_rank": 249.5,
+   "unc_median_rank": 1692.5
+  },
+  {
+   "overlap": 0.19,
+   "top_errors": 8,
+   "unc_errors": 133,
+   "top_mis_removed": 0.7698505501719012,
+   "unc_mis_removed": 0.8862479388808846,
+   "top_median_rank": 249.5,
+   "unc_median_rank": 1803.0
+  },
+  {
+   "overlap": 0.192,
+   "top_errors": 9,
+   "unc_errors": 139,
+   "top_mis_removed": 0.7344851911241282,
+   "unc_mis_removed": 0.8717495548026525,
+   "top_median_rank": 249.5,
+   "unc_median_rank": 1941.5
+  },
+  {
+   "overlap": 0.176,
+   "top_errors": 6,
+   "unc_errors": 123,
+   "top_mis_removed": 0.17006471956916958,
+   "unc_mis_removed": 0.5643835657649232,
+   "top_median_rank": 249.5,
+   "unc_median_rank": 2152.0
+  },
+  {
+   "overlap": 0.158,
+   "top_errors": 9,
+   "unc_errors": 131,
+   "top_mis_removed": 0.23365308861470438,
+   "unc_mis_removed": 0.5509712737221002,
+   "top_median_rank": 249.5,
+   "unc_median_rank": 2335.5
+  },
+  {
+   "overlap": 0.17,
+   "top_errors": 7,
+   "unc_errors": 123,
+   "top_mis_removed": 0.9414763468889901,
+   "unc_mis_removed": 0.9721286634820856,
+   "top_median_rank": 249.5,
+   "unc_median_rank": 2000.5
+  },
+  {
+   "overlap": 0.156,
+   "top_errors": 8,
+   "unc_errors": 127,
+   "top_mis_removed": 0.1995667422658868,
+   "unc_mis_removed": 0.5898049128536129,
+   "top_median_rank": 249.5,
+   "unc_median_rank": 2199.5
+  },
+  {
+   "overlap": 0.19,
+   "top_errors": 6,
+   "unc_errors": 112,
+   "top_mis_removed": 0.36772577353069863,
+   "unc_mis_removed": 0.6859042616000643,
+   "top_median_rank": 249.5,
+   "unc_median_rank": 2094.5
+  },
+  {
+   "overlap": 0.156,
+   "top_errors": 7,
+   "unc_errors": 113,
+   "top_mis_removed": 0.2689307315230868,
+   "unc_mis_removed": 0.66100802479666,
+   "top_median_rank": 249.5,
+   "unc_median_rank": 2082.5
+  },
+  {
+   "overlap": 0.202,
+   "top_errors": 6,
+   "unc_errors": 98,
+   "top_mis_removed": 0.23123705215315302,
+   "unc_mis_removed": 0.6195735552846072,
+   "top_median_rank": 249.5,
+   "unc_median_rank": 1691.0
+  },
+  {
+   "overlap": 0.244,
+   "top_errors": 6,
+   "unc_errors": 106,
+   "top_mis_removed": 0.4014959852697049,
+   "unc_mis_removed": 0.7358670172372196,
+   "top_median_rank": 249.5,
+   "unc_median_rank": 1714.0
+  }
+ ]
+}

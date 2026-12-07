@@ -1,0 +1,46 @@
+{
+  "absent_from_split": {
+    "train": [],
+    "val": [
+      "ctu-kosapi",
+      "eset-epns",
+      "sukl-authentication",
+      "sumava-camdata"
+    ],
+    "test": [
+      "eset-esa",
+      "vscode-update"
+    ]
+  },
+  "raw_ppi_shape": [
+    4,
+    30
+  ],
+  "raw_enum_values_outside_training": [
+    "alza-signalr",
+    "apple-authentication",
+    "apple-push",
+    "cesnet-ctihub",
+    "csas-ib",
+    "csas-webchat",
+    "csob-ib",
+    "default-background",
+    "eidentita",
+    "ekasa",
+    "hlidacstatu-ocr",
+    "justice-isir",
+    "ksrzis",
+    "mcafee-realprotect",
+    "microsoft-notes",
+    "moneta-ib",
+    "opera-notifications",
+    "opera-oauth2",
+    "redmine",
+    "uzis-plf",
+    "wikimedia-commons",
+    "yahoo-mail"
+  ],
+  "published_services_outside_training": [
+    "redmine"
+  ]
+}

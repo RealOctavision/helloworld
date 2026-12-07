@@ -1,0 +1,37 @@
+{
+  "champion": "residual",
+  "candidates": [
+    {
+      "kind": "width4",
+      "mean_macro_f1": 0.9503792659899112,
+      "parameters": 299014,
+      "seeds": [
+        42,
+        43,
+        44
+      ]
+    },
+    {
+      "kind": "residual",
+      "mean_macro_f1": 0.9702871731599507,
+      "parameters": 76038,
+      "seeds": [
+        42,
+        43,
+        44
+      ]
+    }
+  ],
+  "teacher_settings": {
+    "lr": 0.004,
+    "mode": "layerwise",
+    "freeze_bn": false,
+    "neck": true,
+    "weight_decay": 0.0,
+    "epochs": 60,
+    "batch": 64,
+    "warmup_epochs": 2
+  },
+  "prepared_manifest_sha256": "636075fb17569ef0e57162a46130d042f53bc4b0e22fa36971f65a65cf6ff4e4",
+  "registered_utc": "2026-10-04T19:06:08.048016+00:00"
+}

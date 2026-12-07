@@ -1,0 +1,420 @@
+{
+  "days": 7,
+  "received_MiB": 4397,
+  "prep": "939524096 1101579037\nQUIC22_DOWNLOAD_PROGRESS flows-20221115.csv.gz 1040187392 1101593093\nQUIC22_DOWNLOAD_PROGRESS flows-20221115.csv.gz 1073741824 1101593093\nQUIC22_DOWNLOAD_PROGRESS flows-20221114.csv.gz 973078528 1101579037\nQUIC22_DOWNLOAD_PROGRESS flows-20221115.csv.gz 1101593093 1101593093\nflows-20221115.csv.gz verified\nQUIC22_DOWNLOAD_PROGRESS flows-20221114.csv.gz 1040187392 1101579037\n20221115 8034932 7739209\nQUIC22_DOWNLOAD_PROGRESS flows-20221114.csv.gz 1073741824 1101579037\nQUIC22_DOWNLOAD_PROGRESS flows-20221114.csv.gz 1101579037 1101579037\nflows-20221114.csv.gz verified\n20221114 8046282 7752731\nFull split ready 33766017 32575034\n",
+  "training": "e_regions 25 500 sec 24.2\nthree_regions epoch 25 complete 47.3\nthree_regions 26 100 sec 4.8\nthree_regions 26 500 sec 24.2\nthree_regions val 26 94.865 79.108 search_s 102.2\nthree_regions epoch 26 complete 174.8\nthree_regions 27 100 sec 4.8\nthree_regions 27 500 sec 24.2\nthree_regions epoch 27 complete 47.3\nthree_regions 28 100 sec 4.8\nthree_regions 28 500 sec 24.2\nthree_regions val 28 94.861 79.13 search_s 101.4\nthree_regions epoch 28 complete 173.9\nthree_regions 29 100 sec 4.8\nthree_regions 29 500 sec 24.2\nthree_regions epoch 29 complete 47.3\nthree_regions 30 100 sec 4.8\nthree_regions 30 500 sec 24.2\nthree_regions val 30 94.861 79.172 search_s 101.7\nthree_regions epoch 30 complete 174.3\nauthor test 30 95.885 79.169 search_s 103.7\nthree_regions test 30 95.84 79.096 search_s 102.8\npublished test 30 95.816 79.165 search_s 103.7\nFULL_COMPLETE\n",
+  "files": {
+    "author_val_08.json": [
+      13621,
+      1794988527.9114656
+    ],
+    "author_val_20.json": [
+      13626,
+      1794989825.0434737
+    ],
+    "three_regions_sample_26.json": [
+      101,
+      1794993841.2799602
+    ],
+    "author_sample_17.json": [
+      101,
+      1794989439.9649167
+    ],
+    "author_sample_19.json": [
+      101,
+      1794989656.0402434
+    ],
+    "three_regions_complete.json": [
+      120,
+      1794994289.7933738
+    ],
+    "author_sample_23.json": [
+      101,
+      1794990088.1648412
+    ],
+    "author_sample_10.json": [
+      101,
+      1794988746.2740362
+    ],
+    "author_sample_05.json": [
+      101,
+      1794988142.18383
+    ],
+    "author_sample_09.json": [
+      101,
+      1794988575.021551
+    ],
+    "three_regions_val_22.json": [
+      13629,
+      1794993387.8790197
+    ],
+    "three_regions_val_24.json": [
+      13628,
+      1794993613.385361
+    ],
+    "three_regions_sample_05.json": [
+      101,
+      1794991408.3683457
+    ],
+    "author_sample_28.json": [
+      101,
+      1794990690.0137994
+    ],
+    "three_regions_sample_11.json": [
+      101,
+      1794992085.7764702
+    ],
+    "author_val_30.json": [
+      13629,
+      1794990904.258924
+    ],
+    "three_regions_sample_08.json": [
+      101,
+      1794991810.4597516
+    ],
+    "author_sample_03.json": [
+      101,
+      1794987926.0604963
+    ],
+    "three_regions_val_26.json": [
+      13631,
+      1794993839.396757
+    ],
+    "three_regions_val_28.json": [
+      13630,
+      1794994064.3630402
+    ],
+    "author_sample_26.json": [
+      101,
+      1794990474.4955385
+    ],
+    "split.json": [
+      19317,
+      1794987653.502064
+    ],
+    "author_val_24.json": [
+      13628,
+      1794990256.606021
+    ],
+    "author_sample_08.json": [
+      101,
+      1794988529.9126816
+    ],
+    "author_complete.json": [
+      120,
+      1794990904.322931
+    ],
+    "three_regions_sample_00.json": [
+      101,
+      1794990906.2071345
+    ],
+    "author_val_16.json": [
+      13626,
+      1794989393.0218492
+    ],
+    "three_regions_val_16.json": [
+      13631,
+      1794992712.425111
+    ],
+    "author_sample_27.json": [
+      101,
+      1794990519.5814044
+    ],
+    "three_regions_sample_29.json": [
+      101,
+      1794994115.5015604
+    ],
+    "three_regions_sample_18.json": [
+      101,
+      1794992939.2315927
+    ],
+    "three_regions_sample_22.json": [
+      101,
+      1794993389.9122393
+    ],
+    "three_regions_sample_25.json": [
+      101,
+      1794993664.6098902
+    ],
+    "three_regions_sample_12.json": [
+      101,
+      1794992262.9945996
+    ],
+    "author_val_22.json": [
+      13628,
+      1794990040.89874
+    ],
+    "author_sample_25.json": [
+      101,
+      1794990303.6721008
+    ],
+    "author_sample_12.json": [
+      101,
+      1794988962.6703944
+    ],
+    "author_val_02.json": [
+      13618,
+      1794987879.1874352
+    ],
+    "author_prediction.npz": [
+      5205041,
+      1794994416.6200635
+    ],
+    "author_val_06.json": [
+      13616,
+      1794988311.7341309
+    ],
+    "published_test_30.json": [
+      13682,
+      1794994670.1444287
+    ],
+    "published_prediction.npz": [
+      5205481,
+      1794994670.1424284
+    ],
+    "author_sample_21.json": [
+      101,
+      1794989872.01154
+    ],
+    "author_sample_01.json": [
+      101,
+      1794987714.2916284
+    ],
+    "three_regions_val_20.json": [
+      13626,
+      1794993162.2796686
+    ],
+    "three_regions_sample_13.json": [
+      101,
+      1794992312.2039113
+    ],
+    "author_val_10.json": [
+      13624,
+      1794988744.3788314
+    ],
+    "three_regions_val_14.json": [
+      13631,
+      1794992486.8587635
+    ],
+    "three_regions_val_06.json": [
+      13633,
+      1794991583.2522275
+    ],
+    "three_regions_sample_02.json": [
+      101,
+      1794991132.6805816
+    ],
+    "author_test_30.json": [
+      13674,
+      1794994416.6210637
+    ],
+    "three_regions_sample_27.json": [
+      101,
+      1794993890.5162747
+    ],
+    "three_regions_val_04.json": [
+      13621,
+      1794991357.1498156
+    ],
+    "author_val_26.json": [
+      13628,
+      1794990472.583332
+    ],
+    "three_regions_prediction.npz": [
+      5205279,
+      1794994544.5978773
+    ],
+    "author_val_12.json": [
+      13623,
+      1794988960.665178
+    ],
+    "three_regions_best.pt": [
+      4682847,
+      1794992712.4401128
+    ],
+    "author_sample_20.json": [
+      101,
+      1794989826.9236765
+    ],
+    "author_sample_07.json": [
+      101,
+      1794988358.7382047
+    ],
+    "author_val_04.json": [
+      13618,
+      1794988095.1047478
+    ],
+    "author_sample_18.json": [
+      101,
+      1794989610.9763784
+    ],
+    "three_regions_sample_09.json": [
+      101,
+      1794991859.6330595
+    ],
+    "three_regions_sample_14.json": [
+      101,
+      1794992488.7339659
+    ],
+    "author_sample_04.json": [
+      101,
+      1794988097.1099644
+    ],
+    "three_regions_sample_07.json": [
+      101,
+      1794991634.3477426
+    ],
+    "three_regions_test_30.json": [
+      13681,
+      1794994544.5998776
+    ],
+    "three_regions_val_30.json": [
+      13630,
+      1794994289.7273667
+    ],
+    "author_sample_13.json": [
+      101,
+      1794989007.7272582
+    ],
+    "author_sample_24.json": [
+      101,
+      1794990258.6282392
+    ],
+    "author_sample_06.json": [
+      101,
+      1794988313.6493378
+    ],
+    "author_resume.pt": [
+      21406403,
+      1794990904.3019288
+    ],
+    "three_regions_sample_24.json": [
+      101,
+      1794993615.422581
+    ],
+    "three_regions_sample_06.json": [
+      101,
+      1794991585.1444318
+    ],
+    "three_regions_sample_04.json": [
+      101,
+      1794991359.1770346
+    ],
+    "three_regions_sample_16.json": [
+      101,
+      1794992714.3543193
+    ],
+    "author_val_14.json": [
+      13622,
+      1794989176.7475035
+    ],
+    "author_val_28.json": [
+      13627,
+      1794990688.129596
+    ],
+    "three_regions_val_10.json": [
+      13629,
+      1794992034.5649421
+    ],
+    "author_sample_11.json": [
+      101,
+      1794988791.502918
+    ],
+    "three_regions_sample_17.json": [
+      101,
+      1794992763.572632
+    ],
+    "three_regions_val_18.json": [
+      13631,
+      1794992937.3153858
+    ],
+    "author_sample_15.json": [
+      101,
+      1794989223.7085726
+    ],
+    "author_sample_29.json": [
+      101,
+      1794990735.14067
+    ],
+    "three_regions_sample_20.json": [
+      101,
+      1794993164.173873
+    ],
+    "three_regions_sample_10.json": [
+      101,
+      1794992036.480149
+    ],
+    "three_regions_sample_21.json": [
+      101,
+      1794993213.415188
+    ],
+    "three_regions_val_02.json": [
+      13621,
+      1794991130.756374
+    ],
+    "author_sample_14.json": [
+      101,
+      1794989178.6277065
+    ],
+    "author_val_18.json": [
+      13627,
+      1794989609.0891747
+    ],
+    "three_regions_sample_23.json": [
+      101,
+      1794993439.2295625
+    ],
+    "three_regions_sample_01.json": [
+      101,
+      1794990955.4684515
+    ],
+    "three_regions_sample_28.json": [
+      101,
+      1794994066.3072503
+    ],
+    "three_regions_resume.pt": [
+      23148556,
+      1794994289.7703714
+    ],
+    "three_regions_sample_19.json": [
+      101,
+      1794992988.4049003
+    ],
+    "three_regions_sample_15.json": [
+      101,
+      1794992537.8962724
+    ],
+    "three_regions_val_12.json": [
+      13632,
+      1794992260.9813824
+    ],
+    "author_sample_02.json": [
+      101,
+      1794987881.0746388
+    ],
+    "author_best.pt": [
+      4105021,
+      1794990256.6210225
+    ],
+    "three_regions_sample_03.json": [
+      101,
+      1794991181.9248974
+    ],
+    "author_sample_22.json": [
+      101,
+      1794990042.9319594
+    ],
+    "author_sample_00.json": [
+      101,
+      1794987666.8075006
+    ],
+    "author_sample_16.json": [
+      101,
+      1794989394.892051
+    ],
+    "three_regions_val_08.json": [
+      13632,
+      1794991808.4695368
+    ]
+  }
+}

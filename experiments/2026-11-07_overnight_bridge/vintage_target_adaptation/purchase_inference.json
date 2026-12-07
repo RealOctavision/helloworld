@@ -1,0 +1,43 @@
+{
+  "selection": "151edb05239f4c8dcec256c0d1d86103c2fcafd1ebc55b4798afc509ea3ab422",
+  "checkpoints": {
+    "champion_301": {
+      "probs_sha": "569a7dd7c63c2cba455d7ced029cbc7f818e6a3254b9a27dcd98541cbf1140b6",
+      "id_sha": "c478bccb61b34d56669fc78574cfdc4e335b85aec116a3c3c4aff7c199978a34",
+      "checkpoint": "a02580dce1492051828416b1ae80e9d9e96ae0111c342d36447423becbc5613b",
+      "rows": 1024,
+      "nonfinite": 0,
+      "max_sum_diff": 2.384185791015625e-07,
+      "sec": 0.9015357920434326
+    },
+    "champion_302": {
+      "probs_sha": "ed935bbca503c962c142fb05f3665def80668beeab756402261eec5a5425b543",
+      "id_sha": "c478bccb61b34d56669fc78574cfdc4e335b85aec116a3c3c4aff7c199978a34",
+      "checkpoint": "85d85e5f6311fdd7996383e14ba2c8e1b4f8e011b21a91641b1b72e8011efd5f",
+      "rows": 1024,
+      "nonfinite": 0,
+      "max_sum_diff": 2.384185791015625e-07,
+      "sec": 0.44628849998116493
+    },
+    "expanded_KD_301": {
+      "probs_sha": "01209b7d36fc3e03de187210ea10d1c2b3a3c3ca523ab41e1af0be8fd6770bdf",
+      "id_sha": "c478bccb61b34d56669fc78574cfdc4e335b85aec116a3c3c4aff7c199978a34",
+      "checkpoint": "d07a159d4bfa921bf955a71313e9e93c0b40553fb95f1a8fabb7ec9788d698da",
+      "rows": 1024,
+      "nonfinite": 0,
+      "max_sum_diff": 2.980232238769531e-07,
+      "sec": 0.1361954159801826
+    },
+    "expanded_KD_302": {
+      "probs_sha": "0a99ca5670f87945ac152955a1660302e3e11982dba16135f714426cac3706c3",
+      "id_sha": "c478bccb61b34d56669fc78574cfdc4e335b85aec116a3c3c4aff7c199978a34",
+      "checkpoint": "c77af437ba7236074934904cfdeb0531b5830d1ad8bffe4cd065ac9793148023",
+      "rows": 1024,
+      "nonfinite": 0,
+      "max_sum_diff": 2.384185791015625e-07,
+      "sec": 0.09858287498354912
+    }
+  },
+  "raw_only": true,
+  "test_label_file_present": false
+}

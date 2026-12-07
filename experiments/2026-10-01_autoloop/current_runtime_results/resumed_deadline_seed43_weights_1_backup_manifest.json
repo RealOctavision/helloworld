@@ -1,0 +1,69 @@
+{
+  "part": "deadline_seed43_weights_1",
+  "bytes": 6837482,
+  "sha256": "226907f688cb87a3f06249927613b1a87708331d2db343e1b26ca6ef08485183",
+  "files": {
+    "code/run_deadline_teacher_seed_confirmation.py": {
+      "bytes": 12945,
+      "sha256": "4a72a3a99b27e2f7c1858287b22ca7cd246f44331f1827de51718ca592ea4337"
+    },
+    "deadline_teacher_seed_confirmation/plan.json": {
+      "bytes": 144485,
+      "sha256": "7463c9c7121e40055d6f9e19e4705b6ac2047d452eea5e6765912551bc9936dc"
+    },
+    "deadline_teacher_seed_confirmation/seed43/preparation.json": {
+      "bytes": 11439,
+      "sha256": "1ff49b8137e5f43aad9f78fd57037e45bdc155d889c8c9f6e8df1b1b410797d1"
+    },
+    "deadline_teacher_seed_confirmation/seed43/summary.json": {
+      "bytes": 512213,
+      "sha256": "73e20e53f30c3040d12c930dc3a122753eb7f6feb6ca04dbca5e98792fe4b6ad"
+    },
+    "scaled_size_mixture/seed43/mix25/runs/seed43_n5000/Deadline_teacher_full/best.pt": {
+      "bytes": 3661447,
+      "sha256": "b1429d096bac94fbbd13099368607a6d495875daf4f5e0d2366ec91f540ef29c"
+    },
+    "scaled_size_mixture/seed43/mix25/runs/seed43_n5000/Deadline_teacher_full/config.json": {
+      "bytes": 597,
+      "sha256": "36881171685a508f61d43c96ad67e9ff9525d7195792969b517c7010623b62af"
+    },
+    "scaled_size_mixture/seed43/mix25/runs/seed43_n5000/Deadline_teacher_full/history.csv": {
+      "bytes": 1648,
+      "sha256": "efc6bdda08b99ef40db11a79ab6817788748ca2274fed990a969b45d7fd86ebb"
+    },
+    "scaled_size_mixture/seed43/mix25/runs/seed43_n5000/Deadline_teacher_full/metrics.json": {
+      "bytes": 9693,
+      "sha256": "8fa111eb3267e0b6e3d3c0d62b4b2769bf8881e9ffb4d88470fc16161f988bb6"
+    },
+    "scaled_size_mixture/seed43/mix25/runs/seed43_n5000/Deadline_teacher_full/validation_predictions.npz": {
+      "bytes": 1800,
+      "sha256": "79768e623bd605f90ce06f2b3f86392ecf2390580b31c60fb3990543f1c979dd"
+    },
+    "scaled_size_mixture/seed43/mix25/runs/seed43_n5000/OE_teacher_uniform01/best.pt": {
+      "bytes": 3661447,
+      "sha256": "195ba341e5611fd4cca4d95c36def294c92185514aecb6f1b0cd6896ffcbe60f"
+    },
+    "scaled_size_mixture/seed43/mix25/runs/seed43_n5000/OE_teacher_uniform01/config.json": {
+      "bytes": 540,
+      "sha256": "01cce1fbe62839c3fd7155c8abc0271331ac3b14cff8b7b5e9e6b2c13399c3f3"
+    },
+    "scaled_size_mixture/seed43/mix25/runs/seed43_n5000/OE_teacher_uniform01/history.csv": {
+      "bytes": 1649,
+      "sha256": "2baa98685078dcbfdefafddfa9a53b83adff605ead711f995263448759eede61"
+    },
+    "scaled_size_mixture/seed43/mix25/runs/seed43_n5000/OE_teacher_uniform01/metrics.json": {
+      "bytes": 9520,
+      "sha256": "75fda2c5826f0a9bc02036ae167daf7a8d52474c045608c86bcbcaf67cacd669"
+    },
+    "scaled_size_mixture/seed43/mix25/runs/seed43_n5000/OE_teacher_uniform01/validation_predictions.npz": {
+      "bytes": 1677,
+      "sha256": "53317b5093f3d2d61e35765be42a1e0cfd4f5a4bfd48c56a235531b2a36da321"
+    }
+  },
+  "local_verification": {
+    "all_member_hashes": true,
+    "files": 14,
+    "checkpoint_count": 2,
+    "prediction_count": 0
+  }
+}

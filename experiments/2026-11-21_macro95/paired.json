@@ -1,0 +1,28 @@
+{
+  "blind": {
+    "days": 361,
+    "archived_decision_mismatches": 0,
+    "delta_pp": 0.8355962935750583,
+    "interval_pp": [
+      0.5565788154129812,
+      1.1399588819971356
+    ],
+    "improved": 44,
+    "declined": 6,
+    "unchanged": 3,
+    "top6_oracle_macro_f1": 0.9917709120574036
+  },
+  "test": {
+    "days": 361,
+    "archived_decision_mismatches": 1,
+    "delta_pp": 0.7079251589819258,
+    "interval_pp": [
+      0.5546254541672369,
+      0.8531231106390663
+    ],
+    "improved": 47,
+    "declined": 5,
+    "unchanged": 1,
+    "top6_oracle_macro_f1": 0.9925747596225057
+  }
+}

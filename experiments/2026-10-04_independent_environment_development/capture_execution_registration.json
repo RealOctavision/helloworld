@@ -1,0 +1,14 @@
+{
+  "status": "registered_before_cloudtransfer_orOexecution",
+  "registered_utc": "2026-10-03T20:10:25.191505+00:00",
+  "design_sha256": "37395112d95d2552615a697f36ce53d1bce42f7e5fd58e3bef35b100148f4e87",
+  "files_sha256": {
+    "design.json": "37395112d95d2552615a697f36ce53d1bce42f7e5fd58e3bef35b100148f4e87",
+    "controller_deadline.cjs": "38be3941bd933f457eac3e794e93c21e593e6c196791c7906ac69a50112eec5b",
+    "run_cloud_development.py": "2b836242947e69ead5745c90188012f2f6f3324d229c00ae2cc6d3f30761a6b1"
+  },
+  "transfer_payload_sha256": "17e83a0728ae97f06aab9656ee38d864f83aba8c6e749c51c4ad4ed3fdc9b9ed",
+  "O_capture_sessions_before_registration": 0,
+  "O_model_forwards_before_registration": 0,
+  "execution": "Fresh internal sandbox check then registered48 sessions once; no modelcalls; preserveN."
+}

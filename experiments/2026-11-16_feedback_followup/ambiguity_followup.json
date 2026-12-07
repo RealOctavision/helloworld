@@ -1,0 +1,65 @@
+{
+  "scope": "fixed predictions; background classes retained; name-based grouping does not establish error cause",
+  "results": {
+    "natural_confirmation": {
+      "first30_no_ipt": {
+        "all_errors": 270180,
+        "within_named_family_errors": 124571,
+        "within_family_fraction": 0.4610666962765564,
+        "coarse_classes": 25,
+        "coarse_macro_f1": 0.8807951005441186
+      },
+      "first30_with_ipt": {
+        "all_errors": 253222,
+        "within_named_family_errors": 113412,
+        "within_family_fraction": 0.44787577698620185,
+        "coarse_classes": 25,
+        "coarse_macro_f1": 0.892509050661351
+      },
+      "whole_flow_no_ipt": {
+        "all_errors": 244170,
+        "within_named_family_errors": 105095,
+        "within_family_fraction": 0.4304173321865913,
+        "coarse_classes": 25,
+        "coarse_macro_f1": 0.8913466799051157
+      },
+      "whole_flow_with_ipt": {
+        "all_errors": 226353,
+        "within_named_family_errors": 96030,
+        "within_family_fraction": 0.4242488502471803,
+        "coarse_classes": 25,
+        "coarse_macro_f1": 0.9001923200850213
+      }
+    },
+    "confirmation": {
+      "first30_no_ipt": {
+        "all_errors": 319319,
+        "within_named_family_errors": 142390,
+        "within_family_fraction": 0.44591771864499136,
+        "coarse_classes": 25,
+        "coarse_macro_f1": 0.894679200316008
+      },
+      "first30_with_ipt": {
+        "all_errors": 296854,
+        "within_named_family_errors": 128155,
+        "within_family_fraction": 0.4317105378401504,
+        "coarse_classes": 25,
+        "coarse_macro_f1": 0.9025468122020408
+      },
+      "whole_flow_no_ipt": {
+        "all_errors": 285444,
+        "within_named_family_errors": 117714,
+        "within_family_fraction": 0.4123891201076218,
+        "coarse_classes": 25,
+        "coarse_macro_f1": 0.905677683738556
+      },
+      "whole_flow_with_ipt": {
+        "all_errors": 264249,
+        "within_named_family_errors": 104946,
+        "within_family_fraction": 0.39714814436383866,
+        "coarse_classes": 25,
+        "coarse_macro_f1": 0.9125566020337327
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "pid": 79459,
+  "command": [
+    "/usr/bin/caffeinate",
+    "-i",
+    "-s",
+    "-t",
+    "24309"
+  ],
+  "deadline_utc": "2026-11-02T10:55:06Z",
+  "stopped": true,
+  "stopped_utc": "2026-11-02T06:19:41.140920+00:00",
+  "verified_command": "/usr/bin/caffeinate -i -s -t 24309",
+  "stop_method": "SIGTERM after exact PID-command match"
+}

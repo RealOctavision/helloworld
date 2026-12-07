@@ -1,0 +1,49 @@
+{
+  "candidates": [
+    {
+      "label": "teacher42",
+      "work": "~/Dev/캡스톤디자인/experiments/2026-10-01_autoloop/expanded_results",
+      "run_dir": "runs/seed42_n5000/Scale_T_refined_bn1_cosine_lr0.001"
+    },
+    {
+      "label": "teacher43",
+      "work": "~/Dev/캡스톤디자인/experiments/2026-10-01_autoloop/current_runtime_results/expanded",
+      "run_dir": "runs/seed43_n5000/Scale_T_refined_bn1_cosine_lr0.001"
+    },
+    {
+      "label": "teacher44",
+      "work": "~/Dev/캡스톤디자인/experiments/2026-10-01_autoloop/current_runtime_results/expanded",
+      "run_dir": "runs/seed44_n5000/Scale_T_refined_bn1_cosine_lr0.001"
+    },
+    {
+      "label": "student_ce",
+      "work": "~/Dev/캡스톤디자인/experiments/2026-10-01_autoloop/current_runtime_results/expanded",
+      "run_dir": "runs/seed42_n5000/Followup_b128_ce_a0p5"
+    },
+    {
+      "label": "student_kd",
+      "work": "~/Dev/캡스톤디자인/experiments/2026-10-01_autoloop/current_runtime_results/expanded",
+      "run_dir": "runs/seed42_n5000/Followup_b128_public5000_a0p5"
+    }
+  ],
+  "evaluation_sha256": {
+    "202503": "9b50d20ae650208b15ce52530c17aaff9bf72cc69578f4865d49c893a81dad56",
+    "202504": "c57b1f0a79db9c8891d4e5c275f25b78cfe64457174b6298096ee84a86a1c216",
+    "202505": "e94350ac709b410b3bcee415d9ff28bb3f9ca59abab2ec7e5dc601cf674cc38c"
+  },
+  "validation_sha256": "4b271a7d9f62b0439094f1a1fd889bf37d0aef93a735054fd7a24b31f1c2e844",
+  "source_sha256": {
+    "run_scaled_reference.py": "6de65ed645418eef44ab0cbfb7a25fde4b55b4f73b87c79e6b2e133379527b30",
+    "generalization_lab.py": "46d088e6cba4d48dc9e00446dd51e3c924f6d6ea75ef138ab057f2f7390d707f",
+    "student_lab.py": "a3f3a86ab4d8938622cbcce9b57d79e13449565c2667ad6a6aec4ff70592d39f",
+    "teacher_lab.py": "7d4e140fb36c69dedc82f1fcacd0325a59844bc1a9559a93674952fec3c6be90",
+    "runner.py": "1628dce4089efd67b3f6fa9bf6b749e90dc04183d8388b7ede8549a39448f9b6",
+    "pilot_train.py": "57c140c8f494a54f8d029aab7b133c4f6306ceeee3b8e139c6e9b3e97110c6f6"
+  },
+  "device": "cpu",
+  "torch_version": "2.14.0",
+  "threads": 2,
+  "batch": 1024,
+  "selection": "Fixed n5000 teachers (three seeds) and paired seed42 CE/KD students; February-trained checkpoints unchanged",
+  "limitation": "March-April-May previously observed; descriptive reference evaluation only. Students have one seed; no significance claim."
+}

@@ -1,0 +1,1251 @@
+{
+  "status": "saved_output_diagnosis_complete",
+  "completed_utc": "2026-10-03T16:44:39.806408+00:00",
+  "seeds": {
+    "42": {
+      "fresh_decision_or_argmax_changes": [
+        {
+          "id": "diversity_development_youtube_document_only_2:main_document:89",
+          "capture_id": "diversity_development_youtube_document_only_2",
+          "service": "youtube",
+          "mode": "document_only",
+          "y": 1,
+          "D": {
+            "argmax_index": 3,
+            "argmax": "snapchat",
+            "entropy_score": 0.7213656563076041,
+            "accepted": true,
+            "prediction_index": 3,
+            "prediction": "snapchat",
+            "true_rank": 2
+          },
+          "G": {
+            "argmax_index": 1,
+            "argmax": "youtube",
+            "entropy_score": 0.7649783244516882,
+            "accepted": true,
+            "prediction_index": 1,
+            "prediction": "youtube",
+            "true_rank": 1
+          },
+          "classification_changed": true,
+          "acceptance_changed": false
+        },
+        {
+          "id": "diversity_development_bing_document_only_2:main_document:88",
+          "capture_id": "diversity_development_bing_document_only_2",
+          "service": "bing",
+          "mode": "document_only",
+          "y": -1,
+          "D": {
+            "argmax_index": 3,
+            "argmax": "snapchat",
+            "entropy_score": 0.27895652826749207,
+            "accepted": false,
+            "prediction_index": -1,
+            "prediction": "REJECT",
+            "true_rank": null
+          },
+          "G": {
+            "argmax_index": 9,
+            "argmax": "google-services",
+            "entropy_score": 0.2783019448291848,
+            "accepted": false,
+            "prediction_index": -1,
+            "prediction": "REJECT",
+            "true_rank": null
+          },
+          "classification_changed": true,
+          "acceptance_changed": false
+        },
+        {
+          "id": "diversity_development_bing_document_only_1:main_document:92",
+          "capture_id": "diversity_development_bing_document_only_1",
+          "service": "bing",
+          "mode": "document_only",
+          "y": -1,
+          "D": {
+            "argmax_index": 1,
+            "argmax": "youtube",
+            "entropy_score": 0.37087051604270393,
+            "accepted": false,
+            "prediction_index": -1,
+            "prediction": "REJECT",
+            "true_rank": null
+          },
+          "G": {
+            "argmax_index": 13,
+            "argmax": "spotify",
+            "entropy_score": 0.36554714038243863,
+            "accepted": false,
+            "prediction_index": -1,
+            "prediction": "REJECT",
+            "true_rank": null
+          },
+          "classification_changed": true,
+          "acceptance_changed": false
+        },
+        {
+          "id": "diversity_development_bing_document_only_3:main_document:88",
+          "capture_id": "diversity_development_bing_document_only_3",
+          "service": "bing",
+          "mode": "document_only",
+          "y": -1,
+          "D": {
+            "argmax_index": 1,
+            "argmax": "youtube",
+            "entropy_score": 0.3476311982357717,
+            "accepted": false,
+            "prediction_index": -1,
+            "prediction": "REJECT",
+            "true_rank": null
+          },
+          "G": {
+            "argmax_index": 9,
+            "argmax": "google-services",
+            "entropy_score": 0.3206369908889901,
+            "accepted": false,
+            "prediction_index": -1,
+            "prediction": "REJECT",
+            "true_rank": null
+          },
+          "classification_changed": true,
+          "acceptance_changed": false
+        }
+      ],
+      "fresh_known_changes": [
+        {
+          "id": "diversity_development_youtube_document_only_2:main_document:89",
+          "capture_id": "diversity_development_youtube_document_only_2",
+          "service": "youtube",
+          "mode": "document_only",
+          "y": 1,
+          "D": {
+            "argmax_index": 3,
+            "argmax": "snapchat",
+            "entropy_score": 0.7213656563076041,
+            "accepted": true,
+            "prediction_index": 3,
+            "prediction": "snapchat",
+            "true_rank": 2
+          },
+          "G": {
+            "argmax_index": 1,
+            "argmax": "youtube",
+            "entropy_score": 0.7649783244516882,
+            "accepted": true,
+            "prediction_index": 1,
+            "prediction": "youtube",
+            "true_rank": 1
+          },
+          "classification_changed": true,
+          "acceptance_changed": false
+        }
+      ],
+      "source_unknown_transitions": {
+        "202505": {
+          "new_unknown_accepts": [
+            {
+              "id": "202505/185504564",
+              "D": {
+                "argmax_index": 0,
+                "argmax": "google-ads",
+                "entropy_score": 0.4167501769955738,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": null
+              },
+              "G": {
+                "argmax_index": 0,
+                "argmax": "google-ads",
+                "entropy_score": 0.4726643958771921,
+                "accepted": true,
+                "prediction_index": 0,
+                "prediction": "google-ads",
+                "true_rank": null
+              },
+              "argmax_unchanged": true
+            },
+            {
+              "id": "202505/181325451",
+              "D": {
+                "argmax_index": 0,
+                "argmax": "google-ads",
+                "entropy_score": 0.4487608440409653,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": null
+              },
+              "G": {
+                "argmax_index": 0,
+                "argmax": "google-ads",
+                "entropy_score": 0.4555215035069564,
+                "accepted": true,
+                "prediction_index": 0,
+                "prediction": "google-ads",
+                "true_rank": null
+              },
+              "argmax_unchanged": true
+            }
+          ],
+          "removed_unknown_accepts": [
+            {
+              "id": "202505/183606028",
+              "D": {
+                "argmax_index": 1,
+                "argmax": "youtube",
+                "entropy_score": 0.4557768282127048,
+                "accepted": true,
+                "prediction_index": 1,
+                "prediction": "youtube",
+                "true_rank": null
+              },
+              "G": {
+                "argmax_index": 1,
+                "argmax": "youtube",
+                "entropy_score": 0.44650622212078306,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": null
+              },
+              "argmax_unchanged": true
+            }
+          ]
+        },
+        "QUIC22_Week47": {
+          "new_unknown_accepts": [
+            {
+              "id": "QUIC22_Week47/CESNET-QUIC22:131465036",
+              "D": {
+                "argmax_index": 3,
+                "argmax": "snapchat",
+                "entropy_score": 0.43740335006788356,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": null
+              },
+              "G": {
+                "argmax_index": 3,
+                "argmax": "snapchat",
+                "entropy_score": 0.4557617673740413,
+                "accepted": true,
+                "prediction_index": 3,
+                "prediction": "snapchat",
+                "true_rank": null
+              },
+              "argmax_unchanged": true
+            },
+            {
+              "id": "QUIC22_Week47/CESNET-QUIC22:134225168",
+              "D": {
+                "argmax_index": 13,
+                "argmax": "spotify",
+                "entropy_score": 0.4310840789070248,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": null
+              },
+              "G": {
+                "argmax_index": 13,
+                "argmax": "spotify",
+                "entropy_score": 0.4780747091520924,
+                "accepted": true,
+                "prediction_index": 13,
+                "prediction": "spotify",
+                "true_rank": null
+              },
+              "argmax_unchanged": true
+            },
+            {
+              "id": "QUIC22_Week47/CESNET-QUIC22:111292928",
+              "D": {
+                "argmax_index": 6,
+                "argmax": "facebook-graph",
+                "entropy_score": 0.4306784866102261,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": null
+              },
+              "G": {
+                "argmax_index": 6,
+                "argmax": "facebook-graph",
+                "entropy_score": 0.4593112189980395,
+                "accepted": true,
+                "prediction_index": 6,
+                "prediction": "facebook-graph",
+                "true_rank": null
+              },
+              "argmax_unchanged": true
+            }
+          ],
+          "removed_unknown_accepts": [
+            {
+              "id": "QUIC22_Week47/CESNET-QUIC22:128422424",
+              "D": {
+                "argmax_index": 1,
+                "argmax": "youtube",
+                "entropy_score": 0.48139581682793775,
+                "accepted": true,
+                "prediction_index": 1,
+                "prediction": "youtube",
+                "true_rank": null
+              },
+              "G": {
+                "argmax_index": 1,
+                "argmax": "youtube",
+                "entropy_score": 0.4188741451650906,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": null
+              },
+              "argmax_unchanged": true
+            },
+            {
+              "id": "QUIC22_Week47/CESNET-QUIC22:152670017",
+              "D": {
+                "argmax_index": 19,
+                "argmax": "google-safebrowsing",
+                "entropy_score": 0.4511941910078817,
+                "accepted": true,
+                "prediction_index": 19,
+                "prediction": "google-safebrowsing",
+                "true_rank": null
+              },
+              "G": {
+                "argmax_index": 19,
+                "argmax": "google-safebrowsing",
+                "entropy_score": 0.4397587026638705,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": null
+              },
+              "argmax_unchanged": true
+            }
+          ]
+        }
+      },
+      "B_relative_source_guard": {
+        "202505": {
+          "n": 512,
+          "before": {
+            "n": 512,
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 207,
+            "correct_accepts": 182,
+            "wrong_accepts": 26,
+            "known_rejections": 48,
+            "unknown_accepts": 30,
+            "unknown_rejections": 226
+          },
+          "after": {
+            "n": 512,
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 204,
+            "correct_accepts": 181,
+            "wrong_accepts": 27,
+            "known_rejections": 48,
+            "unknown_accepts": 28,
+            "unknown_rejections": 228
+          },
+          "delta": {
+            "argmax_correct": -3,
+            "correct_accepts": -1,
+            "wrong_accepts": 1,
+            "unknown_accepts": -2
+          }
+        },
+        "QUIC22_Week47": {
+          "n": 512,
+          "before": {
+            "n": 512,
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 155,
+            "correct_accepts": 132,
+            "wrong_accepts": 65,
+            "known_rejections": 59,
+            "unknown_accepts": 69,
+            "unknown_rejections": 187
+          },
+          "after": {
+            "n": 512,
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 155,
+            "correct_accepts": 133,
+            "wrong_accepts": 63,
+            "known_rejections": 60,
+            "unknown_accepts": 68,
+            "unknown_rejections": 188
+          },
+          "delta": {
+            "argmax_correct": 0,
+            "correct_accepts": 1,
+            "wrong_accepts": -2,
+            "unknown_accepts": -1
+          }
+        }
+      }
+    },
+    "43": {
+      "fresh_decision_or_argmax_changes": [
+        {
+          "id": "diversity_development_youtube_document_only_3:main_document:111",
+          "capture_id": "diversity_development_youtube_document_only_3",
+          "service": "youtube",
+          "mode": "document_only",
+          "y": 1,
+          "D": {
+            "argmax_index": 1,
+            "argmax": "youtube",
+            "entropy_score": 0.5140662090187461,
+            "accepted": true,
+            "prediction_index": 1,
+            "prediction": "youtube",
+            "true_rank": 1
+          },
+          "G": {
+            "argmax_index": 1,
+            "argmax": "youtube",
+            "entropy_score": 0.4606386601132565,
+            "accepted": false,
+            "prediction_index": -1,
+            "prediction": "REJECT",
+            "true_rank": 1
+          },
+          "classification_changed": false,
+          "acceptance_changed": true
+        },
+        {
+          "id": "diversity_development_spotify_fullpage_1:main_document:90",
+          "capture_id": "diversity_development_spotify_fullpage_1",
+          "service": "spotify",
+          "mode": "fullpage",
+          "y": 13,
+          "D": {
+            "argmax_index": 13,
+            "argmax": "spotify",
+            "entropy_score": 0.3581515223488574,
+            "accepted": false,
+            "prediction_index": -1,
+            "prediction": "REJECT",
+            "true_rank": 1
+          },
+          "G": {
+            "argmax_index": 13,
+            "argmax": "spotify",
+            "entropy_score": 0.5065461255893678,
+            "accepted": true,
+            "prediction_index": 13,
+            "prediction": "spotify",
+            "true_rank": 1
+          },
+          "classification_changed": false,
+          "acceptance_changed": true
+        },
+        {
+          "id": "diversity_development_python_document_only_1:main_document:90",
+          "capture_id": "diversity_development_python_document_only_1",
+          "service": "python",
+          "mode": "document_only",
+          "y": -1,
+          "D": {
+            "argmax_index": 17,
+            "argmax": "google-authentication",
+            "entropy_score": 0.30803211242886874,
+            "accepted": false,
+            "prediction_index": -1,
+            "prediction": "REJECT",
+            "true_rank": null
+          },
+          "G": {
+            "argmax_index": 1,
+            "argmax": "youtube",
+            "entropy_score": 0.3234817593633458,
+            "accepted": false,
+            "prediction_index": -1,
+            "prediction": "REJECT",
+            "true_rank": null
+          },
+          "classification_changed": true,
+          "acceptance_changed": false
+        },
+        {
+          "id": "diversity_development_spotify_document_only_3:main_document:90",
+          "capture_id": "diversity_development_spotify_document_only_3",
+          "service": "spotify",
+          "mode": "document_only",
+          "y": 13,
+          "D": {
+            "argmax_index": 13,
+            "argmax": "spotify",
+            "entropy_score": 0.44490749704396615,
+            "accepted": false,
+            "prediction_index": -1,
+            "prediction": "REJECT",
+            "true_rank": 1
+          },
+          "G": {
+            "argmax_index": 13,
+            "argmax": "spotify",
+            "entropy_score": 0.602237088043283,
+            "accepted": true,
+            "prediction_index": 13,
+            "prediction": "spotify",
+            "true_rank": 1
+          },
+          "classification_changed": false,
+          "acceptance_changed": true
+        },
+        {
+          "id": "diversity_development_bing_fullpage_1:main_document:87",
+          "capture_id": "diversity_development_bing_fullpage_1",
+          "service": "bing",
+          "mode": "fullpage",
+          "y": -1,
+          "D": {
+            "argmax_index": 8,
+            "argmax": "google-www",
+            "entropy_score": 0.10720481884027255,
+            "accepted": false,
+            "prediction_index": -1,
+            "prediction": "REJECT",
+            "true_rank": null
+          },
+          "G": {
+            "argmax_index": 2,
+            "argmax": "google-play",
+            "entropy_score": 0.10844918648060387,
+            "accepted": false,
+            "prediction_index": -1,
+            "prediction": "REJECT",
+            "true_rank": null
+          },
+          "classification_changed": true,
+          "acceptance_changed": false
+        },
+        {
+          "id": "diversity_development_cloudflare_document_only_2:main_document:79",
+          "capture_id": "diversity_development_cloudflare_document_only_2",
+          "service": "cloudflare",
+          "mode": "document_only",
+          "y": -1,
+          "D": {
+            "argmax_index": 3,
+            "argmax": "snapchat",
+            "entropy_score": 0.17334296619885114,
+            "accepted": false,
+            "prediction_index": -1,
+            "prediction": "REJECT",
+            "true_rank": null
+          },
+          "G": {
+            "argmax_index": 13,
+            "argmax": "spotify",
+            "entropy_score": 0.19162528440641946,
+            "accepted": false,
+            "prediction_index": -1,
+            "prediction": "REJECT",
+            "true_rank": null
+          },
+          "classification_changed": true,
+          "acceptance_changed": false
+        }
+      ],
+      "fresh_known_changes": [
+        {
+          "id": "diversity_development_youtube_document_only_3:main_document:111",
+          "capture_id": "diversity_development_youtube_document_only_3",
+          "service": "youtube",
+          "mode": "document_only",
+          "y": 1,
+          "D": {
+            "argmax_index": 1,
+            "argmax": "youtube",
+            "entropy_score": 0.5140662090187461,
+            "accepted": true,
+            "prediction_index": 1,
+            "prediction": "youtube",
+            "true_rank": 1
+          },
+          "G": {
+            "argmax_index": 1,
+            "argmax": "youtube",
+            "entropy_score": 0.4606386601132565,
+            "accepted": false,
+            "prediction_index": -1,
+            "prediction": "REJECT",
+            "true_rank": 1
+          },
+          "classification_changed": false,
+          "acceptance_changed": true
+        },
+        {
+          "id": "diversity_development_spotify_fullpage_1:main_document:90",
+          "capture_id": "diversity_development_spotify_fullpage_1",
+          "service": "spotify",
+          "mode": "fullpage",
+          "y": 13,
+          "D": {
+            "argmax_index": 13,
+            "argmax": "spotify",
+            "entropy_score": 0.3581515223488574,
+            "accepted": false,
+            "prediction_index": -1,
+            "prediction": "REJECT",
+            "true_rank": 1
+          },
+          "G": {
+            "argmax_index": 13,
+            "argmax": "spotify",
+            "entropy_score": 0.5065461255893678,
+            "accepted": true,
+            "prediction_index": 13,
+            "prediction": "spotify",
+            "true_rank": 1
+          },
+          "classification_changed": false,
+          "acceptance_changed": true
+        },
+        {
+          "id": "diversity_development_spotify_document_only_3:main_document:90",
+          "capture_id": "diversity_development_spotify_document_only_3",
+          "service": "spotify",
+          "mode": "document_only",
+          "y": 13,
+          "D": {
+            "argmax_index": 13,
+            "argmax": "spotify",
+            "entropy_score": 0.44490749704396615,
+            "accepted": false,
+            "prediction_index": -1,
+            "prediction": "REJECT",
+            "true_rank": 1
+          },
+          "G": {
+            "argmax_index": 13,
+            "argmax": "spotify",
+            "entropy_score": 0.602237088043283,
+            "accepted": true,
+            "prediction_index": 13,
+            "prediction": "spotify",
+            "true_rank": 1
+          },
+          "classification_changed": false,
+          "acceptance_changed": true
+        }
+      ],
+      "source_unknown_transitions": {
+        "202505": {
+          "new_unknown_accepts": [],
+          "removed_unknown_accepts": [
+            {
+              "id": "202505/180422401",
+              "D": {
+                "argmax_index": 1,
+                "argmax": "youtube",
+                "entropy_score": 0.48255176533522715,
+                "accepted": true,
+                "prediction_index": 1,
+                "prediction": "youtube",
+                "true_rank": null
+              },
+              "G": {
+                "argmax_index": 1,
+                "argmax": "youtube",
+                "entropy_score": 0.44124740213961433,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": null
+              },
+              "argmax_unchanged": true
+            },
+            {
+              "id": "202505/185893487",
+              "D": {
+                "argmax_index": 1,
+                "argmax": "youtube",
+                "entropy_score": 0.5144128368529101,
+                "accepted": true,
+                "prediction_index": 1,
+                "prediction": "youtube",
+                "true_rank": null
+              },
+              "G": {
+                "argmax_index": 1,
+                "argmax": "youtube",
+                "entropy_score": 0.4650037270183065,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": null
+              },
+              "argmax_unchanged": true
+            }
+          ]
+        },
+        "QUIC22_Week47": {
+          "new_unknown_accepts": [
+            {
+              "id": "QUIC22_Week47/CESNET-QUIC22:141818034",
+              "D": {
+                "argmax_index": 9,
+                "argmax": "google-services",
+                "entropy_score": 0.46394080374999147,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": null
+              },
+              "G": {
+                "argmax_index": 9,
+                "argmax": "google-services",
+                "entropy_score": 0.4705083096968973,
+                "accepted": true,
+                "prediction_index": 9,
+                "prediction": "google-services",
+                "true_rank": null
+              },
+              "argmax_unchanged": true
+            },
+            {
+              "id": "QUIC22_Week47/CESNET-QUIC22:120336803",
+              "D": {
+                "argmax_index": 13,
+                "argmax": "spotify",
+                "entropy_score": 0.46366272788361607,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": null
+              },
+              "G": {
+                "argmax_index": 13,
+                "argmax": "spotify",
+                "entropy_score": 0.48122396685764823,
+                "accepted": true,
+                "prediction_index": 13,
+                "prediction": "spotify",
+                "true_rank": null
+              },
+              "argmax_unchanged": true
+            },
+            {
+              "id": "QUIC22_Week47/CESNET-QUIC22:138327298",
+              "D": {
+                "argmax_index": 18,
+                "argmax": "tiktok",
+                "entropy_score": 0.44674773644852805,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": null
+              },
+              "G": {
+                "argmax_index": 18,
+                "argmax": "tiktok",
+                "entropy_score": 0.46845312410073814,
+                "accepted": true,
+                "prediction_index": 18,
+                "prediction": "tiktok",
+                "true_rank": null
+              },
+              "argmax_unchanged": true
+            }
+          ],
+          "removed_unknown_accepts": [
+            {
+              "id": "QUIC22_Week47/CESNET-QUIC22:130269950",
+              "D": {
+                "argmax_index": 9,
+                "argmax": "google-services",
+                "entropy_score": 0.4846237301738401,
+                "accepted": true,
+                "prediction_index": 9,
+                "prediction": "google-services",
+                "true_rank": null
+              },
+              "G": {
+                "argmax_index": 9,
+                "argmax": "google-services",
+                "entropy_score": 0.458338161808721,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": null
+              },
+              "argmax_unchanged": true
+            },
+            {
+              "id": "QUIC22_Week47/CESNET-QUIC22:112330994",
+              "D": {
+                "argmax_index": 1,
+                "argmax": "youtube",
+                "entropy_score": 0.5048671185404487,
+                "accepted": true,
+                "prediction_index": 1,
+                "prediction": "youtube",
+                "true_rank": null
+              },
+              "G": {
+                "argmax_index": 1,
+                "argmax": "youtube",
+                "entropy_score": 0.44108626057610534,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": null
+              },
+              "argmax_unchanged": true
+            },
+            {
+              "id": "QUIC22_Week47/CESNET-QUIC22:138511140",
+              "D": {
+                "argmax_index": 12,
+                "argmax": "google-fonts",
+                "entropy_score": 0.49792452241185947,
+                "accepted": true,
+                "prediction_index": 12,
+                "prediction": "google-fonts",
+                "true_rank": null
+              },
+              "G": {
+                "argmax_index": 12,
+                "argmax": "google-fonts",
+                "entropy_score": 0.45869944295444676,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": null
+              },
+              "argmax_unchanged": true
+            }
+          ]
+        }
+      },
+      "B_relative_source_guard": {
+        "202505": {
+          "n": 512,
+          "before": {
+            "n": 512,
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 200,
+            "correct_accepts": 185,
+            "wrong_accepts": 26,
+            "known_rejections": 45,
+            "unknown_accepts": 36,
+            "unknown_rejections": 220
+          },
+          "after": {
+            "n": 512,
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 203,
+            "correct_accepts": 182,
+            "wrong_accepts": 24,
+            "known_rejections": 50,
+            "unknown_accepts": 33,
+            "unknown_rejections": 223
+          },
+          "delta": {
+            "argmax_correct": 3,
+            "correct_accepts": -3,
+            "wrong_accepts": -2,
+            "unknown_accepts": -3
+          }
+        },
+        "QUIC22_Week47": {
+          "n": 512,
+          "before": {
+            "n": 512,
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 162,
+            "correct_accepts": 122,
+            "wrong_accepts": 56,
+            "known_rejections": 78,
+            "unknown_accepts": 74,
+            "unknown_rejections": 182
+          },
+          "after": {
+            "n": 512,
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 160,
+            "correct_accepts": 126,
+            "wrong_accepts": 53,
+            "known_rejections": 77,
+            "unknown_accepts": 76,
+            "unknown_rejections": 180
+          },
+          "delta": {
+            "argmax_correct": -2,
+            "correct_accepts": 4,
+            "wrong_accepts": -3,
+            "unknown_accepts": 2
+          }
+        }
+      }
+    },
+    "44": {
+      "fresh_decision_or_argmax_changes": [
+        {
+          "id": "diversity_development_discord_document_only_3:main_document:87",
+          "capture_id": "diversity_development_discord_document_only_3",
+          "service": "discord",
+          "mode": "document_only",
+          "y": -1,
+          "D": {
+            "argmax_index": 11,
+            "argmax": "google-calendar",
+            "entropy_score": 0.08332207387919599,
+            "accepted": false,
+            "prediction_index": -1,
+            "prediction": "REJECT",
+            "true_rank": null
+          },
+          "G": {
+            "argmax_index": 3,
+            "argmax": "snapchat",
+            "entropy_score": 0.08535805534954077,
+            "accepted": false,
+            "prediction_index": -1,
+            "prediction": "REJECT",
+            "true_rank": null
+          },
+          "classification_changed": true,
+          "acceptance_changed": false
+        },
+        {
+          "id": "diversity_development_python_fullpage_2:main_document:73",
+          "capture_id": "diversity_development_python_fullpage_2",
+          "service": "python",
+          "mode": "fullpage",
+          "y": -1,
+          "D": {
+            "argmax_index": 3,
+            "argmax": "snapchat",
+            "entropy_score": 0.11587396725973187,
+            "accepted": false,
+            "prediction_index": -1,
+            "prediction": "REJECT",
+            "true_rank": null
+          },
+          "G": {
+            "argmax_index": 10,
+            "argmax": "google-usercontent",
+            "entropy_score": 0.10967989032073688,
+            "accepted": false,
+            "prediction_index": -1,
+            "prediction": "REJECT",
+            "true_rank": null
+          },
+          "classification_changed": true,
+          "acceptance_changed": false
+        }
+      ],
+      "fresh_known_changes": [],
+      "source_unknown_transitions": {
+        "202505": {
+          "new_unknown_accepts": [
+            {
+              "id": "202505/186588012",
+              "D": {
+                "argmax_index": 13,
+                "argmax": "spotify",
+                "entropy_score": 0.4773685599552716,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": null
+              },
+              "G": {
+                "argmax_index": 13,
+                "argmax": "spotify",
+                "entropy_score": 0.5371208927182994,
+                "accepted": true,
+                "prediction_index": 13,
+                "prediction": "spotify",
+                "true_rank": null
+              },
+              "argmax_unchanged": true
+            },
+            {
+              "id": "202505/194147903",
+              "D": {
+                "argmax_index": 18,
+                "argmax": "tiktok",
+                "entropy_score": 0.44658513530376553,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": null
+              },
+              "G": {
+                "argmax_index": 18,
+                "argmax": "tiktok",
+                "entropy_score": 0.49488456520203195,
+                "accepted": true,
+                "prediction_index": 18,
+                "prediction": "tiktok",
+                "true_rank": null
+              },
+              "argmax_unchanged": true
+            }
+          ],
+          "removed_unknown_accepts": [
+            {
+              "id": "202505/193787191",
+              "D": {
+                "argmax_index": 1,
+                "argmax": "youtube",
+                "entropy_score": 0.5271418058340848,
+                "accepted": true,
+                "prediction_index": 1,
+                "prediction": "youtube",
+                "true_rank": null
+              },
+              "G": {
+                "argmax_index": 1,
+                "argmax": "youtube",
+                "entropy_score": 0.47282470757143324,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": null
+              },
+              "argmax_unchanged": true
+            },
+            {
+              "id": "202505/182713137",
+              "D": {
+                "argmax_index": 15,
+                "argmax": "facebook-media",
+                "entropy_score": 0.5175018599735757,
+                "accepted": true,
+                "prediction_index": 15,
+                "prediction": "facebook-media",
+                "true_rank": null
+              },
+              "G": {
+                "argmax_index": 15,
+                "argmax": "facebook-media",
+                "entropy_score": 0.48177443090740757,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": null
+              },
+              "argmax_unchanged": true
+            }
+          ]
+        },
+        "QUIC22_Week47": {
+          "new_unknown_accepts": [
+            {
+              "id": "QUIC22_Week47/CESNET-QUIC22:141479754",
+              "D": {
+                "argmax_index": 13,
+                "argmax": "spotify",
+                "entropy_score": 0.4347473870320546,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": null
+              },
+              "G": {
+                "argmax_index": 13,
+                "argmax": "spotify",
+                "entropy_score": 0.5343937024528864,
+                "accepted": true,
+                "prediction_index": 13,
+                "prediction": "spotify",
+                "true_rank": null
+              },
+              "argmax_unchanged": true
+            },
+            {
+              "id": "QUIC22_Week47/CESNET-QUIC22:138327298",
+              "D": {
+                "argmax_index": 13,
+                "argmax": "spotify",
+                "entropy_score": 0.47974926741172486,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": null
+              },
+              "G": {
+                "argmax_index": 13,
+                "argmax": "spotify",
+                "entropy_score": 0.5113455542794171,
+                "accepted": true,
+                "prediction_index": 13,
+                "prediction": "spotify",
+                "true_rank": null
+              },
+              "argmax_unchanged": true
+            },
+            {
+              "id": "QUIC22_Week47/CESNET-QUIC22:125662492",
+              "D": {
+                "argmax_index": 9,
+                "argmax": "google-services",
+                "entropy_score": 0.45799160312271747,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": null
+              },
+              "G": {
+                "argmax_index": 9,
+                "argmax": "google-services",
+                "entropy_score": 0.49310960864269715,
+                "accepted": true,
+                "prediction_index": 9,
+                "prediction": "google-services",
+                "true_rank": null
+              },
+              "argmax_unchanged": true
+            }
+          ],
+          "removed_unknown_accepts": [
+            {
+              "id": "QUIC22_Week47/CESNET-QUIC22:136960719",
+              "D": {
+                "argmax_index": 1,
+                "argmax": "youtube",
+                "entropy_score": 0.5207118994545576,
+                "accepted": true,
+                "prediction_index": 1,
+                "prediction": "youtube",
+                "true_rank": null
+              },
+              "G": {
+                "argmax_index": 1,
+                "argmax": "youtube",
+                "entropy_score": 0.458854476522108,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": null
+              },
+              "argmax_unchanged": true
+            },
+            {
+              "id": "QUIC22_Week47/CESNET-QUIC22:139393998",
+              "D": {
+                "argmax_index": 3,
+                "argmax": "snapchat",
+                "entropy_score": 0.49666734301804527,
+                "accepted": true,
+                "prediction_index": 3,
+                "prediction": "snapchat",
+                "true_rank": null
+              },
+              "G": {
+                "argmax_index": 3,
+                "argmax": "snapchat",
+                "entropy_score": 0.47556391585133306,
+                "accepted": false,
+                "prediction_index": -1,
+                "prediction": "REJECT",
+                "true_rank": null
+              },
+              "argmax_unchanged": true
+            }
+          ]
+        }
+      },
+      "B_relative_source_guard": {
+        "202505": {
+          "n": 512,
+          "before": {
+            "n": 512,
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 202,
+            "correct_accepts": 184,
+            "wrong_accepts": 27,
+            "known_rejections": 45,
+            "unknown_accepts": 37,
+            "unknown_rejections": 219
+          },
+          "after": {
+            "n": 512,
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 199,
+            "correct_accepts": 179,
+            "wrong_accepts": 26,
+            "known_rejections": 51,
+            "unknown_accepts": 43,
+            "unknown_rejections": 213
+          },
+          "delta": {
+            "argmax_correct": -3,
+            "correct_accepts": -5,
+            "wrong_accepts": -1,
+            "unknown_accepts": 6
+          }
+        },
+        "QUIC22_Week47": {
+          "n": 512,
+          "before": {
+            "n": 512,
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 158,
+            "correct_accepts": 130,
+            "wrong_accepts": 58,
+            "known_rejections": 68,
+            "unknown_accepts": 83,
+            "unknown_rejections": 173
+          },
+          "after": {
+            "n": 512,
+            "known": 256,
+            "unknown": 256,
+            "argmax_correct": 157,
+            "correct_accepts": 131,
+            "wrong_accepts": 56,
+            "known_rejections": 69,
+            "unknown_accepts": 86,
+            "unknown_rejections": 170
+          },
+          "delta": {
+            "argmax_correct": -1,
+            "correct_accepts": 1,
+            "wrong_accepts": -2,
+            "unknown_accepts": 3
+          }
+        }
+      }
+    }
+  },
+  "source_unknown_new_accept_count": 13,
+  "source_unknown_removed_accept_count": 12,
+  "all_new_unknown_accepts_argmax_unchanged": true,
+  "new_model_forwards": 0,
+  "new_fits": 0,
+  "new_calibrations": 0,
+  "readout_sha256": "e09df98251dcf49c38c71a02191e249b63f58198a9957c651c78531c98912ee8",
+  "interpretation": "G incremental native gains are one actual classification repair in42, confidence tradeoffs in43, no known argmax/acceptance changes in44. Added source unknown accepts are confidence crossings; this alone does not identify which parameter layer caused them.",
+  "limitations": [
+    "Transition counts aggregate repeated evaluations across3seeds and2sourcecohorts; not independent new observations.",
+    "Fresh48 now constitutes observed development; no final-test claim.",
+    "Migration/ambiguous endpoint tuple input excluded before scores and replaced once under separate registration."
+  ]
+}

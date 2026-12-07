@@ -1,0 +1,46 @@
+{
+  "model": "I_KD_50_s201",
+  "model_path": "experiments/2026-11-06_mixed20_paired_final/factorized_control/init_control/runs/s201/I_KD_50.pt",
+  "model_sha256": "fd34842c3d05513b32fec823dd2afa65e33dc188467e4a1c3794573f86e3c889",
+  "classes": [
+    "youtube",
+    "instagram",
+    "tiktok",
+    "snapchat",
+    "spotify",
+    "discord",
+    "google-www",
+    "google-play",
+    "google-services",
+    "google-gstatic",
+    "google-usercontent",
+    "google-authentication",
+    "google-fonts",
+    "google-drive",
+    "google-docs",
+    "google-translate",
+    "google-ads",
+    "google-safebrowsing",
+    "google-imasdk",
+    "google-calendar"
+  ],
+  "reference_sha256": "c0a2d78d235305363c29d041e715207c2efaccf2f09bc8b4cf8eabbd74f226e5",
+  "protocol_sha256": "553541f6a6fc164c7b6a4216c0d953ebe34b2cb7809b43c1576f99ab88fc8efa",
+  "detector_sha256": "478fcd39e1d953baaa53b54b9a6d232fb45a42bc972866349ad3ce85a785aaaa",
+  "evaluator_sha256": "4d21bd0280a22c9265ca897080cf849b40e723921603a59144bef925e4c5f77f",
+  "training_sha256": "5c9fe647c2eb203605b0344e69455d45357457b64016a6169b25fdd8a8897880",
+  "calibration_sha256": "3f1cb8962708e63066d1b28d0e08197a3687471df6c05f9e9641af81895c6c8a",
+  "k": 5,
+  "calibration_target_acceptance": 0.95,
+  "thresholds": {
+    "msp": 0.3033164441585541,
+    "knn": 0.4292045831680298
+  },
+  "calibration_n": 4000,
+  "reference_n": 4000,
+  "default_method": "knn",
+  "calibration_acceptance": {
+    "msp": 0.95,
+    "knn": 0.95
+  }
+}

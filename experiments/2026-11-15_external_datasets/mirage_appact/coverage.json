@@ -1,0 +1,20 @@
+{
+  "files_screened": 40,
+  "files_in_archive": 2245,
+  "counts": {
+    "udp_flows": 347,
+    "quic_marked_flows": 24,
+    "quic_short": 16,
+    "nonexact_quic": 7
+  },
+  "kept": 1,
+  "by_app": {
+    "com.google.android.googlequicksearchbox:search": {
+      "flows": 1,
+      "capture_count": 1,
+      "device_count": 1
+    }
+  },
+  "decision": "No multiclass train/validation/heldout-device split feasible in screened subset; not a statement that all archive QUIC is unusable",
+  "selection": "first/last eligible capture per app"
+}

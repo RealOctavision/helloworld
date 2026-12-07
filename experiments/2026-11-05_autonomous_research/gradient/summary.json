@@ -1,0 +1,1097 @@
+{
+  "completed": true,
+  "optimizer_steps": 0,
+  "model_states_unchanged": true,
+  "protocol_sha256": "2c9d0c81d27cd05a18149273219ce9cc4b1ab6d517c25344dceba44be6c79ee6",
+  "per_example_records": 1920,
+  "aggregate_records": 1056,
+  "elapsed_seconds": 8.344016075134277,
+  "summaries": [
+    {
+      "seed": 301,
+      "student": "ce",
+      "view": "clean",
+      "group": "all",
+      "n": 400,
+      "teacher_accuracy": 0.8025,
+      "student_accuracy": 0.725,
+      "teacher_entropy_mean": 0.3877144397718139,
+      "teacher_confidence_mean": 0.8660009923949837,
+      "ce_loss_mean": 1.1750711353695371,
+      "kl_loss_mean": 0.5928696375129152,
+      "kl_ce_norm_ratio": {
+        "mean": 3.7866137998736265,
+        "median": 0.9125888483858396,
+        "p10": 0.26145339337004575,
+        "p90": 1.5143074247604897
+      },
+      "cosine": {
+        "mean": 0.5408617834456778,
+        "median": 0.9844099435250908,
+        "p10": -0.7848503209861364,
+        "p90": 0.9999987681731383
+      },
+      "negative_cosine_fraction": 0.215,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 301,
+      "student": "ce",
+      "view": "clean",
+      "group": "teacher_correct__student_correct",
+      "n": 278,
+      "teacher_accuracy": 1.0,
+      "student_accuracy": 1.0,
+      "teacher_entropy_mean": 0.13401165938113807,
+      "teacher_confidence_mean": 0.956198604844457,
+      "ce_loss_mean": 0.10809259122202404,
+      "kl_loss_mean": 0.10174161026805248,
+      "kl_ce_norm_ratio": {
+        "mean": 5.133434120813423,
+        "median": 0.96918438868372,
+        "p10": 0.5017231525351595,
+        "p90": 3.735973037058366
+      },
+      "cosine": {
+        "mean": 0.6405197355719757,
+        "median": 0.9985284267382225,
+        "p10": -0.8394622420219356,
+        "p90": 0.9999996381146652
+      },
+      "negative_cosine_fraction": 0.17625899280575538,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 301,
+      "student": "ce",
+      "view": "clean",
+      "group": "teacher_correct__student_wrong",
+      "n": 43,
+      "teacher_accuracy": 1.0,
+      "student_accuracy": 0.0,
+      "teacher_entropy_mean": 0.6985442516458935,
+      "teacher_confidence_mean": 0.7520960098089173,
+      "ce_loss_mean": 3.517463265463363,
+      "kl_loss_mean": 2.706277298372845,
+      "kl_ce_norm_ratio": {
+        "mean": 0.798710377036638,
+        "median": 0.8405899335558207,
+        "p10": 0.480917616844045,
+        "p90": 0.9956650289299802
+      },
+      "cosine": {
+        "mean": 0.9510620585839891,
+        "median": 0.9967354264503784,
+        "p10": 0.9059331024378823,
+        "p90": 0.9999984340417116
+      },
+      "negative_cosine_fraction": 0.0,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 301,
+      "student": "ce",
+      "view": "clean",
+      "group": "teacher_wrong__student_correct",
+      "n": 12,
+      "teacher_accuracy": 0.0,
+      "student_accuracy": 1.0,
+      "teacher_entropy_mean": 1.1224881559610367,
+      "teacher_confidence_mean": 0.5606033181150755,
+      "ce_loss_mean": 0.7250226568430662,
+      "kl_loss_mean": 1.580392121647795,
+      "kl_ce_norm_ratio": {
+        "mean": 2.2379895714261284,
+        "median": 0.9373764432231422,
+        "p10": 0.26042124509737946,
+        "p90": 4.095966128674872
+      },
+      "cosine": {
+        "mean": -0.5220016538755766,
+        "median": -0.5785856359394761,
+        "p10": -0.8519811008061782,
+        "p90": -0.05920026835068903
+      },
+      "negative_cosine_fraction": 0.9166666666666666,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 301,
+      "student": "ce",
+      "view": "clean",
+      "group": "teacher_wrong__student_wrong",
+      "n": 67,
+      "teacher_accuracy": 0.0,
+      "student_accuracy": 0.0,
+      "teacher_entropy_mean": 1.1093025956487061,
+      "teacher_confidence_mean": 0.6195495010756734,
+      "ce_loss_mean": 4.179515246135085,
+      "kl_loss_mean": 1.0974486277737558,
+      "kl_ce_norm_ratio": {
+        "mean": 0.39328975065119665,
+        "median": 0.32597667038618316,
+        "p10": 0.086073624557641,
+        "p90": 0.7614304655787808
+      },
+      "cosine": {
+        "mean": 0.05445639129339304,
+        "median": 0.11796021958597738,
+        "p10": -0.7646136948178478,
+        "p90": 0.64661680835871
+      },
+      "negative_cosine_fraction": 0.3880597014925373,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 301,
+      "student": "ce",
+      "view": "fixed_jitter",
+      "group": "all",
+      "n": 80,
+      "teacher_accuracy": 0.7875,
+      "student_accuracy": 0.7125,
+      "teacher_entropy_mean": 0.4060751549354441,
+      "teacher_confidence_mean": 0.8543242409825325,
+      "ce_loss_mean": 1.1502656373500486,
+      "kl_loss_mean": 0.5025332599431949,
+      "kl_ce_norm_ratio": {
+        "mean": 2.211852097037466,
+        "median": 0.9508353776731103,
+        "p10": 0.31871621700886177,
+        "p90": 3.039738344082796
+      },
+      "cosine": {
+        "mean": 0.4169699002052914,
+        "median": 0.9724829971459692,
+        "p10": -0.9382261804057993,
+        "p90": 0.9999981003848036
+      },
+      "negative_cosine_fraction": 0.2875,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 301,
+      "student": "ce",
+      "view": "fixed_jitter",
+      "group": "teacher_correct__student_correct",
+      "n": 53,
+      "teacher_accuracy": 1.0,
+      "student_accuracy": 1.0,
+      "teacher_entropy_mean": 0.17517638346737902,
+      "teacher_confidence_mean": 0.9428359152011152,
+      "ce_loss_mean": 0.09409917284121432,
+      "kl_loss_mean": 0.12134040421482548,
+      "kl_ce_norm_ratio": {
+        "mean": 2.8089198153588826,
+        "median": 0.9780951712376517,
+        "p10": 0.5796167332665767,
+        "p90": 3.1894837084385292
+      },
+      "cosine": {
+        "mean": 0.5119684680264193,
+        "median": 0.9991768738085715,
+        "p10": -0.7125715016301883,
+        "p90": 0.999999657761563
+      },
+      "negative_cosine_fraction": 0.2641509433962264,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 301,
+      "student": "ce",
+      "view": "fixed_jitter",
+      "group": "teacher_correct__student_wrong",
+      "n": 10,
+      "teacher_accuracy": 1.0,
+      "student_accuracy": 0.0,
+      "teacher_entropy_mean": 0.8617987189441919,
+      "teacher_confidence_mean": 0.6765676617622376,
+      "ce_loss_mean": 2.9198309659957884,
+      "kl_loss_mean": 1.690454724431038,
+      "kl_ce_norm_ratio": {
+        "mean": 0.7445182366743524,
+        "median": 0.8029273208722558,
+        "p10": 0.5226065530439125,
+        "p90": 0.9774721430271681
+      },
+      "cosine": {
+        "mean": 0.9680814996203175,
+        "median": 0.97915704940387,
+        "p10": 0.9371104108025775,
+        "p90": 0.9994278155121739
+      },
+      "negative_cosine_fraction": 0.0,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 301,
+      "student": "ce",
+      "view": "fixed_jitter",
+      "group": "teacher_wrong__student_correct",
+      "n": 4,
+      "teacher_accuracy": 0.0,
+      "student_accuracy": 1.0,
+      "teacher_entropy_mean": 0.7811402976512909,
+      "teacher_confidence_mean": 0.6599171161651611,
+      "ce_loss_mean": 0.6345445001497865,
+      "kl_loss_mean": 1.2965885549783707,
+      "kl_ce_norm_ratio": {
+        "mean": 4.168781301504479,
+        "median": 1.1951056558760507,
+        "p10": 0.6198944302986757,
+        "p90": 10.096608689213028
+      },
+      "cosine": {
+        "mean": -0.4440850289382341,
+        "median": -0.43993654266052906,
+        "p10": -0.9843359445355974,
+        "p90": 0.09284709763696503
+      },
+      "negative_cosine_fraction": 0.5,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 301,
+      "student": "ce",
+      "view": "fixed_jitter",
+      "group": "teacher_wrong__student_wrong",
+      "n": 13,
+      "teacher_accuracy": 0.0,
+      "student_accuracy": 0.0,
+      "teacher_entropy_mean": 0.8814704377705661,
+      "teacher_confidence_mean": 0.6900223608200367,
+      "ce_loss_mean": 4.25365439745096,
+      "kl_loss_mean": 0.898516762141998,
+      "kl_ce_norm_ratio": {
+        "mean": 0.3042392289396196,
+        "median": 0.2966945375818431,
+        "p10": 0.08709034771516914,
+        "p90": 0.4795960163487138
+      },
+      "cosine": {
+        "mean": -0.12932397457131878,
+        "median": -0.037238523317199526,
+        "p10": -0.9188044578779361,
+        "p90": 0.5763792404312795
+      },
+      "negative_cosine_fraction": 0.5384615384615384,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 301,
+      "student": "kd",
+      "view": "clean",
+      "group": "all",
+      "n": 400,
+      "teacher_accuracy": 0.8025,
+      "student_accuracy": 0.7375,
+      "teacher_entropy_mean": 0.3877144397718139,
+      "teacher_confidence_mean": 0.8660009923949837,
+      "ce_loss_mean": 0.9770857972758248,
+      "kl_loss_mean": 0.4783585018446418,
+      "kl_ce_norm_ratio": {
+        "mean": 3.6653480439128594,
+        "median": 0.9308954893351005,
+        "p10": 0.24140024701893897,
+        "p90": 1.3023650245971963
+      },
+      "cosine": {
+        "mean": 0.5136318694983268,
+        "median": 0.9900222384698865,
+        "p10": -0.7706905593100922,
+        "p90": 0.9999996229983512
+      },
+      "negative_cosine_fraction": 0.2475,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 301,
+      "student": "kd",
+      "view": "clean",
+      "group": "teacher_correct__student_correct",
+      "n": 286,
+      "teacher_accuracy": 1.0,
+      "student_accuracy": 1.0,
+      "teacher_entropy_mean": 0.15225456265096102,
+      "teacher_confidence_mean": 0.9510331664468858,
+      "ce_loss_mean": 0.11638121718689044,
+      "kl_loss_mean": 0.12534561533347122,
+      "kl_ce_norm_ratio": {
+        "mean": 4.575917753867807,
+        "median": 0.9778649841256397,
+        "p10": 0.5418194281140227,
+        "p90": 1.9300577285411502
+      },
+      "cosine": {
+        "mean": 0.6134325561327568,
+        "median": 0.9992344780291388,
+        "p10": -0.7711923013207391,
+        "p90": 0.9999999239663515
+      },
+      "negative_cosine_fraction": 0.21678321678321677,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 301,
+      "student": "kd",
+      "view": "clean",
+      "group": "teacher_correct__student_wrong",
+      "n": 35,
+      "teacher_accuracy": 1.0,
+      "student_accuracy": 0.0,
+      "teacher_entropy_mean": 0.6785096917301416,
+      "teacher_confidence_mean": 0.7476529989923749,
+      "ce_loss_mean": 2.929692905289786,
+      "kl_loss_mean": 2.0865095872964177,
+      "kl_ce_norm_ratio": {
+        "mean": 0.7661182231941045,
+        "median": 0.8010328239355747,
+        "p10": 0.41305005868491823,
+        "p90": 0.9946684690895319
+      },
+      "cosine": {
+        "mean": 0.9517761201141071,
+        "median": 0.9993369494636404,
+        "p10": 0.8486701755594401,
+        "p90": 0.9999963074067593
+      },
+      "negative_cosine_fraction": 0.0,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 301,
+      "student": "kd",
+      "view": "clean",
+      "group": "teacher_wrong__student_correct",
+      "n": 9,
+      "teacher_accuracy": 0.0,
+      "student_accuracy": 1.0,
+      "teacher_entropy_mean": 1.007060569193628,
+      "teacher_confidence_mean": 0.6305318607224358,
+      "ce_loss_mean": 0.545260153296921,
+      "kl_loss_mean": 2.705602288246155,
+      "kl_ce_norm_ratio": {
+        "mean": 11.629622957273758,
+        "median": 1.230562317494756,
+        "p10": 0.9087987100011974,
+        "p90": 44.209759749458875
+      },
+      "cosine": {
+        "mean": -0.5739048157091875,
+        "median": -0.6394583295329719,
+        "p10": -0.9755860181159716,
+        "p90": -0.09675323294769231
+      },
+      "negative_cosine_fraction": 1.0,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 301,
+      "student": "kd",
+      "view": "clean",
+      "group": "teacher_wrong__student_wrong",
+      "n": 70,
+      "teacher_accuracy": 0.0,
+      "student_accuracy": 0.0,
+      "teacher_entropy_mean": 1.1247083808179013,
+      "teacher_confidence_mean": 0.6080324234707015,
+      "ce_loss_mean": 3.572895681858063,
+      "kl_loss_mean": 0.8302328371841993,
+      "kl_ce_norm_ratio": {
+        "mean": 0.37065707902419337,
+        "median": 0.3288945936998042,
+        "p10": 0.05995925246144226,
+        "p90": 0.7360247163589368
+      },
+      "cosine": {
+        "mean": 0.026628798325016956,
+        "median": 0.15479136424983092,
+        "p10": -0.8216262013518238,
+        "p90": 0.6371976663937271
+      },
+      "negative_cosine_fraction": 0.4,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 301,
+      "student": "kd",
+      "view": "fixed_jitter",
+      "group": "all",
+      "n": 80,
+      "teacher_accuracy": 0.7875,
+      "student_accuracy": 0.7125,
+      "teacher_entropy_mean": 0.4060751549354441,
+      "teacher_confidence_mean": 0.8543242409825325,
+      "ce_loss_mean": 1.0809336938127785,
+      "kl_loss_mean": 0.5144988310704559,
+      "kl_ce_norm_ratio": {
+        "mean": 1.9426773578134953,
+        "median": 0.8895901607818395,
+        "p10": 0.3573713680534373,
+        "p90": 2.147950556400835
+      },
+      "cosine": {
+        "mean": 0.3580300495520189,
+        "median": 0.8751256910183647,
+        "p10": -0.9709674138812671,
+        "p90": 0.9999993939148683
+      },
+      "negative_cosine_fraction": 0.3125,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 301,
+      "student": "kd",
+      "view": "fixed_jitter",
+      "group": "teacher_correct__student_correct",
+      "n": 52,
+      "teacher_accuracy": 1.0,
+      "student_accuracy": 1.0,
+      "teacher_entropy_mean": 0.18891987426309112,
+      "teacher_confidence_mean": 0.9378529007618244,
+      "ce_loss_mean": 0.11121436160858754,
+      "kl_loss_mean": 0.1632265777319371,
+      "kl_ce_norm_ratio": {
+        "mean": 2.3529973389541534,
+        "median": 0.9777060163916342,
+        "p10": 0.6740680908065523,
+        "p90": 4.254932057695305
+      },
+      "cosine": {
+        "mean": 0.47618217104532956,
+        "median": 0.9935216520358148,
+        "p10": -0.7267006419123827,
+        "p90": 0.9999999872806171
+      },
+      "negative_cosine_fraction": 0.25,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 301,
+      "student": "kd",
+      "view": "fixed_jitter",
+      "group": "teacher_correct__student_wrong",
+      "n": 11,
+      "teacher_accuracy": 1.0,
+      "student_accuracy": 0.0,
+      "teacher_entropy_mean": 0.7344092774120244,
+      "teacher_confidence_mean": 0.7243299348787828,
+      "ce_loss_mean": 2.663734338500283,
+      "kl_loss_mean": 1.382269168441946,
+      "kl_ce_norm_ratio": {
+        "mean": 0.7053818978267583,
+        "median": 0.696940814655324,
+        "p10": 0.40433312651911035,
+        "p90": 0.9847898019505534
+      },
+      "cosine": {
+        "mean": 0.9842891506916704,
+        "median": 0.9944649166564269,
+        "p10": 0.9636750809577356,
+        "p90": 0.9999956326125682
+      },
+      "negative_cosine_fraction": 0.0,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 301,
+      "student": "kd",
+      "view": "fixed_jitter",
+      "group": "teacher_wrong__student_correct",
+      "n": 5,
+      "teacher_accuracy": 0.0,
+      "student_accuracy": 1.0,
+      "teacher_entropy_mean": 0.8365527749061584,
+      "teacher_confidence_mean": 0.6110727190971375,
+      "ce_loss_mean": 0.5613444320857525,
+      "kl_loss_mean": 1.4625803530216217,
+      "kl_ce_norm_ratio": {
+        "mean": 3.8004983581754592,
+        "median": 0.9920520669858502,
+        "p10": 0.7142279030229678,
+        "p90": 9.718281308108786
+      },
+      "cosine": {
+        "mean": -0.5409734359663665,
+        "median": -0.8234551308279618,
+        "p10": -0.9914617623973494,
+        "p90": 0.10100551684087847
+      },
+      "negative_cosine_fraction": 0.8,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 301,
+      "student": "kd",
+      "view": "fixed_jitter",
+      "group": "teacher_wrong__student_wrong",
+      "n": 12,
+      "teacher_accuracy": 0.0,
+      "student_accuracy": 0.0,
+      "teacher_entropy_mean": 0.8667427505909776,
+      "teacher_confidence_mean": 0.7128829633196195,
+      "ce_loss_mean": 4.048645734786987,
+      "kl_loss_mean": 0.8461884854671856,
+      "kl_ce_norm_ratio": {
+        "mean": 0.5247195277076678,
+        "median": 0.3627726441795339,
+        "p10": 0.16217468267143031,
+        "p90": 0.9156547699674008
+      },
+      "cosine": {
+        "mean": -0.3534485339976807,
+        "median": -0.32264413454371427,
+        "p10": -0.9785125279330245,
+        "p90": 0.3535938295736743
+      },
+      "negative_cosine_fraction": 0.6666666666666666,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 302,
+      "student": "ce",
+      "view": "clean",
+      "group": "all",
+      "n": 400,
+      "teacher_accuracy": 0.8125,
+      "student_accuracy": 0.745,
+      "teacher_entropy_mean": 0.3810420359576959,
+      "teacher_confidence_mean": 0.871431305706501,
+      "ce_loss_mean": 1.210152149203357,
+      "kl_loss_mean": 0.5811633264448305,
+      "kl_ce_norm_ratio": {
+        "mean": 395.3356187078356,
+        "median": 0.9158585232983842,
+        "p10": 0.3428723268141481,
+        "p90": 3.3004224946834655
+      },
+      "cosine": {
+        "mean": 0.4872573284423617,
+        "median": 0.9736585598063512,
+        "p10": -0.8753329175210347,
+        "p90": 0.9999980302975997
+      },
+      "negative_cosine_fraction": 0.2475,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 302,
+      "student": "ce",
+      "view": "clean",
+      "group": "teacher_correct__student_correct",
+      "n": 284,
+      "teacher_accuracy": 1.0,
+      "student_accuracy": 1.0,
+      "teacher_entropy_mean": 0.13780290260404662,
+      "teacher_confidence_mean": 0.9564086455904263,
+      "ce_loss_mean": 0.10134601582934727,
+      "kl_loss_mean": 0.12182986835828412,
+      "kl_ce_norm_ratio": {
+        "mean": 556.505202531146,
+        "median": 0.9637956437357786,
+        "p10": 0.5675983022189082,
+        "p90": 6.36794863434015
+      },
+      "cosine": {
+        "mean": 0.5438471699587721,
+        "median": 0.994307370675046,
+        "p10": -0.9014210494333801,
+        "p90": 0.9999995239510733
+      },
+      "negative_cosine_fraction": 0.2323943661971831,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 302,
+      "student": "ce",
+      "view": "clean",
+      "group": "teacher_correct__student_wrong",
+      "n": 41,
+      "teacher_accuracy": 1.0,
+      "student_accuracy": 0.0,
+      "teacher_entropy_mean": 0.6686519774290302,
+      "teacher_confidence_mean": 0.7602025626636133,
+      "ce_loss_mean": 3.2477651689110734,
+      "kl_loss_mean": 2.6397198903851393,
+      "kl_ce_norm_ratio": {
+        "mean": 0.8124024773929243,
+        "median": 0.8669250686371676,
+        "p10": 0.536973080442914,
+        "p90": 0.9951419311077727
+      },
+      "cosine": {
+        "mean": 0.9357427421034232,
+        "median": 0.9984203694204901,
+        "p10": 0.8821892376420911,
+        "p90": 0.9999975667901801
+      },
+      "negative_cosine_fraction": 0.0,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 302,
+      "student": "ce",
+      "view": "clean",
+      "group": "teacher_wrong__student_correct",
+      "n": 14,
+      "teacher_accuracy": 0.0,
+      "student_accuracy": 1.0,
+      "teacher_entropy_mean": 0.9441891844783511,
+      "teacher_confidence_mean": 0.6502172542469842,
+      "ce_loss_mean": 0.5442005076578685,
+      "kl_loss_mean": 1.2826321039881026,
+      "kl_ce_norm_ratio": {
+        "mean": 2.0107119529376334,
+        "median": 1.169827935887775,
+        "p10": 0.3918658482506646,
+        "p90": 4.535472769911449
+      },
+      "cosine": {
+        "mean": -0.7520608828108765,
+        "median": -0.8372375933979677,
+        "p10": -0.9898335044786234,
+        "p90": -0.4086520430764451
+      },
+      "negative_cosine_fraction": 1.0,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 302,
+      "student": "ce",
+      "view": "clean",
+      "group": "teacher_wrong__student_wrong",
+      "n": 61,
+      "teacher_accuracy": 0.0,
+      "student_accuracy": 0.0,
+      "teacher_entropy_mean": 1.1909411538728192,
+      "teacher_confidence_mean": 0.6013298410861219,
+      "ce_loss_mean": 5.155760854971214,
+      "kl_loss_mean": 1.1750866065992684,
+      "kl_ce_norm_ratio": {
+        "mean": 0.4149425471231333,
+        "median": 0.41420557245422496,
+        "p10": 0.09241108237890983,
+        "p90": 0.772021383327052
+      },
+      "cosine": {
+        "mean": 0.20678254166828414,
+        "median": 0.28381437070524324,
+        "p10": -0.5485921460674654,
+        "p90": 0.8303781772403921
+      },
+      "negative_cosine_fraction": 0.3114754098360656,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 302,
+      "student": "ce",
+      "view": "fixed_jitter",
+      "group": "all",
+      "n": 80,
+      "teacher_accuracy": 0.8375,
+      "student_accuracy": 0.7375,
+      "teacher_entropy_mean": 0.35186330297414087,
+      "teacher_confidence_mean": 0.8768084146082401,
+      "ce_loss_mean": 1.056632709334528,
+      "kl_loss_mean": 0.584143726011019,
+      "kl_ce_norm_ratio": {
+        "mean": 64.63765115277594,
+        "median": 0.9770695313889198,
+        "p10": 0.529923108310248,
+        "p90": 5.046995394484174
+      },
+      "cosine": {
+        "mean": 0.36637245011563174,
+        "median": 0.9270691393865906,
+        "p10": -0.8889621479063852,
+        "p90": 0.9999991926024038
+      },
+      "negative_cosine_fraction": 0.3125,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 302,
+      "student": "ce",
+      "view": "fixed_jitter",
+      "group": "teacher_correct__student_correct",
+      "n": 55,
+      "teacher_accuracy": 1.0,
+      "student_accuracy": 1.0,
+      "teacher_entropy_mean": 0.17150476405954992,
+      "teacher_confidence_mean": 0.9439344341104681,
+      "ce_loss_mean": 0.10530826777073178,
+      "kl_loss_mean": 0.13863517512682869,
+      "kl_ce_norm_ratio": {
+        "mean": 93.598495246331,
+        "median": 0.9900390312103114,
+        "p10": 0.6752400890008818,
+        "p90": 6.043079775827339
+      },
+      "cosine": {
+        "mean": 0.3743109352927081,
+        "median": 0.9688137774574637,
+        "p10": -0.8886655733211422,
+        "p90": 0.9999998015105948
+      },
+      "negative_cosine_fraction": 0.32727272727272727,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 302,
+      "student": "ce",
+      "view": "fixed_jitter",
+      "group": "teacher_correct__student_wrong",
+      "n": 12,
+      "teacher_accuracy": 1.0,
+      "student_accuracy": 0.0,
+      "teacher_entropy_mean": 0.44759633877159405,
+      "teacher_confidence_mean": 0.8547329207261404,
+      "ce_loss_mean": 2.658278370896975,
+      "kl_loss_mean": 2.203563705086708,
+      "kl_ce_norm_ratio": {
+        "mean": 0.882257787864383,
+        "median": 0.9459717367229225,
+        "p10": 0.6516856349788626,
+        "p90": 0.9971187037314332
+      },
+      "cosine": {
+        "mean": 0.9761893127198888,
+        "median": 0.9934015140293211,
+        "p10": 0.9491175999372164,
+        "p90": 0.9999840090261487
+      },
+      "negative_cosine_fraction": 0.0,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 302,
+      "student": "ce",
+      "view": "fixed_jitter",
+      "group": "teacher_wrong__student_correct",
+      "n": 4,
+      "teacher_accuracy": 0.0,
+      "student_accuracy": 1.0,
+      "teacher_entropy_mean": 0.5528041049838066,
+      "teacher_confidence_mean": 0.7847653180360794,
+      "ce_loss_mean": 0.4466765411198139,
+      "kl_loss_mean": 1.1406896263360977,
+      "kl_ce_norm_ratio": {
+        "mean": 2.162660843401221,
+        "median": 1.8160352634094274,
+        "p10": 0.7450747443680148,
+        "p90": 3.8575474064278623
+      },
+      "cosine": {
+        "mean": -0.8915291522976003,
+        "median": -0.9769778434120482,
+        "p10": -0.993799011585079,
+        "p90": -0.720900340118563
+      },
+      "negative_cosine_fraction": 1.0,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 302,
+      "student": "ce",
+      "view": "fixed_jitter",
+      "group": "teacher_wrong__student_wrong",
+      "n": 9,
+      "teacher_accuracy": 0.0,
+      "student_accuracy": 0.0,
+      "teacher_entropy_mean": 1.2371033032735188,
+      "teacher_confidence_mean": 0.5369358857472738,
+      "ce_loss_mean": 5.005846156014337,
+      "kl_loss_mean": 0.9001156091690063,
+      "kl_ce_norm_ratio": {
+        "mean": 0.42856853843270887,
+        "median": 0.429411975969637,
+        "p10": 0.2452769212273996,
+        "p90": 0.6182053045190782
+      },
+      "cosine": {
+        "mean": 0.06383771385592608,
+        "median": 0.2322630249538796,
+        "p10": -0.5874865832762035,
+        "p90": 0.5078671204158253
+      },
+      "negative_cosine_fraction": 0.3333333333333333,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 302,
+      "student": "kd",
+      "view": "clean",
+      "group": "all",
+      "n": 400,
+      "teacher_accuracy": 0.8125,
+      "student_accuracy": 0.74,
+      "teacher_entropy_mean": 0.3810420359576959,
+      "teacher_confidence_mean": 0.871431305706501,
+      "ce_loss_mean": 0.9028807649285953,
+      "kl_loss_mean": 0.5117994866515655,
+      "kl_ce_norm_ratio": {
+        "mean": 3.3671735991289755,
+        "median": 0.9551408237359701,
+        "p10": 0.35939800354094814,
+        "p90": 1.00318976546847
+      },
+      "cosine": {
+        "mean": 0.589491475520585,
+        "median": 0.9973154532637174,
+        "p10": -0.5876620596918866,
+        "p90": 0.9999998190180697
+      },
+      "negative_cosine_fraction": 0.205,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 302,
+      "student": "kd",
+      "view": "clean",
+      "group": "teacher_correct__student_correct",
+      "n": 277,
+      "teacher_accuracy": 1.0,
+      "student_accuracy": 1.0,
+      "teacher_entropy_mean": 0.13782496112346182,
+      "teacher_confidence_mean": 0.9557275880760234,
+      "ce_loss_mean": 0.11784807475484814,
+      "kl_loss_mean": 0.11186930876065934,
+      "kl_ce_norm_ratio": {
+        "mean": 4.51593232945896,
+        "median": 0.9808288139480987,
+        "p10": 0.6293224317599228,
+        "p90": 0.9999910806751693
+      },
+      "cosine": {
+        "mean": 0.7054538790148499,
+        "median": 0.9997433939555388,
+        "p10": -0.5681337656106088,
+        "p90": 0.9999998837256
+      },
+      "negative_cosine_fraction": 0.1552346570397112,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 302,
+      "student": "kd",
+      "view": "clean",
+      "group": "teacher_correct__student_wrong",
+      "n": 48,
+      "teacher_accuracy": 1.0,
+      "student_accuracy": 0.0,
+      "teacher_entropy_mean": 0.5911091913112614,
+      "teacher_confidence_mean": 0.7927462191631397,
+      "ce_loss_mean": 2.360149177412192,
+      "kl_loss_mean": 1.8325306909779708,
+      "kl_ce_norm_ratio": {
+        "mean": 0.828183729078706,
+        "median": 0.894554088336575,
+        "p10": 0.5831297228056131,
+        "p90": 0.9996075874712401
+      },
+      "cosine": {
+        "mean": 0.9561560523520871,
+        "median": 0.9988247509943965,
+        "p10": 0.8832544117153217,
+        "p90": 0.9999992181990688
+      },
+      "negative_cosine_fraction": 0.0,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 302,
+      "student": "kd",
+      "view": "clean",
+      "group": "teacher_wrong__student_correct",
+      "n": 19,
+      "teacher_accuracy": 0.0,
+      "student_accuracy": 1.0,
+      "teacher_entropy_mean": 1.103101847987426,
+      "teacher_confidence_mean": 0.6155465653068141,
+      "ce_loss_mean": 0.6751148465432619,
+      "kl_loss_mean": 1.511871155939604,
+      "kl_ce_norm_ratio": {
+        "mean": 1.709466425659775,
+        "median": 1.14504103909075,
+        "p10": 0.6776535601524514,
+        "p90": 3.577076988803497
+      },
+      "cosine": {
+        "mean": -0.539446576536517,
+        "median": -0.6300693184957783,
+        "p10": -0.9983545440674886,
+        "p90": 0.016275200136175606
+      },
+      "negative_cosine_fraction": 0.8421052631578947,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 302,
+      "student": "kd",
+      "view": "clean",
+      "group": "teacher_wrong__student_wrong",
+      "n": 56,
+      "teacher_accuracy": 0.0,
+      "student_accuracy": 0.0,
+      "teacher_entropy_mean": 1.1590557831638892,
+      "teacher_confidence_mean": 0.6087281629443169,
+      "ce_loss_mean": 3.614179404718535,
+      "kl_loss_mean": 1.018660196502294,
+      "kl_ce_norm_ratio": {
+        "mean": 0.4236339876454447,
+        "median": 0.3526572043860112,
+        "p10": 0.1281414661121062,
+        "p90": 0.8146548205110761
+      },
+      "cosine": {
+        "mean": 0.08464036004311166,
+        "median": 0.041462100345115493,
+        "p10": -0.30284206615477616,
+        "p90": 0.6133252406399329
+      },
+      "negative_cosine_fraction": 0.4107142857142857,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 302,
+      "student": "kd",
+      "view": "fixed_jitter",
+      "group": "all",
+      "n": 80,
+      "teacher_accuracy": 0.8375,
+      "student_accuracy": 0.7125,
+      "teacher_entropy_mean": 0.35186330297414087,
+      "teacher_confidence_mean": 0.8768084146082401,
+      "ce_loss_mean": 0.9111899653833092,
+      "kl_loss_mean": 0.5854398387419764,
+      "kl_ce_norm_ratio": {
+        "mean": 23.289847618868098,
+        "median": 0.9642977640694379,
+        "p10": 0.40621250714788937,
+        "p90": 1.1826905708335385
+      },
+      "cosine": {
+        "mean": 0.5462866742406951,
+        "median": 0.9975669703353873,
+        "p10": -0.6297578498436935,
+        "p90": 0.9999997602245553
+      },
+      "negative_cosine_fraction": 0.25,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 302,
+      "student": "kd",
+      "view": "fixed_jitter",
+      "group": "teacher_correct__student_correct",
+      "n": 54,
+      "teacher_accuracy": 1.0,
+      "student_accuracy": 1.0,
+      "teacher_entropy_mean": 0.16794852064283447,
+      "teacher_confidence_mean": 0.9424190090762244,
+      "ce_loss_mean": 0.12137962293593318,
+      "kl_loss_mean": 0.13880754102583776,
+      "kl_ce_norm_ratio": {
+        "mean": 33.74762641492528,
+        "median": 0.9819741125815658,
+        "p10": 0.5440798468593475,
+        "p90": 1.0873460004375082
+      },
+      "cosine": {
+        "mean": 0.6225346805061086,
+        "median": 0.9997260591951206,
+        "p10": -0.6176418455851859,
+        "p90": 0.9999998497606051
+      },
+      "negative_cosine_fraction": 0.2222222222222222,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 302,
+      "student": "kd",
+      "view": "fixed_jitter",
+      "group": "teacher_correct__student_wrong",
+      "n": 13,
+      "teacher_accuracy": 1.0,
+      "student_accuracy": 0.0,
+      "teacher_entropy_mean": 0.4411306133708702,
+      "teacher_confidence_mean": 0.867889418051793,
+      "ce_loss_mean": 2.3855955509039073,
+      "kl_loss_mean": 1.959683624597696,
+      "kl_ce_norm_ratio": {
+        "mean": 0.8796700936062459,
+        "median": 0.9315489818181689,
+        "p10": 0.6727414234392359,
+        "p90": 0.9953211657179621
+      },
+      "cosine": {
+        "mean": 0.9922110322107073,
+        "median": 0.9995935753426781,
+        "p10": 0.9770707429104047,
+        "p90": 0.9999916926765706
+      },
+      "negative_cosine_fraction": 0.0,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 302,
+      "student": "kd",
+      "view": "fixed_jitter",
+      "group": "teacher_wrong__student_correct",
+      "n": 3,
+      "teacher_accuracy": 0.0,
+      "student_accuracy": 1.0,
+      "teacher_entropy_mean": 0.5063840051492056,
+      "teacher_confidence_mean": 0.7650609215100607,
+      "ce_loss_mean": 0.2678638317932685,
+      "kl_loss_mean": 1.637377421061198,
+      "kl_ce_norm_ratio": {
+        "mean": 8.481710033864616,
+        "median": 3.1002483747865512,
+        "p10": 1.9831447335790129,
+        "p90": 17.132859997781445
+      },
+      "cosine": {
+        "mean": -0.7480442128521839,
+        "median": -0.9881320715288742,
+        "p10": -0.9970298018852941,
+        "p90": -0.40302348034839763
+      },
+      "negative_cosine_fraction": 1.0,
+      "zero_ce_gradient": 0
+    },
+    {
+      "seed": 302,
+      "student": "kd",
+      "view": "fixed_jitter",
+      "group": "teacher_wrong__student_wrong",
+      "n": 10,
+      "teacher_accuracy": 0.0,
+      "student_accuracy": 0.0,
+      "teacher_entropy_mean": 1.182599413394928,
+      "teacher_confidence_mean": 0.5676301479339599,
+      "ce_loss_mean": 3.4524363934993745,
+      "kl_loss_mean": 0.8951560501009226,
+      "kl_ce_norm_ratio": {
+        "mean": 0.39351417850076353,
+        "median": 0.37496019841309364,
+        "p10": 0.12507932372111905,
+        "p90": 0.7655091112420832
+      },
+      "cosine": {
+        "mean": -0.0568549588256906,
+        "median": -0.0374814714594512,
+        "p10": -0.4327254635176871,
+        "p90": 0.5225193043904127
+      },
+      "negative_cosine_fraction": 0.5,
+      "zero_ce_gradient": 0
+    }
+  ],
+  "limitations": [
+    "Conditional checkpoint diagnostic, not training-time gradient trajectory or causal intervention.",
+    "Stratified validation probe is not natural traffic or training prevalence.",
+    "Poststratified objective reweights these validation rows by known training counts; not a historical minibatch replay.",
+    "KL value and gradient magnitude do not establish its effect on generalization."
+  ]
+}

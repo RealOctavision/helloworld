@@ -1,0 +1,22 @@
+{
+  "stage": "deadline_classwise_rejection",
+  "status": "planned",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "deadline_ms": 500,
+  "new_model_fits": 0,
+  "new_model_forwards": 0,
+  "threshold_tables": 3,
+  "rule": "For each frozenmodel, groupFebruary500ms knownvalidation rows by predictedclass; use withinbucket MSP10th quantile(methodlower). Require everybucket>=20 rows. At evaluation accept iff confidence>=threshold[predictedclass]. No labels from evaluation in calibration. Margin mapped to .5+.5*(MSP-class_threshold) only for bounded score diagnostics.",
+  "datasets": [
+    "202503",
+    "202504",
+    "202505",
+    "QUIC22_Week47"
+  ],
+  "reason": "Fixedglobal threshold yields~72.6%knownretention and~31.5%namedFAR on2022. Test whether class-dependent confidence scaling helps without changingclassifier weights, with all12conditions reported.",
+  "limits": "Adaptive diagnostic on alreadyobservedcohorts; no independentcoverage guarantee, newtraining or thresholdsweep. Predictions/F1 unchanged; report acceptance accuracy, retention pertrueclass, fixednamedFAR and matchedretentiondiagnostics."
+}

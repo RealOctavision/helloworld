@@ -1,0 +1,23 @@
+{
+  "inputs/non_google13_validation.npz": "2c238a0e05b7fa81bc011de0a70a2f2e2203331143acef6126e9ef2d55d52f24",
+  "inputs/google_included20_validation.npz": "f84c3874040dfb8ed57a2039429901bdb7336f493e36593d684ea26a63dbf49b",
+  "inputs/google_included20_s202.npz": "7fb60da9500f8e1b862f375b4c42736faec8a120f5d45c889fed1b0ee38e6966",
+  "inputs/google_only20_s205.npz": "ede9992cf8fc11f8f8a66f7992168d44c356ab25905bcba0cf2708461aeeea60",
+  "inputs/google_only20_s204.npz": "a2a51601b9880f3564face8e28ebad61a5734e1497ecf96be9b534d951d0bb6f",
+  "inputs/google_included20_s203.npz": "5cf44821755cc709fc547c4e6cdb9a9662b6b0bd4d9419ffc0bb8558e402efa8",
+  "inputs/google_included20_s201.npz": "a62b3ce8a4c4586d810d56b316cf2cae47df12c443e89ed820054b307b4a4fe0",
+  "inputs/google_included20_s204.npz": "8cc35914bcd86339caa7d76c8696e81ab6737195ef52c774427fa04552c84bc9",
+  "inputs/google_only20_s203.npz": "f55fb852a03a43633735d0aa97a06096256ba2d7d29dccf5ec46efb116ad06d7",
+  "inputs/google_only20_s202.npz": "9d63eb89448bff7b93170e9768c9c20206d9d114d59cf88a070815d529d4631c",
+  "inputs/google_included20_s205.npz": "3e5613ced17cfa7d725b82705ba84221659e83b491888e1cf5801db5ac567d23",
+  "inputs/google_only20_validation.npz": "cb9448fec2682dee109e15de250e54c910ff9957635a18f97dba58d472d979ca",
+  "inputs/google_only20_s201.npz": "7b5267b08334672473080d81327dc8cbf7bb7db8df60ad4f5420d08263d69a27",
+  "inputs/non_google13_s202.npz": "1685feedaaafa095f3c0d8f7415d463012d2a90400947321e2c505f8f83ab9a4",
+  "inputs/non_google13_s203.npz": "db9dc256555a2d7d9fbfa74fb68b7d1b7c3d46c0b783957aff2fcef8f09fefd5",
+  "inputs/non_google13_s201.npz": "b72e1ee79a120807c301e5a9f6e4b636b11facd104cf7367d7b5b85a9a081fa8",
+  "inputs/non_google13_s204.npz": "9443c1560817a12dc6b8d5cdae6f7bd1d13ec6f4ace8093729d1128ec0ab79b4",
+  "inputs/non_google13_s205.npz": "550de03b58878aabcf3eed315d1ee45e52813112c520bba4c7867420aaf5eb36",
+  "protocol.json": "ef0d4073d51003b43c316ad5591eb3625577ef4805b4ba2f66bd0cc0246438a5",
+  "student_variants.py": "d9e331f7af34cd45af7a596dc1f5f134572e3236bbb98a6d2ca85b92d98f8108",
+  "campaign.py": "81810cab77df45a1ce06182da1fa172f6752ddfeda5b0ec1a4cd6c13b1d8cda5"
+}

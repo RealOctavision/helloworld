@@ -1,0 +1,18 @@
+{
+  "source_rows_each_id_exactly_one": true,
+  "all_numeric_and_categorical_features_match_source": true,
+  "month_day_label_match_source": true,
+  "daily_class_cap_280_verified": true,
+  "source_mixed20_count": {
+    "202501": 567806,
+    "202502": 362980,
+    "202503": 323426,
+    "202504": 379194
+  },
+  "pool_count": {
+    "202501": 135480,
+    "202502": 116023,
+    "202503": 109260,
+    "202504": 379194
+  }
+}

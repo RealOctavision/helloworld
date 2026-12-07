@@ -1,0 +1,46 @@
+{
+  "utc": "2026-11-01T16:59:57.460984+00:00",
+  "reason": "Post-freeze operational execution_note appended to teacher feature index only; all five feature caches and teacher relations unchanged. Restore exactly the original training-bundle bytes without weakening verification.",
+  "modified_index_sha256": "8967ffce6408646131adeaa90de840808b39ff31bb792ba69af07a1c013de5ce",
+  "restored_frozen_index_sha256": "28b0e7987fd7a8d2c0dba253951f046f1bc92a0b28afd2a8d8bc54199479709c",
+  "backup": "experiments/2026-11-02_student_followup/teacher_features/index_with_execution_note.json",
+  "source_archive": "training_bundle.zip",
+  "source_archive_sha256": "6f5efc473af0a888852cd160104c845b1c23829da4f58ebf82f107dbb312129a",
+  "difference": {
+    "added_key": "execution_note",
+    "value": "First attempt wrote and validated seed201 cache, then index assembly failed due to duplicate sha256 keyword. Index key renamed file_sha256; seed201 file was rechecked and reused, remaining4 caches extracted. elapsed_seconds describes the successful resumed invocation, not both attempts. No training took place."
+  },
+  "cache_checks": [
+    {
+      "file": "google_only20_s201.npz",
+      "sha256": "6144a016bcc70a071af47a842b48b7d82270cfed1653cc4294136c7834a2cc44",
+      "unchanged": true,
+      "teacher_checkpoint_sha256": "9a2b3968ffd04a05fcd08d021109d0a098a06edf604df16ee15418e02ce35841"
+    },
+    {
+      "file": "google_only20_s202.npz",
+      "sha256": "e9b7ea55acd250d7db352abbad3ff427d4e206537db83119f196aeecd6016a22",
+      "unchanged": true,
+      "teacher_checkpoint_sha256": "b7c479867af6ab7c196d8cabc25a4887352c9efcfbd63198f2dc775ddb4b8e3b"
+    },
+    {
+      "file": "google_only20_s203.npz",
+      "sha256": "07238cab4a1970e6c78804928af3b37d52a8118c77200e039d75356036660502",
+      "unchanged": true,
+      "teacher_checkpoint_sha256": "3ddd81e6c59f803fd1028f22e1423abd776b59faa518c109047bb30215416d32"
+    },
+    {
+      "file": "google_only20_s204.npz",
+      "sha256": "2caa2588a4a2a62cb039d5b9363371d6a6fb2c310ee3363802e840bdb1fdc330",
+      "unchanged": true,
+      "teacher_checkpoint_sha256": "bb5cf95c49beeed8b305a9eb6acf66f4ff232d6bdd2dc4caf03af00c74f64bd9"
+    },
+    {
+      "file": "google_only20_s205.npz",
+      "sha256": "f0c3df5c930dc171c99d3c15c93fab392961cbe30fdd51a2da1fbc2f30726632",
+      "unchanged": true,
+      "teacher_checkpoint_sha256": "30f6e9825f17afa20183e098288b00da8a811769334a21da2b03407d31392801"
+    }
+  ],
+  "verifier_modified": false
+}

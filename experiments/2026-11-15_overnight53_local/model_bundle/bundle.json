@@ -1,0 +1,108 @@
+{
+  "classes": [
+    "default-background",
+    "google-www",
+    "google-play",
+    "google-services",
+    "google-gstatic",
+    "google-usercontent",
+    "google-authentication",
+    "google-conncheck",
+    "google-fonts",
+    "google-drive",
+    "google-docs",
+    "google-photos",
+    "google-colab",
+    "google-translate",
+    "youtube",
+    "google-hangouts",
+    "google-ads",
+    "google-safebrowsing",
+    "google-recaptcha",
+    "google-pay",
+    "google-imasdk",
+    "google-calendar",
+    "google-autofill",
+    "firebase-crashlytics",
+    "chrome-remotedesktop",
+    "facebook-graph",
+    "facebook-media",
+    "facebook-web",
+    "facebook-connect",
+    "facebook-rupload",
+    "facebook-messenger",
+    "instagram",
+    "whatsapp",
+    "microsoft-outlook",
+    "microsoft-substrate",
+    "tiktok",
+    "snapchat",
+    "unitygames",
+    "jsdelivr",
+    "cloudflare-cdnjs",
+    "apple-privaterelay",
+    "dns-doh",
+    "uber",
+    "openx",
+    "connectad",
+    "joinhoney",
+    "dm-de",
+    "revolut",
+    "spotify",
+    "usercentrics",
+    "discord",
+    "google-background",
+    "facebook-background"
+  ],
+  "models": {
+    "no_ipt": {
+      "run": "mlp30_graph_no_s815",
+      "checkpoint": "no_ipt/model.pt",
+      "bias": "no_ipt/bias.json",
+      "checkpoint_sha256": "745ba7b663f50f580b3606336d18469a6cbf54f3c8d440570941d90f58fdae50",
+      "bias_sha256": "5465ad4d1ca11103be3ee51f04cfe13245632d744377d2699a367438848b9cc2"
+    },
+    "with_ipt": {
+      "run": "mlp30_graph_mixed_with_s815",
+      "checkpoint": "with_ipt/model.pt",
+      "bias": "with_ipt/bias.json",
+      "checkpoint_sha256": "5cfe238d95057d1a39c8541197bd714aa678f9313c8fda752b22197c8e8a7c35",
+      "bias_sha256": "c6e1fdc588fa0a70aaec254285b2f45f9ab8f6250faaa5abce0cc45d471f42e4"
+    },
+    "single_no_ipt": {
+      "run": "public_trainbn_mlp_medium30k_no_ipt_s815",
+      "checkpoint": "single_no_ipt/model.pt",
+      "bias": "single_no_ipt/bias.json",
+      "checkpoint_sha256": "7b986758596eece1d271c3594a033b4fd9e58f363945f04322fcbe7fdbe1dd15",
+      "bias_sha256": "c6e326f78968a6a67e4165b9a05ec5709b28bc445cc4b7b989d71d237e3bfc0e"
+    },
+    "single_with_ipt": {
+      "run": "public_trainbn_mlp_medium30k_with_ipt_s815",
+      "checkpoint": "single_with_ipt/model.pt",
+      "bias": "single_with_ipt/bias.json",
+      "checkpoint_sha256": "d5d99f571123208d2831bc7ba86cf8a946d7edcc119d964e8bbb3f081e9ea9c1",
+      "bias_sha256": "34270b3907ee9399f9d9ced56e711dfe13242cd72f95376f309f70b741184d03"
+    }
+  },
+  "versions": {
+    "torch": "2.14.0",
+    "numpy": "2.5.3",
+    "cesnet-models": "0.4.1"
+  },
+  "input_shape": [
+    "N",
+    3,
+    30
+  ],
+  "channels": [
+    "IPT_ms",
+    "DIR",
+    "UDP_payload_SIZE_bytes"
+  ],
+  "source_sha256": {
+    "core.py": "f6717ba16f17ac97064b26c119b877d3b950e00b5376d8731cc11962a4e44c4f",
+    "evaluate.py": "1df427039dc835edb5ece9a5fdb9d0d1ad3916a05995f66dcca1c344832aabf3",
+    "predict.py": "167ea4c374e104031eb756a71d045adc048c3d1280c1f5ec8b04063078b1ac72"
+  },
+  "confidence": "Decision biases optimize Macro-F1; outputs are class decisions, not calibrated confidence probabilities."
+}

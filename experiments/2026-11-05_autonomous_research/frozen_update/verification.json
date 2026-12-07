@@ -1,0 +1,391 @@
+{
+  "passed": true,
+  "protocol_sha256": "f90b9e8befaaa324e3dc624bf03cddd450d6097f3cbdcff656fe264706a4af61",
+  "summary_sha256": "7cd9aca48fbfadd30e6ad1fd339de018566a1b1defc0f7355cfe435d0a36cf2b",
+  "verification_code_sha256": "d080d600a45a02e5dcc5ed05d83123606fc7a37158d0cddeaeb98dfeea0ab8ea",
+  "recomputed_records": 48,
+  "max_metric_absolute_error": 2.2648549702353193e-14,
+  "metric_engine": "Independent sklearn f1_score, inverse-true-class sample weights for uniform-prior F1; full source-ID/y order checks",
+  "records": [
+    {
+      "support": "e2_january_s401",
+      "population": "march_late_validation",
+      "method": "1nn",
+      "rows": 55089,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_january_s401",
+      "population": "march_late_validation",
+      "method": "linear",
+      "rows": 55089,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_march_s401",
+      "population": "march_late_validation",
+      "method": "1nn",
+      "rows": 55089,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_march_s401",
+      "population": "march_late_validation",
+      "method": "linear",
+      "rows": 55089,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_q1mix_s401",
+      "population": "march_late_validation",
+      "method": "1nn",
+      "rows": 55089,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_q1mix_s401",
+      "population": "march_late_validation",
+      "method": "linear",
+      "rows": 55089,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_january_s402",
+      "population": "march_late_validation",
+      "method": "1nn",
+      "rows": 55089,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_january_s402",
+      "population": "march_late_validation",
+      "method": "linear",
+      "rows": 55089,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_march_s402",
+      "population": "march_late_validation",
+      "method": "1nn",
+      "rows": 55089,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_march_s402",
+      "population": "march_late_validation",
+      "method": "linear",
+      "rows": 55089,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_q1mix_s402",
+      "population": "march_late_validation",
+      "method": "1nn",
+      "rows": 55089,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_q1mix_s402",
+      "population": "march_late_validation",
+      "method": "linear",
+      "rows": 55089,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_january_s401",
+      "population": "202501",
+      "method": "1nn",
+      "rows": 14344,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_january_s401",
+      "population": "202501",
+      "method": "linear",
+      "rows": 14344,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_march_s401",
+      "population": "202501",
+      "method": "1nn",
+      "rows": 14344,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_march_s401",
+      "population": "202501",
+      "method": "linear",
+      "rows": 14344,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_q1mix_s401",
+      "population": "202501",
+      "method": "1nn",
+      "rows": 14344,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_q1mix_s401",
+      "population": "202501",
+      "method": "linear",
+      "rows": 14344,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_january_s402",
+      "population": "202501",
+      "method": "1nn",
+      "rows": 14344,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_january_s402",
+      "population": "202501",
+      "method": "linear",
+      "rows": 14344,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_march_s402",
+      "population": "202501",
+      "method": "1nn",
+      "rows": 14344,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_march_s402",
+      "population": "202501",
+      "method": "linear",
+      "rows": 14344,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_q1mix_s402",
+      "population": "202501",
+      "method": "1nn",
+      "rows": 14344,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_q1mix_s402",
+      "population": "202501",
+      "method": "linear",
+      "rows": 14344,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_january_s401",
+      "population": "202504",
+      "method": "1nn",
+      "rows": 234763,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_january_s401",
+      "population": "202504",
+      "method": "linear",
+      "rows": 234763,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_march_s401",
+      "population": "202504",
+      "method": "1nn",
+      "rows": 234763,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_march_s401",
+      "population": "202504",
+      "method": "linear",
+      "rows": 234763,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_q1mix_s401",
+      "population": "202504",
+      "method": "1nn",
+      "rows": 234763,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_q1mix_s401",
+      "population": "202504",
+      "method": "linear",
+      "rows": 234763,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_january_s402",
+      "population": "202504",
+      "method": "1nn",
+      "rows": 234763,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_january_s402",
+      "population": "202504",
+      "method": "linear",
+      "rows": 234763,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_march_s402",
+      "population": "202504",
+      "method": "1nn",
+      "rows": 234763,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_march_s402",
+      "population": "202504",
+      "method": "linear",
+      "rows": 234763,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_q1mix_s402",
+      "population": "202504",
+      "method": "1nn",
+      "rows": 234763,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_q1mix_s402",
+      "population": "202504",
+      "method": "linear",
+      "rows": 234763,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_january_s401",
+      "population": "202505",
+      "method": "1nn",
+      "rows": 231584,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_january_s401",
+      "population": "202505",
+      "method": "linear",
+      "rows": 231584,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_march_s401",
+      "population": "202505",
+      "method": "1nn",
+      "rows": 231584,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_march_s401",
+      "population": "202505",
+      "method": "linear",
+      "rows": 231584,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_q1mix_s401",
+      "population": "202505",
+      "method": "1nn",
+      "rows": 231584,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_q1mix_s401",
+      "population": "202505",
+      "method": "linear",
+      "rows": 231584,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_january_s402",
+      "population": "202505",
+      "method": "1nn",
+      "rows": 231584,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_january_s402",
+      "population": "202505",
+      "method": "linear",
+      "rows": 231584,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_march_s402",
+      "population": "202505",
+      "method": "1nn",
+      "rows": 231584,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_march_s402",
+      "population": "202505",
+      "method": "linear",
+      "rows": 231584,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_q1mix_s402",
+      "population": "202505",
+      "method": "1nn",
+      "rows": 231584,
+      "saved_metric_recalculation": true
+    },
+    {
+      "support": "e2_q1mix_s402",
+      "population": "202505",
+      "method": "linear",
+      "rows": 231584,
+      "saved_metric_recalculation": true
+    }
+  ],
+  "distance_reference": [
+    {
+      "support": "e2_january_s401",
+      "queries": 32,
+      "float64_label_agreement": 1.0,
+      "float64_neighbor_agreement": 1.0,
+      "minimum_float64_top2_margin": 1.855223358038227e-05
+    },
+    {
+      "support": "e2_march_s401",
+      "queries": 32,
+      "float64_label_agreement": 1.0,
+      "float64_neighbor_agreement": 1.0,
+      "minimum_float64_top2_margin": 0.00023685487557190132
+    },
+    {
+      "support": "e2_q1mix_s401",
+      "queries": 32,
+      "float64_label_agreement": 1.0,
+      "float64_neighbor_agreement": 1.0,
+      "minimum_float64_top2_margin": 0.00029731705960589494
+    },
+    {
+      "support": "e2_january_s402",
+      "queries": 32,
+      "float64_label_agreement": 1.0,
+      "float64_neighbor_agreement": 1.0,
+      "minimum_float64_top2_margin": 0.0003458455637017632
+    },
+    {
+      "support": "e2_march_s402",
+      "queries": 32,
+      "float64_label_agreement": 1.0,
+      "float64_neighbor_agreement": 1.0,
+      "minimum_float64_top2_margin": 0.00010831576465264448
+    },
+    {
+      "support": "e2_q1mix_s402",
+      "queries": 32,
+      "float64_label_agreement": 1.0,
+      "float64_neighbor_agreement": 1.0,
+      "minimum_float64_top2_margin": 0.00039161707052126626
+    }
+  ]
+}

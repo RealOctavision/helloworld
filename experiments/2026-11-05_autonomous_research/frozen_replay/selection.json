@@ -1,0 +1,69 @@
+{
+  "created_utc": "2026-11-04T16:04:15.387625+00:00",
+  "protocol_sha256": "60ded38ad5ce47da7938a1f6ecf7cfb3082ab3542780da3cb65a3512f3422f3a",
+  "state": "selected_before_current_future_readout",
+  "gate": {
+    "populations": [
+      "february_validation",
+      "march_late_validation"
+    ],
+    "metric": "uniform_macro_f1",
+    "eligibility": "March validation F1 >= all-March validation F1 -0.02",
+    "loss_limit": 0.02,
+    "select": "Among eligible ratios maximize February validation F1; exact-score tie prefers higher recent fraction.",
+    "seed_specific": true,
+    "fallback": "r=1 is always eligible",
+    "future_scores_used": false
+  },
+  "records": [
+    {
+      "seed": 401,
+      "selected_ratio": 0.75,
+      "all_march_uniform_f1": 0.7712495657555182,
+      "march_uniform_f1": 0.7624206530944695,
+      "march_loss_pp": 0.8828912661048682,
+      "february_uniform_f1": 0.7022479502425429,
+      "eligible_ratios": [
+        0.75,
+        1.0
+      ],
+      "exact_tie_policy": "higher_recent_fraction"
+    },
+    {
+      "seed": 402,
+      "selected_ratio": 0.75,
+      "all_march_uniform_f1": 0.7734370054024219,
+      "march_uniform_f1": 0.77080473849831,
+      "march_loss_pp": 0.26322669041118907,
+      "february_uniform_f1": 0.7042303298771001,
+      "eligible_ratios": [
+        0.5,
+        0.75,
+        1.0
+      ],
+      "exact_tie_policy": "higher_recent_fraction"
+    }
+  ],
+  "development_metric_files": [
+    "predictions/s401_r000/february_validation/metrics.json",
+    "predictions/s401_r025/february_validation/metrics.json",
+    "predictions/s401_r050/february_validation/metrics.json",
+    "predictions/s401_r075/february_validation/metrics.json",
+    "predictions/s401_r100/february_validation/metrics.json",
+    "predictions/s402_r000/february_validation/metrics.json",
+    "predictions/s402_r025/february_validation/metrics.json",
+    "predictions/s402_r050/february_validation/metrics.json",
+    "predictions/s402_r075/february_validation/metrics.json",
+    "predictions/s402_r100/february_validation/metrics.json",
+    "predictions/s401_r000/march_late_validation/metrics.json",
+    "predictions/s401_r025/march_late_validation/metrics.json",
+    "predictions/s401_r050/march_late_validation/metrics.json",
+    "predictions/s401_r075/march_late_validation/metrics.json",
+    "predictions/s401_r100/march_late_validation/metrics.json",
+    "predictions/s402_r000/march_late_validation/metrics.json",
+    "predictions/s402_r025/march_late_validation/metrics.json",
+    "predictions/s402_r050/march_late_validation/metrics.json",
+    "predictions/s402_r075/march_late_validation/metrics.json",
+    "predictions/s402_r100/march_late_validation/metrics.json"
+  ]
+}

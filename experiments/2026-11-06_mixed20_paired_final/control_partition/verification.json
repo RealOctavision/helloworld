@@ -1,0 +1,37 @@
+{
+  "protocol_sha256": "e7f79a4eae897dacedc3dd7c48372e7ed72372d30b8c3d3696df646beae62c73",
+  "verified_fits": 5,
+  "same_primary_B_init_ids_batch_order_steps_param_count": true,
+  "selected_replay": [
+    {
+      "seed": 201,
+      "epoch": 41,
+      "val_F1": 0.5032180660444052,
+      "max_error": 0.0
+    },
+    {
+      "seed": 202,
+      "epoch": 33,
+      "val_F1": 0.5214204562548244,
+      "max_error": 0.0
+    },
+    {
+      "seed": 203,
+      "epoch": 48,
+      "val_F1": 0.51242733738654,
+      "max_error": 0.0
+    },
+    {
+      "seed": 204,
+      "epoch": 20,
+      "val_F1": 0.503999943287864,
+      "max_error": 0.0
+    },
+    {
+      "seed": 205,
+      "epoch": 28,
+      "val_F1": 0.49986011026258376,
+      "max_error": 0.0
+    }
+  ]
+}

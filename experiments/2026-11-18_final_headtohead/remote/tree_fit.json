@@ -1,0 +1,21 @@
+{
+  "rows": 4734409,
+  "features": 334,
+  "params": {
+    "objective": "multiclass",
+    "num_class": 53,
+    "learning_rate": 0.12,
+    "max_delta_step": 3,
+    "num_leaves": 15,
+    "min_data_in_leaf": 12,
+    "max_bin": 63,
+    "verbosity": -1,
+    "seed": 4815,
+    "num_threads": 6,
+    "device_type": "gpu",
+    "gpu_use_dp": true
+  },
+  "rounds": 240,
+  "version": "4.6.0",
+  "seconds": 3863.733417689001
+}

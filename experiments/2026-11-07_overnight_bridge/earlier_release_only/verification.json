@@ -1,0 +1,17 @@
+{
+  "verified_utc": "2026-11-06T23:49:06.076268+00:00",
+  "all_model_seed_operating_cells_rechecked": 12,
+  "exact_stratum_confusions_sum": true,
+  "source_sha": "f4af54208f9ae66f169e33487860e4ba622d4d105360827628b23d8a516cc232",
+  "lock_sha": "b51a5f02a91fb793a63b3e725198ead470552c71a86388bb1ce1c7892fd47ac2",
+  "summary_sha": "a233169950eb76a8bf1b77abeef9bfa313f48e24b0af417193b3ad44b0a43008",
+  "w47_source_timezone_correction_sha": "0564410eca4257a4bebb1d2c63f72b89bc8407cc16a1cbbadcae4498dc2166d2",
+  "reference_metric_files": {
+    "experiments/2026-11-07_overnight_bridge/pair_policy/202504_scores.csv": "e256fad1bab028a7de79c7d63111726243ada53374a4a39ae8a10732252763bf",
+    "experiments/2026-11-07_overnight_bridge/pair_policy/202505_scores.csv": "26dfcdf043e761ce823bf29ce61d04fc4f5c58d4e680cb8eb283abdf5db87fe9",
+    "experiments/2026-11-07_overnight_bridge/student_support/202504_reference_scores.csv": "98a974ccce1b521e8ac92ba29475ced7d9c4e1635220c0fec86c8a131d30c39d",
+    "experiments/2026-11-07_overnight_bridge/student_support/202505_reference_scores.csv": "8483af898fbe1db84b52c3ab2c86dc14633a4e9144f7ff986714e5ed15ff73a0",
+    "experiments/2026-11-07_overnight_bridge/all53/confirmation.csv": "06b4f064e220bea4f971924b833f839ba271bf18817e6367440b1b6f7b55188a"
+  },
+  "comparison": "c1a973401923617c57cd948aecaba7f725212c0fd8a90557285b54bd0f7a5782"
+}

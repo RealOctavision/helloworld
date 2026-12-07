@@ -1,0 +1,201 @@
+{
+  "status": "proposed_from_inspected_lineage_no_training_executed",
+  "scope": "One paired pilot; root must register final execution plan before training. No dev/test labels, inference, or outcomes used in this design.",
+  "motivation": "Observed fresh endpoint failures may involve lower-level size/IPT representation; compare replacing source observations with fresh native observations while controlling update count, label weights, architecture, OE, and initialization.",
+  "initial_model": {
+    "run_dir": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_1000ms",
+    "checkpoint_path": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_1000ms/best.pt",
+    "checkpoint_sha256": "150dfa7755058ae3fbaa80c6d429f61580c617ea290dbd3eaf77ffe2cb85075e",
+    "checkpoint_bytes": 3661447,
+    "parameters": 897641,
+    "config_source": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_1000ms/config.json",
+    "metrics_source": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_1000ms/metrics.json",
+    "class_order_source": "experiments/2026-10-01_autoloop/current_runtime_results/scaled_size_mixture/seed42/mix25/data_manifest.json",
+    "selected_epoch": 2,
+    "train_input_ms": 1000,
+    "evaluation_input_ms": 500,
+    "protocol_path": "experiments/2026-10-03_input_contract/frozen_protocol.json",
+    "protocol_sha256": "127d42aff765c0811c0e49ff65a637cfa31b227ef3194ed60273cdc1144521d2",
+    "confirmed_checkpoint_sha256": "150dfa7755058ae3fbaa80c6d429f61580c617ea290dbd3eaf77ffe2cb85075e",
+    "total_parameters": 897641,
+    "initial_train_input_ms": 1000,
+    "pilot_train_and_eval_ms": 500
+  },
+  "selected_common_training": {
+    "steps": 100,
+    "known_batch": 64,
+    "negative_batch": 64,
+    "optimizer": "torch.optim.AdamW",
+    "lr": 1e-05,
+    "weight_decay": 0.0001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "schedule": "constant",
+    "warmup_steps": 0,
+    "checkpoint": "last optimizer step 100, not best validation epoch",
+    "freeze": "none",
+    "trainable_parameters": 897641,
+    "bn_running_buffers": "frozen via Teacher.train bn_freeze=True",
+    "bn_affine": "trainable bn_affine_freeze=False",
+    "dropout": "preserve inherited model rates, train mode for trainable network",
+    "known_loss": "torch.nn.functional.cross_entropy(logits, y), mean over all 64 known rows",
+    "negative_loss": "-torch.nn.functional.log_softmax(logits,dim=1).mean(), same 64 source outside rows in each paired step",
+    "oe_weight": 0.1,
+    "objective": "known CE + 0.1 * uniform OE CE",
+    "gradient_handling": "zero_grad(set_to_none=True), loss.backward(), clip_grad_norm_(parameters, inf, error_if_nonfinite=True), optimizer.step(); no gradient clipping except finite check",
+    "device": "CPU float32, threads1, interop_threads1, nnpack disabled; no AMP or TF32",
+    "new_augmentation": "none; retain inherited fixed 25% source SIZE jitter, native inputs unchanged",
+    "calibration": "none; reuse original seed42 frozen temperature/entropy gate for descriptive fixed-operating-point comparison, plus ungated argmax results",
+    "calibration_caution": "Updated logits are not guaranteed calibrated by old temperature/gate; no deployment probability claim."
+  },
+  "arms": {
+    "A": {
+      "name": "frozen original seed42",
+      "optimizer_steps": 0
+    },
+    "B": {
+      "name": "source-only continuation",
+      "known_per_step": "48 common source + 16 class-matched source substitute rows",
+      "source_known_draws": 6400,
+      "native_known_draws": 0,
+      "source_outside_draws": 6400
+    },
+    "C": {
+      "name": "source plus native continuation",
+      "known_per_step": "same 48 source as B + 16 native rows whose labels exactly match B substitute slots",
+      "source_known_draws": 4800,
+      "native_known_draws": 1600,
+      "source_outside_draws": 6400
+    }
+  },
+  "paired_schedule": {
+    "reason": "B/C batch64 and per-slot labels equal; C differs only in replacing 16 source observations with native observations. Avoid four native classes receiving extra class weight only in C.",
+    "common48": "Generate 4800 class labels cycling 0..19, shuffle once with fixed schedule seed, reshape100x48; draw a source row of each class with replacement. Exactly240 common source draws/class across100 steps.",
+    "native16": "If admitted training set has four classes, use four slots/class per step, sample train sessions uniformly then one eligible row within selected session; no dev/test sessions. Record planned repeats and actual unique sessions.",
+    "substitute16": "For each native slot, draw an augmented source training row with the identical class label. No class-remapping or dropping failed classes.",
+    "outside64": "Sample with replacement from 10000 original January y<0 rows; exact same 100x64 index schedule in B/C.",
+    "rng": "Use separate seeded generators for common source, native session/row, substitutes, outside, and paired training dropout. Set same torch RNG at arm start. Run outside forward in torch.random.fork_rng and set same step seed to preserve known-dropout stream.",
+    "suggested_seeds": {
+      "schedule": 2026100301,
+      "common_source": 2026100302,
+      "native": 2026100303,
+      "substitute": 2026100304,
+      "outside": 2026100305,
+      "known_dropout": 2026100306,
+      "outside_dropout_base": 2026100307
+    },
+    "failure_policy": "If an expected native class has no admitted training sessions, stop and record admission shortfall; do not silently change mixture. Register final admitted manifest/hash before training."
+  },
+  "source_known": {
+    "path": "experiments/2026-10-01_autoloop/data/train_seed42.npz",
+    "sha256": "98aaf386285f33474a346c537998f9650de673cf15e260164b982183504bb315",
+    "shape": [
+      100000,
+      3,
+      30
+    ],
+    "dtype": "int32",
+    "labels": "20 frozen classes, 5000 each, January2025",
+    "augmentation": "run_scaled_size_mixture.mixture(raw,budget=5000); one fixed size factor uniform[.95,1.05], float32 multiply and np.rint, mask25000 rows1250/class, no IPT/DIR changes",
+    "augmentation_factor_seed": 20261001,
+    "augmentation_mask_seed": 20261002,
+    "augmented_original_npz_sha256_verified_in_memory": "04a5bab5394eda1ec3e19476fb9f0d178ccab870d2c22666df359b2aa5241033",
+    "augmented_raw_X_sha256": "171b5d66c88b2d8968c2dfa80d0cc7e4d9c2892174a5868a3f12c45a4a91f46c",
+    "mask_sha256": "636dbe9dda59abcde74f4b3c3e43a194529993b3e09a926deb9e0f571d69cc07",
+    "raw500_X_sha256": "bae131647cf7c782a3f1f380c6f26b9ccc4b702220c467d2041cb764b5d611c9",
+    "reconstruction": "Current runtime mix25/train_seed42.npz absent; source raw and deterministic mixture code are present. Verified np.savez_compressed(BytesIO,**mixture(raw)[0]) equals historical file SHA exactly."
+  },
+  "source_outside": {
+    "path": "experiments/2026-10-01_autoloop/rejector_data/january_rejector_train.npz",
+    "sha256": "34afcb804469b51fff4a37eb0ccc7db31cea218873b6ad4eb3223e89aca74e37",
+    "file_rows": 20000,
+    "training_mask": "y < 0",
+    "training_rows": 10000,
+    "dates": "January2025 only",
+    "raw500_X_sha256": "81b27076564d7053afe286041ae45bb19561cae26766ca226b512ac843e54a7c",
+    "training_ids_little_endian_uint32_sha256": "1ad8f1f55b71965a04d7c7a1d1365bfedfe057336da480d57d4ffa3232b82952",
+    "source_known_id_intersection_verified": 0,
+    "augmentation": "none; preserve original OE corpus",
+    "new_native_outside_training": false
+  },
+  "transform": {
+    "source": "replay.cropped(raw,500), inclusive cumulative integer raw IPT cutoff, before runner.clip",
+    "native": "Already raw-microsecond deadline500ms admitted prefix; avoid recropping integer IPT if it could re-admit excluded packets",
+    "model": "runner.clip: official ClipAndScalePPI no-scaling, SIZE1..1500/IPT0..65000 clipping on valid packets, float32; network retains learned SIZE/IPT embeddings",
+    "hash_encoding": "raw X hashes are contiguous little-endian int32 array bytes",
+    "limitation": "Official source XS producer microsecond-to-integer quantization parity remains unproven; preserve this caveat."
+  },
+  "trainable_module_choices": {
+    "selected": "all model parameters; common full adaptation in B/C",
+    "full_parameter_groups": {
+      "backbone.packet_size_nn_embedding": 30020,
+      "backbone.packet_ipt_nn_embedding": 2000,
+      "backbone.cnn_ppi": 654592,
+      "backbone.cnn_ppi_global_pool": 1,
+      "backbone.mlp_shared": 202048,
+      "backbone.classifier": 8980
+    },
+    "last_block_alternative": {
+      "module_prefixes": [
+        "backbone.cnn_ppi.3.",
+        "backbone.cnn_ppi_global_pool.",
+        "backbone.mlp_shared.",
+        "backbone.classifier."
+      ],
+      "trainable_parameters": 516117,
+      "reason_not_selected": "Still57.5% of weights while freezing the very input embeddings and first three CNN blocks that may need native adaptation; a negative result would not test representational adaptation fully.",
+      "possible_future_use": "If full adaptation causes source forgetting or overfits, compare this restriction in a separately registered followup. Do not run a grid now."
+    },
+    "head_only_parameters": 8980,
+    "selection_reason": "100 steps and small LR limit update extent; paired source replay and identical OE permit direct forgetting comparison. Full representation access is necessary for the first targeted native-data test, but improvement is not guaranteed."
+  },
+  "cpu_feasibility": {
+    "torch": "2.14.0",
+    "measured": "forward-only eval-mode batch64, CPU1, float32, NNPACK off; no optimizer/backward/training executed",
+    "five_forward_seconds": [
+      0.5682528750003257,
+      0.5658989170005952,
+      0.5647531670001626,
+      0.5680354590003844,
+      0.5662911670005997
+    ],
+    "median_forward_seconds": 0.5662911670005997,
+    "minimum_forward_only_seconds_per_arm": 113.25823340011993,
+    "estimate": "A few minutes per100-step arm; backward/runtime overhead unmeasured. Instrument actual train step timing without tuning from dev performance."
+  },
+  "evaluation_contract": {
+    "local_train": "training inputs may be shown only as fit diagnostics, not generalization evidence",
+    "local_development": "Only fresh session-disjoint development groups, separate role and endpoint class counts; no last/best selection",
+    "source_reference": "Use same fixed existing reference cohorts for A/B/C forgetting and unknown acceptance, preserve per-cohort denominators",
+    "unknown": "Fresh outside endpoints are evaluation only; also source cohort y=-1 is an aggregate outside group, not named-only FAR",
+    "metrics": [
+      "per class/role/split correct, wrong, rejected with fixed gate",
+      "ungated accuracy and true-class rank",
+      "paired A->B and B->C gains/losses",
+      "source known accuracy/retention and unknown acceptance",
+      "training losses and parameter deltas"
+    ],
+    "future_test": "Future test must remain completely untouched until after recipe freezing; current development cannot support final deployment generalization claims."
+  },
+  "sources_sha256": {
+    "experiments/2026-10-01_autoloop/teacher_lab.py": "7d4e140fb36c69dedc82f1fcacd0325a59844bc1a9559a93674952fec3c6be90",
+    "experiments/2026-10-01_autoloop/runner.py": "1628dce4089efd67b3f6fa9bf6b749e90dc04183d8388b7ede8549a39448f9b6",
+    "experiments/2026-10-01_autoloop/run_scaled_size_mixture.py": "0df636050b876b3da7c419560a53b626dc4d616945ba925499f123b45bb488e8",
+    "experiments/2026-10-01_autoloop/run_size_augmentation.py": "77fc7bf9bf1886b653e74e9ff12a40503d7ab59ac0797ba7d33bdc6355987ed8",
+    "experiments/2026-10-01_autoloop/run_student_outlier_exposure.py": "a81284646cadc1aed39534f10e32cbe16a594d127e055c899be117c024dbe23f",
+    "experiments/2026-10-01_autoloop/run_teacher_outlier_exposure.py": "56023334dddac10f9005ef282bf5105a8e42aa10bdbe707583ba74e2b51170cc",
+    "experiments/2026-10-01_autoloop/run_deadline_teacher_adaptation.py": "f55d827688c19980c89dbe1600df41e952c06e2289b6d602b77aed379a486975",
+    "experiments/2026-10-01_autoloop/run_deadline_latency_budget.py": "b87e3d3dd95a745b5ca5dd0ba02f4da954a0732b2b15a455320a5459bba50886"
+  },
+  "limitations": [
+    "Single model seed and one optimization schedule; no seed confirmation yet.",
+    "Only four native endpoint classes and few repeated sessions; not four whole applications or representative user/network distribution.",
+    "C uses supervised native endpoint labels; this is transfer adaptation, not unsupervised pretraining.",
+    "A->B changes optimization, source500ms crop, and class weighting. B->C is the controlled comparison for native substitution.",
+    "The fixed original acceptance gate may shift after training; report argmax and gate results separately and do not tune on development.",
+    "Source OE outside labels may overlap public pretraining exposures and named evaluation categories; do not claim globally unseen classes."
+  ]
+}

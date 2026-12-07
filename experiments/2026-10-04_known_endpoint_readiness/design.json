@@ -1,0 +1,388 @@
+{
+  "stage": "Q_known_endpoint_readiness",
+  "status": "registered_before_requests",
+  "registered_utc": "2026-10-03T21:11:07.820528+00:00",
+  "planned_public_gets": 4,
+  "attempts_each": 1,
+  "cohort_role": "feasibility_only_excluded_from_train_development_finaltest",
+  "new_captures": 0,
+  "new_model_forwards": 0,
+  "new_fits": 0,
+  "candidates": [
+    {
+      "label": "google-www",
+      "url": "https://www.google.com/",
+      "role": "unadapted_known_candidate",
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "www.google.com",
+        "raw_candidates": [
+          "google-background",
+          "google-www"
+        ],
+        "matches": [
+          {
+            "tag": "google-www",
+            "category": "Other services and APIs",
+            "pattern": "www.google.com"
+          },
+          {
+            "tag": "google-background",
+            "category": "default",
+            "pattern": "*.google.com"
+          }
+        ],
+        "service_candidates": [
+          "google-www"
+        ],
+        "background_candidates": [
+          "google-background"
+        ],
+        "resolved_tag": "google-www",
+        "status": "unique_explicit_service"
+      }
+    },
+    {
+      "label": "facebook-web",
+      "url": "https://www.facebook.com/",
+      "role": "unadapted_known_candidate",
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "www.facebook.com",
+        "raw_candidates": [
+          "facebook-background",
+          "facebook-web"
+        ],
+        "matches": [
+          {
+            "tag": "facebook-web",
+            "category": "Social",
+            "pattern": "www.facebook.com"
+          },
+          {
+            "tag": "facebook-background",
+            "category": "default",
+            "pattern": "*.facebook.com"
+          }
+        ],
+        "service_candidates": [
+          "facebook-web"
+        ],
+        "background_candidates": [
+          "facebook-background"
+        ],
+        "resolved_tag": "facebook-web",
+        "status": "unique_explicit_service"
+      }
+    },
+    {
+      "label": "microsoft-outlook",
+      "url": "https://outlook.live.com/",
+      "role": "unadapted_known_candidate",
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "outlook.live.com",
+        "raw_candidates": [
+          "microsoft-outlook"
+        ],
+        "matches": [
+          {
+            "tag": "microsoft-outlook",
+            "category": "Other services and APIs",
+            "pattern": "outlook.live.com"
+          }
+        ],
+        "service_candidates": [
+          "microsoft-outlook"
+        ],
+        "background_candidates": [],
+        "resolved_tag": "microsoft-outlook",
+        "status": "unique_explicit_service"
+      }
+    },
+    {
+      "label": "youtube",
+      "url": "https://www.youtube.com/",
+      "role": "control",
+      "label_evidence": {
+        "version": "Q_explicit_service_before_background_v1",
+        "host": "www.youtube.com",
+        "raw_candidates": [
+          "youtube"
+        ],
+        "matches": [
+          {
+            "tag": "youtube",
+            "category": "Streaming media",
+            "pattern": "*.youtube.com"
+          }
+        ],
+        "service_candidates": [
+          "youtube"
+        ],
+        "background_candidates": [],
+        "resolved_tag": "youtube",
+        "status": "unique_explicit_service"
+      }
+    }
+  ],
+  "label_contract": {
+    "version": "Q_explicit_service_before_background_v1",
+    "background_tags": [
+      "default-background",
+      "facebook-background",
+      "google-background"
+    ],
+    "rule": "If exactly one explicit nonbackground service matches, use it. Two explicit services remain ambiguous. Only when zero explicit services match may singleton background apply. Unmapped stays unmapped; categorydefault is never blanket-excluded.",
+    "basis": [
+      {
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9851865/",
+        "scope": "QUIC22 primarypaper section3.1 definesbackgroundasnotselectedservices; projectinference toQUICEXT25explicitCSVrows,notprovenproducerimplementation"
+      },
+      {
+        "source": "https://cesnet.github.io/cesnet-datazoo/dataset_metadata/",
+        "scope": "QUICEXT25identifies same3backgroundclassnames"
+      }
+    ],
+    "past_results": "Originalfunction andallhistoricaladmissionlabelsunchanged",
+    "remaining_admission": "ExactmainHTTP3/200/certificate/no-redirect/uniquepeerandinputprefixrequirementsunchanged; hostlabelaloneisnotadmission"
+  },
+  "transport_docs": "https://curl-cffi.readthedocs.io/en/latest/advanced.html#selecting-http-version",
+  "transport_policy": "SingleGETperendpoint; HTTP3only; nofollowredirects; verifycertificates; freshcurlhandle; noimpersonation,cookies,login,PCAP,model; sourcewritesreadoutbeforeanyrequest",
+  "sources_sha256": {
+    "pilot/exporter/pcap_to_predictions.py": "d1649882dcdc0c5f406c1a3e6f02a1dff925bfb6186d973f09576626341ab098",
+    "research/2026-09-22_plan_support/data/servicemap.csv": "82ffb23c460865a499a96cfa5e0291f0878ed69acb7287b5260bc2132f984be6",
+    "experiments/2026-10-03_input_contract/frozen_protocol.json": "127d42aff765c0811c0e49ff65a637cfa31b227ef3194ed60273cdc1144521d2",
+    "experiments/2026-10-04_known_endpoint_readiness/label_contract.py": "601885e5239e5d2b6e232f0583c082d5f7d79122b245b54849a6626288babdb5",
+    "experiments/2026-10-04_known_endpoint_readiness/probe_public_endpoints.py": "8f4b189c16c3e9497bc0911c29fc2709f769b890320fad6b2bf6c7bb75b8dbf9"
+  },
+  "mapping_diagnostic": {
+    "www.google.com": {
+      "version": "Q_explicit_service_before_background_v1",
+      "host": "www.google.com",
+      "raw_candidates": [
+        "google-background",
+        "google-www"
+      ],
+      "matches": [
+        {
+          "tag": "google-www",
+          "category": "Other services and APIs",
+          "pattern": "www.google.com"
+        },
+        {
+          "tag": "google-background",
+          "category": "default",
+          "pattern": "*.google.com"
+        }
+      ],
+      "service_candidates": [
+        "google-www"
+      ],
+      "background_candidates": [
+        "google-background"
+      ],
+      "resolved_tag": "google-www",
+      "status": "unique_explicit_service"
+    },
+    "www.facebook.com": {
+      "version": "Q_explicit_service_before_background_v1",
+      "host": "www.facebook.com",
+      "raw_candidates": [
+        "facebook-background",
+        "facebook-web"
+      ],
+      "matches": [
+        {
+          "tag": "facebook-web",
+          "category": "Social",
+          "pattern": "www.facebook.com"
+        },
+        {
+          "tag": "facebook-background",
+          "category": "default",
+          "pattern": "*.facebook.com"
+        }
+      ],
+      "service_candidates": [
+        "facebook-web"
+      ],
+      "background_candidates": [
+        "facebook-background"
+      ],
+      "resolved_tag": "facebook-web",
+      "status": "unique_explicit_service"
+    },
+    "outlook.live.com": {
+      "version": "Q_explicit_service_before_background_v1",
+      "host": "outlook.live.com",
+      "raw_candidates": [
+        "microsoft-outlook"
+      ],
+      "matches": [
+        {
+          "tag": "microsoft-outlook",
+          "category": "Other services and APIs",
+          "pattern": "outlook.live.com"
+        }
+      ],
+      "service_candidates": [
+        "microsoft-outlook"
+      ],
+      "background_candidates": [],
+      "resolved_tag": "microsoft-outlook",
+      "status": "unique_explicit_service"
+    },
+    "www.youtube.com": {
+      "version": "Q_explicit_service_before_background_v1",
+      "host": "www.youtube.com",
+      "raw_candidates": [
+        "youtube"
+      ],
+      "matches": [
+        {
+          "tag": "youtube",
+          "category": "Streaming media",
+          "pattern": "*.youtube.com"
+        }
+      ],
+      "service_candidates": [
+        "youtube"
+      ],
+      "background_candidates": [],
+      "resolved_tag": "youtube",
+      "status": "unique_explicit_service"
+    },
+    "open.spotify.com": {
+      "version": "Q_explicit_service_before_background_v1",
+      "host": "open.spotify.com",
+      "raw_candidates": [
+        "spotify"
+      ],
+      "matches": [
+        {
+          "tag": "spotify",
+          "category": "Streaming media",
+          "pattern": "*.spotify.com"
+        }
+      ],
+      "service_candidates": [
+        "spotify"
+      ],
+      "background_candidates": [],
+      "resolved_tag": "spotify",
+      "status": "unique_explicit_service"
+    },
+    "www.instagram.com": {
+      "version": "Q_explicit_service_before_background_v1",
+      "host": "www.instagram.com",
+      "raw_candidates": [
+        "instagram"
+      ],
+      "matches": [
+        {
+          "tag": "instagram",
+          "category": "Social",
+          "pattern": "*.instagram.com"
+        }
+      ],
+      "service_candidates": [
+        "instagram"
+      ],
+      "background_candidates": [],
+      "resolved_tag": "instagram",
+      "status": "unique_explicit_service"
+    },
+    "www.snapchat.com": {
+      "version": "Q_explicit_service_before_background_v1",
+      "host": "www.snapchat.com",
+      "raw_candidates": [
+        "snapchat"
+      ],
+      "matches": [
+        {
+          "tag": "snapchat",
+          "category": "Social",
+          "pattern": "*.snapchat.com"
+        }
+      ],
+      "service_candidates": [
+        "snapchat"
+      ],
+      "background_candidates": [],
+      "resolved_tag": "snapchat",
+      "status": "unique_explicit_service"
+    },
+    "www.cloudflare.com": {
+      "version": "Q_explicit_service_before_background_v1",
+      "host": "www.cloudflare.com",
+      "raw_candidates": [],
+      "matches": [],
+      "service_candidates": [],
+      "background_candidates": [],
+      "resolved_tag": null,
+      "status": "unmapped"
+    },
+    "discord.com": {
+      "version": "Q_explicit_service_before_background_v1",
+      "host": "discord.com",
+      "raw_candidates": [],
+      "matches": [],
+      "service_candidates": [],
+      "background_candidates": [],
+      "resolved_tag": null,
+      "status": "unmapped"
+    },
+    "www.python.org": {
+      "version": "Q_explicit_service_before_background_v1",
+      "host": "www.python.org",
+      "raw_candidates": [],
+      "matches": [],
+      "service_candidates": [],
+      "background_candidates": [],
+      "resolved_tag": null,
+      "status": "unmapped"
+    },
+    "www.bing.com": {
+      "version": "Q_explicit_service_before_background_v1",
+      "host": "www.bing.com",
+      "raw_candidates": [],
+      "matches": [],
+      "service_candidates": [],
+      "background_candidates": [],
+      "resolved_tag": null,
+      "status": "unmapped"
+    },
+    "www.tiktok.com": {
+      "version": "Q_explicit_service_before_background_v1",
+      "host": "www.tiktok.com",
+      "raw_candidates": [],
+      "matches": [],
+      "service_candidates": [],
+      "background_candidates": [],
+      "resolved_tag": null,
+      "status": "unmapped"
+    },
+    "static.doubleclick.net": {
+      "version": "Q_explicit_service_before_background_v1",
+      "host": "static.doubleclick.net",
+      "raw_candidates": [
+        "google-ads"
+      ],
+      "matches": [
+        {
+          "tag": "google-ads",
+          "category": "Advertising",
+          "pattern": "*.doubleclick.net"
+        }
+      ],
+      "service_candidates": [
+        "google-ads"
+      ],
+      "background_candidates": [],
+      "resolved_tag": "google-ads",
+      "status": "unique_explicit_service"
+    }
+  },
+  "next_gate": "Onlycurlreadiness; browsertransportpreflightandnewdevelopmentregistrationremainrequired"
+}

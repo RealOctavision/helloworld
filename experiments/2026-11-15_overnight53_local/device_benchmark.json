@@ -1,0 +1,23 @@
+[
+  {
+    "device": "cpu",
+    "batch": 128,
+    "sec_per_update": 0.03866091249510646,
+    "loss": 3.8508732318878174,
+    "finite": true
+  },
+  {
+    "device": "mps",
+    "batch": 128,
+    "sec_per_update": 0.01823854580288753,
+    "loss": 3.8428878784179688,
+    "finite": true
+  },
+  {
+    "device": "mps",
+    "batch": 512,
+    "sec_per_update": 0.05849517909809947,
+    "loss": 3.99246883392334,
+    "finite": true
+  }
+]

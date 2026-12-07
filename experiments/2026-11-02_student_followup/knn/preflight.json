@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "method": "public448",
+      "seed": 201,
+      "month": "202501",
+      "gpu_cpu_nearest_agreement": 1.0,
+      "gpu_cpu_margin_max_error": 0.0,
+      "minimum_margin": 0.00011360645294189453,
+      "dimension": 448,
+      "query32_seconds": 0.5555379390716553
+    },
+    {
+      "method": "finetuned_M2_448",
+      "seed": 201,
+      "month": "202501",
+      "gpu_cpu_nearest_agreement": 1.0,
+      "gpu_cpu_margin_max_error": 0.0,
+      "minimum_margin": 2.8848648071289062e-05,
+      "dimension": 448,
+      "query32_seconds": 0.06393814086914062
+    },
+    {
+      "method": "student_baseline64",
+      "seed": 201,
+      "month": "202501",
+      "gpu_cpu_nearest_agreement": 1.0,
+      "gpu_cpu_margin_max_error": 0.0,
+      "minimum_margin": 8.803606033325195e-05,
+      "dimension": 64,
+      "query32_seconds": 0.012882232666015625
+    },
+    {
+      "method": "student_embedding64",
+      "seed": 201,
+      "month": "202501",
+      "gpu_cpu_nearest_agreement": 1.0,
+      "gpu_cpu_margin_max_error": 0.0,
+      "minimum_margin": 0.00017750263214111328,
+      "dimension": 64,
+      "query32_seconds": 0.010506153106689453
+    },
+    {
+      "method": "raw_first10_L1",
+      "seed": 201,
+      "month": "202501",
+      "gpu_cpu_nearest_agreement": 1.0,
+      "gpu_cpu_margin_max_error": 0.0,
+      "minimum_margin": 0.0,
+      "dimension": 30,
+      "query32_seconds": 0.24293184280395508
+    }
+  ],
+  "inference_only": true,
+  "development_note": "First preflight raw .1-float arithmetic gave31/32 CPU/GPU nearest agreement at a distance tie. Common positive coordinate scaling10 makes all raw distances integer-exact and rerun32/32 agreed. Prior neural checks are retained from their actual captured tool output; they were not rerun."
+}

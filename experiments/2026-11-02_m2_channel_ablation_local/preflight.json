@@ -1,0 +1,13 @@
+{
+  "stable_vs_original_cpu_max_logit_error": 1.0728836059570312e-06,
+  "mps_vs_cpu_max_logit_error": 1.7881393432617188e-06,
+  "no_ipt_removed_values_invariant": true,
+  "no_dir_removed_values_invariant": true,
+  "no_size_removed_values_invariant": true,
+  "one_epoch_training_seconds": 3.1872665839619003,
+  "bn_running_stats_unchanged": true,
+  "formal_fit_updates": 1600,
+  "diagnostic_updates_excluded_from_formal_fits": 32,
+  "validation_seconds": 0.4485236249747686,
+  "rough_20_fit_seconds": 3635.790208936669
+}

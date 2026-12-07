@@ -1,0 +1,139 @@
+{
+  "reference": "mlp30_graph_no_s815",
+  "rows": [
+    {
+      "run": "mlp30_graph_no_s815",
+      "macro_f1_pct": 85.22116157441862,
+      "input_group_ci95_pct": [
+        84.73559068594739,
+        85.62188546525962
+      ],
+      "day_ci95_pct": [
+        84.69739244534415,
+        85.63644879445114
+      ],
+      "difference_vs_reference_pp": 0.0,
+      "paired_input_group_difference_ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "paired_day_difference_ci95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "run": "mlp30_graph_mixed_with_s815",
+      "macro_f1_pct": 86.19757168276595,
+      "input_group_ci95_pct": [
+        85.75621901985198,
+        86.59204813600708
+      ],
+      "day_ci95_pct": [
+        85.74347135077112,
+        86.58610984351427
+      ],
+      "difference_vs_reference_pp": 0.9764101083473475,
+      "paired_input_group_difference_ci95_pp": [
+        0.6639371437116354,
+        1.2929532959645946
+      ],
+      "paired_day_difference_ci95_pp": [
+        0.6818095334435184,
+        1.3071624827333526
+      ]
+    },
+    {
+      "run": "public_trainbn_mlp_medium30k_no_ipt_s815",
+      "macro_f1_pct": 84.91200659264237,
+      "input_group_ci95_pct": [
+        84.39846101287179,
+        85.2985263225208
+      ],
+      "day_ci95_pct": [
+        84.44277422662519,
+        85.32936584281926
+      ],
+      "difference_vs_reference_pp": -0.30915498177624956,
+      "paired_input_group_difference_ci95_pp": [
+        -0.4782248065966857,
+        -0.12593482188666869
+      ],
+      "paired_day_difference_ci95_pp": [
+        -0.4854468928626762,
+        -0.12446078137508147
+      ]
+    },
+    {
+      "run": "public_trainbn_mlp_medium30k_with_ipt_s815",
+      "macro_f1_pct": 85.99203843602923,
+      "input_group_ci95_pct": [
+        85.54523178113644,
+        86.39020641236279
+      ],
+      "day_ci95_pct": [
+        85.51370794307424,
+        86.41762391580653
+      ],
+      "difference_vs_reference_pp": 0.7708768616106254,
+      "paired_input_group_difference_ci95_pp": [
+        0.4834910927622771,
+        1.0983825750119862
+      ],
+      "paired_day_difference_ci95_pp": [
+        0.47576610602249275,
+        1.106823300971708
+      ]
+    },
+    {
+      "run": "base_no_ipt_s815",
+      "macro_f1_pct": 72.87587669471726,
+      "input_group_ci95_pct": [
+        72.20328155578383,
+        73.40814717358032
+      ],
+      "day_ci95_pct": [
+        72.3016836740273,
+        73.41964794269778
+      ],
+      "difference_vs_reference_pp": -12.345284879701357,
+      "paired_input_group_difference_ci95_pp": [
+        -12.818932137331199,
+        -11.889253813801554
+      ],
+      "paired_day_difference_ci95_pp": [
+        -12.812744271604037,
+        -11.856456861714888
+      ]
+    },
+    {
+      "run": "base_with_ipt_s815",
+      "macro_f1_pct": 74.18139835907333,
+      "input_group_ci95_pct": [
+        73.53590889930042,
+        74.68871814921584
+      ],
+      "day_ci95_pct": [
+        73.6527636680561,
+        74.64691139524314
+      ],
+      "difference_vs_reference_pp": -11.039763215345289,
+      "paired_input_group_difference_ci95_pp": [
+        -11.558607663337654,
+        -10.545718911113672
+      ],
+      "paired_day_difference_ci95_pp": [
+        -11.520520981904752,
+        -10.561675596740693
+      ]
+    }
+  ],
+  "test_rows": 912170,
+  "unique_input_groups": 855160,
+  "days": 361,
+  "group_replicates": 300,
+  "day_replicates": 1000,
+  "seed": 1015815,
+  "freeze_sha256": "a9f56e319fdc7bb307a33e16762c4337656b308261afd206a0d68600fe2ad6bf",
+  "method": "Paired Poisson cluster bootstrap on SIZE/DIR input groups; separate paired multinomial day bootstrap. Fixed53 Macro-F1. Describes within-corpus sampling uncertainty, not unseen-site shift."
+}

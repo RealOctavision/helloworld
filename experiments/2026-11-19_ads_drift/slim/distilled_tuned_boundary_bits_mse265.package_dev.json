@@ -1,0 +1,8 @@
+{
+  "model": "slim_distilled_tuned_boundary_bits_mse265",
+  "rows": 240000,
+  "sha256": "3b0cd850073290d4054d8c44e7815aea579d13dbc171ac525b2232da5df40ecc",
+  "bytes": 786402,
+  "acc": 0.41301666666666664,
+  "f1": 0.11232064434605021
+}

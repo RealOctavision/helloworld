@@ -1,0 +1,18 @@
+{
+  "non_oracle_predictions_unchanged_after_label_permutation": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "oracle_prediction_changes": [
+    197,
+    171
+  ]
+}

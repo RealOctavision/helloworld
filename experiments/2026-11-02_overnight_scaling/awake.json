@@ -1,0 +1,12 @@
+{
+  "pid": 83246,
+  "command": [
+    "/usr/bin/caffeinate",
+    "-i",
+    "-s",
+    "-t",
+    "24700"
+  ],
+  "deadline_utc": "2026-11-02T00:27:32Z",
+  "purpose": "User-authorized seven-hour overnight experiment; only this temporary process may be stopped at completion."
+}

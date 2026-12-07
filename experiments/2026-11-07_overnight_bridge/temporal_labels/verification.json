@@ -1,0 +1,8 @@
+{
+  "models_replayed": 72,
+  "examples_replayed": 96,
+  "metric_cells_crosschecked": 27,
+  "metric_implementation": "sklearn metrics from same predictions, including sample weights, independent of count-matrix implementation",
+  "n_training_manifests": 24,
+  "checked_utc": "2026-11-06T20:47:05.501811+00:00"
+}

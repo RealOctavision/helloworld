@@ -1,0 +1,4 @@
+﻿month,evaluation_rows,cross_label_identical30_groups,cross_label_identical30_rows,ambiguous_rows_le10_packets,empirical_unavoidable_micro_error_fraction,empirical_unavoidable_equal_class_error_fraction,explanation
+202501,14344,37,90,90,0.0029977691020635806,0.0032045861161737305,"Within this finite labeled population, identical canonical inputs force at least this error for a deterministic input-only classifier. Not a population Bayes-error estimate."
+202504,234763,130,664,658,0.0010606441389827187,0.0006985298837550405,"Within this finite labeled population, identical canonical inputs force at least this error for a deterministic input-only classifier. Not a population Bayes-error estimate."
+202505,231584,120,672,672,0.0011097485145778639,0.0009020063272612113,"Within this finite labeled population, identical canonical inputs force at least this error for a deterministic input-only classifier. Not a population Bayes-error estimate."

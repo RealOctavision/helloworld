@@ -1,0 +1,158 @@
+{
+  "bytes": 6897019,
+  "sha256": "2c3e6dbc98efe62cb8d079de74e9c98ac0ad73fbfc35e4e223a273f4f840168e",
+  "files": {
+    "code/run_ucdavis19_probe.py": {
+      "bytes": 9259,
+      "sha256": "2621dc275841b9a1615cc5ffba64037f41955b504becc8b8aef7c52ed2248cb2"
+    },
+    "expanded/30pktTCNET_256_CESNET_QUIC22_Week46_Domains.pth": {
+      "bytes": 7179018,
+      "sha256": "dc4b3333388239ac25b8c028c922965e2333cc151dd5fad951950099e86fabc4"
+    },
+    "ucdavis19_probe/clean_frozen_X_1s/head.npz": {
+      "bytes": 11091,
+      "sha256": "6cf5dcf03b06e21b03e74b90c2a98dd9be53b453c0943fdefda5708a586de571"
+    },
+    "ucdavis19_probe/clean_frozen_X_1s/metrics.json": {
+      "bytes": 4990,
+      "sha256": "c6d8384f6197d42d0ff58fabed05a9b93e5298726781311a5d48f0dc64f3246c"
+    },
+    "ucdavis19_probe/clean_frozen_X_1s/predictions.npz": {
+      "bytes": 11744,
+      "sha256": "ef6b75280952e74dd01fa093c6c5d62055202174802c94bbe65eb4011b73f277"
+    },
+    "ucdavis19_probe/clean_frozen_X_prefix/head.npz": {
+      "bytes": 11204,
+      "sha256": "93a359acd173a9139c3d8e85f70e60d2f69ec20de76733a2dfacf3440920a833"
+    },
+    "ucdavis19_probe/clean_frozen_X_prefix/metrics.json": {
+      "bytes": 4149,
+      "sha256": "1186bafc2ad8a02edf4ce77ca8b700131987e61e6459e7ee650b479a69f4017e"
+    },
+    "ucdavis19_probe/clean_frozen_X_prefix/predictions.npz": {
+      "bytes": 11737,
+      "sha256": "12417d06328e92be67cff8e0c3843209755fecd5f9b6323e34a01a5497053e61"
+    },
+    "ucdavis19_probe/clean_trainable_X_1s/head.npz": {
+      "bytes": 11351,
+      "sha256": "11aee07790f5697abb11e87704d0acc59e52b0aec8ffefa7d3a3427930cbec00"
+    },
+    "ucdavis19_probe/clean_trainable_X_1s/metrics.json": {
+      "bytes": 4926,
+      "sha256": "32f8f7428fc8a2647fc4a8b6fa346c6bf4e6d0c46d2356143e4937bced30345a"
+    },
+    "ucdavis19_probe/clean_trainable_X_1s/predictions.npz": {
+      "bytes": 11758,
+      "sha256": "6b220d6c55af2552c72c9916dfefa286e59ee44b18a061acddbf3cae132df670"
+    },
+    "ucdavis19_probe/clean_trainable_X_prefix/head.npz": {
+      "bytes": 11455,
+      "sha256": "9035d858acc263998f8717a6406cf155c4a3ffc65bdd109669559c5882e60c49"
+    },
+    "ucdavis19_probe/clean_trainable_X_prefix/metrics.json": {
+      "bytes": 4182,
+      "sha256": "d79b463f0e921150f5aa9b6f60e10f9f787ed88f7314efa1974b31653644d66e"
+    },
+    "ucdavis19_probe/clean_trainable_X_prefix/predictions.npz": {
+      "bytes": 11766,
+      "sha256": "64493133ef5f8b934418128f5d7006df8e5e7307fd861310268799fe4ddfaaff"
+    },
+    "ucdavis19_probe/plan.json": {
+      "bytes": 5492,
+      "sha256": "ca8dcea56fab85c8e2640cd8389520fecf1e6afe79bf3d53c9c225f63a686d7a"
+    },
+    "ucdavis19_probe/progress.json": {
+      "bytes": 52,
+      "sha256": "f8873ea11b664867647d45eff7ce8f21eb9dcd148af37378d56a494adb85382d"
+    },
+    "ucdavis19_probe/public_refined_X_1s/head.npz": {
+      "bytes": 24858,
+      "sha256": "13f173d0a18d0afcd0e5274fa64ab91768484929cf67ed8efa49d0d52d77bd74"
+    },
+    "ucdavis19_probe/public_refined_X_1s/metrics.json": {
+      "bytes": 4886,
+      "sha256": "ea7f48ac2394a701c295968506260169ed4dfede6628c06e050bba52796b71e1"
+    },
+    "ucdavis19_probe/public_refined_X_1s/predictions.npz": {
+      "bytes": 11529,
+      "sha256": "d010e92c6876503c8cb35da734c68e90d28da112bc4e835ab4ea6124b883ba1b"
+    },
+    "ucdavis19_probe/public_refined_X_prefix/head.npz": {
+      "bytes": 24862,
+      "sha256": "9ac7046c4ba85b2c50a79a077d9ec81e439b21f63d6bf5f0010d10dd4379e8d2"
+    },
+    "ucdavis19_probe/public_refined_X_prefix/metrics.json": {
+      "bytes": 4058,
+      "sha256": "255aa0eb65c5e5e8bcf7aea5d6c930dfb64e14aab2e779787122fa2181bd7a32"
+    },
+    "ucdavis19_probe/public_refined_X_prefix/predictions.npz": {
+      "bytes": 11588,
+      "sha256": "15404775b3d70a66b2954eaac500ea725694e51b6c5118c5bf20539d50e83675"
+    },
+    "ucdavis19_probe/raw_linear_X_1s/head.npz": {
+      "bytes": 5716,
+      "sha256": "d5995d60b693588b18669cf8e089dabecbd61443598fb873ef489b8e2f93d15d"
+    },
+    "ucdavis19_probe/raw_linear_X_1s/metrics.json": {
+      "bytes": 4955,
+      "sha256": "cfa8fc01bbddb3e1a980f8b8ed3f4e0a16a51355a069a91e4bca14f85261f0de"
+    },
+    "ucdavis19_probe/raw_linear_X_1s/predictions.npz": {
+      "bytes": 11761,
+      "sha256": "5a909dff2d076dfdc40eabf5b9a606cfcff99217672b39cd5d99de903fa1b162"
+    },
+    "ucdavis19_probe/raw_linear_X_prefix/head.npz": {
+      "bytes": 5715,
+      "sha256": "7c0c469684123a339022c21f280a762a60e02dd257d56e92ce68e19c80e6fdc6"
+    },
+    "ucdavis19_probe/raw_linear_X_prefix/metrics.json": {
+      "bytes": 4172,
+      "sha256": "256a3925cdd5d7cac346e178e5ca2e9075f5ae92734cb6c0ded8f9845f228fdd"
+    },
+    "ucdavis19_probe/raw_linear_X_prefix/predictions.npz": {
+      "bytes": 11753,
+      "sha256": "44249b220a271528a0f300e534ab2bc5a95868a105d51d7c43f08d16ad1ee42b"
+    },
+    "ucdavis19_probe/summary.json": {
+      "bytes": 61970,
+      "sha256": "5fcf90fbec183532e3f74e09bf5c84d6cc0b40691dbf0620949798187aab0956"
+    },
+    "ucdavis19_probe/teacher_1000ms_X_1s/head.npz": {
+      "bytes": 24807,
+      "sha256": "8c77c27525d710c339cc97367685d9dbaba9ef6aed10859e93f8fbde080a17d3"
+    },
+    "ucdavis19_probe/teacher_1000ms_X_1s/metrics.json": {
+      "bytes": 4916,
+      "sha256": "e1a1da324a63a7a9a34d10e1f0f723937754e539d6b2ab66f4b8ea4de88c601b"
+    },
+    "ucdavis19_probe/teacher_1000ms_X_1s/predictions.npz": {
+      "bytes": 11531,
+      "sha256": "bb5bfd3ff7b8ada6a2d350bd7045be21869a13963c4c83cf52040df3a63540d2"
+    },
+    "ucdavis19_probe/teacher_1000ms_X_prefix/head.npz": {
+      "bytes": 24651,
+      "sha256": "40523da1991d8b358226d3b8035dd8ea6030ea2b1ea70fe503d6f1f5430e8361"
+    },
+    "ucdavis19_probe/teacher_1000ms_X_prefix/metrics.json": {
+      "bytes": 4030,
+      "sha256": "debce42f1ec663a0a1bf80c3db9d6be7e71e738c5cfcc65f60d76b0a744f7fc5"
+    },
+    "ucdavis19_probe/teacher_1000ms_X_prefix/predictions.npz": {
+      "bytes": 11566,
+      "sha256": "22d2da53d896b04d50834a4a9cb9f02ec19255c67cbeccec08ba669d94964e86"
+    },
+    "ucdavis19_probe.log": {
+      "bytes": 17580,
+      "sha256": "9f8a932e712c869533b34a2b2fa6b834aa1a1ed3a68805210b28084147d62273"
+    },
+    "ucdavis19_probe_queue.json": {
+      "bytes": 58,
+      "sha256": "069746f4fc97872aa08e3bc349d3ad80f13963d18ab65b806ab8c0c5ce22dcc5"
+    },
+    "ucdavis19_public_weight_receipt.json": {
+      "bytes": 207,
+      "sha256": "f78ac6f878304d8ea624a97ff1eb09f895b23bf25c5144b0bb062eaa519d081d"
+    }
+  }
+}

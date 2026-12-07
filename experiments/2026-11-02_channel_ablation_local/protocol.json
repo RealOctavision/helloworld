@@ -1,0 +1,103 @@
+{
+  "created_utc": "2026-11-02T08:14:50.325721+00:00",
+  "purpose": "Matched leave-one-channel-out student CE retraining",
+  "source_experiment": "~/Dev/캡스톤디자인/experiments/2026-11-02_student_followup",
+  "source_hashes": {
+    "protocol.json": "178d1f01da0ab1f417a17307719f6dd8cbe2dbef4476eb978b8fa4f35cae6a41",
+    "followup_models.py": "5b26d7fb7fb2c64b46cdfc2c9f72aaade7f62269c8e25fb8b0e3c2f687a1d9e8",
+    "campaign.py": "85f46db86330c201d761536b856355d4f25aeaabf96975438eb711880ecc1bc4",
+    "inputs/google_only20_s201.npz": "40206da890ca3fec48de1078d30b05fb7dfa0be6657415e7eb12e9cf16632630",
+    "inputs/google_only20_s202.npz": "e76978b43fd5dad105e711c593a987c93ba6f73f558fa31e942fbde03617a1f2",
+    "inputs/google_only20_s203.npz": "6f7fe9ba53e0c79e18548b4344b7891268001c66ff413c544984e294961edbfa",
+    "inputs/google_only20_s204.npz": "51ef25c86a3b00e56bc6279eed4526a32da66034063e993e476a648b60857b2d",
+    "inputs/google_only20_s205.npz": "642de16e8dfe580cfda4555b4045c676e654171df6a90876d62634d335066c08",
+    "inputs/google_only20_validation.npz": "def310a364ada3a558910706a33279bd7a4f5aa4040f3943c850b59930d5df61"
+  },
+  "runner_sha256": "54f586783a72ce9d871e7742584f627288b9e79b13b883ef5d52d80093711273",
+  "classes": [
+    "google-www",
+    "google-play",
+    "google-services",
+    "google-gstatic",
+    "google-usercontent",
+    "google-authentication",
+    "google-fonts",
+    "google-drive",
+    "google-docs",
+    "google-photos",
+    "google-translate",
+    "youtube",
+    "google-hangouts",
+    "google-ads",
+    "google-safebrowsing",
+    "google-recaptcha",
+    "google-imasdk",
+    "google-calendar",
+    "google-autofill",
+    "firebase-crashlytics"
+  ],
+  "seeds": [
+    201,
+    202,
+    203,
+    204,
+    205
+  ],
+  "variants": {
+    "full": null,
+    "no_ipt": 0,
+    "no_dir": 1,
+    "no_size": 2
+  },
+  "training_month": "202501",
+  "validation_month": "202502",
+  "evaluation_months": [
+    "202501",
+    "202504",
+    "202505"
+  ],
+  "evaluation_selection": false,
+  "schedule": {
+    "batch_size": 128,
+    "requested_epochs": 50,
+    "updates_per_full_pass": 32,
+    "total_updates": 1600,
+    "warmup_updates": 160,
+    "match_updates": false,
+    "reference_batch_size": 128,
+    "reference_epochs": 50,
+    "maximum_passes": 50
+  },
+  "training": {
+    "device": "mps",
+    "precision": "FP32",
+    "tf32": false,
+    "optimizer": "AdamW",
+    "lr": 0.003,
+    "weight_decay": 0.0001,
+    "warmup_epochs": 5,
+    "checkpoint": "February natural Macro-F1, lower ground-truth CE, earlier completed epoch/pass",
+    "schedule": "linear warmup then cosine; matched-update runs fix both total and warmup updates to batch128 reference",
+    "shuffle": "seed*100000+zero_based_pass",
+    "initial_seed": "seed+10000",
+    "training_seed": "seed+30000"
+  },
+  "train_rows_per_seed": 4000,
+  "original_training_device": "cuda",
+  "torch_version": "2.14.0",
+  "host": "macOS-27.0.1-arm64-arm-64bit",
+  "cpu_threads": 1,
+  "channel_order": [
+    "IPT",
+    "DIR",
+    "SIZE"
+  ],
+  "ablation": "Zero one normalized input channel during both training and evaluation; retain original packet occupancy mask",
+  "limits": [
+    "Local MPS vs previous CUDA is not bitwise equivalent",
+    "Five fixed seeds, one Google20 cohort, 200/class January training only",
+    "April/May already inspected in previous experiments; not fresh blind tests",
+    "Fixed occupancy mask retains packet count when DIR is excluded",
+    "This is retrained baseline CE, not a Q1/hybrid/KD/teacher ablation"
+  ]
+}

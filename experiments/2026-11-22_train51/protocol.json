@@ -1,0 +1,43 @@
+{
+  "target": "51-class Macro-F1 >= 0.95 on the original main test; report both error directions and separate confirmation cohort",
+  "seeds": [
+    815,
+    816,
+    817
+  ],
+  "training_targets": "50 named services in their original order plus other=50; source label IDs 0,51,52 merge before any loss, sampling, calibration, reference counts or evaluation",
+  "training_start": "public packet backbone as in comparison; no previous 53-class project weights or scores serve as training input",
+  "cnn": {
+    "head_hidden": 2048,
+    "base_steps": 48000,
+    "batch_size": 128,
+    "base_sampling": "uniform over 51 labels",
+    "joint_steps": 16000,
+    "joint_sampling": "sqrt of merged population prior"
+  },
+  "tree": {
+    "rows": 4734409,
+    "rounds": 400,
+    "depth": 9,
+    "objective": "51-way multiclass",
+    "weight": 0.25,
+    "shared_across_seeds": true,
+    "backend": "shared Colab L4 tree; 51 per-flow margins used identically on all three seeds"
+  },
+  "reranking": "51 new one-versus-rest experts; fit a candidate ranker on train-only pattern frequencies; optimize choice on 240000 development flows with the inherited 24-rule grid",
+  "primary_comparison": "pair each training seed with the archived wide-head 53-prediction model of the same seed recoded to 51 labels. Report the arithmetic mean over seeds; no ensemble",
+  "main_rows": 2371448,
+  "confirmation_rows": 556687,
+  "comparison_partitions": "same twelve months and source network; historical test sets already examined",
+  "other_as_service": "among actual other flows, the number and proportion predicted as any named service",
+  "service_as_other": "among actual named-service flows, the number and proportion predicted other",
+  "uncertainty": "1000 paired collection-day bootstrap resamples, identical draws for both models and the three seeds",
+  "source_rows_validation": "the original train IDs have zero overlap with main or confirmation IDs",
+  "execution": {
+    "815": "local Mac GPU",
+    "816": "one Colab L4",
+    "817": "same Colab L4",
+    "initialization": "original public CESNET initialization, verified SHA-256 in Colab",
+    "export": "public-row scores/predictions and aggregate metrics only; weights remain on the originating system"
+  }
+}

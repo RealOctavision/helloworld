@@ -1,0 +1,17 @@
+{
+  "binding": {
+    "parent_train_sha256": "9c08d4f5dcc89e8994d0aba936118f5971971753e4bf0db5b3275c8983104710",
+    "parent_targets_sha256": "b7ff65a900d36437725e7be9e02dbfab9c9912aed911ca48373e9e5ebd29b127",
+    "seed": 42,
+    "budget": 200,
+    "unique_inputs_per_class": 800,
+    "source_sha256": "3f66ed386b93b1fd333c6dd4924bd9505b99c4f8c4633089603f4f448bd18624"
+  },
+  "train_sha256": "347f07134a66b2b2135adbf8532b2870a9f32735806fcc20c05ae76909fa771f",
+  "targets_sha256": "d51342a2283e9223cadff9fee7331ab5c61022ea8933799ef569a663b18b81ba",
+  "occurrences": 9600,
+  "unique_inputs": 4800,
+  "unique_manual_inputs": 960,
+  "unique_teacher_labelled_inputs": 3840,
+  "teacher_labelled_occurrences": 8640
+}

@@ -1,0 +1,492 @@
+{
+  "orig": {
+    "100": {
+      "months": {
+        "202406": {
+          "largest": 0.8919413451812845,
+          "fixed_disagreement": 0.8919413451812845,
+          "learned_disagreement": 0.8935050266947371,
+          "learned_final": 0.8807067274577327,
+          "learned_final_status": 0.7511615136061964,
+          "learned_pair": 0.7453848738712362,
+          "signed_gain": 1.1389419014617537
+        },
+        "202407": {
+          "largest": 1.0587673604281955,
+          "fixed_disagreement": 0.9186567271502056,
+          "learned_disagreement": 1.2114877963923443,
+          "learned_final": 1.1500358126062225,
+          "learned_final_status": 1.2071476361468547,
+          "learned_pair": 1.2036823935869296,
+          "signed_gain": 1.3281853004622883
+        },
+        "202408": {
+          "largest": 1.309849881908548,
+          "fixed_disagreement": 0.9645592295529691,
+          "learned_disagreement": 1.138470873801397,
+          "learned_final": 1.1447606716741026,
+          "learned_final_status": 1.0126569437876656,
+          "learned_pair": 1.0051596958776312,
+          "signed_gain": 1.3865970060581978
+        },
+        "202409": {
+          "largest": 1.2317793938807144,
+          "fixed_disagreement": 1.1764835581981206,
+          "learned_disagreement": 1.2244533386890817,
+          "learned_final": 1.1898169549198898,
+          "learned_final_status": 1.141735531323817,
+          "learned_pair": 1.1431834868173387,
+          "signed_gain": 1.5930819057243886
+        },
+        "202410": {
+          "largest": 0.9955646858217514,
+          "fixed_disagreement": 1.0961143509975604,
+          "learned_disagreement": 1.0249357652271731,
+          "learned_final": 0.9907470690694068,
+          "learned_final_status": 0.9962641877538695,
+          "learned_pair": 0.9958060853168483,
+          "signed_gain": 0.9979458469524017
+        },
+        "202411": {
+          "largest": 1.1450672699165276,
+          "fixed_disagreement": 1.0820464594532013,
+          "learned_disagreement": 1.120458154740384,
+          "learned_final": 1.0152408741851426,
+          "learned_final_status": 1.0783137230254702,
+          "learned_pair": 1.0777553011205145,
+          "signed_gain": 1.0887015300890914
+        },
+        "202412": {
+          "largest": 0.653435352574826,
+          "fixed_disagreement": 0.657273757010291,
+          "learned_disagreement": 0.533889487982727,
+          "learned_final": 0.6134435388673826,
+          "learned_final_status": 0.5251912068298492,
+          "learned_pair": 0.5246025092137588,
+          "signed_gain": 0.8068539301497165
+        },
+        "202501": {
+          "largest": 1.2883377238450635,
+          "fixed_disagreement": 1.3017850705473553,
+          "learned_disagreement": 1.2289632315576282,
+          "learned_final": 1.2602819275988861,
+          "learned_final_status": 1.1147614570528703,
+          "learned_pair": 1.1131967693566822,
+          "signed_gain": 1.1490061603156188
+        },
+        "202502": {
+          "largest": 0.9833072863162097,
+          "fixed_disagreement": 0.848000010521349,
+          "learned_disagreement": 0.7923421515832634,
+          "learned_final": 0.9227932339866908,
+          "learned_final_status": 0.757261316170231,
+          "learned_pair": 0.758679311676951,
+          "signed_gain": 0.9303597794710793
+        },
+        "202503": {
+          "largest": 0.9925301166020539,
+          "fixed_disagreement": 1.0469081616145,
+          "learned_disagreement": 0.9718914383119176,
+          "learned_final": 0.853476478376114,
+          "learned_final_status": 0.9055883161708131,
+          "learned_pair": 0.9047030945720058,
+          "signed_gain": 0.9103638037137243
+        },
+        "202504": {
+          "largest": 0.9949039839164368,
+          "fixed_disagreement": 0.9949039839164368,
+          "learned_disagreement": 0.9624393746639491,
+          "learned_final": 0.991191298491766,
+          "learned_final_status": 0.9477560593770029,
+          "learned_pair": 0.9486973575625208,
+          "signed_gain": 0.9556004422928258
+        },
+        "202505": {
+          "largest": 1.2288730717317877,
+          "fixed_disagreement": 1.2288730717317877,
+          "learned_disagreement": 1.2023222862341734,
+          "learned_final": 1.2190904622856,
+          "learned_final_status": 1.1849712671973593,
+          "learned_pair": 1.1846917488412259,
+          "signed_gain": 1.377406960063638
+        }
+      },
+      "monthly_mean": {
+        "largest": 1.0645297893436168,
+        "fixed_disagreement": 1.017295477156255,
+        "learned_disagreement": 1.0254299104898978,
+        "learned_final": 1.0192987541265779,
+        "learned_final_status": 0.9685674298701666,
+        "learned_pair": 0.9671285523178037,
+        "signed_gain": 1.1385870472295603
+      }
+    },
+    "500": {
+      "months": {
+        "202406": {
+          "largest": 0.6673263634724862,
+          "fixed_disagreement": 0.5513807274467135,
+          "learned_disagreement": 0.6073235609663638,
+          "learned_final": 0.6038040503735339,
+          "learned_final_status": 0.4638438566456392,
+          "learned_pair": 0.4628809042113374,
+          "signed_gain": 0.9209338761907669
+        },
+        "202407": {
+          "largest": 0.6786386684050432,
+          "fixed_disagreement": 0.5948214016530781,
+          "learned_disagreement": 0.6855309241208621,
+          "learned_final": 0.7429276875315383,
+          "learned_final_status": 0.8699142473922261,
+          "learned_pair": 0.8663832355462301,
+          "signed_gain": 1.2224810934559904
+        },
+        "202408": {
+          "largest": 0.6712559433255351,
+          "fixed_disagreement": 0.5898130843436068,
+          "learned_disagreement": 0.6592786873481822,
+          "learned_final": 0.6567842027666368,
+          "learned_final_status": 0.5287004088956353,
+          "learned_pair": 0.5235626480313836,
+          "signed_gain": 0.9985730132208505
+        },
+        "202409": {
+          "largest": 0.9459806669308444,
+          "fixed_disagreement": 0.7912733533715087,
+          "learned_disagreement": 0.819481965212478,
+          "learned_final": 0.7959167185427934,
+          "learned_final_status": 0.7577580167991467,
+          "learned_pair": 0.7578543409204146,
+          "signed_gain": 1.1445374091465381
+        },
+        "202410": {
+          "largest": 0.7968000554569311,
+          "fixed_disagreement": 0.6665534880456458,
+          "learned_disagreement": 0.7246593344694626,
+          "learned_final": 0.734594284689744,
+          "learned_final_status": 0.7718483390427217,
+          "learned_pair": 0.7705790555128964,
+          "signed_gain": 0.9069110039875139
+        },
+        "202411": {
+          "largest": 0.8484073471996684,
+          "fixed_disagreement": 0.8532588716896646,
+          "learned_disagreement": 0.920180068952065,
+          "learned_final": 0.7853223026333442,
+          "learned_final_status": 0.8276702076470174,
+          "learned_pair": 0.8263761505425963,
+          "signed_gain": 1.0398762146619736
+        },
+        "202412": {
+          "largest": 0.5718377731920915,
+          "fixed_disagreement": 0.46425099254921526,
+          "learned_disagreement": 0.3975176468190781,
+          "learned_final": 0.3965233945501708,
+          "learned_final_status": 0.35075078151034533,
+          "learned_pair": 0.3471792557031869,
+          "signed_gain": 0.6265288846011623
+        },
+        "202501": {
+          "largest": 1.0826684679622938,
+          "fixed_disagreement": 0.9439196689833058,
+          "learned_disagreement": 0.9841678567892366,
+          "learned_final": 0.8112442710069157,
+          "learned_final_status": 0.770964282991642,
+          "learned_pair": 0.768338634001841,
+          "signed_gain": 1.098479690803864
+        },
+        "202502": {
+          "largest": 0.6793684688320916,
+          "fixed_disagreement": 0.4055188294109314,
+          "learned_disagreement": 0.5282715100521527,
+          "learned_final": 0.5825356041802648,
+          "learned_final_status": 0.519009001447898,
+          "learned_pair": 0.5169959067073348,
+          "signed_gain": 1.1089793744818965
+        },
+        "202503": {
+          "largest": 0.7860776769162474,
+          "fixed_disagreement": 0.6244562356027836,
+          "learned_disagreement": 0.6703054458757071,
+          "learned_final": 0.603820777846769,
+          "learned_final_status": 0.6045319441244861,
+          "learned_pair": 0.6010190353548766,
+          "signed_gain": 0.7535304732087978
+        },
+        "202504": {
+          "largest": 0.945995565480344,
+          "fixed_disagreement": 0.7918036349577633,
+          "learned_disagreement": 0.7830027240109075,
+          "learned_final": 0.8796443453745973,
+          "learned_final_status": 0.8067625842921398,
+          "learned_pair": 0.805426705164682,
+          "signed_gain": 0.8653369768419185
+        },
+        "202505": {
+          "largest": 1.0821286716055623,
+          "fixed_disagreement": 1.0194666817166371,
+          "learned_disagreement": 0.9218083693820518,
+          "learned_final": 1.0167037394886824,
+          "learned_final_status": 0.8860007316293901,
+          "learned_pair": 0.8821252598548942,
+          "signed_gain": 1.2172869354533664
+        }
+      },
+      "monthly_mean": {
+        "largest": 0.8130404723982615,
+        "fixed_disagreement": 0.6913764141475712,
+        "learned_disagreement": 0.7251273411665456,
+        "learned_final": 0.7174851149154158,
+        "learned_final_status": 0.6798128668681906,
+        "learned_pair": 0.6773934276293061,
+        "signed_gain": 0.9919545788378866
+      }
+    }
+  },
+  "results": {
+    "100": {
+      "months": {
+        "202503": {
+          "largest": 3.6044950095405244,
+          "fixed_disagreement": 3.6938869706503525,
+          "learned_disagreement": 3.711511778572742,
+          "learned_final": 3.296755386217532,
+          "learned_final_status": 3.4666410298029873,
+          "learned_pair": 3.4687739835845806,
+          "signed_gain": 3.611049392696628
+        },
+        "202504": {
+          "largest": 3.5685737867199787,
+          "fixed_disagreement": 3.8180333372827415,
+          "learned_disagreement": 3.7475819550148763,
+          "learned_final": 3.2491773798910386,
+          "learned_final_status": 3.4651787245719476,
+          "learned_pair": 3.4662773488472336,
+          "signed_gain": 3.9739451243939383
+        },
+        "202505": {
+          "largest": 4.0463831953295575,
+          "fixed_disagreement": 4.2248928873895,
+          "learned_disagreement": 4.199904516282185,
+          "learned_final": 3.751782478501419,
+          "learned_final_status": 3.9552756014834447,
+          "learned_pair": 3.96494593021793,
+          "signed_gain": 4.559144470698737
+        }
+      },
+      "monthly_mean": {
+        "largest": 3.73981733053002,
+        "fixed_disagreement": 3.912271065107531,
+        "learned_disagreement": 3.886332749956601,
+        "learned_final": 3.4325717482033298,
+        "learned_final_status": 3.6290317852861267,
+        "learned_pair": 3.633332420883248,
+        "signed_gain": 4.048046329263101
+      }
+    },
+    "500": {
+      "months": {
+        "202503": {
+          "largest": 2.839807438768535,
+          "fixed_disagreement": 2.882930046778956,
+          "learned_disagreement": 2.92527526391588,
+          "learned_final": 2.3465787637116255,
+          "learned_final_status": 2.4411552870096336,
+          "learned_pair": 2.444908536251186,
+          "signed_gain": 2.7551434937813952
+        },
+        "202504": {
+          "largest": 3.0884841205608193,
+          "fixed_disagreement": 2.9832704561397514,
+          "learned_disagreement": 3.064001952511559,
+          "learned_final": 2.3430956764546984,
+          "learned_final_status": 2.4371423590554753,
+          "learned_pair": 2.444861919420979,
+          "signed_gain": 2.6274336445370317
+        },
+        "202505": {
+          "largest": 3.3189600932841556,
+          "fixed_disagreement": 3.3767587838288105,
+          "learned_disagreement": 3.303053498636497,
+          "learned_final": 2.2915605900154388,
+          "learned_final_status": 2.4207701845416243,
+          "learned_pair": 2.454323778155268,
+          "signed_gain": 2.787666766244161
+        }
+      },
+      "monthly_mean": {
+        "largest": 3.0824172175378366,
+        "fixed_disagreement": 3.080986428915839,
+        "learned_disagreement": 3.097443571687979,
+        "learned_final": 2.327078343393921,
+        "learned_final_status": 2.433022610202244,
+        "learned_pair": 2.448031411275811,
+        "signed_gain": 2.723414634854196
+      }
+    }
+  },
+  "results_s9512": {
+    "100": {
+      "months": {
+        "202503": {
+          "largest": 3.5825547508186433,
+          "fixed_disagreement": 3.6554123655121025,
+          "learned_disagreement": 3.6800574699314894,
+          "learned_final": 3.2095500340216607,
+          "learned_final_status": 3.3623464830139165,
+          "learned_pair": 3.3696419680039225,
+          "signed_gain": 3.957729072929356
+        },
+        "202504": {
+          "largest": 3.4629556071948078,
+          "fixed_disagreement": 3.4701140934448618,
+          "learned_disagreement": 3.532179070003776,
+          "learned_final": 3.1546756480097655,
+          "learned_final_status": 3.339419758645276,
+          "learned_pair": 3.3586093120372986,
+          "signed_gain": 3.902235220241553
+        },
+        "202505": {
+          "largest": 4.0827206904592,
+          "fixed_disagreement": 4.159902520436907,
+          "learned_disagreement": 4.303756183734665,
+          "learned_final": 3.7419399930810497,
+          "learned_final_status": 3.990946693299224,
+          "learned_pair": 4.006117974578039,
+          "signed_gain": 4.553606378216769
+        }
+      },
+      "monthly_mean": {
+        "largest": 3.709410349490884,
+        "fixed_disagreement": 3.7618096597979567,
+        "learned_disagreement": 3.83866424122331,
+        "learned_final": 3.3687218917041584,
+        "learned_final_status": 3.564237644986139,
+        "learned_pair": 3.5781230848730865,
+        "signed_gain": 4.137856890462559
+      }
+    },
+    "500": {
+      "months": {
+        "202503": {
+          "largest": 2.7399168090221395,
+          "fixed_disagreement": 2.8625950819594577,
+          "learned_disagreement": 2.8688589313589437,
+          "learned_final": 2.2291428024135738,
+          "learned_final_status": 2.287974662406147,
+          "learned_pair": 2.310609439998564,
+          "signed_gain": 2.6628464517968773
+        },
+        "202504": {
+          "largest": 2.96349571585494,
+          "fixed_disagreement": 2.8264235107762663,
+          "learned_disagreement": 2.8862604874220397,
+          "learned_final": 2.209554169313539,
+          "learned_final_status": 2.3391415513132303,
+          "learned_pair": 2.3610510724319234,
+          "signed_gain": 2.8397738264475474
+        },
+        "202505": {
+          "largest": 3.3931407589590417,
+          "fixed_disagreement": 3.446455862796017,
+          "learned_disagreement": 3.402400102898923,
+          "learned_final": 2.283316692642026,
+          "learned_final_status": 2.382146440930101,
+          "learned_pair": 2.4635802713684694,
+          "signed_gain": 2.835777734829604
+        }
+      },
+      "monthly_mean": {
+        "largest": 3.032184427945374,
+        "fixed_disagreement": 3.045158151843914,
+        "learned_disagreement": 3.0525065072266355,
+        "learned_final": 2.2406712214563798,
+        "learned_final_status": 2.3364208848831596,
+        "learned_pair": 2.3784135945996523,
+        "signed_gain": 2.7794660043580097
+      }
+    }
+  },
+  "results_s9513": {
+    "100": {
+      "months": {
+        "202503": {
+          "largest": 3.018848041523002,
+          "fixed_disagreement": 3.0921545897910203,
+          "learned_disagreement": 3.1043807690905645,
+          "learned_final": 2.6861153333775176,
+          "learned_final_status": 2.8512377098241695,
+          "learned_pair": 2.853608186267513,
+          "signed_gain": 3.391033996875512
+        },
+        "202504": {
+          "largest": 3.0452139221801615,
+          "fixed_disagreement": 3.259603996099743,
+          "learned_disagreement": 3.1795483609610966,
+          "learned_final": 2.763794740129252,
+          "learned_final_status": 2.967857863839119,
+          "learned_pair": 2.9793115005252186,
+          "signed_gain": 3.599085771250718
+        },
+        "202505": {
+          "largest": 3.584913715657392,
+          "fixed_disagreement": 3.693806280007059,
+          "learned_disagreement": 3.7760500120367912,
+          "learned_final": 3.3984619857081757,
+          "learned_final_status": 3.527106685174459,
+          "learned_pair": 3.5354153536179096,
+          "signed_gain": 4.02203175438632
+        }
+      },
+      "monthly_mean": {
+        "largest": 3.2163252264535185,
+        "fixed_disagreement": 3.3485216219659413,
+        "learned_disagreement": 3.3533263806961506,
+        "learned_final": 2.9494573530716486,
+        "learned_final_status": 3.115400752945916,
+        "learned_pair": 3.1227783468035475,
+        "signed_gain": 3.67071717417085
+      }
+    },
+    "500": {
+      "months": {
+        "202503": {
+          "largest": 2.279701034986954,
+          "fixed_disagreement": 2.3783930514918388,
+          "learned_disagreement": 2.391784731566071,
+          "learned_final": 1.8074287521621668,
+          "learned_final_status": 1.8842231744263813,
+          "learned_pair": 1.8872438775226685,
+          "signed_gain": 2.2096673751188898
+        },
+        "202504": {
+          "largest": 2.569908006514088,
+          "fixed_disagreement": 2.51939359266537,
+          "learned_disagreement": 2.573251049095236,
+          "learned_final": 1.9896929087772244,
+          "learned_final_status": 2.046252816503497,
+          "learned_pair": 2.0555302969398075,
+          "signed_gain": 2.494581312599592
+        },
+        "202505": {
+          "largest": 2.9611616338775337,
+          "fixed_disagreement": 3.0196634836637073,
+          "learned_disagreement": 2.9780432142778905,
+          "learned_final": 2.031396276923997,
+          "learned_final_status": 2.1268719408490946,
+          "learned_pair": 2.153774517295414,
+          "signed_gain": 2.4741692130354713
+        }
+      },
+      "monthly_mean": {
+        "largest": 2.603590225126192,
+        "fixed_disagreement": 2.6391500426069725,
+        "learned_disagreement": 2.6476929983130657,
+        "learned_final": 1.9428393126211294,
+        "learned_final_status": 2.019115977259658,
+        "learned_pair": 2.03218289725263,
+        "signed_gain": 2.3928059669179844
+      }
+    }
+  }
+}

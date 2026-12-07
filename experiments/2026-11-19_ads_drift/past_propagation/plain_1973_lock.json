@@ -1,0 +1,14 @@
+{
+  "natural_supervised": 0.5,
+  "natural_pseudo": 0.5,
+  "natural_diffuse": 0.5,
+  "natural_conditional": 0.5,
+  "predicted_quota_supervised": 0.5,
+  "predicted_quota_pseudo": 0.5,
+  "predicted_quota_diffuse": 0.5,
+  "predicted_quota_conditional": 0.5,
+  "uncertain_supervised": 0.5,
+  "uncertain_pseudo": 0.9,
+  "uncertain_diffuse": 0.5,
+  "uncertain_conditional": 0.9
+}

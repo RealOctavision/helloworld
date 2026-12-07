@@ -1,0 +1,45 @@
+{
+  "configs": [
+    {
+      "name": "P_domain_public",
+      "objective": "domain",
+      "init": "public",
+      "seed": 42,
+      "epochs": 10,
+      "batch": 512,
+      "lr": 0.001,
+      "tap": "pooled"
+    },
+    {
+      "name": "P_domain_random",
+      "objective": "domain",
+      "init": "random",
+      "seed": 42,
+      "epochs": 10,
+      "batch": 512,
+      "lr": 0.001,
+      "tap": "pooled"
+    },
+    {
+      "name": "P_masked_public",
+      "objective": "masked",
+      "init": "public",
+      "seed": 42,
+      "epochs": 10,
+      "batch": 512,
+      "lr": 0.001,
+      "tap": "pooled"
+    },
+    {
+      "name": "P_masked_random",
+      "objective": "masked",
+      "init": "random",
+      "seed": 42,
+      "epochs": 10,
+      "batch": 512,
+      "lr": 0.001,
+      "tap": "pooled"
+    }
+  ],
+  "selection": "Historical validation objective only; downstream February used only for transfer"
+}

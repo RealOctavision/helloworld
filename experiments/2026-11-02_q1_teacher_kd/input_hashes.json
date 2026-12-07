@@ -1,0 +1,16 @@
+{
+  "campaign.py": "350cfe8ca3e75e39051438f17941c26b5763ade1f698ce276fa172c694b7a956",
+  "models.py": "a656a95dd2ca08c39ba6921c40dd79874b2cd1ba5c78847a4a1e61cd5b993979",
+  "student_base.py": "5b26d7fb7fb2c64b46cdfc2c9f72aaade7f62269c8e25fb8b0e3c2f687a1d9e8",
+  "protocol.json": "a9261dd0c9616803b4c8aced89aaf40fdf13a5f201be22a786fba73ec6089699",
+  "preparation_verification.json": "70b7bd4a6cfef951eebabc7c88f17257eabf27f1dcaacfb5b4508d3884ca6f1c",
+  "inputs/google_only20_pool.npz": "58ab165e8af1b5eebb7a73dcdf02d5f04766a0bb2a77cca32c6f793f4b649292",
+  "inputs/google_only20_validation.npz": "def310a364ada3a558910706a33279bd7a4f5aa4040f3943c850b59930d5df61",
+  "inputs/index.json": "2d73e3b4c17abf733d65f6fd4868e3282b1de69474c0cb454c71399c59109544",
+  "inputs/selections.npz": "e86f33194d01726c888114616dbae78de884c89e52d8ff57193896623c4db433",
+  "initial_states/2825ac22d5e4891feb173987bb4c8757e6cc66b7a0d4ebddab9c7c1e60523621.pt": "d99d1297054fd7bec85a98ec700e9f3bff31487ac8402e03c9ddc855aee1bed0",
+  "initial_states/5a94d91a7668084cea3c315a17cbe55c779951a8bc2e774eda727c962f06dd49.pt": "624fdb721d3dc3ddf5c58aa1e4addd1fe047c022f3001c03747eb4a494f5bc27",
+  "initial_states/b68fc1dfca26290eb9fbdc88bc4fbd7b2cab4ff2b7ff70ae861a3ff9ae2a5a68.pt": "659db9111fbe81c59597b44a1c358346d544edee5026ea2e5c783255b73a7e72",
+  "initial_states/fed2692f6124da56a9d51b74bb57d100c3dbc842a98f4fde2f4db2561a91a25f.pt": "389f21a47a2ced15efc2daf0499a7077e1645146fe1e4684ce26f4fbd0ea21b1",
+  "initial_states/index.json": "76536cfffee5bd83fae17f164669ba4a755c6cab093d8b6379145854c75e71f8"
+}

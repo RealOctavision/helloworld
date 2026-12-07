@@ -1,0 +1,34 @@
+{
+  "hardware": "arm64",
+  "threads": 2,
+  "latency": {
+    "1": {
+      "accurate": {
+        "median_ms": 0.4377705,
+        "p95_ms": 0.52256875,
+        "flows_per_second": 2284.301934461093,
+        "rounds": 120
+      },
+      "distilled": {
+        "median_ms": 0.4982085,
+        "p95_ms": 0.5835899,
+        "flows_per_second": 2007.1917681051207,
+        "rounds": 120
+      }
+    },
+    "128": {
+      "accurate": {
+        "median_ms": 11.6346045,
+        "p95_ms": 11.9247061,
+        "flows_per_second": 11001.663185027046,
+        "rounds": 50
+      },
+      "distilled": {
+        "median_ms": 11.756062,
+        "p95_ms": 12.01584405,
+        "flows_per_second": 10887.999740049007,
+        "rounds": 50
+      }
+    }
+  }
+}

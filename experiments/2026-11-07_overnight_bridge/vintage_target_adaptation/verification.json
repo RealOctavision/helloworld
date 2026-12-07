@@ -1,0 +1,23 @@
+{
+  "utc": "2026-11-07T00:41:47.773774+00:00",
+  "paid_and_target_labels_exact_string_crosswalk": true,
+  "frozen_fit_before_test_preparation": true,
+  "fully_disjoint_same_release_ids": true,
+  "frozen_fit_before_all_test_labels": true,
+  "all_seed_rule_metric_cells": 80,
+  "metric_absolute_max_error": 8.104628079763643e-15,
+  "nobroadcaster_20_outputs": true,
+  "distinct_target_APP_tags": 104,
+  "acq_referenced_tags_without_domain_mapping": [
+    "default-background"
+  ],
+  "target_outscope_most_common": {
+    "default-background": 4248,
+    "google-background": 4083,
+    "facebook-graph": 3353,
+    "facebook-media": 3029,
+    "dns-doh": 2459,
+    "facebook-web": 2339
+  },
+  "raw_input_range_body_bytes": 801526917
+}

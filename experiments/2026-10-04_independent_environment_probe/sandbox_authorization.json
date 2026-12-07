@@ -1,0 +1,10 @@
+{
+  "accepted": true,
+  "scope": "N_preflight_8",
+  "design_sha256": "5dbe7675f79fa919ac3482b98d2464a46f39eb5d96917eabb19d5969077c7aac",
+  "smoke_receipt_path": "/content/quic_independent_probe_20261004/sandbox_cdp_smoke_v2/sandbox_cdp_smoke.json",
+  "smoke_receipt_sha256": "781a79d876d44f3882b7611f00e563eb8532b4ff857e7d8b1b8b3566fd553118",
+  "reviewed_utc": "2026-10-03T19:27:25.394325+00:00",
+  "basis": "Actual chrome://sandbox complete page reports Namespace/PID/Network namespaces Yes and Seccomp-BPF Yes, TSYNC Yes; uid/euid65534, Browser.close normalexit0, no sandbox-disablingflags. Broker YamaYes, non-brokerNo retained verbatim.",
+  "not_user_permission_gate": "Technical readiness review within authorized experiment scope; no permission expansion."
+}

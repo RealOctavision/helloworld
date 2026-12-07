@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "formal_fits": 0,
+  "local_scope": "32-example isolated contract checks only, no fit/epochs or production checkpoint",
+  "parameters_teacher": 695593,
+  "parameters_student": 32956,
+  "student_initial_sha256": "5a94d91a7668084cea3c315a17cbe55c779951a8bc2e774eda727c962f06dd49",
+  "checks": [
+    "same CE/KD initial state",
+    "shared jitter values and mask",
+    "independent RNG stream",
+    "jitter resume state",
+    "alpha0 loss and optimizer-step equivalence",
+    "weighted KL normalization",
+    "teacher gradient detached in KD",
+    "teacher BN statistics fixed",
+    "finite teacher forward/backward"
+  ]
+}

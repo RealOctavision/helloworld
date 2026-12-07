@@ -1,0 +1,21 @@
+{
+  "spec_files_sha256": {
+    "PROTOCOL.md": "d31d066de0bf6f27d73b568f6161de39661a80068f0f587cc3ac37cdbdba6d63",
+    "factor_model.py": "4e33783a451bef37bd7e1dc6700835288ec1b5d3e500f9422b589ae9ea43e4ef",
+    "fit.py": "460bed687c85f30de68fe15b43b8181e8a0b54d8e79f4aaac5d086c373cd6395"
+  },
+  "frozen_utc": "2026-11-06T14:35:09Z",
+  "arms": [
+    "D0",
+    "D_CE",
+    "D_KD"
+  ],
+  "primary": "D_KD",
+  "seed_order": [
+    201,
+    202,
+    203,
+    204,
+    205
+  ]
+}

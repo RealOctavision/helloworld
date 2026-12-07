@@ -1,0 +1,98 @@
+{
+  "bytes": 64868936,
+  "sha256": "2badee63a633833c3b0c50297fd031cefb325bdba17ca765330a223f52f01849",
+  "files": {
+    "code/run_deadline_frozen_native256.py": {
+      "bytes": 14574,
+      "sha256": "3372b262e842e9fdcaed9dd9aac9207d796155e45631ab0defd9e1166a045c4b"
+    },
+    "deadline_frozen_native256/202503_predictions.npz": {
+      "bytes": 14291905,
+      "sha256": "c41570aa6b8ba021f7931413a96720fc7b9343dec465d83af98a495c3f69b23d"
+    },
+    "deadline_frozen_native256/202504_predictions.npz": {
+      "bytes": 14589596,
+      "sha256": "52ef1c8ff0f3aa3f129cdb492132e44c24e7a6082ba3d16971c05a51ebddd9dc"
+    },
+    "deadline_frozen_native256/202505_predictions.npz": {
+      "bytes": 14699163,
+      "sha256": "8f448dc49ffc55768ac6ea661f4c6b1d81f25b1c49e20e0dce74d0816e5c9b21"
+    },
+    "deadline_frozen_native256/QUIC22_Week47_predictions.npz": {
+      "bytes": 17176452,
+      "sha256": "511fcf2d8d5625c5a21a964e24545455095087fb273c69143ded98e0cb39fd9b"
+    },
+    "deadline_frozen_native256/best.pt": {
+      "bytes": 4112420,
+      "sha256": "6aabece3840e2ab41b6e72b0176682c84e78e36ab40a811cc5e1bd00c153e50b"
+    },
+    "deadline_frozen_native256/calibration.json": {
+      "bytes": 272,
+      "sha256": "9a7b562aa11e7ba64c363f196702dd31c6382d4e14c5033a122b82cb424de139"
+    },
+    "deadline_frozen_native256/config.json": {
+      "bytes": 181,
+      "sha256": "51c9948e827594e8b5f1519236df609ec71cb644693a0018d38c5b22d850b971"
+    },
+    "deadline_frozen_native256/export_recovery.json": {
+      "bytes": 561,
+      "sha256": "189ab491e23c6a7aa9c11bfd6e1f44adf34114b764a3522d7a8e78582d2f58e4"
+    },
+    "deadline_frozen_native256/failed_v1_plan.json": {
+      "bytes": 3378,
+      "sha256": "9f3abbcffc8eb241adb8ba3dd39a61ae17b3e1837f5c16362afb5134043f4f45"
+    },
+    "deadline_frozen_native256/failed_v1_progress.json": {
+      "bytes": 51,
+      "sha256": "a7bc376d476a67d052030955f2462df9bed38a6f502191d0dd93064d144ee632"
+    },
+    "deadline_frozen_native256/head.npz": {
+      "bytes": 44125,
+      "sha256": "ae4002e709cc71c20cad6e4795bf2b9435f3daaf619e007dc075324b16d48bd0"
+    },
+    "deadline_frozen_native256/metrics.json": {
+      "bytes": 7426,
+      "sha256": "f83bc7bc3b6c850041072193a7076a9a7bac4074c6e0b671b5f92b8c83c81d9e"
+    },
+    "deadline_frozen_native256/plan.json": {
+      "bytes": 4029,
+      "sha256": "4fd1fd6b215bf338d6d07b399badfaea6e7a271ca9d06446e16f0b056f5bc69e"
+    },
+    "deadline_frozen_native256/progress.json": {
+      "bytes": 51,
+      "sha256": "4b7657afaa56f66d1488f728549b066e22413e0192ed834399e2dd0291676dee"
+    },
+    "deadline_frozen_native256/summary.json": {
+      "bytes": 186625,
+      "sha256": "a64b8709ebd1dfc0b13efb13d30cd7fe7b1876590f142e8af1caf207f84673ba"
+    },
+    "deadline_frozen_native256/validation_predictions.npz": {
+      "bytes": 302549,
+      "sha256": "da61ef655f53cf2880ed3008c418681c11ed60f7355084ed393fcbc015491554"
+    },
+    "deadline_frozen_native256.log": {
+      "bytes": 1106,
+      "sha256": "efa6b9e706fd037c90885bafcf1081542a094a28cb913a17d2043158ec035275"
+    },
+    "deadline_frozen_native256_process.json": {
+      "bytes": 59,
+      "sha256": "94dc67573f76b1dc915665cdc37b2ba46051e683f401087ce32f89e0f60c8e50"
+    },
+    "deadline_frozen_native256_references.json": {
+      "bytes": 1590,
+      "sha256": "1b103c2a5ac1a0c8b795e96c2fa42d7f955f33309fcbc17ce07935175651b794"
+    },
+    "code/run_deadline_frozen_native256_v1.py": {
+      "bytes": 12806,
+      "sha256": "3966a166117c962f858128cadb6b6074228349fc699071927d953e6deb382665"
+    },
+    "deadline_frozen_native256_failed_v1.log": {
+      "bytes": 647,
+      "sha256": "66bf9b2c85cb70ea4ae7d7b00fee24db1403bc1576ca7ddda248a1ea3b5fb29a"
+    },
+    "deadline_frozen_native256_failed_v1_process.json": {
+      "bytes": 51,
+      "sha256": "f994650561bedf87b64928e044dc10109422c9ff9e0310d73fce3eb2b6c70687"
+    }
+  }
+}

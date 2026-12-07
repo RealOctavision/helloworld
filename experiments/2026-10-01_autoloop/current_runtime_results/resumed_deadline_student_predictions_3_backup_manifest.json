@@ -1,0 +1,96 @@
+{
+  "part": "deadline_student_predictions_3",
+  "bytes": 4796497,
+  "sha256": "58944a93c7af15f3e4849d87b3f6fc06663cd7dc331b0cfdb2b599008a1a5007",
+  "files": {
+    "code/run_deadline_student_distillation.py": {
+      "bytes": 12951,
+      "sha256": "767f68c891fa4474bdd6ca54e89ec7fe28ccc084812862623c1ae890f1b54b2b"
+    },
+    "deadline_student_distillation/plan.json": {
+      "bytes": 10275,
+      "sha256": "0675d5dea10bd2c722772c20fa92f8644220aba30aac849c2671b6025640a62c"
+    },
+    "deadline_student_distillation/progress.json": {
+      "bytes": 51,
+      "sha256": "cfe12fd7be5fbe901e93a3b7a12d1fe77ed38fd514416ad082ba334c2a51b929"
+    },
+    "deadline_student_distillation/summary.json": {
+      "bytes": 769354,
+      "sha256": "d52e859bbd3a29d491b4bd40424465be337dceff2ffdc43f8b917fad65055984"
+    },
+    "deadline_student_distillation/targets.json": {
+      "bytes": 671,
+      "sha256": "c2250da3f21b042d8249d32149351dc7f1acb1a36bbcf87dca9cf4896043a532"
+    },
+    "deadline_student_distillation/work/data_manifest.json": {
+      "bytes": 1395,
+      "sha256": "83fca2308f21855a0ab0b881c1b8dbf6250616bc95a582e78587f4da4235683c"
+    },
+    "deadline_student_distillation/work/runs/seed42_n5000/Deadline_student_KD_new/generalization/open_set_202503_1000ms/baseline.json": {
+      "bytes": 12056,
+      "sha256": "9bd165b17581cb4bb0c6c930773679afac2d4fd1f943b643d2fa518871be561a"
+    },
+    "deadline_student_distillation/work/runs/seed42_n5000/Deadline_student_KD_new/generalization/open_set_202503_1000ms/baseline_predictions.npz": {
+      "bytes": 1559883,
+      "sha256": "64a308fce8c689a72c9526d2346a790d1b39e5b73f2e61e1f19473571e69abc9"
+    },
+    "deadline_student_distillation/work/runs/seed42_n5000/Deadline_student_KD_new/generalization/open_set_202503_1000ms/calibration.json": {
+      "bytes": 414,
+      "sha256": "e88462bfd4bb9de6fc74ad6304a989f6c6eb1682bb88ece0153f7af3702ae2ce"
+    },
+    "deadline_student_distillation/work/runs/seed42_n5000/Deadline_student_KD_new/generalization/open_set_202503_1000ms/plan.json": {
+      "bytes": 3062,
+      "sha256": "791236edb8e561f4010b319156d04a4dbf24fcd66f2e2594fea6a69593d6cf77"
+    },
+    "deadline_student_distillation/work/runs/seed42_n5000/Deadline_student_KD_new/generalization/open_set_202503_1000ms/summary.json": {
+      "bytes": 18506,
+      "sha256": "01db5dbd458b2f0989af31bafb92e5563ee8b1833a01da52da8e20138a04f2a6"
+    },
+    "deadline_student_distillation/work/runs/seed42_n5000/Deadline_student_KD_new/generalization/open_set_202504_1000ms/baseline.json": {
+      "bytes": 12050,
+      "sha256": "4f718ece01c74ccd1c96826c16d010e99602f570945dc855a25ba7de768ac69b"
+    },
+    "deadline_student_distillation/work/runs/seed42_n5000/Deadline_student_KD_new/generalization/open_set_202504_1000ms/baseline_predictions.npz": {
+      "bytes": 1573262,
+      "sha256": "d0452cd2426a213dc94d093ac827a71b8023715e60701d0053aeaf29bf7efe04"
+    },
+    "deadline_student_distillation/work/runs/seed42_n5000/Deadline_student_KD_new/generalization/open_set_202504_1000ms/calibration.json": {
+      "bytes": 414,
+      "sha256": "e88462bfd4bb9de6fc74ad6304a989f6c6eb1682bb88ece0153f7af3702ae2ce"
+    },
+    "deadline_student_distillation/work/runs/seed42_n5000/Deadline_student_KD_new/generalization/open_set_202504_1000ms/plan.json": {
+      "bytes": 3062,
+      "sha256": "b98f3c44f3cf4c24c8edfbbac6d097d8533968d5a8d2dd70826af4c3c94a7b8d"
+    },
+    "deadline_student_distillation/work/runs/seed42_n5000/Deadline_student_KD_new/generalization/open_set_202504_1000ms/summary.json": {
+      "bytes": 18500,
+      "sha256": "622a81381a3a444658563d48367e316aa7865e5fdc8aa7134fece53e41e5eac1"
+    },
+    "deadline_student_distillation/work/runs/seed42_n5000/Deadline_student_KD_new/generalization/open_set_202505_1000ms/baseline.json": {
+      "bytes": 12036,
+      "sha256": "b12d79ceddd26b43c56e27e92d17adf7e2a32ea04964302b47d3f022bbb2adb0"
+    },
+    "deadline_student_distillation/work/runs/seed42_n5000/Deadline_student_KD_new/generalization/open_set_202505_1000ms/baseline_predictions.npz": {
+      "bytes": 1577307,
+      "sha256": "b4d601c6569e767f77f1d784d7d04425e68da6668092971ed72734bf4db0678f"
+    },
+    "deadline_student_distillation/work/runs/seed42_n5000/Deadline_student_KD_new/generalization/open_set_202505_1000ms/calibration.json": {
+      "bytes": 414,
+      "sha256": "e88462bfd4bb9de6fc74ad6304a989f6c6eb1682bb88ece0153f7af3702ae2ce"
+    },
+    "deadline_student_distillation/work/runs/seed42_n5000/Deadline_student_KD_new/generalization/open_set_202505_1000ms/plan.json": {
+      "bytes": 3062,
+      "sha256": "0e0cf6a2f645c80aa59a1e9053bb8482893468fdbd3251646636a0a9d6950a02"
+    },
+    "deadline_student_distillation/work/runs/seed42_n5000/Deadline_student_KD_new/generalization/open_set_202505_1000ms/summary.json": {
+      "bytes": 18486,
+      "sha256": "e7611ee8af6b25821ef5431c0d60686d2c0f8da1ccaa0b992affa7098836feca"
+    }
+  },
+  "local_verification": {
+    "status": "verified",
+    "files": 21,
+    "verified_at": "2026-10-01T10:15:55.790458+00:00"
+  }
+}

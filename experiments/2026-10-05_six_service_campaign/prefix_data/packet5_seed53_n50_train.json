@@ -1,0 +1,24 @@
+{
+  "binding": {
+    "prefix_manifest_sha256": "636075fb17569ef0e57162a46130d042f53bc4b0e22fa36971f65a65cf6ff4e4",
+    "source_sha256": "c265985f3b77f547b3d2a6798af35706e818fd06b5393f588828fd9c04ef325b",
+    "seeds": [
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
+    ],
+    "packets": 5,
+    "budget": 50,
+    "role": "train",
+    "seed": 53,
+    "pool_sha256": "e9fd92834d150161e4a9fcaae9f700c2bde37b8e0fd0b7af0377f1f98e1bdb5b"
+  },
+  "sha256": "e6bde92b9803b6b5cfbd4ec2ffb4bc32154fbafc9876d2cf314f6792616402c0"
+}

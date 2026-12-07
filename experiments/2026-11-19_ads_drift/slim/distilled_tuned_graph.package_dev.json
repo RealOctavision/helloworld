@@ -1,0 +1,8 @@
+{
+  "model": "slim_distilled_tuned_graph",
+  "rows": 240000,
+  "sha256": "c04613cc6de4a153e5cbe37f9743c2babe1cc32f3584e38b054972e60243d9fa",
+  "bytes": 1921738,
+  "acc": 0.9356666666666666,
+  "f1": 0.8884542847129855
+}

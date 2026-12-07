@@ -1,0 +1,55 @@
+{
+  "completed": true,
+  "created_utc": "2026-11-01T15:57:27.053586+00:00",
+  "services": [
+    "google-www",
+    "google-play",
+    "google-services",
+    "google-gstatic",
+    "google-usercontent",
+    "google-authentication",
+    "google-fonts",
+    "google-drive",
+    "google-docs",
+    "google-photos",
+    "google-translate",
+    "youtube",
+    "google-hangouts",
+    "google-ads",
+    "google-safebrowsing",
+    "google-recaptcha",
+    "google-imasdk",
+    "google-calendar",
+    "google-autofill",
+    "firebase-crashlytics"
+  ],
+  "months": [
+    "202501",
+    "202504",
+    "202505"
+  ],
+  "evaluation_flows": 480691,
+  "prefix_sample_cap": 500,
+  "prefix_sample_seed": 20261102,
+  "prefix_sample_total": 27295,
+  "actual_examples": 180,
+  "conditional_examples": 74,
+  "sources": {
+    "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202501.npz": "df0379135bb43d366ede5ac53e4097f669845b5e09ab31ca2eeb456eab4d7c7e",
+    "experiments/2026-11-01_flow_diagnosis/evaluation_joins/google_only20_202501.npz": "ff2d098a6e79e73e9d6cecf7fddcf377fc61d3656348d5abed4ba1bbf4c4c4b9",
+    "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202504.npz": "a3b79fb3b318f5be3a881c8a915463ef00988e37779ae204549e9fd6f3142e39",
+    "experiments/2026-11-01_flow_diagnosis/evaluation_joins/google_only20_202504.npz": "0af17485d189e578c992447ace1f95dbb82dc4bc7718a44ffaedf6c81f8c496c",
+    "experiments/2026-11-01_student_improvements/evaluation_inputs/google_only20_202505.npz": "05ab26c2fde1877e7598b147d3013cbd7e1a22d004e65ed089149e2fae16265d",
+    "experiments/2026-11-01_flow_diagnosis/evaluation_joins/google_only20_202505.npz": "9ec138beb1eb9b80f977541ad82e5db895c0648aa6f93b5a6a5c77eedd772e0d"
+  },
+  "new_training_fits": 0,
+  "elapsed_seconds": 3.6990834579919465,
+  "limits": [
+    "Only first maximum30 ordered PPI is stored; later packet-by-packet content cannot be reconstructed.",
+    "Evaluation rows already exclude training/development overlaps. No new train/test split or independent test.",
+    "Prefix collision depends on finite sample size; cap500 still leaves sparse services with fewer rows. Monthly change in collision alone is not proof of drift.",
+    "Exact equality, coarse shape sharing, and model confusion are distinct. No handshake/payload state was observed.",
+    "January-selected conditional packet AUC is exploratory; multiple candidate positions inspected and service pairs chosen post hoc.",
+    "Five-seed paired correctness rates describe shared evaluation rows, not five independent datasets."
+  ]
+}

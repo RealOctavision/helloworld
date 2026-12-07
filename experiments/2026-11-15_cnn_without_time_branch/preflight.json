@@ -1,0 +1,18 @@
+{
+  "old_parameters": 816074,
+  "new_parameters": 811674,
+  "shared_initial_weights_exactly_equal": true,
+  "no_timing_parameters_or_buffers": true,
+  "devices": {
+    "cpu": {
+      "max_logit_difference": 0.0,
+      "prediction_agreement": 1.0,
+      "max_retained_gradient_difference": 0.0
+    },
+    "mps": {
+      "max_logit_difference": 0.0,
+      "prediction_agreement": 1.0,
+      "max_retained_gradient_difference": 7.450580596923828e-09
+    }
+  }
+}

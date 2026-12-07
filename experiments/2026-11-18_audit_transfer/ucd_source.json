@@ -1,0 +1,25 @@
+{
+  "classes": [
+    "Google Doc",
+    "Google Drive",
+    "Google Music",
+    "Google Search",
+    "Youtube"
+  ],
+  "human_reference": 83,
+  "valid_before_overlap": 6430,
+  "duplicate_or_reference_exclusions": 0,
+  "reference_days": [
+    "2018-03-21",
+    "2018-03-23",
+    "2018-03-27",
+    "2018-07-26"
+  ],
+  "input_sha256": {
+    "all.npz": "41a71d49efa4dc237fc2f6250de1a3ca075724da9087a6ec9501005baf4f887e",
+    "ucd_pretraining.zip": "0c87e7fb41e30144607e878822fe710e91e280f5750d85f5be1c468fda57f88e",
+    "ucd_human.zip": "752ef08a4d6ad5ee75396bcdb73371cce6286317ebcbabfd0bea5b29f4f33262"
+  },
+  "output_sha256": "f2ae8a8050a3118233077b94d515ba67cfdcdd58ae10a854f23c0c528114c45e",
+  "rows": 6430
+}

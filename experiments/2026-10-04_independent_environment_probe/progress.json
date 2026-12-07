@@ -1,0 +1,64 @@
+{
+  "status": "complete_preflight_7_of_8_strictly_admitted",
+  "observed_utc": "2026-10-03T20:00:42.125801+00:00",
+  "notebook_url": "<private-colab-link>",
+  "title": "QUIC_독립환경_사전점검_20261004.ipynb",
+  "probe_sha256": "9e374251c0a3c645b8d2ade30ab501fdfbc19da112c81f2660fe836c55d901c5",
+  "runtime_verified": true,
+  "UI_observation": "Live CPU Colab exec16 runner exit0, exec17 eight capture receipts and original ZIP download verified",
+  "actual_new_capture_sessions": 8,
+  "actual_model_forwards": 0,
+  "runtime_kind": "Colab Linux x86_64 CPU",
+  "raw_packet_socket_opened": true,
+  "unprivileged_user_namespace_probe_passed": true,
+  "failed_attempts": [
+    {
+      "source": "probe_environment.py",
+      "result": "optional protected proc path PermissionError; preserved notebook cell"
+    },
+    {
+      "source": "setup_cloud_tools.py",
+      "result": "stopped at missing four Chrome runtime shared libraries; preserved before repair"
+    },
+    {
+      "source": "setup_cloud_tools_resume1.py",
+      "result": "dump-dom about:blank timed out30sec; CDP lifecycle later passed; cause not isolated because CDP invocation also uses collector disable-gpu flag"
+    }
+  ],
+  "tool_setup_source_sha256": "f4ca7565a59ecf7f29ae70d827a32dc41c293829669ec9436ebdf4d4393b81a5",
+  "environment_backup": "cloud_receipts/N0_environment_receipts.zip",
+  "current_ui_cell": "wkCn20zzVaqJ",
+  "actual_browser_smoke_attempts": 3,
+  "sandbox_receipt": "cloud_receipts/sandbox_cdp_smoke_v2/sandbox_cdp_smoke.json",
+  "sandbox_receipt_sha256": "781a79d876d44f3882b7611f00e563eb8532b4ff857e7d8b1b8b3566fd553118",
+  "next_action": "Preserve7/8; separately register fresh48session DEVELOPMENT after monotonic observation deadline correction. Preflights remain unscored and excluded.",
+  "tool_installation_completed": true,
+  "admission": {
+    "registered": 8,
+    "recorded": 8,
+    "capture_quality_pass": 8,
+    "http3_200_certified_stable_main_tuple": 8,
+    "strictly_admitted": 7,
+    "excluded": [
+      {
+        "service": "cloudflare",
+        "mode": "fullpage",
+        "reason": "full_observation",
+        "observed_ms": 9999.929,
+        "required_ms": 10000,
+        "shortfall_ms": 0.071
+      }
+    ],
+    "readout_path": "experiments/2026-10-04_independent_environment_probe/readout.json",
+    "readout_sha256": "2476193e1c923acbacf3d2ce4bf6cf37af474309320fb43b9f59f393403d6b16"
+  },
+  "capture_backup": "cloud_receipts/N_preflight_capture.zip",
+  "capture_backup_sha256": "212c16b260242c30d56834b0438f373320c4153f66acf47134678b9ca829b5a0",
+  "next_design_path": "experiments/2026-10-04_independent_environment_development/design.json",
+  "duration_exclusion_diagnostic": {
+    "path": "experiments/2026-10-04_independent_environment_probe/duration_exclusion_diagnostic.json",
+    "sha256": "916f3016b62c994435959aa6bfb9f88238bdc783f726fe5c4b5428c6ace90381",
+    "prefix_parity": true,
+    "admission_unchanged": true
+  }
+}

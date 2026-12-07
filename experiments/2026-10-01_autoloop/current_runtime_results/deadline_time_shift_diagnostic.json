@@ -1,0 +1,1258 @@
+{
+  "status": "complete",
+  "overview": [
+    {
+      "cohort": "202503",
+      "stored_packets": 24.48332,
+      "packets500": 22.31987,
+      "packets1000": 22.80441,
+      "fraction_rows_losing_packets1000": 0.23234,
+      "full30prefix_available_by1000": 0.43217
+    },
+    {
+      "cohort": "202504",
+      "stored_packets": 25.24671,
+      "packets500": 23.27502,
+      "packets1000": 23.80037,
+      "fraction_rows_losing_packets1000": 0.19709,
+      "full30prefix_available_by1000": 0.46337
+    },
+    {
+      "cohort": "202505",
+      "stored_packets": 25.7203,
+      "packets500": 23.78159,
+      "packets1000": 24.27899,
+      "fraction_rows_losing_packets1000": 0.19745,
+      "full30prefix_available_by1000": 0.48151
+    },
+    {
+      "cohort": "QUIC22_Week47",
+      "stored_packets": 23.12648,
+      "packets500": 20.64332,
+      "packets1000": 21.23895,
+      "fraction_rows_losing_packets1000": 0.20924,
+      "full30prefix_available_by1000": 0.27121
+    }
+  ],
+  "class_rows": [
+    {
+      "cohort": "202503",
+      "name": "google-ads",
+      "rows": 8404,
+      "teacher1s_class_f1": 0.5753220275718863,
+      "stored_packets": 26.029152784388387,
+      "packets500": 24.242741551642077,
+      "packets1000": 24.693003331746787,
+      "fraction_rows_losing_packets1000": 0.21739647786768207
+    },
+    {
+      "cohort": "202503",
+      "name": "youtube",
+      "rows": 12187,
+      "teacher1s_class_f1": 0.7702747156988946,
+      "stored_packets": 27.261262000492327,
+      "packets500": 26.21358824977435,
+      "packets1000": 26.56002297530155,
+      "fraction_rows_losing_packets1000": 0.11356363337983097
+    },
+    {
+      "cohort": "202503",
+      "name": "google-play",
+      "rows": 2385,
+      "teacher1s_class_f1": 0.7864444133595917,
+      "stored_packets": 26.052830188679245,
+      "packets500": 24.259119496855345,
+      "packets1000": 24.532075471698114,
+      "fraction_rows_losing_packets1000": 0.19832285115303983
+    },
+    {
+      "cohort": "202503",
+      "name": "snapchat",
+      "rows": 11486,
+      "teacher1s_class_f1": 0.9825846182768837,
+      "stored_packets": 22.71286783910848,
+      "packets500": 19.288176911022113,
+      "packets1000": 20.30097510012189,
+      "fraction_rows_losing_packets1000": 0.26432178304022286
+    },
+    {
+      "cohort": "202503",
+      "name": "apple-privaterelay",
+      "rows": 9807,
+      "teacher1s_class_f1": 0.9981849835800333,
+      "stored_packets": 14.432548179871521,
+      "packets500": 9.565106556541245,
+      "packets1000": 9.668807994289793,
+      "fraction_rows_losing_packets1000": 0.6606505557255022
+    },
+    {
+      "cohort": "202503",
+      "name": "google-gstatic",
+      "rows": 3230,
+      "teacher1s_class_f1": 0.6013960088659539,
+      "stored_packets": 23.221671826625386,
+      "packets500": 21.58761609907121,
+      "packets1000": 21.876470588235293,
+      "fraction_rows_losing_packets1000": 0.16563467492260062
+    },
+    {
+      "cohort": "202503",
+      "name": "facebook-graph",
+      "rows": 9257,
+      "teacher1s_class_f1": 0.9110178311996933,
+      "stored_packets": 26.431781354650536,
+      "packets500": 24.305174462568868,
+      "packets1000": 24.929782867019554,
+      "fraction_rows_losing_packets1000": 0.22080587663389867
+    },
+    {
+      "cohort": "202503",
+      "name": "instagram",
+      "rows": 9745,
+      "teacher1s_class_f1": 0.9399352522468275,
+      "stored_packets": 27.063314520266804,
+      "packets500": 23.555053873781425,
+      "packets1000": 24.427398665982555,
+      "fraction_rows_losing_packets1000": 0.3422267829656234
+    },
+    {
+      "cohort": "202503",
+      "name": "google-www",
+      "rows": 4367,
+      "teacher1s_class_f1": 0.5954879752387624,
+      "stored_packets": 26.187542935653767,
+      "packets500": 25.019235172887566,
+      "packets1000": 25.46095717884131,
+      "fraction_rows_losing_packets1000": 0.11106022441035035
+    },
+    {
+      "cohort": "202503",
+      "name": "google-services",
+      "rows": 3340,
+      "teacher1s_class_f1": 0.8204508544913609,
+      "stored_packets": 26.135928143712576,
+      "packets500": 24.768562874251497,
+      "packets1000": 25.037125748502994,
+      "fraction_rows_losing_packets1000": 0.14491017964071856
+    },
+    {
+      "cohort": "202503",
+      "name": "google-usercontent",
+      "rows": 3726,
+      "teacher1s_class_f1": 0.7561186121698585,
+      "stored_packets": 28.920826623725173,
+      "packets500": 28.369565217391305,
+      "packets1000": 28.60252281266774,
+      "fraction_rows_losing_packets1000": 0.06763285024154589
+    },
+    {
+      "cohort": "202503",
+      "name": "google-calendar",
+      "rows": 4714,
+      "teacher1s_class_f1": 0.7980796919220015,
+      "stored_packets": 28.565761561306747,
+      "packets500": 28.11624946966483,
+      "packets1000": 28.380992787441663,
+      "fraction_rows_losing_packets1000": 0.035002121340687316
+    },
+    {
+      "cohort": "202503",
+      "name": "google-fonts",
+      "rows": 1664,
+      "teacher1s_class_f1": 0.44700809567353156,
+      "stored_packets": 24.10216346153846,
+      "packets500": 22.35997596153846,
+      "packets1000": 22.764423076923077,
+      "fraction_rows_losing_packets1000": 0.18689903846153846
+    },
+    {
+      "cohort": "202503",
+      "name": "spotify",
+      "rows": 3688,
+      "teacher1s_class_f1": 0.9814884944218093,
+      "stored_packets": 25.399674620390456,
+      "packets500": 23.213937093275486,
+      "packets1000": 23.898861171366594,
+      "fraction_rows_losing_packets1000": 0.24810195227765727
+    },
+    {
+      "cohort": "202503",
+      "name": "microsoft-outlook",
+      "rows": 2306,
+      "teacher1s_class_f1": 0.993646382146387,
+      "stored_packets": 3.0520381613183,
+      "packets500": 2.98438855160451,
+      "packets1000": 2.992194275802255,
+      "fraction_rows_losing_packets1000": 0.008673026886383347
+    },
+    {
+      "cohort": "202503",
+      "name": "facebook-media",
+      "rows": 2520,
+      "teacher1s_class_f1": 0.8155426858727536,
+      "stored_packets": 28.429761904761904,
+      "packets500": 27.28174603174603,
+      "packets1000": 27.601190476190474,
+      "fraction_rows_losing_packets1000": 0.11746031746031746
+    },
+    {
+      "cohort": "202503",
+      "name": "facebook-web",
+      "rows": 2953,
+      "teacher1s_class_f1": 0.7970219181185154,
+      "stored_packets": 26.948865560447004,
+      "packets500": 25.62343379613952,
+      "packets1000": 26.01320690822892,
+      "fraction_rows_losing_packets1000": 0.1855739925499492
+    },
+    {
+      "cohort": "202503",
+      "name": "google-authentication",
+      "rows": 1565,
+      "teacher1s_class_f1": 0.6946039933280619,
+      "stored_packets": 26.69776357827476,
+      "packets500": 25.672843450479235,
+      "packets1000": 26.06261980830671,
+      "fraction_rows_losing_packets1000": 0.134185303514377
+    },
+    {
+      "cohort": "202503",
+      "name": "tiktok",
+      "rows": 2353,
+      "teacher1s_class_f1": 0.993921773369642,
+      "stored_packets": 27.51678708032299,
+      "packets500": 25.62090947726307,
+      "packets1000": 26.11049723756906,
+      "fraction_rows_losing_packets1000": 0.17509562260943476
+    },
+    {
+      "cohort": "202503",
+      "name": "google-safebrowsing",
+      "rows": 303,
+      "teacher1s_class_f1": 0.6393781531703403,
+      "stored_packets": 22.224422442244226,
+      "packets500": 21.455445544554454,
+      "packets1000": 21.633663366336634,
+      "fraction_rows_losing_packets1000": 0.07590759075907591
+    },
+    {
+      "cohort": "202504",
+      "name": "google-ads",
+      "rows": 8500,
+      "teacher1s_class_f1": 0.5715847768651322,
+      "stored_packets": 25.940117647058823,
+      "packets500": 24.16564705882353,
+      "packets1000": 24.652588235294118,
+      "fraction_rows_losing_packets1000": 0.21376470588235294
+    },
+    {
+      "cohort": "202504",
+      "name": "youtube",
+      "rows": 12423,
+      "teacher1s_class_f1": 0.7646242283250326,
+      "stored_packets": 27.229654672784353,
+      "packets500": 26.223054012718347,
+      "packets1000": 26.57329147548901,
+      "fraction_rows_losing_packets1000": 0.11333816308460114
+    },
+    {
+      "cohort": "202504",
+      "name": "google-play",
+      "rows": 2579,
+      "teacher1s_class_f1": 0.7841586706380558,
+      "stored_packets": 25.46025591314463,
+      "packets500": 23.67700659170221,
+      "packets1000": 23.963551764249708,
+      "fraction_rows_losing_packets1000": 0.20124079100426523
+    },
+    {
+      "cohort": "202504",
+      "name": "snapchat",
+      "rows": 12147,
+      "teacher1s_class_f1": 0.9842860779006313,
+      "stored_packets": 22.580966493784473,
+      "packets500": 19.16267391125381,
+      "packets1000": 20.168189676463324,
+      "fraction_rows_losing_packets1000": 0.27002552070470076
+    },
+    {
+      "cohort": "202504",
+      "name": "apple-privaterelay",
+      "rows": 3498,
+      "teacher1s_class_f1": 0.9963895284441381,
+      "stored_packets": 17.99656946826758,
+      "packets500": 14.130074328187536,
+      "packets1000": 14.323327615780446,
+      "fraction_rows_losing_packets1000": 0.48770726129216696
+    },
+    {
+      "cohort": "202504",
+      "name": "google-gstatic",
+      "rows": 3425,
+      "teacher1s_class_f1": 0.6249491806511012,
+      "stored_packets": 22.913284671532846,
+      "packets500": 21.35211678832117,
+      "packets1000": 21.56321167883212,
+      "fraction_rows_losing_packets1000": 0.16992700729927007
+    },
+    {
+      "cohort": "202504",
+      "name": "facebook-graph",
+      "rows": 10581,
+      "teacher1s_class_f1": 0.9141854820741232,
+      "stored_packets": 26.711274926755504,
+      "packets500": 24.32151970513184,
+      "packets1000": 24.975994707494564,
+      "fraction_rows_losing_packets1000": 0.24260466874586523
+    },
+    {
+      "cohort": "202504",
+      "name": "instagram",
+      "rows": 11085,
+      "teacher1s_class_f1": 0.9333771927307715,
+      "stored_packets": 27.6340099233198,
+      "packets500": 24.08110058637799,
+      "packets1000": 25.049887235002256,
+      "fraction_rows_losing_packets1000": 0.32223725755525484
+    },
+    {
+      "cohort": "202504",
+      "name": "google-www",
+      "rows": 4526,
+      "teacher1s_class_f1": 0.599584926012314,
+      "stored_packets": 26.17211665930181,
+      "packets500": 25.110693769332745,
+      "packets1000": 25.49955810870526,
+      "fraction_rows_losing_packets1000": 0.1104728236853734
+    },
+    {
+      "cohort": "202504",
+      "name": "google-services",
+      "rows": 3431,
+      "teacher1s_class_f1": 0.8091950845113903,
+      "stored_packets": 26.24540950160303,
+      "packets500": 25.027980180705335,
+      "packets1000": 25.288545613523755,
+      "fraction_rows_losing_packets1000": 0.12882541533080735
+    },
+    {
+      "cohort": "202504",
+      "name": "google-usercontent",
+      "rows": 3973,
+      "teacher1s_class_f1": 0.7845571709737454,
+      "stored_packets": 28.90888497357161,
+      "packets500": 28.32116788321168,
+      "packets1000": 28.565567581172917,
+      "fraction_rows_losing_packets1000": 0.07399949660206394
+    },
+    {
+      "cohort": "202504",
+      "name": "google-calendar",
+      "rows": 5033,
+      "teacher1s_class_f1": 0.8030844186654896,
+      "stored_packets": 28.580766938207827,
+      "packets500": 28.058017087224318,
+      "packets1000": 28.37432942578979,
+      "fraction_rows_losing_packets1000": 0.03417444863898272
+    },
+    {
+      "cohort": "202504",
+      "name": "google-fonts",
+      "rows": 1692,
+      "teacher1s_class_f1": 0.4455089730548351,
+      "stored_packets": 24.370567375886523,
+      "packets500": 22.8274231678487,
+      "packets1000": 23.09160756501182,
+      "fraction_rows_losing_packets1000": 0.17375886524822695
+    },
+    {
+      "cohort": "202504",
+      "name": "spotify",
+      "rows": 3546,
+      "teacher1s_class_f1": 0.9810058800811001,
+      "stored_packets": 25.382966723068247,
+      "packets500": 23.102368866328256,
+      "packets1000": 23.797800338409477,
+      "fraction_rows_losing_packets1000": 0.24506486181613085
+    },
+    {
+      "cohort": "202504",
+      "name": "microsoft-outlook",
+      "rows": 2891,
+      "teacher1s_class_f1": 0.9927386623973425,
+      "stored_packets": 2.5970252507782776,
+      "packets500": 2.528190937391906,
+      "packets1000": 2.536838464199239,
+      "fraction_rows_losing_packets1000": 0.01176063645797302
+    },
+    {
+      "cohort": "202504",
+      "name": "facebook-media",
+      "rows": 2921,
+      "teacher1s_class_f1": 0.7948010909860441,
+      "stored_packets": 27.909962341663814,
+      "packets500": 26.631290653885657,
+      "packets1000": 26.97500855871277,
+      "fraction_rows_losing_packets1000": 0.12153372132831222
+    },
+    {
+      "cohort": "202504",
+      "name": "facebook-web",
+      "rows": 3395,
+      "teacher1s_class_f1": 0.811011497014147,
+      "stored_packets": 27.101325478645066,
+      "packets500": 25.749337260677468,
+      "packets1000": 26.143740795287187,
+      "fraction_rows_losing_packets1000": 0.1764359351988218
+    },
+    {
+      "cohort": "202504",
+      "name": "google-authentication",
+      "rows": 1567,
+      "teacher1s_class_f1": 0.6806121145978623,
+      "stored_packets": 26.556477345245693,
+      "packets500": 25.507338864071475,
+      "packets1000": 25.87300574345884,
+      "fraction_rows_losing_packets1000": 0.12507977026164646
+    },
+    {
+      "cohort": "202504",
+      "name": "tiktok",
+      "rows": 2478,
+      "teacher1s_class_f1": 0.9925522257311709,
+      "stored_packets": 27.28410008071025,
+      "packets500": 25.34261501210654,
+      "packets1000": 25.720742534301856,
+      "fraction_rows_losing_packets1000": 0.18926553672316385
+    },
+    {
+      "cohort": "202504",
+      "name": "google-safebrowsing",
+      "rows": 309,
+      "teacher1s_class_f1": 0.6548922293545248,
+      "stored_packets": 22.181229773462782,
+      "packets500": 21.22977346278317,
+      "packets1000": 21.297734627831716,
+      "fraction_rows_losing_packets1000": 0.11003236245954692
+    },
+    {
+      "cohort": "202505",
+      "name": "google-ads",
+      "rows": 8900,
+      "teacher1s_class_f1": 0.5449072339099921,
+      "stored_packets": 26.077752808988762,
+      "packets500": 24.36258426966292,
+      "packets1000": 24.797865168539325,
+      "fraction_rows_losing_packets1000": 0.21292134831460674
+    },
+    {
+      "cohort": "202505",
+      "name": "youtube",
+      "rows": 13882,
+      "teacher1s_class_f1": 0.7764563774003129,
+      "stored_packets": 27.206886615761416,
+      "packets500": 26.215314796138884,
+      "packets1000": 26.518513182538538,
+      "fraction_rows_losing_packets1000": 0.12008356144647746
+    },
+    {
+      "cohort": "202505",
+      "name": "google-play",
+      "rows": 2799,
+      "teacher1s_class_f1": 0.7548618391931,
+      "stored_packets": 26.023222579492675,
+      "packets500": 24.19435512683101,
+      "packets1000": 24.458020721686317,
+      "fraction_rows_losing_packets1000": 0.20936048588781708
+    },
+    {
+      "cohort": "202505",
+      "name": "snapchat",
+      "rows": 11993,
+      "teacher1s_class_f1": 0.9833158880701829,
+      "stored_packets": 22.71149837405153,
+      "packets500": 19.215625781705995,
+      "packets1000": 20.206120236804804,
+      "fraction_rows_losing_packets1000": 0.2767447677812057
+    },
+    {
+      "cohort": "202505",
+      "name": "apple-privaterelay",
+      "rows": 4000,
+      "teacher1s_class_f1": 0.9967576056721509,
+      "stored_packets": 15.94075,
+      "packets500": 11.33475,
+      "packets1000": 11.49425,
+      "fraction_rows_losing_packets1000": 0.60375
+    },
+    {
+      "cohort": "202505",
+      "name": "google-gstatic",
+      "rows": 3582,
+      "teacher1s_class_f1": 0.6500153193704432,
+      "stored_packets": 23.261585706309326,
+      "packets500": 21.769123394751535,
+      "packets1000": 21.99385817978783,
+      "fraction_rows_losing_packets1000": 0.16443327749860412
+    },
+    {
+      "cohort": "202505",
+      "name": "facebook-graph",
+      "rows": 9288,
+      "teacher1s_class_f1": 0.889047402293683,
+      "stored_packets": 27.026808785529717,
+      "packets500": 24.727928509905254,
+      "packets1000": 25.390611541774334,
+      "fraction_rows_losing_packets1000": 0.22157622739018087
+    },
+    {
+      "cohort": "202505",
+      "name": "instagram",
+      "rows": 10268,
+      "teacher1s_class_f1": 0.8988540240599102,
+      "stored_packets": 27.57693805999221,
+      "packets500": 24.2028632645111,
+      "packets1000": 25.13693026879626,
+      "fraction_rows_losing_packets1000": 0.30122711336190106
+    },
+    {
+      "cohort": "202505",
+      "name": "google-www",
+      "rows": 5184,
+      "teacher1s_class_f1": 0.6192450135438646,
+      "stored_packets": 26.05054012345679,
+      "packets500": 24.95679012345679,
+      "packets1000": 25.371141975308642,
+      "fraction_rows_losing_packets1000": 0.10628858024691358
+    },
+    {
+      "cohort": "202505",
+      "name": "google-services",
+      "rows": 3742,
+      "teacher1s_class_f1": 0.7861088258742036,
+      "stored_packets": 26.389363976483164,
+      "packets500": 25.384820951362908,
+      "packets1000": 25.602351683591664,
+      "fraction_rows_losing_packets1000": 0.11411010154997328
+    },
+    {
+      "cohort": "202505",
+      "name": "google-usercontent",
+      "rows": 4103,
+      "teacher1s_class_f1": 0.7672676400400648,
+      "stored_packets": 29.137947843041676,
+      "packets500": 28.60102364123812,
+      "packets1000": 28.82451864489398,
+      "fraction_rows_losing_packets1000": 0.06604923226907142
+    },
+    {
+      "cohort": "202505",
+      "name": "google-calendar",
+      "rows": 5408,
+      "teacher1s_class_f1": 0.8138289203330462,
+      "stored_packets": 28.636834319526628,
+      "packets500": 28.207470414201183,
+      "packets1000": 28.44619082840237,
+      "fraction_rows_losing_packets1000": 0.031804733727810654
+    },
+    {
+      "cohort": "202505",
+      "name": "google-fonts",
+      "rows": 1759,
+      "teacher1s_class_f1": 0.4389237097022531,
+      "stored_packets": 24.233655486071633,
+      "packets500": 22.759522455940875,
+      "packets1000": 23.03297328027288,
+      "fraction_rows_losing_packets1000": 0.16827743035815804
+    },
+    {
+      "cohort": "202505",
+      "name": "spotify",
+      "rows": 3775,
+      "teacher1s_class_f1": 0.9817595554128721,
+      "stored_packets": 25.22225165562914,
+      "packets500": 23.05748344370861,
+      "packets1000": 23.69615894039735,
+      "fraction_rows_losing_packets1000": 0.24741721854304635
+    },
+    {
+      "cohort": "202505",
+      "name": "microsoft-outlook",
+      "rows": 825,
+      "teacher1s_class_f1": 0.983551844843733,
+      "stored_packets": 2.6836363636363636,
+      "packets500": 2.5987878787878786,
+      "packets1000": 2.6157575757575757,
+      "fraction_rows_losing_packets1000": 0.009696969696969697
+    },
+    {
+      "cohort": "202505",
+      "name": "facebook-media",
+      "rows": 2593,
+      "teacher1s_class_f1": 0.7837606882559592,
+      "stored_packets": 28.59583494022368,
+      "packets500": 27.291939838025453,
+      "packets1000": 27.60431932124952,
+      "fraction_rows_losing_packets1000": 0.13420748168145005
+    },
+    {
+      "cohort": "202505",
+      "name": "facebook-web",
+      "rows": 3049,
+      "teacher1s_class_f1": 0.8069549020208528,
+      "stored_packets": 27.4270252541817,
+      "packets500": 26.16005247622171,
+      "packets1000": 26.540505083633978,
+      "fraction_rows_losing_packets1000": 0.1718596261069203
+    },
+    {
+      "cohort": "202505",
+      "name": "google-authentication",
+      "rows": 1574,
+      "teacher1s_class_f1": 0.6752964887086174,
+      "stored_packets": 26.817662007623888,
+      "packets500": 25.898348157560356,
+      "packets1000": 26.202668360864042,
+      "fraction_rows_losing_packets1000": 0.12706480304955528
+    },
+    {
+      "cohort": "202505",
+      "name": "tiktok",
+      "rows": 2903,
+      "teacher1s_class_f1": 0.9939861972819433,
+      "stored_packets": 27.3069238718567,
+      "packets500": 25.84705477092663,
+      "packets1000": 26.287633482604203,
+      "fraction_rows_losing_packets1000": 0.12366517395797451
+    },
+    {
+      "cohort": "202505",
+      "name": "google-safebrowsing",
+      "rows": 373,
+      "teacher1s_class_f1": 0.6062166907204753,
+      "stored_packets": 22.07774798927614,
+      "packets500": 21.24396782841823,
+      "packets1000": 21.369973190348524,
+      "fraction_rows_losing_packets1000": 0.08847184986595175
+    },
+    {
+      "cohort": "QUIC22_Week47",
+      "name": "google-ads",
+      "rows": 9687,
+      "teacher1s_class_f1": 0.43644723075285646,
+      "stored_packets": 23.973469598430885,
+      "packets500": 21.13430370599773,
+      "packets1000": 21.770207494580365,
+      "fraction_rows_losing_packets1000": 0.25322597295344274
+    },
+    {
+      "cohort": "QUIC22_Week47",
+      "name": "youtube",
+      "rows": 6483,
+      "teacher1s_class_f1": 0.46406407419326534,
+      "stored_packets": 26.334567329939844,
+      "packets500": 24.32901434521055,
+      "packets1000": 24.92056146845596,
+      "fraction_rows_losing_packets1000": 0.17738701218571648
+    },
+    {
+      "cohort": "QUIC22_Week47",
+      "name": "google-play",
+      "rows": 7785,
+      "teacher1s_class_f1": 0.6351086539948266,
+      "stored_packets": 25.043031470777134,
+      "packets500": 22.249839434810532,
+      "packets1000": 22.940655105973025,
+      "fraction_rows_losing_packets1000": 0.2557482337829159
+    },
+    {
+      "cohort": "QUIC22_Week47",
+      "name": "snapchat",
+      "rows": 4400,
+      "teacher1s_class_f1": 0.8927574282737156,
+      "stored_packets": 22.655,
+      "packets500": 18.507727272727273,
+      "packets1000": 19.726136363636364,
+      "fraction_rows_losing_packets1000": 0.3084090909090909
+    },
+    {
+      "cohort": "QUIC22_Week47",
+      "name": "apple-privaterelay",
+      "rows": 1633,
+      "teacher1s_class_f1": 0.9898587724674681,
+      "stored_packets": 26.81077770973668,
+      "packets500": 25.154929577464788,
+      "packets1000": 25.440906307409676,
+      "fraction_rows_losing_packets1000": 0.1383955909369259
+    },
+    {
+      "cohort": "QUIC22_Week47",
+      "name": "google-gstatic",
+      "rows": 7518,
+      "teacher1s_class_f1": 0.49053919428535514,
+      "stored_packets": 20.21614791167864,
+      "packets500": 18.417930300611864,
+      "packets1000": 18.62822559191274,
+      "fraction_rows_losing_packets1000": 0.16001596169193935
+    },
+    {
+      "cohort": "QUIC22_Week47",
+      "name": "facebook-graph",
+      "rows": 4194,
+      "teacher1s_class_f1": 0.6053375463059476,
+      "stored_packets": 25.476871721506914,
+      "packets500": 22.956127801621363,
+      "packets1000": 23.88912732474964,
+      "fraction_rows_losing_packets1000": 0.20982355746304243
+    },
+    {
+      "cohort": "QUIC22_Week47",
+      "name": "instagram",
+      "rows": 5859,
+      "teacher1s_class_f1": 0.5517430218852385,
+      "stored_packets": 25.139614268646525,
+      "packets500": 20.68953746373101,
+      "packets1000": 21.956306536951697,
+      "fraction_rows_losing_packets1000": 0.3374295954941116
+    },
+    {
+      "cohort": "QUIC22_Week47",
+      "name": "google-www",
+      "rows": 10008,
+      "teacher1s_class_f1": 0.626589495490112,
+      "stored_packets": 21.11800559552358,
+      "packets500": 19.051358912869706,
+      "packets1000": 19.54846123101519,
+      "fraction_rows_losing_packets1000": 0.1628697042366107
+    },
+    {
+      "cohort": "QUIC22_Week47",
+      "name": "google-services",
+      "rows": 8605,
+      "teacher1s_class_f1": 0.8008959151510328,
+      "stored_packets": 23.026961069145845,
+      "packets500": 20.19662986635677,
+      "packets1000": 20.601626961069147,
+      "fraction_rows_losing_packets1000": 0.2757699012202208
+    },
+    {
+      "cohort": "QUIC22_Week47",
+      "name": "google-usercontent",
+      "rows": 3814,
+      "teacher1s_class_f1": 0.32259792881703203,
+      "stored_packets": 26.388306240167804,
+      "packets500": 24.848715259570007,
+      "packets1000": 25.32773990561091,
+      "fraction_rows_losing_packets1000": 0.13371788148925012
+    },
+    {
+      "cohort": "QUIC22_Week47",
+      "name": "google-calendar",
+      "rows": 1188,
+      "teacher1s_class_f1": 0.25006548440331056,
+      "stored_packets": 27.430976430976433,
+      "packets500": 26.71127946127946,
+      "packets1000": 27.00084175084175,
+      "fraction_rows_losing_packets1000": 0.06397306397306397
+    },
+    {
+      "cohort": "QUIC22_Week47",
+      "name": "google-fonts",
+      "rows": 6061,
+      "teacher1s_class_f1": 0.6824634486755512,
+      "stored_packets": 17.72710773799703,
+      "packets500": 15.559148655337403,
+      "packets1000": 15.947863388879723,
+      "fraction_rows_losing_packets1000": 0.15772974756640817
+    },
+    {
+      "cohort": "QUIC22_Week47",
+      "name": "spotify",
+      "rows": 5353,
+      "teacher1s_class_f1": 0.9342756349393753,
+      "stored_packets": 20.07659256491687,
+      "packets500": 16.43433588641883,
+      "packets1000": 16.962637773211284,
+      "fraction_rows_losing_packets1000": 0.28563422379973846
+    },
+    {
+      "cohort": "QUIC22_Week47",
+      "name": "microsoft-outlook",
+      "rows": 1492,
+      "teacher1s_class_f1": 0.9423831565164328,
+      "stored_packets": 10.193699731903486,
+      "packets500": 9.725201072386058,
+      "packets1000": 9.830428954423592,
+      "fraction_rows_losing_packets1000": 0.04624664879356569
+    },
+    {
+      "cohort": "QUIC22_Week47",
+      "name": "facebook-media",
+      "rows": 4412,
+      "teacher1s_class_f1": 0.7925096091688619,
+      "stored_packets": 25.980281051677245,
+      "packets500": 24.44061650045331,
+      "packets1000": 24.949682683590208,
+      "fraction_rows_losing_packets1000": 0.11015412511332728
+    },
+    {
+      "cohort": "QUIC22_Week47",
+      "name": "facebook-web",
+      "rows": 3927,
+      "teacher1s_class_f1": 0.6502129514704958,
+      "stored_packets": 25.44996180290298,
+      "packets500": 23.32645785586962,
+      "packets1000": 24.035650623885918,
+      "fraction_rows_losing_packets1000": 0.22077922077922077
+    },
+    {
+      "cohort": "QUIC22_Week47",
+      "name": "google-authentication",
+      "rows": 2834,
+      "teacher1s_class_f1": 0.49071810729463144,
+      "stored_packets": 27.071277346506704,
+      "packets500": 25.02364149611856,
+      "packets1000": 26.085391672547637,
+      "fraction_rows_losing_packets1000": 0.11926605504587157
+    },
+    {
+      "cohort": "QUIC22_Week47",
+      "name": "tiktok",
+      "rows": 290,
+      "teacher1s_class_f1": 0.5429395527473385,
+      "stored_packets": 24.689655172413794,
+      "packets500": 23.124137931034483,
+      "packets1000": 23.637931034482758,
+      "fraction_rows_losing_packets1000": 0.1
+    },
+    {
+      "cohort": "QUIC22_Week47",
+      "name": "google-safebrowsing",
+      "rows": 4457,
+      "teacher1s_class_f1": 0.6934651318340865,
+      "stored_packets": 21.0542966120709,
+      "packets500": 19.156158851245234,
+      "packets1000": 19.444469374018396,
+      "fraction_rows_losing_packets1000": 0.1848777204397577
+    }
+  ],
+  "old_minus_recent": [
+    {
+      "name": "google-calendar",
+      "old_2022": {
+        "cohort": "QUIC22_Week47",
+        "name": "google-calendar",
+        "rows": 1188,
+        "teacher1s_class_f1": 0.25006548440331056,
+        "stored_packets": 27.430976430976433,
+        "packets500": 26.71127946127946,
+        "packets1000": 27.00084175084175,
+        "fraction_rows_losing_packets1000": 0.06397306397306397
+      },
+      "recent_2025_mean": {
+        "teacher1s_class_f1": 0.8049976769735124,
+        "stored_packets": 28.594454273013735,
+        "packets1000": 28.400504347211275,
+        "fraction_rows_losing_packets1000": 0.03366043456916023
+      },
+      "f1_delta_pp": -55.493219257020186
+    },
+    {
+      "name": "tiktok",
+      "old_2022": {
+        "cohort": "QUIC22_Week47",
+        "name": "tiktok",
+        "rows": 290,
+        "teacher1s_class_f1": 0.5429395527473385,
+        "stored_packets": 24.689655172413794,
+        "packets500": 23.124137931034483,
+        "packets1000": 23.637931034482758,
+        "fraction_rows_losing_packets1000": 0.1
+      },
+      "recent_2025_mean": {
+        "teacher1s_class_f1": 0.9934867321275854,
+        "stored_packets": 27.36927034429665,
+        "packets1000": 26.039624418158372,
+        "fraction_rows_losing_packets1000": 0.16267544443019105
+      },
+      "f1_delta_pp": -45.054717938024694
+    },
+    {
+      "name": "google-usercontent",
+      "old_2022": {
+        "cohort": "QUIC22_Week47",
+        "name": "google-usercontent",
+        "rows": 3814,
+        "teacher1s_class_f1": 0.32259792881703203,
+        "stored_packets": 26.388306240167804,
+        "packets500": 24.848715259570007,
+        "packets1000": 25.32773990561091,
+        "fraction_rows_losing_packets1000": 0.13371788148925012
+      },
+      "recent_2025_mean": {
+        "teacher1s_class_f1": 0.7693144743945562,
+        "stored_packets": 28.98921981344615,
+        "packets1000": 28.664203012911546,
+        "fraction_rows_losing_packets1000": 0.06922719303756042
+      },
+      "f1_delta_pp": -44.67165455775242
+    },
+    {
+      "name": "instagram",
+      "old_2022": {
+        "cohort": "QUIC22_Week47",
+        "name": "instagram",
+        "rows": 5859,
+        "teacher1s_class_f1": 0.5517430218852385,
+        "stored_packets": 25.139614268646525,
+        "packets500": 20.68953746373101,
+        "packets1000": 21.956306536951697,
+        "fraction_rows_losing_packets1000": 0.3374295954941116
+      },
+      "recent_2025_mean": {
+        "teacher1s_class_f1": 0.9240554896791697,
+        "stored_packets": 27.424754167859604,
+        "packets1000": 24.871405389927023,
+        "fraction_rows_losing_packets1000": 0.3218970512942598
+      },
+      "f1_delta_pp": -37.231246779393125
+    },
+    {
+      "name": "youtube",
+      "old_2022": {
+        "cohort": "QUIC22_Week47",
+        "name": "youtube",
+        "rows": 6483,
+        "teacher1s_class_f1": 0.46406407419326534,
+        "stored_packets": 26.334567329939844,
+        "packets500": 24.32901434521055,
+        "packets1000": 24.92056146845596,
+        "fraction_rows_losing_packets1000": 0.17738701218571648
+      },
+      "recent_2025_mean": {
+        "teacher1s_class_f1": 0.77045177380808,
+        "stored_packets": 27.23260109634603,
+        "packets1000": 26.5506092111097,
+        "fraction_rows_losing_packets1000": 0.11566178597030319
+      },
+      "f1_delta_pp": -30.638769961481472
+    },
+    {
+      "name": "facebook-graph",
+      "old_2022": {
+        "cohort": "QUIC22_Week47",
+        "name": "facebook-graph",
+        "rows": 4194,
+        "teacher1s_class_f1": 0.6053375463059476,
+        "stored_packets": 25.476871721506914,
+        "packets500": 22.956127801621363,
+        "packets1000": 23.88912732474964,
+        "fraction_rows_losing_packets1000": 0.20982355746304243
+      },
+      "recent_2025_mean": {
+        "teacher1s_class_f1": 0.9047502385224998,
+        "stored_packets": 26.723288355645252,
+        "packets1000": 25.09879637209615,
+        "fraction_rows_losing_packets1000": 0.22832892425664825
+      },
+      "f1_delta_pp": -29.94126922165522
+    },
+    {
+      "name": "google-authentication",
+      "old_2022": {
+        "cohort": "QUIC22_Week47",
+        "name": "google-authentication",
+        "rows": 2834,
+        "teacher1s_class_f1": 0.49071810729463144,
+        "stored_packets": 27.071277346506704,
+        "packets500": 25.02364149611856,
+        "packets1000": 26.085391672547637,
+        "fraction_rows_losing_packets1000": 0.11926605504587157
+      },
+      "recent_2025_mean": {
+        "teacher1s_class_f1": 0.6835041988781805,
+        "stored_packets": 26.690634310381448,
+        "packets1000": 26.04609797087653,
+        "fraction_rows_losing_packets1000": 0.12877662560852624
+      },
+      "f1_delta_pp": -19.278609158354904
+    },
+    {
+      "name": "facebook-web",
+      "old_2022": {
+        "cohort": "QUIC22_Week47",
+        "name": "facebook-web",
+        "rows": 3927,
+        "teacher1s_class_f1": 0.6502129514704958,
+        "stored_packets": 25.44996180290298,
+        "packets500": 23.32645785586962,
+        "packets1000": 24.035650623885918,
+        "fraction_rows_losing_packets1000": 0.22077922077922077
+      },
+      "recent_2025_mean": {
+        "teacher1s_class_f1": 0.8049961057178384,
+        "stored_packets": 27.159072097757925,
+        "packets1000": 26.232484262383363,
+        "fraction_rows_losing_packets1000": 0.1779565179518971
+      },
+      "f1_delta_pp": -15.478315424734257
+    },
+    {
+      "name": "google-play",
+      "old_2022": {
+        "cohort": "QUIC22_Week47",
+        "name": "google-play",
+        "rows": 7785,
+        "teacher1s_class_f1": 0.6351086539948266,
+        "stored_packets": 25.043031470777134,
+        "packets500": 22.249839434810532,
+        "packets1000": 22.940655105973025,
+        "fraction_rows_losing_packets1000": 0.2557482337829159
+      },
+      "recent_2025_mean": {
+        "teacher1s_class_f1": 0.7751549743969158,
+        "stored_packets": 25.845436227105516,
+        "packets1000": 24.317882652544714,
+        "fraction_rows_losing_packets1000": 0.20297470934837405
+      },
+      "f1_delta_pp": -14.00463204020892
+    },
+    {
+      "name": "google-gstatic",
+      "old_2022": {
+        "cohort": "QUIC22_Week47",
+        "name": "google-gstatic",
+        "rows": 7518,
+        "teacher1s_class_f1": 0.49053919428535514,
+        "stored_packets": 20.21614791167864,
+        "packets500": 18.417930300611864,
+        "packets1000": 18.62822559191274,
+        "fraction_rows_losing_packets1000": 0.16001596169193935
+      },
+      "recent_2025_mean": {
+        "teacher1s_class_f1": 0.6254535029624995,
+        "stored_packets": 23.13218073482252,
+        "packets1000": 21.811180148951745,
+        "fraction_rows_losing_packets1000": 0.1666649865734916
+      },
+      "f1_delta_pp": -13.491430867714433
+    },
+    {
+      "name": "google-ads",
+      "old_2022": {
+        "cohort": "QUIC22_Week47",
+        "name": "google-ads",
+        "rows": 9687,
+        "teacher1s_class_f1": 0.43644723075285646,
+        "stored_packets": 23.973469598430885,
+        "packets500": 21.13430370599773,
+        "packets1000": 21.770207494580365,
+        "fraction_rows_losing_packets1000": 0.25322597295344274
+      },
+      "recent_2025_mean": {
+        "teacher1s_class_f1": 0.5639380127823369,
+        "stored_packets": 26.015674413478656,
+        "packets1000": 24.714485578526745,
+        "fraction_rows_losing_packets1000": 0.21469417735488058
+      },
+      "f1_delta_pp": -12.749078202948045
+    },
+    {
+      "name": "snapchat",
+      "old_2022": {
+        "cohort": "QUIC22_Week47",
+        "name": "snapchat",
+        "rows": 4400,
+        "teacher1s_class_f1": 0.8927574282737156,
+        "stored_packets": 22.655,
+        "packets500": 18.507727272727273,
+        "packets1000": 19.726136363636364,
+        "fraction_rows_losing_packets1000": 0.3084090909090909
+      },
+      "recent_2025_mean": {
+        "teacher1s_class_f1": 0.9833955280825659,
+        "stored_packets": 22.66844423564816,
+        "packets1000": 20.225095004463338,
+        "fraction_rows_losing_packets1000": 0.2703640238420431
+      },
+      "f1_delta_pp": -9.06380998088503
+    },
+    {
+      "name": "microsoft-outlook",
+      "old_2022": {
+        "cohort": "QUIC22_Week47",
+        "name": "microsoft-outlook",
+        "rows": 1492,
+        "teacher1s_class_f1": 0.9423831565164328,
+        "stored_packets": 10.193699731903486,
+        "packets500": 9.725201072386058,
+        "packets1000": 9.830428954423592,
+        "fraction_rows_losing_packets1000": 0.04624664879356569
+      },
+      "recent_2025_mean": {
+        "teacher1s_class_f1": 0.9899789631291542,
+        "stored_packets": 2.7775665919109804,
+        "packets1000": 2.714930105253023,
+        "fraction_rows_losing_packets1000": 0.010043544347108689
+      },
+      "f1_delta_pp": -4.759580661272144
+    },
+    {
+      "name": "spotify",
+      "old_2022": {
+        "cohort": "QUIC22_Week47",
+        "name": "spotify",
+        "rows": 5353,
+        "teacher1s_class_f1": 0.9342756349393753,
+        "stored_packets": 20.07659256491687,
+        "packets500": 16.43433588641883,
+        "packets1000": 16.962637773211284,
+        "fraction_rows_losing_packets1000": 0.28563422379973846
+      },
+      "recent_2025_mean": {
+        "teacher1s_class_f1": 0.9814179766385939,
+        "stored_packets": 25.33496433302928,
+        "packets1000": 23.797606816724475,
+        "fraction_rows_losing_packets1000": 0.24686134421227815
+      },
+      "f1_delta_pp": -4.714234169921861
+    },
+    {
+      "name": "apple-privaterelay",
+      "old_2022": {
+        "cohort": "QUIC22_Week47",
+        "name": "apple-privaterelay",
+        "rows": 1633,
+        "teacher1s_class_f1": 0.9898587724674681,
+        "stored_packets": 26.81077770973668,
+        "packets500": 25.154929577464788,
+        "packets1000": 25.440906307409676,
+        "fraction_rows_losing_packets1000": 0.1383955909369259
+      },
+      "recent_2025_mean": {
+        "teacher1s_class_f1": 0.997110705898774,
+        "stored_packets": 16.123289216046366,
+        "packets1000": 11.828795203356746,
+        "fraction_rows_losing_packets1000": 0.5840359390058898
+      },
+      "f1_delta_pp": -0.7251933431305924
+    },
+    {
+      "name": "facebook-media",
+      "old_2022": {
+        "cohort": "QUIC22_Week47",
+        "name": "facebook-media",
+        "rows": 4412,
+        "teacher1s_class_f1": 0.7925096091688619,
+        "stored_packets": 25.980281051677245,
+        "packets500": 24.44061650045331,
+        "packets1000": 24.949682683590208,
+        "fraction_rows_losing_packets1000": 0.11015412511332728
+      },
+      "recent_2025_mean": {
+        "teacher1s_class_f1": 0.798034821704919,
+        "stored_packets": 28.311853062216464,
+        "packets1000": 27.39350611871759,
+        "fraction_rows_losing_packets1000": 0.12440050682335992
+      },
+      "f1_delta_pp": -0.5525212536057089
+    },
+    {
+      "name": "google-services",
+      "old_2022": {
+        "cohort": "QUIC22_Week47",
+        "name": "google-services",
+        "rows": 8605,
+        "teacher1s_class_f1": 0.8008959151510328,
+        "stored_packets": 23.026961069145845,
+        "packets500": 20.19662986635677,
+        "packets1000": 20.601626961069147,
+        "fraction_rows_losing_packets1000": 0.2757699012202208
+      },
+      "recent_2025_mean": {
+        "teacher1s_class_f1": 0.8052515882923182,
+        "stored_packets": 26.25690054059959,
+        "packets1000": 25.309341015206137,
+        "fraction_rows_losing_packets1000": 0.12928189884049973
+      },
+      "f1_delta_pp": -0.43556731412854877
+    },
+    {
+      "name": "google-www",
+      "old_2022": {
+        "cohort": "QUIC22_Week47",
+        "name": "google-www",
+        "rows": 10008,
+        "teacher1s_class_f1": 0.626589495490112,
+        "stored_packets": 21.11800559552358,
+        "packets500": 19.051358912869706,
+        "packets1000": 19.54846123101519,
+        "fraction_rows_losing_packets1000": 0.1628697042366107
+      },
+      "recent_2025_mean": {
+        "teacher1s_class_f1": 0.6047726382649803,
+        "stored_packets": 26.13673323947079,
+        "packets1000": 25.44388575428507,
+        "fraction_rows_losing_packets1000": 0.10927387611421244
+      },
+      "f1_delta_pp": 2.1816857225131714
+    },
+    {
+      "name": "google-safebrowsing",
+      "old_2022": {
+        "cohort": "QUIC22_Week47",
+        "name": "google-safebrowsing",
+        "rows": 4457,
+        "teacher1s_class_f1": 0.6934651318340865,
+        "stored_packets": 21.0542966120709,
+        "packets500": 19.156158851245234,
+        "packets1000": 19.444469374018396,
+        "fraction_rows_losing_packets1000": 0.1848777204397577
+      },
+      "recent_2025_mean": {
+        "teacher1s_class_f1": 0.6334956910817802,
+        "stored_packets": 22.16113340166105,
+        "packets1000": 21.433790394838958,
+        "fraction_rows_losing_packets1000": 0.09147060102819153
+      },
+      "f1_delta_pp": 5.996944075230637
+    },
+    {
+      "name": "google-fonts",
+      "old_2022": {
+        "cohort": "QUIC22_Week47",
+        "name": "google-fonts",
+        "rows": 6061,
+        "teacher1s_class_f1": 0.6824634486755512,
+        "stored_packets": 17.72710773799703,
+        "packets500": 15.559148655337403,
+        "packets1000": 15.947863388879723,
+        "fraction_rows_losing_packets1000": 0.15772974756640817
+      },
+      "recent_2025_mean": {
+        "teacher1s_class_f1": 0.4438135928102066,
+        "stored_packets": 24.235462107832205,
+        "packets1000": 22.963001307402592,
+        "fraction_rows_losing_packets1000": 0.17631177802264114
+      },
+      "f1_delta_pp": 23.86498558653446
+    }
+  ],
+  "source_sha256": {
+    "evaluation/open_set_202503.npz": "69029b5d76ae117997e84a22fd20763802be5f7bd5f30421d301f8cc09545203",
+    "current_runtime_results/deadline_latency_budget/summary.json": "61ef98382f89ec5c1b47cc87dc4d3b11c706b5d772739d108fa47914a0282cc1",
+    "current_runtime_results/deadline_latency_seed_confirmation/seed43/summary.json": "a0c6b1fc79e902c2258889d3e8952fa026e010f34f221a0b946a250dd921c2c1",
+    "current_runtime_results/deadline_latency_seed_confirmation/seed44/summary.json": "bc00d502f86a659eaa559ecd494d49a11a2ced377d63cc295e87ea148abf5925",
+    "evaluation/open_set_202504.npz": "7bd5d913edf14d36706c0d97e8c72ea911ee6aa4913613a03dc6dd198b93f448",
+    "evaluation/open_set_202505.npz": "9f7001ca5308429def7c4663c3ac59b594154f0c27d0fb9ad1fff1c7b73160ae",
+    "current_runtime_results/cross_period_quic22/cohort_raw.npz": "f4af54208f9ae66f169e33487860e4ba622d4d105360827628b23d8a516cc232",
+    "current_runtime_results/deadline_staged_quic22/summary.json": "0506a0afa2cfb0f7448e608b8f9e1cc41f833bd7b08f05f3f4ae9b99a4fa31b2",
+    "current_runtime_results/deadline_staged_quic22_seed_confirmation/seed43/summary.json": "f8d76acdc1e42517e4d45aef435de4fbc6daae11e0b5f8e92bed41075a50b61e",
+    "current_runtime_results/deadline_staged_quic22_seed_confirmation/seed44/summary.json": "9dd7030d58dc00169a61908f06f6f4be909c61944a37767b2210dc92093005a4"
+  },
+  "limitations": [
+    "Descriptive class/input diagnostic; correlation does not isolate timing or label/protocol drift.",
+    "Stored prefix includes at most30packets; missing laterpackets/flow-end signal unavailable. No livecapture timing claim.",
+    "Sameorganization alreadyobserved cohorts and three existingteacher seeds."
+  ]
+}

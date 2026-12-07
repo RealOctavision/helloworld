@@ -1,0 +1,41 @@
+﻿cohort,service,distinct_training_flows,cross_error_uses,trained_rivals
+prior20,usercentrics,3777,1750,"default-background, google-play"
+prior20,google-imasdk,1747,521,"google-fonts, google-ads, google-background"
+prior20,facebook-messenger,4014,780,"facebook-media, facebook-web, instagram"
+prior20,google-drive,1322,364,"google-www, youtube, google-background"
+prior20,google-translate,2639,501,"default-background, google-ads, google-background"
+prior20,google-fonts,7177,1092,"google-gstatic, google-ads, google-imasdk, google-background"
+prior20,joinhoney,1578,109,default-background
+prior20,google-docs,2070,411,"google-www, youtube, google-background"
+prior20,dm-de,1527,211,default-background
+prior20,connectad,686,65,default-background
+prior20,google-gstatic,9522,3909,"google-fonts, google-ads, google-background"
+prior20,cloudflare-cdnjs,275,24,default-background
+prior20,facebook-connect,2331,123,"default-background, facebook-media, facebook-web"
+prior20,openx,3305,101,"default-background, google-play, spotify"
+prior20,microsoft-substrate,605,28,"default-background, microsoft-outlook"
+prior20,google-hangouts,1336,163,"google-www, youtube, google-background"
+prior20,google-recaptcha,1769,101,"default-background, google-www, google-usercontent"
+prior20,uber,2228,65,"default-background, snapchat"
+prior20,google-www,21907,2336,"google-drive, google-docs, youtube, google-hangouts, google-ads, google-recaptcha, google-background"
+prior20,google-ads,48451,15551,"default-background, google-www, google-gstatic, google-fonts, google-translate, youtube, google-imasdk, google-background"
+dev20,usercentrics,3777,1750,"default-background, google-play"
+dev20,facebook-messenger,4014,780,"facebook-media, facebook-web, instagram"
+dev20,google-imasdk,1747,521,"google-fonts, google-ads, google-background"
+dev20,google-drive,1322,364,"google-www, youtube, google-background"
+dev20,google-translate,2639,501,"default-background, google-ads, google-background"
+dev20,google-docs,2070,411,"google-www, youtube, google-background"
+dev20,google-fonts,7177,1092,"google-gstatic, google-ads, google-imasdk, google-background"
+dev20,connectad,686,65,default-background
+dev20,cloudflare-cdnjs,275,24,default-background
+dev20,joinhoney,1578,109,default-background
+dev20,microsoft-substrate,605,28,"default-background, microsoft-outlook"
+dev20,google-gstatic,9522,3909,"google-fonts, google-ads, google-background"
+dev20,uber,2228,65,"default-background, snapchat"
+dev20,facebook-connect,2331,123,"default-background, facebook-media, facebook-web"
+dev20,openx,3305,101,"default-background, google-play, spotify"
+dev20,microsoft-outlook,1322,78,"default-background, microsoft-substrate"
+dev20,google-recaptcha,1769,101,"default-background, google-www, google-usercontent"
+dev20,google-www,21907,2336,"google-drive, google-docs, youtube, google-hangouts, google-ads, google-recaptcha, google-background"
+dev20,discord,3212,295,default-background
+dev20,google-hangouts,1336,163,"google-www, youtube, google-background"

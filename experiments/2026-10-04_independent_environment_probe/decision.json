@@ -1,0 +1,70 @@
+{
+  "status": "N_complete_partial_feasibility",
+  "decided_utc": "2026-10-03T20:00:42.125801+00:00",
+  "readout_sha256": "2476193e1c923acbacf3d2ce4bf6cf37af474309320fb43b9f59f393403d6b16",
+  "registered_sessions": 8,
+  "recorded_sessions": 8,
+  "admitted_sessions": 7,
+  "all_eight_pass": false,
+  "excluded_session": "N_preflight_cloudflare_fullpage_1",
+  "excluded_reason": "actual observation9999.929ms <10000; preserve strict outcome, no tolerance or retrospective admission change",
+  "finding": "HTTP3 200, verified certificate, unique stable main tuple, clean controller/browser and loss-free capture all8; seven admitted rows pass exact raw first30 and raw500ms exporter/native parity.",
+  "decision": "Proceed to separate independently collected development cohort after correcting early timer callbacks; this is a new diagnostic, not a claim that the8preflight passed fully.",
+  "new_development_proposal": {
+    "sessions": 48,
+    "allocation": "8services x2modes x3freshsessions",
+    "status": "registered_not_captured_or_scored",
+    "known": [
+      "youtube",
+      "instagram",
+      "spotify",
+      "snapchat"
+    ],
+    "outside": [
+      "cloudflare",
+      "discord",
+      "python",
+      "bing"
+    ],
+    "frozen_candidates": [
+      "A_original",
+      "B_source_continuation",
+      "T_temporal",
+      "K",
+      "L",
+      "M"
+    ],
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "stage": "O_independent_environment_development",
+    "design_path": "experiments/2026-10-04_independent_environment_development/design.json",
+    "design_sha256": "37395112d95d2552615a697f36ce53d1bce42f7e5fd58e3bef35b100148f4e87"
+  },
+  "preflight_use": {
+    "model_scored": false,
+    "excluded_from": [
+      "train",
+      "development",
+      "finaltest"
+    ]
+  },
+  "new_fits": 0,
+  "new_model_forwards": 0,
+  "new_calibrations": 0,
+  "policy_adopted": false,
+  "final_test_opened": false,
+  "limits": [
+    "No classification accuracy measured in N.",
+    "Cloud environment changes OS/browser/network/endpoint together, not a causal network-only test.",
+    "Unadmitted session remains visible and is not replaced."
+  ],
+  "duration_exclusion_diagnostic": {
+    "path": "experiments/2026-10-04_independent_environment_probe/duration_exclusion_diagnostic.json",
+    "sha256": "916f3016b62c994435959aa6bfb9f88238bdc783f726fe5c4b5428c6ace90381",
+    "prefix_parity": true,
+    "admission_unchanged": true
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "status": "descriptive_frozen_candidate_comparison_complete",
+  "cohort_status": "partial",
+  "full_cohort_complete": false,
+  "registered_sessions": 48,
+  "admitted_sessions": 46,
+  "model_quality_pass_not_preregistered": true,
+  "candidate_selected": false,
+  "policy_adopted": false,
+  "final_test_opened": false,
+  "prior_K_L_M_failures_preserved": true,
+  "readout_sha256": "207b656017dfb654c51145b895419254e562ef52bfa56e083b1f843b6d04139a",
+  "completed_utc": "2026-10-03T20:35:59.502075+00:00",
+  "known_sessions": 24,
+  "outside_sessions": 22,
+  "candidate_counts": {
+    "42": {
+      "A_original": {
+        "n": 46,
+        "known": 24,
+        "unknown": 22,
+        "argmax_correct": 4,
+        "correct_accepts": 3,
+        "wrong_accepts": 11,
+        "known_rejections": 10,
+        "unknown_accepts": 1,
+        "unknown_rejections": 21,
+        "argmax_incorrect": 20
+      },
+      "B_source_continuation": {
+        "n": 46,
+        "known": 24,
+        "unknown": 22,
+        "argmax_correct": 5,
+        "correct_accepts": 3,
+        "wrong_accepts": 11,
+        "known_rejections": 10,
+        "unknown_accepts": 1,
+        "unknown_rejections": 21,
+        "argmax_incorrect": 19
+      },
+      "T_temporal": {
+        "n": 46,
+        "known": 24,
+        "unknown": 22,
+        "argmax_correct": 2,
+        "correct_accepts": 0,
+        "wrong_accepts": 6,
+        "known_rejections": 18,
+        "unknown_accepts": 2,
+        "unknown_rejections": 20,
+        "argmax_incorrect": 22
+      },
+      "K": {
+        "n": 46,
+        "known": 24,
+        "unknown": 22,
+        "argmax_correct": 24,
+        "correct_accepts": 24,
+        "wrong_accepts": 0,
+        "known_rejections": 0,
+        "unknown_accepts": 0,
+        "unknown_rejections": 22,
+        "argmax_incorrect": 0
+      },
+      "L": {
+        "n": 46,
+        "known": 24,
+        "unknown": 22,
+        "argmax_correct": 24,
+        "correct_accepts": 24,
+        "wrong_accepts": 0,
+        "known_rejections": 0,
+        "unknown_accepts": 0,
+        "unknown_rejections": 22,
+        "argmax_incorrect": 0
+      },
+      "M": {
+        "n": 46,
+        "known": 24,
+        "unknown": 22,
+        "argmax_correct": 24,
+        "correct_accepts": 24,
+        "wrong_accepts": 0,
+        "known_rejections": 0,
+        "unknown_accepts": 0,
+        "unknown_rejections": 22,
+        "argmax_incorrect": 0
+      }
+    },
+    "43": {
+      "A_original": {
+        "n": 46,
+        "known": 24,
+        "unknown": 22,
+        "argmax_correct": 8,
+        "correct_accepts": 5,
+        "wrong_accepts": 1,
+        "known_rejections": 18,
+        "unknown_accepts": 5,
+        "unknown_rejections": 17,
+        "argmax_incorrect": 16
+      },
+      "B_source_continuation": {
+        "n": 46,
+        "known": 24,
+        "unknown": 22,
+        "argmax_correct": 8,
+        "correct_accepts": 5,
+        "wrong_accepts": 3,
+        "known_rejections": 16,
+        "unknown_accepts": 5,
+        "unknown_rejections": 17,
+        "argmax_incorrect": 16
+      },
+      "T_temporal": {
+        "n": 46,
+        "known": 24,
+        "unknown": 22,
+        "argmax_correct": 8,
+        "correct_accepts": 3,
+        "wrong_accepts": 4,
+        "known_rejections": 17,
+        "unknown_accepts": 2,
+        "unknown_rejections": 20,
+        "argmax_incorrect": 16
+      },
+      "K": {
+        "n": 46,
+        "known": 24,
+        "unknown": 22,
+        "argmax_correct": 22,
+        "correct_accepts": 22,
+        "wrong_accepts": 2,
+        "known_rejections": 0,
+        "unknown_accepts": 1,
+        "unknown_rejections": 21,
+        "argmax_incorrect": 2
+      },
+      "L": {
+        "n": 46,
+        "known": 24,
+        "unknown": 22,
+        "argmax_correct": 23,
+        "correct_accepts": 23,
+        "wrong_accepts": 1,
+        "known_rejections": 0,
+        "unknown_accepts": 2,
+        "unknown_rejections": 20,
+        "argmax_incorrect": 1
+      },
+      "M": {
+        "n": 46,
+        "known": 24,
+        "unknown": 22,
+        "argmax_correct": 23,
+        "correct_accepts": 23,
+        "wrong_accepts": 1,
+        "known_rejections": 0,
+        "unknown_accepts": 2,
+        "unknown_rejections": 20,
+        "argmax_incorrect": 1
+      }
+    },
+    "44": {
+      "A_original": {
+        "n": 46,
+        "known": 24,
+        "unknown": 22,
+        "argmax_correct": 2,
+        "correct_accepts": 1,
+        "wrong_accepts": 7,
+        "known_rejections": 16,
+        "unknown_accepts": 3,
+        "unknown_rejections": 19,
+        "argmax_incorrect": 22
+      },
+      "B_source_continuation": {
+        "n": 46,
+        "known": 24,
+        "unknown": 22,
+        "argmax_correct": 3,
+        "correct_accepts": 1,
+        "wrong_accepts": 8,
+        "known_rejections": 15,
+        "unknown_accepts": 3,
+        "unknown_rejections": 19,
+        "argmax_incorrect": 21
+      },
+      "T_temporal": {
+        "n": 46,
+        "known": 24,
+        "unknown": 22,
+        "argmax_correct": 8,
+        "correct_accepts": 4,
+        "wrong_accepts": 3,
+        "known_rejections": 17,
+        "unknown_accepts": 4,
+        "unknown_rejections": 18,
+        "argmax_incorrect": 16
+      },
+      "K": {
+        "n": 46,
+        "known": 24,
+        "unknown": 22,
+        "argmax_correct": 24,
+        "correct_accepts": 22,
+        "wrong_accepts": 0,
+        "known_rejections": 2,
+        "unknown_accepts": 0,
+        "unknown_rejections": 22,
+        "argmax_incorrect": 0
+      },
+      "L": {
+        "n": 46,
+        "known": 24,
+        "unknown": 22,
+        "argmax_correct": 24,
+        "correct_accepts": 23,
+        "wrong_accepts": 0,
+        "known_rejections": 1,
+        "unknown_accepts": 0,
+        "unknown_rejections": 22,
+        "argmax_incorrect": 0
+      },
+      "M": {
+        "n": 46,
+        "known": 24,
+        "unknown": 22,
+        "argmax_correct": 24,
+        "correct_accepts": 23,
+        "wrong_accepts": 0,
+        "known_rejections": 1,
+        "unknown_accepts": 1,
+        "unknown_rejections": 21,
+        "argmax_incorrect": 0
+      }
+    }
+  },
+  "q30_replay_path": "experiments/2026-10-04_independent_environment_development/q30_replay_readout.json",
+  "q30_replay_sha256": "14f4e54657e3a6bd9b643a43a5728118cba0b872f682ac228fd8113137dbd25b",
+  "q30_correct_accept_delta": {
+    "42": -2,
+    "43": -1,
+    "44": 3
+  },
+  "interpretation_ko": [
+    "고정 특징에 맞춘 K·L·M의 알려진 4서비스 정답 수락 이득이 별도 Colab 입력에서도 관찰됐다. 24개 중 K는24/22/22, L·M은24/23/23개다.",
+    "같은46입력에서 A의 정답수락은3/5/1개였다. 새환경 특징이 전혀 없다고 단정하거나 사전학습부터 새로 만드는 방향을 우선할 근거는 없다.",
+    "시드43에서는 K의 알려진 오수락2·외부오수락1, L·M의 알려진오수락1·외부오수락2가 남고, M은시드44외부1개도 수락했다. 기존 source 보호조건 실패도 유지한다.",
+    "기존q30의 정답수락 증감은시드42/43/44에서-2/-1/+3으로 일관된개선이아니다. 같은수락마스크로외부오수락도바뀌지않는다.",
+    "48수집중46승인 부분개발코호트이며 known4서비스·홈페이지·한클라우드환경이다. 전20클래스,실제재생,독립최종시험,학생성능개선이나채택을입증하지않는다."
+  ],
+  "next_question": "Attribute remaining sourceknown losses to argmax errors versus threshold rejections, and outside falseaccepts to predictedclasses from existingoutputs before choosing the next controlled experiment.",
+  "new_fits": 0,
+  "new_calibrations": 0,
+  "new_candidate_seed_readouts": 18,
+  "new_model_forward_batches": 828,
+  "new_capture_sessions": 48,
+  "q30_additional_model_forwards": 0
+}

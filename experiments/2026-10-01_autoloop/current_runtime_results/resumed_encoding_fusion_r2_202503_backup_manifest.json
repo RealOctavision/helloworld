@@ -1,0 +1,181 @@
+{
+  "part": "encoding_fusion_r2_202503",
+  "bytes": 6107585,
+  "sha256": "ee0f608d3fac3294a6d51b51b2c8cf913d46f1f604e9c16595afb24481759fb6",
+  "files": {
+    "code/benchmark_encoding_fusion.py": {
+      "bytes": 4752,
+      "sha256": "84f8acdb034a7bcfcc1eb997ef3a950916ae2193f86c095afef1e4e49f216c32"
+    },
+    "code/run_deadline_encoding_fusion.py": {
+      "bytes": 13597,
+      "sha256": "76ff31fa040cb5b5701d034c9b7fb6aba9013b069cbd2fc4653d34d6b0a1f800"
+    },
+    "deadline_encoding_fusion/cpu_comparison.json": {
+      "bytes": 7948,
+      "sha256": "1c20583bcaea6a0d6534d317ff7f742a52650f1cf5bfe40b72fb29d5a7ca6465"
+    },
+    "deadline_encoding_fusion/order0/202410/baseline.json": {
+      "bytes": 202982,
+      "sha256": "b5a8ad52b4a8c10f55a0de5ff42bd78a9d734c6fb5578c113a3f97359dd28835"
+    },
+    "deadline_encoding_fusion/order0/202503/baseline.json": {
+      "bytes": 134811,
+      "sha256": "b579193eea2f932891a201d2df3b120350e59c3b37c331c71664134b331ae56b"
+    },
+    "deadline_encoding_fusion/order0/202503/size0.95.json": {
+      "bytes": 135000,
+      "sha256": "e3219c8bd9e30748870a396427e5ab6257fe68146cd4e11a36b3d8cbe340412d"
+    },
+    "deadline_encoding_fusion/order0/202503/size1.05.json": {
+      "bytes": 134995,
+      "sha256": "7e494c4c437aefaa045d625f7b134a7d45c0f2698d82323a0286f9605d99cab1"
+    },
+    "deadline_encoding_fusion/order0/202504/baseline.json": {
+      "bytes": 134949,
+      "sha256": "9cc6785ba586dd4c20d47d2bc38494e77cf7254e7aed91d120d86f3d44272b21"
+    },
+    "deadline_encoding_fusion/order0/202504/size0.95.json": {
+      "bytes": 135012,
+      "sha256": "9cb5b2561f0d172fe746d9c3ee4d13b5adf459b0938ca88a95a65afa940b9a39"
+    },
+    "deadline_encoding_fusion/order0/202504/size1.05.json": {
+      "bytes": 134868,
+      "sha256": "de402acec5740b14cf94beef7cfdbc64e4cd78f6526abb37e974f83967dcee66"
+    },
+    "deadline_encoding_fusion/order0/202505/baseline.json": {
+      "bytes": 134736,
+      "sha256": "23d208f13e79c80eac3fb08855f239257396aab1c71b4c1510031e547a775c4d"
+    },
+    "deadline_encoding_fusion/order0/202505/size0.95.json": {
+      "bytes": 134880,
+      "sha256": "15c9c7bc8030906d5295f38a259a9f2ecd05fdbd3b6e66b59a96f007109b6802"
+    },
+    "deadline_encoding_fusion/order0/202505/size1.05.json": {
+      "bytes": 134796,
+      "sha256": "a5a8d6983bc342e2b989dcf6eeb571d42c1a370f7c8f8bb661c65351ed7401e0"
+    },
+    "deadline_encoding_fusion/order0/calibration.json": {
+      "bytes": 438,
+      "sha256": "2ed6e990a07349df046a688ada1a68cc8101563c6efb08882afcc75b41ff9942"
+    },
+    "deadline_encoding_fusion/order1/202410/baseline.json": {
+      "bytes": 203074,
+      "sha256": "4efc92dded34a62e08b9a7d3a6da9b5a3445f955b323b2e14a0a96787446c51a"
+    },
+    "deadline_encoding_fusion/order1/202503/baseline.json": {
+      "bytes": 134749,
+      "sha256": "06ae906553a7f176ce8b76b341da2769a71d950209b9d4ec0f7706b351606c4b"
+    },
+    "deadline_encoding_fusion/order1/202503/size0.95.json": {
+      "bytes": 134997,
+      "sha256": "f784ab1fd3c578ad355d83d0e3d2b70a3e8bddc6fd3a252e99011cc092043225"
+    },
+    "deadline_encoding_fusion/order1/202503/size1.05.json": {
+      "bytes": 134956,
+      "sha256": "8dd1647a9fc6333ae1db4e4ebedda2ec953a808fae8b11b80d8291fb1c504851"
+    },
+    "deadline_encoding_fusion/order1/202504/baseline.json": {
+      "bytes": 134914,
+      "sha256": "55a813099a428ae012e8ba1049543311ca8ef236e2e33f96f614985cfdaf23ff"
+    },
+    "deadline_encoding_fusion/order1/202504/size0.95.json": {
+      "bytes": 135060,
+      "sha256": "181e6248266791755dd87a4febcd89c7a29c9a4dc9d8171a311c80ed3eafa8f4"
+    },
+    "deadline_encoding_fusion/order1/202504/size1.05.json": {
+      "bytes": 134824,
+      "sha256": "91c7cddf683d49c1254fd18b081abd651d9e73440dc1f347eacd3ca8204c71c8"
+    },
+    "deadline_encoding_fusion/order1/202505/baseline.json": {
+      "bytes": 134692,
+      "sha256": "92a8807fbe59b046dc7ce256f43ada50cc7ca438132869c2630200b49fc99f78"
+    },
+    "deadline_encoding_fusion/order1/202505/size0.95.json": {
+      "bytes": 134873,
+      "sha256": "10a4c64c1400a9b3a14b4961b892b3a9cb8d274104486d12028deb710a289b57"
+    },
+    "deadline_encoding_fusion/order1/202505/size1.05.json": {
+      "bytes": 134680,
+      "sha256": "afcd5770264faf2aacd065e9daa931a0abea74d93518afd6222830834a3123bb"
+    },
+    "deadline_encoding_fusion/order1/calibration.json": {
+      "bytes": 439,
+      "sha256": "969b34dee65976457cfde60279e7219550d788121dcda6964c635ddebb3c5a6d"
+    },
+    "deadline_encoding_fusion/order2/202410/baseline.json": {
+      "bytes": 203016,
+      "sha256": "a6d41ff384ce5110d02a4e66ec7352c9a559550c05515c35da0137ad4c8732d0"
+    },
+    "deadline_encoding_fusion/order2/202503/baseline.json": {
+      "bytes": 134833,
+      "sha256": "6255b6f8acd3a25d98a27bd6146f968015621820b8f8ab01c0a352130f8c983b"
+    },
+    "deadline_encoding_fusion/order2/202503/baseline_predictions.npz": {
+      "bytes": 1697554,
+      "sha256": "5322d7da41de03694a4c1b65e594e27307d662cb1d8952cf2e41806a276de687"
+    },
+    "deadline_encoding_fusion/order2/202503/size0.95.json": {
+      "bytes": 134971,
+      "sha256": "5b28254aaa0bafc123bb23aac2f942e71a909e114f108cacddfa3e6c78d40224"
+    },
+    "deadline_encoding_fusion/order2/202503/size0.95_predictions.npz": {
+      "bytes": 1716128,
+      "sha256": "981428591bcf84e98ed4f2aed33bca58c9b66b1ba142db6d8bcff1af7e5ecb89"
+    },
+    "deadline_encoding_fusion/order2/202503/size1.05.json": {
+      "bytes": 134919,
+      "sha256": "c62a8bc130cf719c68dcfbec7b7b58ca32666a1b741d7336fe8c797e40cdb670"
+    },
+    "deadline_encoding_fusion/order2/202503/size1.05_predictions.npz": {
+      "bytes": 1710982,
+      "sha256": "bfb961fe9e1e0b55da34adca66a2de1cbc826b656061d6f88646ead1bf274ca8"
+    },
+    "deadline_encoding_fusion/order2/202504/baseline.json": {
+      "bytes": 134954,
+      "sha256": "05a3e6adbaf41632941dcd3d5ca259bca68470a2e083bb37596c1eceb4e511b7"
+    },
+    "deadline_encoding_fusion/order2/202504/size0.95.json": {
+      "bytes": 134954,
+      "sha256": "0051683bf9a4e81ef5269e5570cd5e0997b2f1e4c3e504242bad5c2e015f926a"
+    },
+    "deadline_encoding_fusion/order2/202504/size1.05.json": {
+      "bytes": 134931,
+      "sha256": "4e88b0af4bb49509c2ae8400eef9dc0a3e59db923b32fc067f7e716975a36620"
+    },
+    "deadline_encoding_fusion/order2/202505/baseline.json": {
+      "bytes": 134659,
+      "sha256": "26ae51865b6ccc58e976c7117c3a90482a365f63c9f4b23efbe83c5355beba8e"
+    },
+    "deadline_encoding_fusion/order2/202505/size0.95.json": {
+      "bytes": 134802,
+      "sha256": "f28a547610a5c1fd518bf8c69f3298691ccdb72d5e6e57193172ffd2f611c1e0"
+    },
+    "deadline_encoding_fusion/order2/202505/size1.05.json": {
+      "bytes": 134808,
+      "sha256": "7fa00cb166175d723ffd400cbf1bedfa9113cff9f37f02558a078e36a1715588"
+    },
+    "deadline_encoding_fusion/order2/calibration.json": {
+      "bytes": 438,
+      "sha256": "d68a2da76c5f9b9305cd1aa7990a2405d561b1ac6f0fa79f9a139a9664cb96f7"
+    },
+    "deadline_encoding_fusion/plan.json": {
+      "bytes": 31556,
+      "sha256": "cbdfaf0efcc31feee249bc5b15cd2e89ca741ec75a3119b4d2095664bbd9bd8c"
+    },
+    "deadline_encoding_fusion/progress.json": {
+      "bytes": 52,
+      "sha256": "68ab0da88188bd2a042b5f1a6bce8a20642d1a974d4076086a645c08d85bb0b8"
+    },
+    "deadline_encoding_fusion/summary.json": {
+      "bytes": 4940005,
+      "sha256": "8f02da37d3106cb01202c891dd90b0ec88dab2d83782193400716db256902f0a"
+    }
+  },
+  "local_verification": {
+    "all_member_hashes": true,
+    "files": 42,
+    "checkpoint_count": 0,
+    "prediction_count": 3
+  }
+}

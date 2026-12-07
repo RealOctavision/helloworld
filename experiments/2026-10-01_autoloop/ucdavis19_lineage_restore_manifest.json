@@ -1,0 +1,58 @@
+{
+  "scaled_size_mixture/seed42/mix25/data_manifest.json": {
+    "bytes": 1080,
+    "sha256": "d9762b6bd6d501fa8c1eee376f28eebc4d24655c5bd436cb49872cd2d79ab2be"
+  },
+  "scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Scaled_SIZE_mix25/best.pt": {
+    "bytes": 3661447,
+    "sha256": "ab11a02ce53334ee4ac117d15fd400ab187c5abac33b65c27427203315e54154"
+  },
+  "scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Scaled_SIZE_mix25/config.json": {
+    "bytes": 412,
+    "sha256": "b3707e1fc43d9f5d6d98536be1b37a80a93118b2433b3b8d5d20aee0a63731fc"
+  },
+  "scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Scaled_SIZE_mix25/metrics.json": {
+    "bytes": 14829,
+    "sha256": "987e80f263cf09cd71729de57efe4e2a306de67c4b70c3cb6d9d4d1230881881"
+  },
+  "scaled_size_mixture/seed42/mix25/runs/seed42_n5000/OE_teacher_control/best.pt": {
+    "bytes": 3661447,
+    "sha256": "6a9db154276cb160d608f70c167ca4082655f19b11df383f357162f851519489"
+  },
+  "scaled_size_mixture/seed42/mix25/runs/seed42_n5000/OE_teacher_control/config.json": {
+    "bytes": 538,
+    "sha256": "ab7531b3fee7681ca1c16381bb8f5c6e7b9c69aaad899b71bebfbf9230652965"
+  },
+  "scaled_size_mixture/seed42/mix25/runs/seed42_n5000/OE_teacher_control/metrics.json": {
+    "bytes": 9079,
+    "sha256": "df899119612bc3c62ef6ac2fcf35b8adbf9d5ec9c379bb7c61d6aee6784317d2"
+  },
+  "scaled_size_mixture/seed42/mix25/runs/seed42_n5000/OE_teacher_uniform01/best.pt": {
+    "bytes": 3661447,
+    "sha256": "a44866104cc6b4e63dff8fdb4e4e1be2db50e19e8b25b213ff73cab3eb646084"
+  },
+  "scaled_size_mixture/seed42/mix25/runs/seed42_n5000/OE_teacher_uniform01/config.json": {
+    "bytes": 540,
+    "sha256": "3933c3f7eade5982fa5206535bc6a64705e2e64f0410d8af4f9e59624e2d9e9b"
+  },
+  "scaled_size_mixture/seed42/mix25/runs/seed42_n5000/OE_teacher_uniform01/metrics.json": {
+    "bytes": 9142,
+    "sha256": "2473750e64e96a6a474b58f455013b95fd57a9e7eea8b2468a0033733ee34e8c"
+  },
+  "scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_full/best.pt": {
+    "bytes": 3661447,
+    "sha256": "99779fae92f1e1c6cf1361aea14fc9ab8ccb0d7c18e31cc52ed747ff69528baf"
+  },
+  "scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_full/config.json": {
+    "bytes": 597,
+    "sha256": "001a77f86306115ba6164b3dd664dd689063d449df30838ccd30e6d2b00c995e"
+  },
+  "scaled_size_mixture/seed42/mix25/runs/seed42_n5000/Deadline_teacher_full/metrics.json": {
+    "bytes": 9433,
+    "sha256": "e04620bd66179e473beeb7501708df739ae2d6e885636a91a768cb84458851a5"
+  },
+  "ucdavis19_lineage_references.json": {
+    "bytes": 1003,
+    "sha256": "da10023474d6235c1414e208ea5929b3d741463f6211e530a808510b13607e5c"
+  }
+}

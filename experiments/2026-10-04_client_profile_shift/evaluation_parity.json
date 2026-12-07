@@ -1,0 +1,81 @@
+{
+  "status": "saved_AB_AC_evaluation_identity_verified",
+  "checked_utc": "2026-10-04T02:47:54.661412+00:00",
+  "sources_sha256": {
+    "experiments/2026-10-04_client_profile_shift/readout.json": "a884318ea696b731517a84c9f43ed274d820f149b9b30e2914594c5d57474190",
+    "experiments/2026-10-04_fresh_session_replication/readout.json": "14af5ba36b7bc14ac96a5a4df601849f105dedde854485cd3b3a929ad56d22e4",
+    "experiments/2026-10-04_client_profile_shift/evaluate_frozen_candidates_v2.py": "b5c7e3bcf2855287e870fa59bac2d3f5a8046112c1eef2dc1b77db84619c761b",
+    "experiments/2026-10-04_fresh_session_replication/evaluate_frozen_candidates.py": "53b246d7427946bb200ea1e0056ad14df9861175967d22754eea8d57976443ad"
+  },
+  "per_seed": {
+    "42": {
+      "policy_identical": true,
+      "arms": {
+        "A_original": {
+          "candidate": true,
+          "state_sha256": true,
+          "head_rounding_float64_to_float32": true,
+          "weights_and_buffers_unchanged": true,
+          "nonclassifier_exact_A": true,
+          "model_config_identical": true
+        },
+        "U": {
+          "candidate": true,
+          "state_sha256": true,
+          "head_rounding_float64_to_float32": true,
+          "weights_and_buffers_unchanged": true,
+          "nonclassifier_exact_A": true,
+          "model_config_identical": true
+        }
+      }
+    },
+    "43": {
+      "policy_identical": true,
+      "arms": {
+        "A_original": {
+          "candidate": true,
+          "state_sha256": true,
+          "head_rounding_float64_to_float32": true,
+          "weights_and_buffers_unchanged": true,
+          "nonclassifier_exact_A": true,
+          "model_config_identical": true
+        },
+        "U": {
+          "candidate": true,
+          "state_sha256": true,
+          "head_rounding_float64_to_float32": true,
+          "weights_and_buffers_unchanged": true,
+          "nonclassifier_exact_A": true,
+          "model_config_identical": true
+        }
+      }
+    },
+    "44": {
+      "policy_identical": true,
+      "arms": {
+        "A_original": {
+          "candidate": true,
+          "state_sha256": true,
+          "head_rounding_float64_to_float32": true,
+          "weights_and_buffers_unchanged": true,
+          "nonclassifier_exact_A": true,
+          "model_config_identical": true
+        },
+        "U": {
+          "candidate": true,
+          "state_sha256": true,
+          "head_rounding_float64_to_float32": true,
+          "weights_and_buffers_unchanged": true,
+          "nonclassifier_exact_A": true,
+          "model_config_identical": true
+        }
+      }
+    }
+  },
+  "make_load_eval_batch1_forward_and_score_core_text_identical": true,
+  "inference_core_sha256": "c4f1c72c15d6028bde5a8794b7eacd5be7d3388e580cb89cb65ab60d05b7ac65",
+  "AC_sources_and_weights_unchanged": true,
+  "new_forwards": 0,
+  "new_fits": 0,
+  "interpretation": "Model tensors, fixed operating points, configurations and core evaluation statements match saved AB receipts exactly. Does not imply different capture batches have identical input distributions or prove causal explanations."
+}

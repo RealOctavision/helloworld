@@ -1,0 +1,72 @@
+[
+  {
+    "month": 202407,
+    "seed": 801,
+    "path": "experiments/2026-11-14_cnn_temporal_confirmation/fits/202407_801_raw",
+    "done_sha256": "66c4dec2c7c7d5a381219af77c7b81d2aceb2f2fc47f6bc505047ef2a1fafaa2",
+    "checkpoint_sha256": "478ab2997093095449e2cff39aac119cb506cd0ee9f4c0c9d28e43d5bfc17e39"
+  },
+  {
+    "month": 202407,
+    "seed": 802,
+    "path": "experiments/2026-11-14_cnn_temporal_confirmation/fits/202407_802_raw",
+    "done_sha256": "176ca1854ebdecc1fab59c1ef591f3ad145b1d2dd387f8b0ac3e46187a8d48a5",
+    "checkpoint_sha256": "e942d63fefbe2f2f583a41bbdfafeae3d28f9affc68f0b49b7a2f1a922d7aa54"
+  },
+  {
+    "month": 202407,
+    "seed": 803,
+    "path": "experiments/2026-11-14_cnn_temporal_confirmation/fits/202407_803_raw",
+    "done_sha256": "ef80e77cfa29a050f8dbc242ae165d8fb81e0eb877008b48f7dad7c0b6ff2eca",
+    "checkpoint_sha256": "d67c2950ef12c06ceabf8de3cccfd98314d775a5816702c0d415ca639c4878c9"
+  },
+  {
+    "month": 202407,
+    "seed": 804,
+    "path": "experiments/2026-11-14_cnn_temporal_confirmation/fits/202407_804_raw",
+    "done_sha256": "da2f02e83e95ac774fe301e6f8f7be0d54195933370f2c47c43c32bedafb65aa",
+    "checkpoint_sha256": "016d20786d058e6f68217843c22c9bc9fb652574a1d169d0095c8848527b3cb5"
+  },
+  {
+    "month": 202407,
+    "seed": 805,
+    "path": "experiments/2026-11-14_cnn_temporal_confirmation/fits/202407_805_raw",
+    "done_sha256": "657becbbb983e28d1f7184c64c7670c0deba36dfc3382af7058cb83768083d66",
+    "checkpoint_sha256": "88f82d338a06b638002833e7754b32188faf252d184616147ce9d53c916dccd6"
+  },
+  {
+    "month": 202501,
+    "seed": 801,
+    "path": "experiments/2026-11-14_cnn_temporal_confirmation/fits/202501_801_raw",
+    "done_sha256": "07fa1d2e01f6c0eebfd0bb8752c0feff1655b0e486823dab9fdb4321c0616c71",
+    "checkpoint_sha256": "5efe8d8bd75dee2b324a874b78cbfe2808d24bcf4fa2cacb66994e32169a6c48"
+  },
+  {
+    "month": 202501,
+    "seed": 802,
+    "path": "experiments/2026-11-14_cnn_temporal_confirmation/fits/202501_802_raw",
+    "done_sha256": "5e2a984c7827e1b4b208b327633e9a0b4f16a197e0fa32c78f0442235efcb064",
+    "checkpoint_sha256": "0350ca20bf9c31311b467c24e6fc81a3abd4a541496c7e938f7ec6ff06ab1fa6"
+  },
+  {
+    "month": 202501,
+    "seed": 803,
+    "path": "experiments/2026-11-14_cnn_temporal_confirmation/fits/202501_803_raw",
+    "done_sha256": "4edf8b3aa1061d812ec94f56d5094844a57bc03d496c13cf56073b1fb7896c84",
+    "checkpoint_sha256": "10d68a9d3b32dda51cf3deb78a0593534c6ebf586cb70152a3fbe0a23f5a8342"
+  },
+  {
+    "month": 202501,
+    "seed": 804,
+    "path": "experiments/2026-11-14_cnn_temporal_confirmation/fits/202501_804_raw",
+    "done_sha256": "6effa0051eac843204107052aa134247b4ef6f537bfda31e36831ee35a70a6e9",
+    "checkpoint_sha256": "0eba1596c214c6775dce8548ec1e045629bfda3c69ce0939acfd0fe51ad2b301"
+  },
+  {
+    "month": 202501,
+    "seed": 805,
+    "path": "experiments/2026-11-14_cnn_temporal_confirmation/fits/202501_805_raw",
+    "done_sha256": "50cd899b958c080e6c24a7a95332507b86db99a3c250e2f09cd11e7ada0dfa71",
+    "checkpoint_sha256": "cff22daf3b0f441670cde43af01eca3d64152cfe66050ad4b4f74acf300b1558"
+  }
+]

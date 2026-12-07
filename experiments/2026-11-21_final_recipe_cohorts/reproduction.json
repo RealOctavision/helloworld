@@ -1,0 +1,12 @@
+{
+  "test_rows": 2371448,
+  "original_macro_f1": 0.8980560881203827,
+  "original_accuracy": 0.9361820288701249,
+  "retrained_macro_f1": 0.8979229047135214,
+  "retrained_accuracy": 0.9361208847927511,
+  "same_prediction_rows": 2311792,
+  "original_prediction_agreement": 0.9748440615185321,
+  "base_batch_order_sha256": "25da168b26b057c0553aa2dab598b4313916e05d56adacc76c24b1460a50d1a9",
+  "joint_batch_order_sha256": "3a3418d944e60ae9265b692906254edbd6f77891fd73c72bb8e1e6a88ae6e7d2",
+  "original_and_retrained_tree_sha256": "bc47ce69e18fc1f4ade2f16e9dec96d69fea6e338fcfd8696960b4ed4a5beca9"
+}

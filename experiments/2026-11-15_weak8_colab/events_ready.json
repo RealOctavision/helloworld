@@ -1,0 +1,56 @@
+{
+  "rows": {
+    "train_augmented": 4734409,
+    "calibration": 992158,
+    "selection": 3990508,
+    "confirmation": 3988457,
+    "reference": 4327793,
+    "natural_confirmation": 3141375
+  },
+  "raw_field": "QUIC_PACKETS",
+  "shape": [
+    30
+  ],
+  "flags": {
+    "initial": 1,
+    "zero_rtt": 2,
+    "handshake": 4,
+    "retry": 8,
+    "version_negotiation": 16,
+    "quic_bit": 128
+  },
+  "unique_codes": {
+    "0": 95696544,
+    "1": 24,
+    "2": 8,
+    "3": 5,
+    "4": 271,
+    "5": 112,
+    "6": 1,
+    "16": 731,
+    "128": 326016011,
+    "129": 53353674,
+    "130": 9136715,
+    "131": 1910551,
+    "132": 134879679,
+    "133": 14194562,
+    "134": 19090,
+    "135": 9,
+    "136": 30700,
+    "144": 2313
+  },
+  "nonzero_event_vs_PPI_length_mismatch_rows": {
+    "train_augmented": 293,
+    "calibration": 71,
+    "selection": 304,
+    "confirmation": 308,
+    "reference": 326,
+    "natural_confirmation": 203
+  },
+  "alignment_note": "Event positions are exporter first30 datagrams; no one-to-one feature crossing with PPI is assumed",
+  "excluded": "QUIC_MULTIPLEXED depends on SNI in extractor; no identifiers, SNI, TLS extensions, token/CID values",
+  "source_sha256": "f35f4a49e398ab68823cf32f713ac79ca6cfc7e257e6049e761886851eda5c21",
+  "all_ids_labels_PPI_matched": true,
+  "confirmation_scored": false,
+  "elapsed": 670.5916136710002
+}

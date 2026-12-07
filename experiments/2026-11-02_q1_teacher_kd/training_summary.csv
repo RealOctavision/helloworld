@@ -1,0 +1,7 @@
+﻿id,dataset,cohort,variant,seed,max_epochs,training_rows,completed_epochs,completed_updates,examples_seen,selected_epoch,stop_reason,elapsed_seconds,parameters,training_accuracy,validation_macro_f1
+google_q1matched5000_teacher_e500_s301,google_q1matched5000,google_only20,teacher,301,500,61941,200,24200,12388200,100,validation_patience,915.769791359,695593,0.9078800794304257,0.8003471686570511
+google_q1matched5000_student_ce_e500_s301,google_q1matched5000,google_only20,student_ce,301,500,61941,310,37510,19201710,210,validation_patience,175.82837140600031,32956,0.8358760756203484,0.7387546920501911
+google_q1matched5000_student_kd_e500_s301,google_q1matched5000,google_only20,student_kd,301,500,61941,325,39325,20130825,225,validation_patience,335.10630996200007,32956,0.8314202224697697,0.7516506364527482
+google_q1matched5000_teacher_e500_s302,google_q1matched5000,google_only20,teacher,302,500,61941,200,24200,12388200,95,validation_patience,905.5295186349999,695593,0.9041184352851908,0.810571781139368
+google_q1matched5000_student_ce_e500_s302,google_q1matched5000,google_only20,student_ce,302,500,61941,375,45375,23227875,275,validation_patience,212.23235697300015,32956,0.8424952777643241,0.7367900683051416
+google_q1matched5000_student_kd_e500_s302,google_q1matched5000,google_only20,student_kd,302,500,61941,270,32670,16724070,170,validation_patience,280.9989339220001,32956,0.8156471480925397,0.7473946866968967

@@ -1,0 +1,9 @@
+{
+  "pid": 84365,
+  "command": "/usr/bin/caffeinate -i -t 21600",
+  "started_utc": "2026-11-02T07:04:10.902464+00:00",
+  "stopped_utc": "2026-11-02T08:22:11.899933+00:00",
+  "verified_command_before_stop": "/usr/bin/caffeinate -i -t 21600",
+  "stopped": true,
+  "stop_method": "SIGTERM after exact PID and command match"
+}

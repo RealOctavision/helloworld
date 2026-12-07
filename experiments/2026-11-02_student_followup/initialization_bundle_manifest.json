@@ -1,0 +1,14 @@
+{
+  "planned_runs": 200,
+  "unique_states": 55,
+  "verified_full_state_hashes": 200,
+  "protocol_sha256": "178d1f01da0ab1f417a17307719f6dd8cbe2dbef4476eb978b8fa4f35cae6a41",
+  "models_code_sha256": "5b26d7fb7fb2c64b46cdfc2c9f72aaade7f62269c8e25fb8b0e3c2f687a1d9e8",
+  "index_sha256": "db624bc1c1b39a09ba0a3a71b924884e76c8b820088102a118a579bd88032294",
+  "archive": "initialization_bundle.zip",
+  "bytes": 13175274,
+  "sha256": "734612e87f78ad14cbb46749087b751e74c4f63dbfd395338ff26045b12d256b",
+  "payload": "weights_only-compatible dictionary containing CPU model state; no optimizer or RNG state",
+  "torch": "2.14.0",
+  "purpose": "Canonical initial weights to preserve frozen local initialization across Torch CPU builds; no gradient steps"
+}

@@ -1,0 +1,42 @@
+{
+  "cohort": "historical M novel-pattern confirmation",
+  "rows": 3988457,
+  "candidates": [
+    {
+      "order": "frequent_first",
+      "strength": 1,
+      "macro_f1": 0.8932179756696559,
+      "accuracy": 0.9334030679032017,
+      "rows": 3988457
+    },
+    {
+      "order": "rare_first",
+      "strength": 1,
+      "macro_f1": 0.8919898006760388,
+      "accuracy": 0.9337327693391204,
+      "rows": 3988457
+    },
+    {
+      "order": "random_1801",
+      "strength": 1,
+      "macro_f1": 0.8934707543094852,
+      "accuracy": 0.9333867708740498,
+      "rows": 3988457
+    },
+    {
+      "order": "random_1802",
+      "strength": 1,
+      "macro_f1": 0.8929027681903695,
+      "accuracy": 0.9334156040794723,
+      "rows": 3988457
+    },
+    {
+      "order": "random_1803",
+      "strength": 1,
+      "macro_f1": 0.8913506705451721,
+      "accuracy": 0.9329903769803711,
+      "rows": 3988457
+    }
+  ],
+  "frozen_sha256": "a10c9738c61c9675bf4cad16a602cd1a49d7c810b9b164532c3dc846ae9eaf15"
+}

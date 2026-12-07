@@ -1,0 +1,12 @@
+{
+  "experiments/2026-11-02_q1_teacher_kd/recovered/google_q1matched5000_teacher_e500_s301/best.pt": true,
+  "experiments/2026-11-02_q1_teacher_kd/recovered/google_q1matched5000_student_ce_e500_s301/best.pt": true,
+  "experiments/2026-11-02_q1_teacher_kd/recovered/google_q1matched5000_student_kd_e500_s301/best.pt": true,
+  "experiments/2026-11-02_q1_teacher_kd/recovered/google_q1matched5000_teacher_e500_s302/best.pt": true,
+  "experiments/2026-11-02_q1_teacher_kd/recovered/google_q1matched5000_student_ce_e500_s302/best.pt": true,
+  "experiments/2026-11-02_q1_teacher_kd/recovered/google_q1matched5000_student_kd_e500_s302/best.pt": true,
+  "validation_source_unchanged": true,
+  "frozen_models_unchanged": true,
+  "executed_gradient_source_unchanged": true,
+  "all_passed": true
+}

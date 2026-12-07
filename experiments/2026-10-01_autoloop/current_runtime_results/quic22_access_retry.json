@@ -1,0 +1,7 @@
+{
+  "url": "https://liberouter.org/datazoo/download?bucket=cesnet-quic22&file=CESNET-QUIC22-XS.h5",
+  "observed_at_utc": "2026-10-01T19:12:13.309561+00:00",
+  "method": "Single streamed GET Range bytes=0-1023; read at most1024bytes, thenclose",
+  "error_type": "ReadTimeout",
+  "error": "HTTPSConnectionPool(host='liberouter.org', port=443): Read timed out. (read timeout=20)"
+}

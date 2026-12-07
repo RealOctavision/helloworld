@@ -1,0 +1,11 @@
+{
+  "status": "stopped_to_move_full_evaluation_to_a100",
+  "session_exit_code": 130,
+  "completed_monthly_evaluations": 0,
+  "cpu_baseline_check": {
+    "candidate": "teacher42",
+    "f1": 0.8864526586880205,
+    "saved_gpu_f1": 0.8864526586880205
+  },
+  "reason": "Existing CPU measurement: ~21.6 seconds per4000 teacher rows; full month432067 rows projects ~39 minutes/model/month. Full five-model three-month scope retained for A100."
+}

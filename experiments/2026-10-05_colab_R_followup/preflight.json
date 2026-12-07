@@ -1,0 +1,9 @@
+{
+  "model_export_forward": "bitwise equal on 200 validation examples for public and random initialization",
+  "smoke": "4 arms x 2 epochs completed on CPU; not performance evidence",
+  "cloud_training_started": true,
+  "zip_sha256": "c3a4e72892794e8d9c288d036eb96323fa242920dbe2d4b40b40cc23d0f64ba3",
+  "observed_gpu": "Tesla T4",
+  "observed_first_fit_epochs": 50,
+  "observed_first_fit_updates": 25000
+}

@@ -1,0 +1,22 @@
+{
+  "status": "registered_then_launched_in_colab",
+  "registered_utc": "2026-10-04T01:29:06.336662+00:00",
+  "launched_utc": "2026-10-04T01:30:34.940013+00:00",
+  "remote_pid": 118730,
+  "remote_process_poll_at_launch": null,
+  "notebook_url": "<private-colab-link>",
+  "launch_cell": "yDTCfLYciFOq",
+  "runtime_scope": "/content/quic_independent_probe_20261004/AB_development",
+  "files_sha256": {
+    "design.json": "a33047a91c17cba5a371d793969ed3cf29e35de2d5993739670071172f848b7e",
+    "run_cloud_development.py": "bef29c2e4453aadb9cf43b57b3c8d0a95542ca7b4d6f2ba9fe441534cc084abe",
+    "build_colab_transfer.py": "25e88e6508c1cb980e59ed1b87742138a157808b2d05672ea432879ede8b2977",
+    "collector_transfer_receipt.json": "c787db4a051f63878f354e9dfe3d7c568297205297c772f5653c0efacebc1cf3",
+    "novelty_registry.json": "55eba95f548508fb959a86d000b33f57ae60b102083d9e675533dca7a83f3c59",
+    "novelty_registry.npz": "3c241cfd86deabb0444a05c5cbcdbf916368ae95ef5fa0a48fcbf458b8386020"
+  },
+  "planned_attempts": 48,
+  "new_model_forwards": 0,
+  "new_fits": 0,
+  "no_restart": "Poll original notebook ab_process or inspect exact task pid; do not rerun launch on transient observation errors."
+}

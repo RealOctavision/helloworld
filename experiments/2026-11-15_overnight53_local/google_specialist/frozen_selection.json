@@ -1,0 +1,25 @@
+{
+  "created_utc": "2026-11-15T03:28:11.792480+00:00",
+  "candidates": [
+    {
+      "run": "google25_mlp30k_no_ipt_s815",
+      "run_path": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/google_specialist/runs/google25_mlp30k_no_ipt_s815",
+      "checkpoint_sha256": "a95f3c03458f1cf2d9f4b6fe959c38c3c2713064e39017ef605cf26a993d34e0",
+      "bias_file": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/google_specialist/full_selection/google25_mlp30k_no_ipt_s815/length_bias.json",
+      "bias_sha256": "5306b162386329cf14a43370023d9329c3b9a654d9869963d4706feb4aba724d",
+      "data_manifest_sha256": "fdd6382fb0f9b6f305f633e737fdce74596fa501c2ac7f347219084b83cef13a",
+      "selection_macro_f1": 0.850175494705883
+    },
+    {
+      "run": "google25_mlp30k_with_ipt_s815",
+      "run_path": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/google_specialist/runs/google25_mlp30k_with_ipt_s815",
+      "checkpoint_sha256": "a41224130f34366229091225d0da4b781977476f20148eeb9a94ab1f0e835ca4",
+      "bias_file": "~/Dev/캡스톤디자인/experiments/2026-11-15_overnight53_local/google_specialist/full_selection/google25_mlp30k_with_ipt_s815/length_bias.json",
+      "bias_sha256": "d03a4a8eba7c3b18967bdb85090c8610c8f2ec177bf1027e24b310c9db30a527",
+      "data_manifest_sha256": "fdd6382fb0f9b6f305f633e737fdce74596fa501c2ac7f347219084b83cef13a",
+      "selection_macro_f1": 0.8613351017385369
+    }
+  ],
+  "purpose": "Post-hoc requested Google-only follow-up on existing test; not a new blind test",
+  "protocol_sha256": "9d7582ffb6b74462695619c32156f9724d58f92b5c20034322400c587a1822b2"
+}

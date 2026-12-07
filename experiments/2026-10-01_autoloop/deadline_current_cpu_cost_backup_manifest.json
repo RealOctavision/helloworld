@@ -1,0 +1,198 @@
+{
+  "bytes": 113950,
+  "sha256": "46ae485883a7f7d291022c17535ee6598b6c92c85971a787edb2f4dc1dae31a3",
+  "files": {
+    "code/benchmark_deadline_current.py": {
+      "bytes": 11344,
+      "sha256": "cd4cf140300857f4882424f6cb3609d64ebd52465583abfc69d09aae1f333f70"
+    },
+    "code/benchmark_deadline_current_v1.py": {
+      "bytes": 10407,
+      "sha256": "e8499321f4bd75c96c230593d3db99fead97248f7503394f4fac3a0557adc3c7"
+    },
+    "code/profile_deadline_cpu.py": {
+      "bytes": 2952,
+      "sha256": "f06b1bd0d41cc5f06ce35561ae546b9a19a7029c43f31bba1eb800a250132a3e"
+    },
+    "deadline_current_cpu_cost/comparison.csv": {
+      "bytes": 727,
+      "sha256": "024a5a2f6694da338c2f7d57c67ba162be277f4a801b4992c04ff7485f3f741e"
+    },
+    "deadline_current_cpu_cost/encoded_student_b1.json": {
+      "bytes": 1545,
+      "sha256": "a51f7c71dada9268cdfff8e6283da56130d2ad87d477994c59ae37e60d25e249"
+    },
+    "deadline_current_cpu_cost/encoded_student_b1.log": {
+      "bytes": 1449,
+      "sha256": "a55f964cbde3d853ec056f074c67e90d1bb927254632c7eb245ff3f3460bc975"
+    },
+    "deadline_current_cpu_cost/encoded_student_b1_timings.npz": {
+      "bytes": 13536,
+      "sha256": "dbe79f07ad1387cda7dfdc2d78ad7dee8b2a4403092c5555572e143d8114cdd9"
+    },
+    "deadline_current_cpu_cost/encoded_student_b64.json": {
+      "bytes": 1553,
+      "sha256": "71b10aa4650ac62af11e0de3043dde2cb3e9ea027050206e1522cfb9c73f0814"
+    },
+    "deadline_current_cpu_cost/encoded_student_b64.log": {
+      "bytes": 1457,
+      "sha256": "1ff4af37aa3ebe4f2ca10c66566825abfc6492abe7d902e3dc4635a15482f08a"
+    },
+    "deadline_current_cpu_cost/encoded_student_b64_timings.npz": {
+      "bytes": 10195,
+      "sha256": "11a6511f9ddc7d38f69bd1e7da34eb6beb5ada29770c70271395826affacf190"
+    },
+    "deadline_current_cpu_cost/nnpack_diagnostic.json": {
+      "bytes": 4241,
+      "sha256": "7614e8fe89df19f257fea8bf067d930c40bcd4b10c8f7c6a7a4ec9afe25a2940"
+    },
+    "deadline_current_cpu_cost/nnpack_off/encoded_student_b1.json": {
+      "bytes": 1584,
+      "sha256": "301366a1d31c4d3809303845a9534c7c29c84e9587b27d6b7cbaa3dc23209460"
+    },
+    "deadline_current_cpu_cost/nnpack_off/encoded_student_b1.log": {
+      "bytes": 1486,
+      "sha256": "ef85c1367f5e7ef47626af926bc8e8234a481a0b7656feca39a4de34c44b9f92"
+    },
+    "deadline_current_cpu_cost/nnpack_off/encoded_student_b1_timings.npz": {
+      "bytes": 13809,
+      "sha256": "518168e621e7a37bab420fa6993d7281ca8a39fa01bb59b47b8359f5a0788656"
+    },
+    "deadline_current_cpu_cost/nnpack_off/encoded_student_b64.json": {
+      "bytes": 1561,
+      "sha256": "6f70c7e357e109172605b9438e5799f446a329a763465f5e5d5527c43fde8bce"
+    },
+    "deadline_current_cpu_cost/nnpack_off/encoded_student_b64.log": {
+      "bytes": 1463,
+      "sha256": "08d83f7615bc29739f0e12029ca3a327620e6489298554bd5153b5e17e9fdda9"
+    },
+    "deadline_current_cpu_cost/nnpack_off/encoded_student_b64_timings.npz": {
+      "bytes": 10170,
+      "sha256": "9bc7281e90dc6ac0212b0efb9b15b12dc33d7aa85718bb2af7a134d4c416ecc1"
+    },
+    "deadline_current_cpu_cost/nnpack_off/plain_student_b1.json": {
+      "bytes": 1555,
+      "sha256": "878b78a3ac40e340633210935ee9f8eb493770ed25709d68236f173d7f062c59"
+    },
+    "deadline_current_cpu_cost/nnpack_off/plain_student_b1.log": {
+      "bytes": 1457,
+      "sha256": "b4fdd8ea8acaf49e8ee406c159be181459370c7d5faefa135f896c7c604abddc"
+    },
+    "deadline_current_cpu_cost/nnpack_off/plain_student_b1_timings.npz": {
+      "bytes": 12562,
+      "sha256": "937313cb72087f302b612e40c1d7b47e90b92c0662a99a2d259b42e2acd36135"
+    },
+    "deadline_current_cpu_cost/nnpack_off/plain_student_b64.json": {
+      "bytes": 1560,
+      "sha256": "e75faf45ac24b97a46af56168e20d237eaa5dcedaf3002749573626ad902d0d2"
+    },
+    "deadline_current_cpu_cost/nnpack_off/plain_student_b64.log": {
+      "bytes": 1462,
+      "sha256": "efd65b52f609de592a6c9f961e791ef676a801d1a9abdb23c7a506e657f96eb6"
+    },
+    "deadline_current_cpu_cost/nnpack_off/plain_student_b64_timings.npz": {
+      "bytes": 10280,
+      "sha256": "8917d86e92f82befcf486a7c2e6c8b9705e4971fbc26119f9aec5315c1e33393"
+    },
+    "deadline_current_cpu_cost/nnpack_off/plan.json": {
+      "bytes": 4999,
+      "sha256": "67737017655da57d3570fa1cd7583416f192d0ba16de36d7ebfed7d9fb06caef"
+    },
+    "deadline_current_cpu_cost/nnpack_off/progress.json": {
+      "bytes": 51,
+      "sha256": "ac3555b66c765afef78578f9403a71fbb9311a052da9a08381667a2b1a10cedb"
+    },
+    "deadline_current_cpu_cost/nnpack_off/summary.json": {
+      "bytes": 16285,
+      "sha256": "aa79d1d61e574ea53d6d8c917fe2869eab48e5e50b65d13478b143db83e320bf"
+    },
+    "deadline_current_cpu_cost/nnpack_off/teacher_b1.json": {
+      "bytes": 1575,
+      "sha256": "7bc6782be5d66366f4c95124012d5286dd83bc679777d05b53701abbc6765715"
+    },
+    "deadline_current_cpu_cost/nnpack_off/teacher_b1.log": {
+      "bytes": 1477,
+      "sha256": "1721974917aa8218751fb1e2c21fda7cf10ecf55717e2a56b859af46bc379622"
+    },
+    "deadline_current_cpu_cost/nnpack_off/teacher_b1_timings.npz": {
+      "bytes": 13507,
+      "sha256": "688be93218d66c5db884b785c397b7426cbbf2fcd331fe4e6203f4823b3aa3bb"
+    },
+    "deadline_current_cpu_cost/nnpack_off/teacher_b64.json": {
+      "bytes": 1558,
+      "sha256": "0a7552ac565ab9a5267d0fa90a8c756afe5419afa2d6260622f98f3c3f2a6cd2"
+    },
+    "deadline_current_cpu_cost/nnpack_off/teacher_b64.log": {
+      "bytes": 1460,
+      "sha256": "53c6838b0270eae4932848021014845382c90dd372f74c66b30a9019b513e43c"
+    },
+    "deadline_current_cpu_cost/nnpack_off/teacher_b64_timings.npz": {
+      "bytes": 10108,
+      "sha256": "c0c6eccd0e07817c8d8dd6dae2242ce7bb5dfecab1d646163f4b44c6742e91df"
+    },
+    "deadline_current_cpu_cost/plain_student_b1.json": {
+      "bytes": 1538,
+      "sha256": "c6fef51ee2c633e720f3e1ac82cc7a2c575411fde9f5c0dd636042e8bcc3cc04"
+    },
+    "deadline_current_cpu_cost/plain_student_b1.log": {
+      "bytes": 1442,
+      "sha256": "17c610c1d9c9fddcb7db56be3a9a42ba0c95c90de706a6ad9d6f3a0ced163106"
+    },
+    "deadline_current_cpu_cost/plain_student_b1_timings.npz": {
+      "bytes": 12713,
+      "sha256": "51028f051573c2edd3fd17793ade88ab1137c4e4b00bc0187b466391dea0bb6f"
+    },
+    "deadline_current_cpu_cost/plain_student_b64.json": {
+      "bytes": 1550,
+      "sha256": "cad09c41c4dc62d72aa8e3558492e31fe5d925a40f3e962009182a8422645e79"
+    },
+    "deadline_current_cpu_cost/plain_student_b64.log": {
+      "bytes": 1454,
+      "sha256": "b1dd78ba9b694729cfb2a0a8b7c09647435ce2aa08ebba4054b70ebd705b6a1d"
+    },
+    "deadline_current_cpu_cost/plain_student_b64_timings.npz": {
+      "bytes": 10336,
+      "sha256": "c53b93c15210c8e971c614682c163a7a89d0e0f2726eea0c436d7c874e17d3be"
+    },
+    "deadline_current_cpu_cost/plan.json": {
+      "bytes": 4972,
+      "sha256": "3be8a7ff2a65245cdccfaa547bb73774fbe7ed821c111dcaa792108b19000df1"
+    },
+    "deadline_current_cpu_cost/progress.json": {
+      "bytes": 51,
+      "sha256": "ac3555b66c765afef78578f9403a71fbb9311a052da9a08381667a2b1a10cedb"
+    },
+    "deadline_current_cpu_cost/readout.json": {
+      "bytes": 2266,
+      "sha256": "1f33af2438a2c31f8864f7db8c5c4245d6915994dba939988d4d505ec94013ac"
+    },
+    "deadline_current_cpu_cost/summary.json": {
+      "bytes": 16061,
+      "sha256": "1cb79d40cd7fd25076e1e1a2d911df924ca6657018e6b8b220067e4e0e18ec37"
+    },
+    "deadline_current_cpu_cost/teacher_b1.json": {
+      "bytes": 1515,
+      "sha256": "79fe41e67fbb4fdeccd506acf8888b2740cb110d7a0d7287ba243c0d282cc658"
+    },
+    "deadline_current_cpu_cost/teacher_b1.log": {
+      "bytes": 1419,
+      "sha256": "93ff89a145f7dafb50a3aac73557488859621af585fd1992b390ff7ae11f688b"
+    },
+    "deadline_current_cpu_cost/teacher_b1_timings.npz": {
+      "bytes": 13892,
+      "sha256": "c07eea85b170d956789be3bbfe0ccb428474357e3ed2148b5e7145d06fc155c9"
+    },
+    "deadline_current_cpu_cost/teacher_b64.json": {
+      "bytes": 1521,
+      "sha256": "bbac03e1543559d81dcc3edac4ca4d57675fc7bc3f12cd9dbd2deb767d0c1984"
+    },
+    "deadline_current_cpu_cost/teacher_b64.log": {
+      "bytes": 1425,
+      "sha256": "078ede25a6867661b2d3b548dd4da1cea6f8b267c1fbdfb2aac963b00a9dd886"
+    },
+    "deadline_current_cpu_cost/teacher_b64_timings.npz": {
+      "bytes": 10102,
+      "sha256": "4b962c71d739718b1c02280d774d3085fc1f64c778f91b194fa76fbc2cdf5951"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "original_bundle": false,
+  "rows": 4096,
+  "mismatch_offsets": [
+    3560
+  ],
+  "offset": 3560,
+  "cpu_class": "connectad",
+  "saved_gpu_class": "default-background",
+  "cpu_top5": [
+    {
+      "service": "connectad",
+      "score": 7.755400692343594
+    },
+    {
+      "service": "default-background",
+      "score": 7.751203765104231
+    },
+    {
+      "service": "google-ads",
+      "score": 1.1342610383625686
+    },
+    {
+      "service": "google-background",
+      "score": -0.9391571300847352
+    },
+    {
+      "service": "youtube",
+      "score": -2.9966603440664916
+    }
+  ],
+  "cpu_top2_margin": 0.004196927239362935,
+  "single_row_class": "connectad",
+  "single_top2_margin": 0.00420074193662856,
+  "note": "Fixed baseline CPU logits; no GPU logits preserved after session termination. No fitting or prediction changes."
+}

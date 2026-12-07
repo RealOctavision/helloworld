@@ -1,0 +1,9 @@
+{
+  "status": "registered_before_cloud_execution",
+  "registered_utc": "2026-10-03T18:51:36.218842+00:00",
+  "design_sha256": "5dbe7675f79fa919ac3482b98d2464a46f39eb5d96917eabb19d5969077c7aac",
+  "probe_path": "experiments/2026-10-04_independent_environment_probe/probe_environment.py",
+  "probe_sha256": "c1901e6b8a972b0cbe3fcb34e8b2f172b2be0b1f18b447619e062d9852a9383e",
+  "scope": "Read-only runtime/tool/capability versions plus task JSON; no network captures/installs/model score/security change",
+  "cloud_execution_performed": false
+}

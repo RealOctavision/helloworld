@@ -1,0 +1,330 @@
+{
+  "status": "registered_after_admission_before_features_or_training",
+  "stage": "Y_APP_count_and_mass_matched_historical_source_OE",
+  "created_utc": "2026-10-03T23:52:03.076918+00:00",
+  "question": "Under X total outside count and APP masses, does substituting historical TRAIN inputs improve external rejection while retaining U native recovery?",
+  "trigger": {
+    "X_source_outside_U_to_X": [
+      339,
+      332
+    ],
+    "B_source_outside": 329,
+    "X_global_guards_passing_seeds": [
+      43
+    ],
+    "X_full_criteria_passing_seeds": [],
+    "failures": [
+      "seed43 R Facebook rawcorrect6 to5 with acceptedcorrect5 unchanged",
+      "seed44 R Spotify correctaccept6 to5",
+      "seed44 O outsideaccept0 to1"
+    ]
+  },
+  "single_contrast": "X January-only 10000 rows versus Y 10000 rows with fixed per-APP counts and masses; no January reweighting or loss coefficient grid. X remains a research control, not an adopted model.",
+  "candidate_pool": "experiments/2026-10-01_autoloop/data/domain_pretrain_train.npz",
+  "candidate_pool_sha256": "607a1be80005105865b092c8e9186215a9a34bb42d2b78c838a4e11a7cd44360",
+  "candidate_role": "Existing supervised-domain representation TRAIN; derive outside via APP not y. Historical exposure is not unseen data.",
+  "historical_period": "2024-06 through2024-12; natural within-APP candidate month distribution, not a matched single-month effect",
+  "selection": {
+    "seed": 20261004,
+    "algorithm": "np.random.Generator(np.random.PCG64(20261004)); sorted APP codes, candidate eligible IDs sorted before permutation; select once before any Y outputs; same input set for all3modelseeds",
+    "quotas": {
+      "0": {
+        "total_rows": 1667,
+        "historical_rows": 833,
+        "January_rows": 834,
+        "candidate_historical_before_raw_exclusions": 18450
+      },
+      "7": {
+        "total_rows": 161,
+        "historical_rows": 0,
+        "January_rows": 161,
+        "candidate_historical_before_raw_exclusions": 0
+      },
+      "9": {
+        "total_rows": 190,
+        "historical_rows": 95,
+        "January_rows": 95,
+        "candidate_historical_before_raw_exclusions": 450
+      },
+      "10": {
+        "total_rows": 190,
+        "historical_rows": 95,
+        "January_rows": 95,
+        "candidate_historical_before_raw_exclusions": 450
+      },
+      "11": {
+        "total_rows": 190,
+        "historical_rows": 95,
+        "January_rows": 95,
+        "candidate_historical_before_raw_exclusions": 450
+      },
+      "12": {
+        "total_rows": 106,
+        "historical_rows": 0,
+        "January_rows": 106,
+        "candidate_historical_before_raw_exclusions": 0
+      },
+      "13": {
+        "total_rows": 190,
+        "historical_rows": 95,
+        "January_rows": 95,
+        "candidate_historical_before_raw_exclusions": 1350
+      },
+      "15": {
+        "total_rows": 190,
+        "historical_rows": 95,
+        "January_rows": 95,
+        "candidate_historical_before_raw_exclusions": 900
+      },
+      "18": {
+        "total_rows": 190,
+        "historical_rows": 95,
+        "January_rows": 95,
+        "candidate_historical_before_raw_exclusions": 450
+      },
+      "19": {
+        "total_rows": 189,
+        "historical_rows": 94,
+        "January_rows": 95,
+        "candidate_historical_before_raw_exclusions": 450
+      },
+      "20": {
+        "total_rows": 189,
+        "historical_rows": 94,
+        "January_rows": 95,
+        "candidate_historical_before_raw_exclusions": 450
+      },
+      "22": {
+        "total_rows": 189,
+        "historical_rows": 94,
+        "January_rows": 95,
+        "candidate_historical_before_raw_exclusions": 450
+      },
+      "23": {
+        "total_rows": 189,
+        "historical_rows": 94,
+        "January_rows": 95,
+        "candidate_historical_before_raw_exclusions": 450
+      },
+      "24": {
+        "total_rows": 50,
+        "historical_rows": 0,
+        "January_rows": 50,
+        "candidate_historical_before_raw_exclusions": 0
+      },
+      "28": {
+        "total_rows": 189,
+        "historical_rows": 94,
+        "January_rows": 95,
+        "candidate_historical_before_raw_exclusions": 450
+      },
+      "29": {
+        "total_rows": 189,
+        "historical_rows": 94,
+        "January_rows": 95,
+        "candidate_historical_before_raw_exclusions": 450
+      },
+      "30": {
+        "total_rows": 137,
+        "historical_rows": 0,
+        "January_rows": 137,
+        "candidate_historical_before_raw_exclusions": 0
+      },
+      "32": {
+        "total_rows": 189,
+        "historical_rows": 94,
+        "January_rows": 95,
+        "candidate_historical_before_raw_exclusions": 450
+      },
+      "34": {
+        "total_rows": 189,
+        "historical_rows": 94,
+        "January_rows": 95,
+        "candidate_historical_before_raw_exclusions": 450
+      },
+      "37": {
+        "total_rows": 189,
+        "historical_rows": 0,
+        "January_rows": 189,
+        "candidate_historical_before_raw_exclusions": 0
+      },
+      "38": {
+        "total_rows": 189,
+        "historical_rows": 94,
+        "January_rows": 95,
+        "candidate_historical_before_raw_exclusions": 450
+      },
+      "39": {
+        "total_rows": 189,
+        "historical_rows": 94,
+        "January_rows": 95,
+        "candidate_historical_before_raw_exclusions": 450
+      },
+      "41": {
+        "total_rows": 189,
+        "historical_rows": 94,
+        "January_rows": 95,
+        "candidate_historical_before_raw_exclusions": 900
+      },
+      "42": {
+        "total_rows": 82,
+        "historical_rows": 0,
+        "January_rows": 82,
+        "candidate_historical_before_raw_exclusions": 0
+      },
+      "43": {
+        "total_rows": 189,
+        "historical_rows": 94,
+        "January_rows": 95,
+        "candidate_historical_before_raw_exclusions": 900
+      },
+      "44": {
+        "total_rows": 189,
+        "historical_rows": 0,
+        "January_rows": 189,
+        "candidate_historical_before_raw_exclusions": 0
+      },
+      "45": {
+        "total_rows": 54,
+        "historical_rows": 0,
+        "January_rows": 54,
+        "candidate_historical_before_raw_exclusions": 0
+      },
+      "46": {
+        "total_rows": 97,
+        "historical_rows": 0,
+        "January_rows": 97,
+        "candidate_historical_before_raw_exclusions": 0
+      },
+      "47": {
+        "total_rows": 149,
+        "historical_rows": 0,
+        "January_rows": 149,
+        "candidate_historical_before_raw_exclusions": 0
+      },
+      "49": {
+        "total_rows": 189,
+        "historical_rows": 0,
+        "January_rows": 189,
+        "candidate_historical_before_raw_exclusions": 0
+      },
+      "50": {
+        "total_rows": 189,
+        "historical_rows": 94,
+        "January_rows": 95,
+        "candidate_historical_before_raw_exclusions": 900
+      },
+      "51": {
+        "total_rows": 1667,
+        "historical_rows": 833,
+        "January_rows": 834,
+        "candidate_historical_before_raw_exclusions": 23850
+      },
+      "52": {
+        "total_rows": 1666,
+        "historical_rows": 833,
+        "January_rows": 833,
+        "candidate_historical_before_raw_exclusions": 1350
+      }
+    },
+    "shared_APPs": 22,
+    "unchanged_January_only_APPs": 11,
+    "planned_historical_rows": 4291,
+    "planned_January_rows": 5709,
+    "total_rows": 10000,
+    "APP_mass": "For every APP, keep original U perseed total mass and X rowcount; each row gets that APPmass / that APPcount, exactly as X.",
+    "shortage": "If registered quota unavailable after exclusions, record shortage and revise design before registration; do not borrow validation or pick by prediction."
+  },
+  "admission_required": [
+    "Verify original split/ID/date/APP source pins; currentknown20 excluded byAPP.",
+    "Keep validation, observed development/reference and reserved IDs excluded using existing role registry; reserved sets checked only via IDs/existing exclusion hashes, no outcomes.",
+    "Before selecting historical rows, check exact raw500 and clipped-input duplication against relevant observed evaluation/validation inputs and current TRAIN inputs; report scope and known synthetic-variant limits.",
+    "Do not relabel validation as TRAIN. Verify newly selected historical rows are internally unique under registered exact-input rule, with deterministic replacement before any model outputs.",
+    "Retained January selection by fixed RNG withinAPP, not W/X error scores. Existing baseline duplicates/exposure remain documented, without retroactively claiming baseline holdout."
+  ],
+  "unchanged": {
+    "source_known": "Exact U100000 cached rows/A targets/order/weights",
+    "native_known": "Exact U46; allservice/modeweights fixed",
+    "native_outside": "Exact U24",
+    "initialization": "Original perseed A classifier; original A frozen encoder",
+    "objective": "Exact X/U .75/.25/.075/.025 roleweightedmeans plus .5*T2^2 known-source A KL",
+    "optimizer": "Exact X/S LBFGS500cap soleterminaliterate; no convergence claim from cap",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "temperature_gates": "Original A fixed policies"
+  },
+  "planned_work": {
+    "head_fits": 3,
+    "new_historical_A_feature_rows_if_all_admitted": 12873,
+    "new_target_forwards": 0,
+    "new_captures": 0,
+    "new_calibrations": 0
+  },
+  "evaluation_intent": "Same X registeredseven-cohort development inputs and batchpolicy; preserve originalB/G/I/L globalguards and Uknown/outside retention, report Xpairedcounts; exact successfulcriteria frozen beforefit afteradmission. No finaltest orpolicyadoption.",
+  "not_executed": {
+    "admission": false,
+    "features": true,
+    "fits": true,
+    "evaluation": true
+  },
+  "limitations": [
+    "Historical substitution changes within-APP input/domain distributions; not pure causal time effect.",
+    "Only22sharedAPPs are partly historical;11APPs remain January.",
+    "Priorpretraining exposure shared and retained; not globally unseen data.",
+    "Existing evaluation is repeatedly observed development;3seeds not3independentdatasets."
+  ],
+  "sources_sha256": {
+    "experiments/2026-10-04_matched_source_oe_coverage/design.json": "9f719f168b59518c3da3a7a4998e3f53d14d00b7315c2b416c2b6c508ef19ead",
+    "experiments/2026-10-04_matched_source_oe_coverage/readout.json": "b77bc6a8ae60b2eb40d614d685422162346ef50ef61ced3ec0237a7ce0950de4",
+    "experiments/2026-10-04_matched_source_oe_coverage/decision.json": "d369585a69204ceea4c1147a2c65b2b1648a96afd5ee7ba7983728147a3be266",
+    "experiments/2026-10-04_outside_data_scope/audit.json": "5999e3816058ecdb4f28f15d948c7156edfa5a4e7086894d97f61eb18a2e31c3",
+    "experiments/2026-10-04_matched_historical_oe/design.draft.json": "03d7f1a1de095560730a0696c8f9e85d17cfd425be3dc3b8d9144648f6514799",
+    "experiments/2026-10-04_matched_historical_oe/admission_plan.json": "e712d49cb42d8c25c062618911ecb7b9303a57b5e90648934914d703a8bfcd2c",
+    "experiments/2026-10-04_matched_historical_oe/admission.json": "f80e573ce0b1777153a362f2ed0105329903b4ca1ed0b9ad6208a3ba220d2d93",
+    "experiments/2026-10-04_matched_historical_oe/admitted_data/input_manifest.json": "a3df6f213acabd0146ff275ee7bcf9d5c1ee39ca8aea4097ab8d902e29edf570",
+    "experiments/2026-10-04_matched_historical_oe/admitted_data/inputs.npz": "33a0be2c5c05ede8386964ad85e785511cdad6293a17c7c2c7082061f2f9e656",
+    "experiments/2026-10-04_matched_historical_oe/prepare_training_inputs.py": "af287ff6bfd1fb4aa5992a288f1cf5420e5663847092ce9aac2d0fe84cad73c1"
+  },
+  "registered_utc": "2026-10-04T00:11:06.646516+00:00",
+  "admission": {
+    "excluded_historical_union": 617,
+    "eligible_historical_before_internal": 54283,
+    "historical_rows": 4291,
+    "January_rows": 5709,
+    "total_rows": 10000,
+    "quota_complete": true,
+    "historical_novelty_passed": true
+  },
+  "evaluation_criteria": {
+    "inherited_global": "Original B/G/I/L global guards, unchanged; no repeated S-to-U Instagram gain requirement.",
+    "U_known": "No raw-correct or correct-accept loss and no wrong-accept increase versus U in existing native cohorts and O/R known services.",
+    "U_outside": "No outside-accept increase versus U in any of the seven cohorts.",
+    "X_source_known": "No source known correct-accept loss versus X in each of the six seed/cohort cells.",
+    "X_source_outside": "No outside-accept increase versus X in each of the six cells, and strict decrease in their aggregate.",
+    "success": "All per-seed conditions and aggregate strict source-outside decrease; no adoption or final test."
+  },
+  "evaluation": {
+    "cohorts": [
+      "native",
+      "new_native",
+      "fresh_native",
+      "202505",
+      "QUIC22_Week47",
+      "O_cloud",
+      "R_known"
+    ],
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "new_rows": 3522,
+    "new_forward_batches": 498,
+    "baseline": "Cached X readout containing original B/G/I/L/U comparisons",
+    "runtime": "Exact X CPU1 FP32 nativebatch1 referencebatch64 NNPACKoff",
+    "temperature_gates": "Original A fixed perseed values; no calibration or threshold selection"
+  }
+}

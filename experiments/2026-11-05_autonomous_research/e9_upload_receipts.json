@@ -1,0 +1,31 @@
+[
+  {
+    "index": 0,
+    "bytes": 2097152,
+    "sha256": "980fac5b21831a467016e74e155a880a782c0745ce6574cf2fbb44060379f623",
+    "verified": true
+  },
+  {
+    "index": 1,
+    "bytes": 2097152,
+    "sha256": "1d479b6c213e2d0be6f1f57c243f3e59ee807736d6a379d787d01c9b6b5daf51",
+    "verified": true
+  },
+  {
+    "index": 2,
+    "bytes": 2097152,
+    "sha256": "57313d81b4d22026a997f515a63212d7265fb447d703932986624b7343380e91",
+    "verified": true
+  },
+  {
+    "index": 3,
+    "bytes": 1190200,
+    "sha256": "ddbc5515a8423c72b5d18b56114b04a4d6fdff4604a682a9df2b342bf6a518ca",
+    "verified": true,
+    "bundle_ready": true,
+    "bundle_sha256": "f8094ad0f2ffa43baf56a1b94a3cb261e0ba26ef3a2bbe9d85b941001a47915f",
+    "bundle_bytes": 7481656,
+    "verified_files": 18,
+    "training_started": false
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "registered_utc": "2026-11-18T21:34:03.018794+00:00",
+  "use": "mechanistic comparisons only; locked primary selection is unchanged",
+  "cohort": "blind",
+  "packet_model_comparators": [
+    "cycle_aligned_conditional_local",
+    "fusion_corr_constant",
+    "fusion_corr_gated",
+    "fusion_corr_arrival",
+    "fusion_corr_ranked",
+    "fusion_corr_uncorrected"
+  ],
+  "quantization_comparators": [
+    "distilled_tuned_boundary_bits_group_random276",
+    "distilled_tuned_boundary_bits_group_crossentropy288",
+    "distilled_tuned_boundary_bits_group_rival288",
+    "distilled_tuned_boundary_bits_groups_codes_scale_margin"
+  ]
+}

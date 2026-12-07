@@ -1,0 +1,20 @@
+{
+  "cesnet_models": "0.4.1",
+  "cesnet_requires": [
+    "numpy",
+    "scikit-learn",
+    "torch>=1.10",
+    "build; extra == \"dev\"",
+    "mkdocs-autorefs; extra == \"dev\"",
+    "mkdocs-material-extensions; extra == \"dev\"",
+    "mkdocs-material; extra == \"dev\"",
+    "mkdocs; extra == \"dev\"",
+    "mkdocstrings-python; extra == \"dev\"",
+    "mkdocstrings; extra == \"dev\"",
+    "twine; extra == \"dev\""
+  ],
+  "local_torch": "2.14.0",
+  "local_numpy": "2.5.3",
+  "gpu_install": "python -m pip install cesnet-models==0.4.1",
+  "note": "Use the existing CUDA-enabled PyTorch runtime; do not replace torch with a CPU-only build. No public checkpoint download: supplied teacher state is complete."
+}

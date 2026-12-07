@@ -1,0 +1,313 @@
+{
+  "picks": {
+    "under180k": {
+      "width": 512,
+      "half_life": 21,
+      "precision": "f16",
+      "weight": 0.9,
+      "bytes": 141012,
+      "accuracy": 0.9481675392670157,
+      "f1": 0.9058990603399699
+    },
+    "under3m": {
+      "width": 512,
+      "half_life": 21,
+      "precision": "f16",
+      "weight": 0.9,
+      "bytes": 141012,
+      "accuracy": 0.9481675392670157,
+      "f1": 0.9058990603399699
+    }
+  },
+  "options": [
+    {
+      "width": 256,
+      "half_life": 7,
+      "precision": "f32",
+      "weight": 0.35,
+      "bytes": 135892,
+      "accuracy": 0.9421715282971828,
+      "f1": 0.8919020175720509
+    },
+    {
+      "width": 256,
+      "half_life": 7,
+      "precision": "f32",
+      "weight": 0.65,
+      "bytes": 135892,
+      "accuracy": 0.9462727499376714,
+      "f1": 0.9025082942680038
+    },
+    {
+      "width": 256,
+      "half_life": 7,
+      "precision": "f32",
+      "weight": 0.9,
+      "bytes": 135892,
+      "accuracy": 0.9471453502867115,
+      "f1": 0.9053559210626814
+    },
+    {
+      "width": 256,
+      "half_life": 7,
+      "precision": "f32",
+      "weight": 1.3,
+      "bytes": 135892,
+      "accuracy": 0.9454250810271753,
+      "f1": 0.9040545878990476
+    },
+    {
+      "width": 256,
+      "half_life": 21,
+      "precision": "f32",
+      "weight": 0.35,
+      "bytes": 135892,
+      "accuracy": 0.9420842682622788,
+      "f1": 0.8915009898276236
+    },
+    {
+      "width": 256,
+      "half_life": 21,
+      "precision": "f32",
+      "weight": 0.65,
+      "bytes": 135892,
+      "accuracy": 0.9462852156569435,
+      "f1": 0.9014615360753091
+    },
+    {
+      "width": 256,
+      "half_life": 21,
+      "precision": "f32",
+      "weight": 0.9,
+      "bytes": 135892,
+      "accuracy": 0.9471079531288955,
+      "f1": 0.9047752506793483
+    },
+    {
+      "width": 256,
+      "half_life": 21,
+      "precision": "f32",
+      "weight": 1.3,
+      "bytes": 135892,
+      "accuracy": 0.9459112440787834,
+      "f1": 0.9081614492473086
+    },
+    {
+      "width": 512,
+      "half_life": 7,
+      "precision": "f16",
+      "weight": 0.35,
+      "bytes": 141012,
+      "accuracy": 0.9429568686113189,
+      "f1": 0.8915993725218521
+    },
+    {
+      "width": 512,
+      "half_life": 7,
+      "precision": "f16",
+      "weight": 0.65,
+      "bytes": 141012,
+      "accuracy": 0.9473946646721516,
+      "f1": 0.9042886251181884
+    },
+    {
+      "width": 512,
+      "half_life": 7,
+      "precision": "f16",
+      "weight": 0.9,
+      "bytes": 141012,
+      "accuracy": 0.9479805534779356,
+      "f1": 0.9041950082419233
+    },
+    {
+      "width": 512,
+      "half_life": 7,
+      "precision": "f16",
+      "weight": 1.3,
+      "bytes": 141012,
+      "accuracy": 0.9458863126402394,
+      "f1": 0.9015473643314676
+    },
+    {
+      "width": 512,
+      "half_life": 21,
+      "precision": "f16",
+      "weight": 0.35,
+      "bytes": 141012,
+      "accuracy": 0.9429444028920468,
+      "f1": 0.891148185117206
+    },
+    {
+      "width": 512,
+      "half_life": 21,
+      "precision": "f16",
+      "weight": 0.65,
+      "bytes": 141012,
+      "accuracy": 0.9474819247070556,
+      "f1": 0.9023738819763166
+    },
+    {
+      "width": 512,
+      "half_life": 21,
+      "precision": "f16",
+      "weight": 0.9,
+      "bytes": 141012,
+      "accuracy": 0.9481675392670157,
+      "f1": 0.9058990603399699
+    },
+    {
+      "width": 512,
+      "half_life": 21,
+      "precision": "f16",
+      "weight": 1.3,
+      "bytes": 141012,
+      "accuracy": 0.9462602842183994,
+      "f1": 0.9067283318753546
+    },
+    {
+      "width": 512,
+      "half_life": 7,
+      "precision": "u8",
+      "weight": 0.35,
+      "bytes": 73172,
+      "accuracy": 0.9426078284717028,
+      "f1": 0.8909415454848881
+    },
+    {
+      "width": 512,
+      "half_life": 7,
+      "precision": "u8",
+      "weight": 0.65,
+      "bytes": 73172,
+      "accuracy": 0.9471204188481676,
+      "f1": 0.9031130054522166
+    },
+    {
+      "width": 512,
+      "half_life": 7,
+      "precision": "u8",
+      "weight": 0.9,
+      "bytes": 73172,
+      "accuracy": 0.9476938419346796,
+      "f1": 0.8992680685746848
+    },
+    {
+      "width": 512,
+      "half_life": 7,
+      "precision": "u8",
+      "weight": 1.3,
+      "bytes": 73172,
+      "accuracy": 0.9455497382198953,
+      "f1": 0.8935760952257746
+    },
+    {
+      "width": 512,
+      "half_life": 21,
+      "precision": "u8",
+      "weight": 0.35,
+      "bytes": 73172,
+      "accuracy": 0.9424831712789828,
+      "f1": 0.8906204405566838
+    },
+    {
+      "width": 512,
+      "half_life": 21,
+      "precision": "u8",
+      "weight": 0.65,
+      "bytes": 73172,
+      "accuracy": 0.9469209673398155,
+      "f1": 0.9007139764310513
+    },
+    {
+      "width": 512,
+      "half_life": 21,
+      "precision": "u8",
+      "weight": 0.9,
+      "bytes": 73172,
+      "accuracy": 0.9477312390924957,
+      "f1": 0.8961791331992559
+    },
+    {
+      "width": 512,
+      "half_life": 21,
+      "precision": "u8",
+      "weight": 1.3,
+      "bytes": 73172,
+      "accuracy": 0.9454001495886313,
+      "f1": 0.8902820134860757
+    },
+    {
+      "width": 1024,
+      "half_life": 7,
+      "precision": "u8",
+      "weight": 0.35,
+      "bytes": 146132,
+      "accuracy": 0.9430316629269508,
+      "f1": 0.890964357953546
+    },
+    {
+      "width": 1024,
+      "half_life": 7,
+      "precision": "u8",
+      "weight": 0.65,
+      "bytes": 146132,
+      "accuracy": 0.9476315133383196,
+      "f1": 0.9049241750562566
+    },
+    {
+      "width": 1024,
+      "half_life": 7,
+      "precision": "u8",
+      "weight": 0.9,
+      "bytes": 146132,
+      "accuracy": 0.9480179506357517,
+      "f1": 0.901324698430841
+    },
+    {
+      "width": 1024,
+      "half_life": 7,
+      "precision": "u8",
+      "weight": 1.3,
+      "bytes": 146132,
+      "accuracy": 0.9458613812016954,
+      "f1": 0.8923614410419587
+    },
+    {
+      "width": 1024,
+      "half_life": 21,
+      "precision": "u8",
+      "weight": 0.35,
+      "bytes": 146132,
+      "accuracy": 0.9428322114185989,
+      "f1": 0.8900648252629917
+    },
+    {
+      "width": 1024,
+      "half_life": 21,
+      "precision": "u8",
+      "weight": 0.65,
+      "bytes": 146132,
+      "accuracy": 0.9473074046372476,
+      "f1": 0.9015299891236648
+    },
+    {
+      "width": 1024,
+      "half_life": 21,
+      "precision": "u8",
+      "weight": 0.9,
+      "bytes": 146132,
+      "accuracy": 0.9480179506357517,
+      "f1": 0.8988114384934325
+    },
+    {
+      "width": 1024,
+      "half_life": 21,
+      "precision": "u8",
+      "weight": 1.3,
+      "bytes": 146132,
+      "accuracy": 0.9457741211667913,
+      "f1": 0.8890704011629629
+    }
+  ],
+  "rows": 80220
+}

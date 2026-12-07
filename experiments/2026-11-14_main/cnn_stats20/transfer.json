@@ -1,0 +1,16 @@
+{
+  "data_archive": "~/Dev/캡스톤디자인/experiments/2026-11-14_main/cnn_colab_upload.zip",
+  "data_archive_sha256": "a0c7764784609221aae334ab578b62a51a929876db5e72662d8ad3a2cff90d3f",
+  "data_archive_bytes": 11473907,
+  "data_scope": "Exactly the training archive explicitly approved earlier; same train/validation and public weights",
+  "code_archive_sha256": "6f8fd97233c84218e27b425977e8a8569d6dd3400f94857392f98df71a3576c0",
+  "code_archive_bytes": 12133,
+  "code_scope": "Code, feature definition, settings and hashes only; no new sample data or task-trained checkpoints",
+  "status": "completed_downloaded_session_terminated",
+  "session": "capstone-cnn-stats20-20261114",
+  "new_task_trained_weights_uploaded": false,
+  "new_samples_uploaded": false,
+  "result_archive_sha256": "2bf8d110ab62612a7f98f24331c98f20ecd23def653ac3a7c4d7a316800e70b3",
+  "result_archive_bytes": 11757221,
+  "session_terminated": true
+}

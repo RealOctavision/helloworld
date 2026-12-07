@@ -1,0 +1,27 @@
+{
+  "state": "completed",
+  "notebook": "<private-colab-link>",
+  "tab_id": "5",
+  "cell_id": "cell-QYspoF_TaNK_",
+  "remote_root": "/content/student_improvements_20261101",
+  "pid": 3853,
+  "observed_kst": "2026-11-01T23:21:00+09:00",
+  "planned_fits": 165,
+  "planned_evaluations": 495,
+  "prior_upload_session_lost": true,
+  "prior_fit_count": 0,
+  "prior_preflight_failure": {
+    "completed_fits": 0,
+    "reason": "Fingerprint iteration order differed from baseline sorted-key hashing; tensors were identical after sorted-key verification.",
+    "remote_preservation": "failed_initial_hash_attempt/",
+    "corrected_campaign_sha256": "81810cab77df45a1ce06182da1fa172f6752ddfeda5b0ec1a4cd6c13b1d8cda5"
+  },
+  "completed_fits": 165,
+  "verified_epochs": 9750,
+  "training_elapsed_seconds": 1265.9745254516602,
+  "a100_released": true,
+  "updated_utc": "2026-11-01T14:47:16.457710+00:00",
+  "completed_utc": "2026-11-01T15:00:35.301384+00:00",
+  "monthly_evaluations": 495,
+  "analysis_reviewed": true
+}

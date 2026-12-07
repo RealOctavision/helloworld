@@ -1,0 +1,70 @@
+[
+  {
+    "pair": "random",
+    "matching": [
+      "train_indices_sha256",
+      "train_manifest_sha256",
+      "initial_state_sha256",
+      "parameters",
+      "steps",
+      "batch",
+      "lr",
+      "seed",
+      "device",
+      "complete_batch_order_sha256"
+    ],
+    "steps": 12000,
+    "parameters": 710410
+  },
+  {
+    "pair": "hard",
+    "matching": [
+      "train_indices_sha256",
+      "train_manifest_sha256",
+      "initial_state_sha256",
+      "parameters",
+      "steps",
+      "batch",
+      "lr",
+      "seed",
+      "device",
+      "complete_batch_order_sha256"
+    ],
+    "steps": 12000,
+    "parameters": 710410
+  },
+  {
+    "pair": "position",
+    "matching": [
+      "train_indices_sha256",
+      "train_manifest_sha256",
+      "initial_state_sha256",
+      "parameters",
+      "steps",
+      "batch",
+      "lr",
+      "seed",
+      "device",
+      "complete_batch_order_sha256"
+    ],
+    "steps": 12000,
+    "parameters": 1162826
+  },
+  {
+    "pair": "graph_medium10k",
+    "matching": [
+      "train_indices_sha256",
+      "train_manifest_sha256",
+      "initial_state_sha256",
+      "parameters",
+      "steps",
+      "batch",
+      "lr",
+      "seed",
+      "device",
+      "complete_batch_order_sha256"
+    ],
+    "steps": 24000,
+    "parameters": 701193
+  }
+]

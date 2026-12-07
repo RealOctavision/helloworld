@@ -1,0 +1,11 @@
+seed,model,rows,weighted_n,services_observed,clusters,correct,accuracy,observed_macro_recall,natural,uniform
+301,paper_cnn,1,1.0,1,1,0,0.0,0.0,,
+301,m0_stats,1,1.0,1,1,0,0.0,0.0,,
+302,paper_cnn,1,1.0,1,1,0,0.0,0.0,,
+302,m0_stats,1,1.0,1,1,0,0.0,0.0,,
+303,paper_cnn,1,1.0,1,1,1,1.0,1.0,,
+303,m0_stats,1,1.0,1,1,0,0.0,0.0,,
+304,paper_cnn,1,1.0,1,1,1,1.0,1.0,,
+304,m0_stats,1,1.0,1,1,0,0.0,0.0,,
+305,paper_cnn,1,1.0,1,1,1,1.0,1.0,,
+305,m0_stats,1,1.0,1,1,0,0.0,0.0,,

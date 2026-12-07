@@ -1,0 +1,80 @@
+{
+  "status": "AD_completed_AE_next_design_pending_execution",
+  "created_utc": "2026-10-04T03:35:09.300934+00:00",
+  "question": "Can broader native TRAIN coverage make the frozen B/U selector preserve U benefits without losing B source protection?",
+  "basis": {
+    "readout": "experiments/2026-10-04_domain_selector/readout.json",
+    "readout_sha256": "c29a2f8f394ed27c574336c1ebf9d8a1c0a993abcf0a5828d2e2c66ec4395c2b",
+    "residual": "experiments/2026-10-04_domain_selector/residual_diagnosis.json",
+    "residual_sha256": "3012c70813084dcb14aab9b555898d5ac00b82c7fc171d3054480ac69cd805b8",
+    "benchmark": "experiments/2026-10-04_domain_selector/runs/cost/benchmark.json",
+    "benchmark_sha256": "ac3e0a0e04faa169afbf8c618a01b4ff9271c69350e7635ecb5e5f52b6ffefc9"
+  },
+  "current_conclusion": {
+    "source_CA_OA_cells_passed": "6/6; known wrong accepts still increase258→260",
+    "native_retention_cells_passed": "12/21; no seed preserves every prior native cohort",
+    "native_correct_accepts_U_to_AD": "335→319 out of369 seed-repeated known rows",
+    "native_outside_accepts_U_to_AD": "8→9 out of279 seed-repeated outside rows",
+    "lost_CA_by_service": {
+      "youtube": 11,
+      "snapchat": 4,
+      "spotify": 1
+    },
+    "policy_adopted": false
+  },
+  "next_stage": "AE_native_domain_coverage_with_prospective_development",
+  "next_design_path": "experiments/2026-10-04_domain_coverage/design.draft.json",
+  "planned_scope": {
+    "new_TRAIN_sessions": 24,
+    "new_DEV_sessions_after_all_gates_frozen": 24,
+    "known": [
+      "youtube",
+      "snapchat",
+      "spotify"
+    ],
+    "outside": [
+      "python",
+      "cloudflare",
+      "discord"
+    ],
+    "modes": [
+      "fullpage",
+      "document_only"
+    ],
+    "repetitions_per_service_mode": 2,
+    "gate_fits": 3,
+    "expert_fits": 0,
+    "new_calibrations": 0,
+    "source_TRAIN_bank_and_B_U_experts": "unchanged",
+    "native_role_weights": "Within each original .25 native role: .125 old rows preserving relative weights + .125 equal admitted new rows",
+    "gate_settings": "same449 parameters/L2.001/threshold.5/CPU1FP64/one terminal LBFGS fit perseed",
+    "old_9cohort_readout": "Reuse existing AD448D Afeatures and B/U predictions; no repeated encoders",
+    "TRAIN_feature_rows_at_full_admission": 72,
+    "new_DEV_A_feature_rows_at_full_admission": 72,
+    "new_DEV_B_rows_at_full_admission": 72
+  },
+  "why_this_direction": [
+    "TRAIN separation was nearly perfect but unseen native inputs were misrouted; more iterations alone do not address this observed coverage problem.",
+    "Native losses concentrate in YouTube/Snapchat/Spotify; current added cloud TRAIN data cover Google/Facebook/Instagram. This is a provenance coverage hypothesis, not a proven environment cause.",
+    "Collect new TRAIN inputs rather than promote previously scored O/R/AB/AC inputs into training.",
+    "The adaptive choice from prior development results requires prospective DEV observations after the new gates are frozen.",
+    "Expert U remains frozen so the experiment isolates recovery of routing losses; U44 existing classification errors remain unresolved."
+  ],
+  "deferred": [
+    "DEV threshold/L2 sweeps and best-seed selection",
+    "Larger neural gate before representative TRAIN evidence",
+    "Expert retraining or distillation mixed into this selector diagnostic",
+    "More timing optimization before native correctness is retained",
+    "Reserved final test or deployment adoption"
+  ],
+  "limitations": [
+    "New native coverage and weighting both change; not a pure sample-count effect.",
+    "Same Colab environment and six specified services do not establish real-phone, new-network or broad-service generalization.",
+    "Existing source input overlaps remain recorded; source guards are on observed references."
+  ],
+  "actual_new_AE_captures": 0,
+  "actual_new_AE_fits": 0,
+  "actual_new_AE_forwards": 0,
+  "existing_autonomous_user_authorization": true,
+  "goal_remains_active": true
+}

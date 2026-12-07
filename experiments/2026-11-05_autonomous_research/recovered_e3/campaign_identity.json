@@ -1,0 +1,8 @@
+{
+  "protocol_file_sha256": "eea8643f4897a97c45d7e8801dfeb7bc86a4077a796bea2e802fbaa9a54648eb",
+  "code_hashes": {
+    "models.py": "0815313606e8d06d93b053a3358b6001e81046a73e050e9713af15cf33262680",
+    "train_campaign_e3.py": "d2797b37b5cb86d1ee5cf3ad4580c28076f4c2b04a42e8f43859b552814635f6"
+  },
+  "device_type": "cuda"
+}

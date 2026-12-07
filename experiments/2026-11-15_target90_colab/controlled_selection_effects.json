@@ -1,0 +1,100 @@
+[
+  {
+    "effect": "more_data_same_updates",
+    "arm": "no_ipt",
+    "control": "continue_mlp_30000_no_ipt_s1815",
+    "candidate": "continue_mlp_100000_no_ipt_s1815",
+    "delta_pp": 0.2027717687729358
+  },
+  {
+    "effect": "more_data_same_updates",
+    "arm": "no_ipt",
+    "control": "continue_ordered_residual_30000_no_ipt_s1815",
+    "candidate": "continue_ordered_residual_100000_no_ipt_s1815",
+    "delta_pp": 0.030979005885323208
+  },
+  {
+    "effect": "ordered_branch_same_data_updates",
+    "arm": "no_ipt",
+    "control": "continue_mlp_30000_no_ipt_s1815",
+    "candidate": "continue_ordered_residual_30000_no_ipt_s1815",
+    "delta_pp": 0.05057331967569523
+  },
+  {
+    "effect": "ordered_branch_same_data_updates",
+    "arm": "no_ipt",
+    "control": "continue_mlp_100000_no_ipt_s1815",
+    "candidate": "continue_ordered_residual_100000_no_ipt_s1815",
+    "delta_pp": -0.12121944321191735
+  },
+  {
+    "effect": "more_data_same_updates",
+    "arm": "with_ipt",
+    "control": "continue_mlp_30000_with_ipt_s1815",
+    "candidate": "continue_mlp_100000_with_ipt_s1815",
+    "delta_pp": 0.25104540638966055
+  },
+  {
+    "effect": "more_data_same_updates",
+    "arm": "with_ipt",
+    "control": "continue_ordered_residual_30000_with_ipt_s1815",
+    "candidate": "continue_ordered_residual_100000_with_ipt_s1815",
+    "delta_pp": 0.24509690788969696
+  },
+  {
+    "effect": "ordered_branch_same_data_updates",
+    "arm": "with_ipt",
+    "control": "continue_mlp_30000_with_ipt_s1815",
+    "candidate": "continue_ordered_residual_30000_with_ipt_s1815",
+    "delta_pp": 0.04347906909935029
+  },
+  {
+    "effect": "ordered_branch_same_data_updates",
+    "arm": "with_ipt",
+    "control": "continue_mlp_100000_with_ipt_s1815",
+    "candidate": "continue_ordered_residual_100000_with_ipt_s1815",
+    "delta_pp": 0.03753057059938669
+  },
+  {
+    "effect": "whole_flow_input_same_joint_model",
+    "arm": "no_ipt",
+    "control": "flow_zero_30000_no_ipt_s1815",
+    "candidate": "flow_full_30000_no_ipt_s1815",
+    "delta_pp": -0.05709265603632829
+  },
+  {
+    "effect": "position_readout_same_fresh_data_updates",
+    "arm": "no_ipt",
+    "control": "fresh_mlp_100000_no_ipt_s815",
+    "candidate": "fresh_position_100000_no_ipt_s815",
+    "delta_pp": 0.13965731619846045
+  },
+  {
+    "effect": "whole_flow_input_same_residual_boosting",
+    "arm": "no_ipt",
+    "control": "tree_residual_first30_30000_no_ipt_s3815",
+    "candidate": "tree_residual_whole_flow_30000_no_ipt_s3815",
+    "delta_pp": 1.2257514543874581
+  },
+  {
+    "effect": "whole_flow_input_same_joint_model",
+    "arm": "with_ipt",
+    "control": "flow_zero_30000_with_ipt_s1815",
+    "candidate": "flow_full_30000_with_ipt_s1815",
+    "delta_pp": 0.01600934487787642
+  },
+  {
+    "effect": "position_readout_same_fresh_data_updates",
+    "arm": "with_ipt",
+    "control": "fresh_mlp_100000_with_ipt_s815",
+    "candidate": "fresh_position_100000_with_ipt_s815",
+    "delta_pp": 0.1018856752852404
+  },
+  {
+    "effect": "whole_flow_input_same_residual_boosting",
+    "arm": "with_ipt",
+    "control": "tree_residual_first30_30000_with_ipt_s3815",
+    "candidate": "tree_residual_whole_flow_30000_with_ipt_s3815",
+    "delta_pp": 1.0569432921808786
+  }
+]

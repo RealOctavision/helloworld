@@ -1,0 +1,50 @@
+{
+  "status": "registered_before_capture",
+  "registered_utc": "2026-10-03T13:45:19.920707+00:00",
+  "purpose": "Document-only HTTP3 outside-endpoint capture. Fullpage Discord ended with unclean browser shutdown after128 interceptedrequests; exclude that failed session. Bound workload rather than admit failed evidence. This is a different workload, never full-app validation.",
+  "image_id": "sha256:394c5c2679ea2a2092e90e6edb07263209d6988064fbb8f2623bf993a1fc57b3",
+  "max_capture_packets": 40000,
+  "controller_sha256": {
+    "experiments/2026-10-03_document_probe/controller.cjs": "75cf9a4b599762c1c750f4a1b343969e74fdd44c8ba97f0dab23341ecb22909d"
+  },
+  "sessions": [
+    {
+      "id": "outside_document_discord",
+      "split": "preflight",
+      "service": "discord",
+      "known": false,
+      "workload": "document_only",
+      "url": "https://discord.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "observation_ms": 10000,
+      "mode": "document_only"
+    },
+    {
+      "id": "outside_document_cloudflare",
+      "split": "preflight",
+      "service": "cloudflare",
+      "known": false,
+      "workload": "document_only",
+      "url": "https://www.cloudflare.com/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "observation_ms": 10000,
+      "mode": "document_only"
+    },
+    {
+      "id": "outside_document_wikipedia",
+      "split": "preflight",
+      "service": "wikipedia",
+      "known": false,
+      "workload": "document_only",
+      "url": "https://www.wikipedia.org/",
+      "controller": "experiments/2026-10-03_document_probe/controller.cjs",
+      "observation_ms": 10000,
+      "mode": "document_only"
+    }
+  ],
+  "outside_label_basis": "Controlled HTTPS endpoint identity absent from frozen20-class list; confirm certificate, HTTP3 success and unique tuple, not merely a missing service-map entry.",
+  "network": "Disposable isolated container, no user profile/login, one bounded public GET navigation per session; all data produced by this experiment.",
+  "new_fits": 0,
+  "inference_performed": false,
+  "scope_change": "Outside-class documents only; preserve workload distinction from known fullpage/video."
+}

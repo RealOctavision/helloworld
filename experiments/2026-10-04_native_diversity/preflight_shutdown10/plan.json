@@ -1,0 +1,69 @@
+{
+  "status": "registered_before_capture",
+  "registered_utc": "2026-10-03T15:54:16.010661+00:00",
+  "question": "Can four outside services provide admitted HTTP3 main-endpoint inputs under fullpage resource loading? Feasibility only.",
+  "image_id": "sha256:394c5c2679ea2a2092e90e6edb07263209d6988064fbb8f2623bf993a1fc57b3",
+  "max_capture_packets": 40000,
+  "controller_sha256": {
+    "experiments/2026-10-04_native_diversity/controller_shutdown10.cjs": "277b0b10e0d5732edfa03dc07296c9658382562726e6812550382232119be272"
+  },
+  "capture_script_sha256": "dc3358b21371f7d18482bda2c6e509d27d0670f7860f2fd877047bff81c4f5f5",
+  "preparation_script_sha256": "c284a633245990f372e0e643ee54e0c4cce190a66d3ed1a14ef1a7e6482101b1",
+  "outside_label_basis": "Registered outside20 services, exact controlled mainhost, valid certificate, confirmed HTTP3 response, unique tuple and empty frozen domain mapping. No subresource inherits the mainhost label.",
+  "sessions": [
+    {
+      "id": "diversity_preflight10_discord",
+      "split": "preflight",
+      "service": "discord",
+      "known": false,
+      "workload": "fullpage",
+      "url": "https://discord.com/",
+      "controller": "experiments/2026-10-04_native_diversity/controller_shutdown10.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    },
+    {
+      "id": "diversity_preflight10_cloudflare",
+      "split": "preflight",
+      "service": "cloudflare",
+      "known": false,
+      "workload": "fullpage",
+      "url": "https://www.cloudflare.com/",
+      "controller": "experiments/2026-10-04_native_diversity/controller_shutdown10.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    },
+    {
+      "id": "diversity_preflight10_python",
+      "split": "preflight",
+      "service": "python",
+      "known": false,
+      "workload": "fullpage",
+      "url": "https://www.python.org/",
+      "controller": "experiments/2026-10-04_native_diversity/controller_shutdown10.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    },
+    {
+      "id": "diversity_preflight10_bing",
+      "split": "preflight",
+      "service": "bing",
+      "known": false,
+      "workload": "fullpage",
+      "url": "https://www.bing.com/",
+      "controller": "experiments/2026-10-04_native_diversity/controller_shutdown10.cjs",
+      "mode": "fullpage",
+      "observation_ms": 10000
+    }
+  ],
+  "role": "preflight_only_excluded_from_train_development_test",
+  "inference_permitted": false,
+  "quality_policy": "Preserve all attempts. Only original capture loss/cap retry allowed; no model scores or score-based recapture.",
+  "limitation": "Same host/network, public pages in disposable profiles; fullpage main-connection inputs do not measure all loaded subresources.",
+  "predecessor": {
+    "plan": "experiments/2026-10-04_native_diversity/preflight/plan.json",
+    "plan_sha256": "1d07df0296c7552884d83e1de394f055ddc4425d32d5e3ccef2024c49e982dd6",
+    "result": "First Discord session failed clean shutdown; HTTP3 root and observation pass, truncated NetLog; excluded. Remaining3 not attempted."
+  },
+  "only_controller_change": "Graceful browser-close wait3s to10s after the unchanged10s observation. Same fullpage interception; clean exit remains mandatory."
+}

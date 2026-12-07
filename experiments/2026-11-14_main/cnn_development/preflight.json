@@ -1,0 +1,10 @@
+{
+  "stable_gem_max_logit_difference": 9.5367431640625e-07,
+  "matched_initial_weights": true,
+  "no_ipt_invariance": true,
+  "finite_gradients": true,
+  "batch_seconds": {
+    "no_ipt": 0.5089692870000135,
+    "with_ipt": 0.01816408499999511
+  }
+}

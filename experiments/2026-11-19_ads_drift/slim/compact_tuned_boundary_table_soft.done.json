@@ -1,0 +1,48 @@
+{
+  "choice": {
+    "mix": 1.0,
+    "acc": 0.9215375,
+    "f1": 0.8572548308399053
+  },
+  "full_dev_accuracy": 0.9215375,
+  "full_dev_macro_f1": 0.8572548308399053,
+  "bytes": 739426,
+  "parity97": 1.0,
+  "edges": 96,
+  "trees": 96,
+  "source": "verified gold or out-of-fit four-candidate teacher on 338001 reserved training examples",
+  "old_package": "compact_tuned_boundary",
+  "mode": "soft",
+  "options": [
+    {
+      "mix": 0,
+      "acc": 0.9171875,
+      "f1": 0.8524493284403991
+    },
+    {
+      "mix": 0.35,
+      "acc": 0.9195708333333333,
+      "f1": 0.8555860530359298
+    },
+    {
+      "mix": 0.65,
+      "acc": 0.9207375,
+      "f1": 0.8572838473396704
+    },
+    {
+      "mix": 1.0,
+      "acc": 0.9215375,
+      "f1": 0.8572548308399053
+    },
+    {
+      "mix": 1.3,
+      "acc": 0.921475,
+      "f1": 0.8572723689807648
+    },
+    {
+      "mix": 1.65,
+      "acc": 0.9209625,
+      "f1": 0.8567751123711241
+    }
+  ]
+}

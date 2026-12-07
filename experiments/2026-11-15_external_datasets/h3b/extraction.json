@@ -1,0 +1,93 @@
+[
+  {
+    "group": "Bangalore_cellular",
+    "capture": "3UAH3sqKLGo_new-Bangalore3_quic_slot-1.pcap",
+    "kept": 13,
+    "excluded": {
+      "trailing_partial_record_bytes": 1489,
+      "not_starting_with_accepted_client_initial": 2013
+    }
+  },
+  {
+    "group": "Bangalore_cellular",
+    "capture": "3UAH3sqKLGo_new-Bangalore3_quic_slot-2.pcap",
+    "kept": 14,
+    "excluded": {
+      "trailing_partial_record_bytes": 116,
+      "not_starting_with_accepted_client_initial": 1927,
+      "fewer_than_10_packets": 2
+    }
+  },
+  {
+    "group": "Delhi_cellular",
+    "capture": "3UAH3sqKLGo_Delhi-iiitd_quic_slot-1.pcap",
+    "kept": 12,
+    "excluded": {
+      "trailing_partial_record_bytes": 137,
+      "not_starting_with_accepted_client_initial": 1789,
+      "no_matching_server_initial": 1,
+      "fewer_than_10_packets": 1
+    }
+  },
+  {
+    "group": "Delhi_cellular",
+    "capture": "3UAH3sqKLGo_Delhi-iiitd_quic_slot-2.pcap",
+    "kept": 16,
+    "excluded": {
+      "trailing_partial_record_bytes": 1792,
+      "not_starting_with_accepted_client_initial": 1869
+    }
+  },
+  {
+    "group": "Germany_dynamic_low",
+    "capture": "3UAH3sqKLGo_dynamic-low_quic_slot-2.pcap",
+    "kept": 13,
+    "excluded": {
+      "trailing_partial_record_bytes": 1409,
+      "not_starting_with_accepted_client_initial": 105
+    }
+  },
+  {
+    "group": "Pakistan8_cellular",
+    "capture": "3UAH3sqKLGo_new-Pakistan_8_quic_slot-1.pcap",
+    "kept": 11,
+    "excluded": {
+      "trailing_partial_record_bytes": 25,
+      "not_starting_with_accepted_client_initial": 2011,
+      "no_matching_server_initial": 1,
+      "fewer_than_10_packets": 1
+    }
+  },
+  {
+    "group": "Pakistan8_cellular",
+    "capture": "3UAH3sqKLGo_new-Pakistan_8_quic_slot-2.pcap",
+    "kept": 8,
+    "excluded": {
+      "trailing_partial_record_bytes": 88,
+      "not_starting_with_accepted_client_initial": 1265,
+      "fewer_than_10_packets": 4
+    }
+  },
+  {
+    "group": "WiFi_movement",
+    "capture": "3UAH3sqKLGo_new-updated-movement31_quic_slot-1.pcap",
+    "kept": 14,
+    "excluded": {
+      "trailing_partial_record_bytes": 34,
+      "not_starting_with_accepted_client_initial": 1924,
+      "fewer_than_10_packets": 3,
+      "no_matching_server_initial": 1
+    }
+  },
+  {
+    "group": "WiFi_movement",
+    "capture": "3UAH3sqKLGo_new-updated-movement34_quic_slot-1.pcap",
+    "kept": 23,
+    "excluded": {
+      "trailing_partial_record_bytes": 641,
+      "not_starting_with_accepted_client_initial": 1675,
+      "no_matching_server_initial": 1,
+      "fewer_than_10_packets": 1
+    }
+  }
+]

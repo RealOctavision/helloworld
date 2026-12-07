@@ -1,0 +1,5 @@
+student,student_load_seconds,teacher_load_seconds,load_note,student_parameter_buffer_bytes,teacher_parameter_buffer_bytes
+google_q1matched5000_student_ce_e500_s301,0.00213870796142146,0.38231312501011416,Single warm-filesystem constructor+weights_only load; not cold disk latency,131824,2821708
+google_q1matched5000_student_kd_e500_s301,0.0016416659927926958,0.010120125021785498,Single warm-filesystem constructor+weights_only load; not cold disk latency,131824,2821708
+google_q1matched5000_student_ce_e500_s302,0.00139066600240767,0.009954583016224205,Single warm-filesystem constructor+weights_only load; not cold disk latency,131824,2821708
+google_q1matched5000_student_kd_e500_s302,0.0016102080116979778,0.009909624990541488,Single warm-filesystem constructor+weights_only load; not cold disk latency,131824,2821708

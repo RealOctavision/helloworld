@@ -1,0 +1,9 @@
+{
+  "seed": 921195,
+  "train_rows": 194612,
+  "updates": 1800,
+  "pairs_per_batch": 32,
+  "capped_per_service_month": 320,
+  "backbone": "frozen original whole-flow CNN",
+  "eligibility": "at least +0.15 percentage points over the reference-trained head on validation"
+}

@@ -1,0 +1,85 @@
+{
+  "choice": {
+    "tilt": -0.1,
+    "epoch": 9.0,
+    "acc": 0.9350610937093397,
+    "f1": 0.36334318878670735
+  },
+  "train_rows": 412157,
+  "training_prefixes": 2567,
+  "train_classes": 53,
+  "months": {
+    "202502": {
+      "unseen": {
+        "rows": 18468,
+        "classes": 46,
+        "prefixes": 200,
+        "overlap": 0,
+        "accuracy": 0.6858349577647823,
+        "macro_f1": 0.5233428129424619
+      },
+      "seen": {
+        "rows": 25933,
+        "classes": 50,
+        "prefixes": 654,
+        "overlap": 654,
+        "accuracy": 0.7623876913585007,
+        "macro_f1": 0.6213568682808293
+      }
+    },
+    "202503": {
+      "unseen": {
+        "rows": 19194,
+        "classes": 45,
+        "prefixes": 231,
+        "overlap": 0,
+        "accuracy": 0.62436177972283,
+        "macro_f1": 0.43703936326153797
+      },
+      "seen": {
+        "rows": 29729,
+        "classes": 50,
+        "prefixes": 669,
+        "overlap": 669,
+        "accuracy": 0.7562649265027415,
+        "macro_f1": 0.5739899232633738
+      }
+    },
+    "202504": {
+      "unseen": {
+        "rows": 19219,
+        "classes": 43,
+        "prefixes": 208,
+        "overlap": 0,
+        "accuracy": 0.6269837140329881,
+        "macro_f1": 0.45148109130517533
+      },
+      "seen": {
+        "rows": 29238,
+        "classes": 49,
+        "prefixes": 641,
+        "overlap": 641,
+        "accuracy": 0.7230316711129352,
+        "macro_f1": 0.5361127066870558
+      }
+    },
+    "202505": {
+      "unseen": {
+        "rows": 20111,
+        "classes": 46,
+        "prefixes": 235,
+        "overlap": 0,
+        "accuracy": 0.6389040823429963,
+        "macro_f1": 0.4585705200512346
+      },
+      "seen": {
+        "rows": 27427,
+        "classes": 50,
+        "prefixes": 626,
+        "overlap": 626,
+        "accuracy": 0.7686586210668319,
+        "macro_f1": 0.5604112375581919
+      }
+    }
+  }
+}

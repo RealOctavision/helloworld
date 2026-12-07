@@ -1,0 +1,984 @@
+{
+  "status": "stored_output_failure_attribution_complete",
+  "completed_utc": "2026-10-03T20:41:47.094816+00:00",
+  "sources_sha256": {
+    "experiments/2026-10-04_full_source_oe_head/readout.json": "144f4e9f832f1c54d9c574f58c523bd3f4ce5014e52757ca09b21c8ee80fea51",
+    "experiments/2026-10-04_independent_environment_development/readout.json": "207b656017dfb654c51145b895419254e562ef52bfa56e083b1f843b6d04139a"
+  },
+  "new_model_forwards": 0,
+  "new_fits": 0,
+  "new_calibrations": 0,
+  "analysis_role": "Post-readout descriptive development attribution; no cohort or threshold selection",
+  "source": {
+    "202505": {
+      "K": {
+        "seeds": {
+          "42": {
+            "counts": {
+              "known": 256,
+              "B_correct_accepts": 182,
+              "after_correct_accepts": 176,
+              "gained_correct_accepts": 5,
+              "lost_correct_accepts": 11,
+              "loss_argmax_changed": 3,
+              "loss_same_correct_argmax_rejected": 8,
+              "outside": 256,
+              "B_outside_accepts": 30,
+              "after_outside_accepts": 28,
+              "new_outside_accepts": 4,
+              "resolved_outside_accepts": 6
+            },
+            "outside_accepted_predictions": {
+              "google-ads": 8,
+              "youtube": 5,
+              "google-services": 2,
+              "facebook-web": 2,
+              "google-usercontent": 2,
+              "google-www": 2,
+              "tiktok": 2,
+              "google-gstatic": 1,
+              "instagram": 1,
+              "google-safebrowsing": 1,
+              "apple-privaterelay": 1,
+              "snapchat": 1
+            }
+          },
+          "43": {
+            "counts": {
+              "known": 256,
+              "B_correct_accepts": 185,
+              "after_correct_accepts": 179,
+              "gained_correct_accepts": 4,
+              "outside": 256,
+              "B_outside_accepts": 36,
+              "after_outside_accepts": 33,
+              "new_outside_accepts": 2,
+              "resolved_outside_accepts": 5,
+              "lost_correct_accepts": 10,
+              "loss_argmax_changed": 3,
+              "loss_same_correct_argmax_rejected": 7
+            },
+            "outside_accepted_predictions": {
+              "youtube": 9,
+              "google-ads": 7,
+              "google-www": 4,
+              "instagram": 2,
+              "google-services": 2,
+              "google-fonts": 2,
+              "google-usercontent": 2,
+              "tiktok": 2,
+              "google-gstatic": 1,
+              "google-safebrowsing": 1,
+              "google-play": 1
+            }
+          },
+          "44": {
+            "counts": {
+              "known": 256,
+              "B_correct_accepts": 184,
+              "after_correct_accepts": 180,
+              "gained_correct_accepts": 1,
+              "outside": 256,
+              "B_outside_accepts": 37,
+              "after_outside_accepts": 39,
+              "new_outside_accepts": 7,
+              "resolved_outside_accepts": 5,
+              "lost_correct_accepts": 5,
+              "loss_argmax_changed": 1,
+              "loss_same_correct_argmax_rejected": 4
+            },
+            "outside_accepted_predictions": {
+              "google-ads": 12,
+              "youtube": 10,
+              "google-www": 3,
+              "google-usercontent": 3,
+              "google-gstatic": 2,
+              "instagram": 2,
+              "tiktok": 2,
+              "google-authentication": 1,
+              "google-services": 1,
+              "google-calendar": 1,
+              "google-safebrowsing": 1,
+              "spotify": 1
+            }
+          }
+        },
+        "aggregate_predictions": {
+          "known": 768,
+          "B_correct_accepts": 551,
+          "after_correct_accepts": 535,
+          "gained_correct_accepts": 10,
+          "lost_correct_accepts": 26,
+          "loss_argmax_changed": 7,
+          "loss_same_correct_argmax_rejected": 19,
+          "outside": 768,
+          "B_outside_accepts": 103,
+          "after_outside_accepts": 100,
+          "new_outside_accepts": 13,
+          "resolved_outside_accepts": 16
+        },
+        "outside_accepted_predictions": {
+          "google-ads": 27,
+          "youtube": 24,
+          "google-www": 9,
+          "google-usercontent": 7,
+          "tiktok": 6,
+          "instagram": 5,
+          "google-services": 5,
+          "google-gstatic": 4,
+          "google-safebrowsing": 3,
+          "facebook-web": 2,
+          "google-fonts": 2,
+          "apple-privaterelay": 1,
+          "snapchat": 1,
+          "google-play": 1,
+          "google-authentication": 1,
+          "google-calendar": 1,
+          "spotify": 1
+        }
+      },
+      "L": {
+        "seeds": {
+          "42": {
+            "counts": {
+              "known": 256,
+              "B_correct_accepts": 182,
+              "after_correct_accepts": 181,
+              "gained_correct_accepts": 6,
+              "lost_correct_accepts": 7,
+              "loss_argmax_changed": 1,
+              "loss_same_correct_argmax_rejected": 6,
+              "outside": 256,
+              "B_outside_accepts": 30,
+              "after_outside_accepts": 30,
+              "new_outside_accepts": 6,
+              "resolved_outside_accepts": 6
+            },
+            "outside_accepted_predictions": {
+              "google-ads": 10,
+              "youtube": 6,
+              "google-services": 2,
+              "google-usercontent": 2,
+              "tiktok": 2,
+              "google-gstatic": 1,
+              "instagram": 1,
+              "google-safebrowsing": 1,
+              "apple-privaterelay": 1,
+              "snapchat": 1,
+              "google-www": 1,
+              "facebook-web": 1,
+              "facebook-media": 1
+            }
+          },
+          "43": {
+            "counts": {
+              "known": 256,
+              "B_correct_accepts": 185,
+              "after_correct_accepts": 185,
+              "gained_correct_accepts": 5,
+              "outside": 256,
+              "B_outside_accepts": 36,
+              "after_outside_accepts": 36,
+              "new_outside_accepts": 2,
+              "resolved_outside_accepts": 2,
+              "lost_correct_accepts": 5,
+              "loss_argmax_changed": 3,
+              "loss_same_correct_argmax_rejected": 2
+            },
+            "outside_accepted_predictions": {
+              "google-ads": 9,
+              "youtube": 8,
+              "google-www": 4,
+              "instagram": 3,
+              "google-services": 2,
+              "google-fonts": 2,
+              "google-usercontent": 2,
+              "tiktok": 2,
+              "google-gstatic": 1,
+              "google-safebrowsing": 1,
+              "google-play": 1,
+              "facebook-graph": 1
+            }
+          },
+          "44": {
+            "counts": {
+              "known": 256,
+              "B_correct_accepts": 184,
+              "after_correct_accepts": 183,
+              "gained_correct_accepts": 1,
+              "outside": 256,
+              "B_outside_accepts": 37,
+              "after_outside_accepts": 39,
+              "new_outside_accepts": 4,
+              "resolved_outside_accepts": 2,
+              "lost_correct_accepts": 2,
+              "loss_argmax_changed": 1,
+              "loss_same_correct_argmax_rejected": 1
+            },
+            "outside_accepted_predictions": {
+              "google-ads": 15,
+              "youtube": 8,
+              "google-www": 3,
+              "instagram": 2,
+              "google-usercontent": 2,
+              "tiktok": 2,
+              "google-gstatic": 1,
+              "google-authentication": 1,
+              "google-services": 1,
+              "google-calendar": 1,
+              "google-safebrowsing": 1,
+              "spotify": 1,
+              "facebook-media": 1
+            }
+          }
+        },
+        "aggregate_predictions": {
+          "known": 768,
+          "B_correct_accepts": 551,
+          "after_correct_accepts": 549,
+          "gained_correct_accepts": 12,
+          "lost_correct_accepts": 14,
+          "loss_argmax_changed": 5,
+          "loss_same_correct_argmax_rejected": 9,
+          "outside": 768,
+          "B_outside_accepts": 103,
+          "after_outside_accepts": 105,
+          "new_outside_accepts": 12,
+          "resolved_outside_accepts": 10
+        },
+        "outside_accepted_predictions": {
+          "google-ads": 34,
+          "youtube": 22,
+          "google-www": 8,
+          "instagram": 6,
+          "google-usercontent": 6,
+          "tiktok": 6,
+          "google-services": 5,
+          "google-gstatic": 3,
+          "google-safebrowsing": 3,
+          "facebook-media": 2,
+          "google-fonts": 2,
+          "apple-privaterelay": 1,
+          "snapchat": 1,
+          "facebook-web": 1,
+          "google-play": 1,
+          "facebook-graph": 1,
+          "google-authentication": 1,
+          "google-calendar": 1,
+          "spotify": 1
+        }
+      },
+      "M": {
+        "seeds": {
+          "42": {
+            "counts": {
+              "known": 256,
+              "B_correct_accepts": 182,
+              "after_correct_accepts": 177,
+              "gained_correct_accepts": 2,
+              "lost_correct_accepts": 7,
+              "loss_argmax_changed": 0,
+              "loss_same_correct_argmax_rejected": 7,
+              "outside": 256,
+              "B_outside_accepts": 30,
+              "after_outside_accepts": 30,
+              "new_outside_accepts": 5,
+              "resolved_outside_accepts": 5
+            },
+            "outside_accepted_predictions": {
+              "google-ads": 9,
+              "youtube": 6,
+              "google-services": 2,
+              "google-usercontent": 2,
+              "tiktok": 2,
+              "google-gstatic": 1,
+              "instagram": 1,
+              "google-calendar": 1,
+              "google-safebrowsing": 1,
+              "apple-privaterelay": 1,
+              "snapchat": 1,
+              "google-www": 1,
+              "facebook-web": 1,
+              "facebook-media": 1
+            }
+          },
+          "43": {
+            "counts": {
+              "known": 256,
+              "B_correct_accepts": 185,
+              "after_correct_accepts": 185,
+              "gained_correct_accepts": 5,
+              "outside": 256,
+              "B_outside_accepts": 36,
+              "after_outside_accepts": 35,
+              "new_outside_accepts": 1,
+              "resolved_outside_accepts": 2,
+              "lost_correct_accepts": 5,
+              "loss_argmax_changed": 3,
+              "loss_same_correct_argmax_rejected": 2
+            },
+            "outside_accepted_predictions": {
+              "google-ads": 9,
+              "youtube": 8,
+              "google-www": 4,
+              "instagram": 3,
+              "google-services": 2,
+              "google-fonts": 2,
+              "google-usercontent": 2,
+              "tiktok": 2,
+              "google-gstatic": 1,
+              "google-safebrowsing": 1,
+              "google-play": 1
+            }
+          },
+          "44": {
+            "counts": {
+              "known": 256,
+              "B_correct_accepts": 184,
+              "after_correct_accepts": 183,
+              "gained_correct_accepts": 1,
+              "outside": 256,
+              "B_outside_accepts": 37,
+              "after_outside_accepts": 38,
+              "new_outside_accepts": 3,
+              "resolved_outside_accepts": 2,
+              "lost_correct_accepts": 2,
+              "loss_argmax_changed": 1,
+              "loss_same_correct_argmax_rejected": 1
+            },
+            "outside_accepted_predictions": {
+              "google-ads": 14,
+              "youtube": 8,
+              "google-www": 4,
+              "instagram": 2,
+              "google-usercontent": 2,
+              "tiktok": 2,
+              "google-gstatic": 1,
+              "google-services": 1,
+              "google-calendar": 1,
+              "google-safebrowsing": 1,
+              "spotify": 1,
+              "facebook-media": 1
+            }
+          }
+        },
+        "aggregate_predictions": {
+          "known": 768,
+          "B_correct_accepts": 551,
+          "after_correct_accepts": 545,
+          "gained_correct_accepts": 8,
+          "lost_correct_accepts": 14,
+          "loss_argmax_changed": 4,
+          "loss_same_correct_argmax_rejected": 10,
+          "outside": 768,
+          "B_outside_accepts": 103,
+          "after_outside_accepts": 103,
+          "new_outside_accepts": 9,
+          "resolved_outside_accepts": 9
+        },
+        "outside_accepted_predictions": {
+          "google-ads": 32,
+          "youtube": 22,
+          "google-www": 9,
+          "instagram": 6,
+          "google-usercontent": 6,
+          "tiktok": 6,
+          "google-services": 5,
+          "google-gstatic": 3,
+          "google-safebrowsing": 3,
+          "google-calendar": 2,
+          "facebook-media": 2,
+          "google-fonts": 2,
+          "apple-privaterelay": 1,
+          "snapchat": 1,
+          "facebook-web": 1,
+          "google-play": 1,
+          "spotify": 1
+        }
+      }
+    },
+    "QUIC22_Week47": {
+      "K": {
+        "seeds": {
+          "42": {
+            "counts": {
+              "known": 256,
+              "B_correct_accepts": 132,
+              "after_correct_accepts": 123,
+              "gained_correct_accepts": 3,
+              "outside": 256,
+              "B_outside_accepts": 69,
+              "after_outside_accepts": 73,
+              "new_outside_accepts": 11,
+              "resolved_outside_accepts": 7,
+              "lost_correct_accepts": 12,
+              "loss_argmax_changed": 7,
+              "loss_same_correct_argmax_rejected": 5
+            },
+            "outside_accepted_predictions": {
+              "spotify": 16,
+              "google-ads": 10,
+              "youtube": 8,
+              "facebook-media": 7,
+              "google-authentication": 7,
+              "google-fonts": 5,
+              "google-usercontent": 4,
+              "snapchat": 3,
+              "google-services": 3,
+              "google-safebrowsing": 3,
+              "google-www": 2,
+              "facebook-graph": 2,
+              "google-gstatic": 2,
+              "instagram": 1
+            }
+          },
+          "43": {
+            "counts": {
+              "known": 256,
+              "B_correct_accepts": 122,
+              "after_correct_accepts": 126,
+              "gained_correct_accepts": 11,
+              "outside": 256,
+              "B_outside_accepts": 74,
+              "after_outside_accepts": 69,
+              "new_outside_accepts": 6,
+              "resolved_outside_accepts": 11,
+              "lost_correct_accepts": 7,
+              "loss_argmax_changed": 3,
+              "loss_same_correct_argmax_rejected": 4
+            },
+            "outside_accepted_predictions": {
+              "youtube": 16,
+              "spotify": 16,
+              "google-ads": 10,
+              "facebook-media": 7,
+              "google-fonts": 6,
+              "google-usercontent": 3,
+              "google-www": 2,
+              "snapchat": 2,
+              "google-services": 2,
+              "facebook-graph": 2,
+              "google-safebrowsing": 1,
+              "tiktok": 1,
+              "google-authentication": 1
+            }
+          },
+          "44": {
+            "counts": {
+              "known": 256,
+              "B_correct_accepts": 130,
+              "after_correct_accepts": 131,
+              "gained_correct_accepts": 9,
+              "outside": 256,
+              "B_outside_accepts": 83,
+              "after_outside_accepts": 81,
+              "new_outside_accepts": 8,
+              "resolved_outside_accepts": 10,
+              "lost_correct_accepts": 8,
+              "loss_argmax_changed": 5,
+              "loss_same_correct_argmax_rejected": 3
+            },
+            "outside_accepted_predictions": {
+              "youtube": 20,
+              "spotify": 15,
+              "google-ads": 13,
+              "facebook-media": 7,
+              "google-services": 5,
+              "google-gstatic": 4,
+              "snapchat": 3,
+              "google-usercontent": 3,
+              "google-fonts": 2,
+              "instagram": 2,
+              "google-authentication": 2,
+              "google-www": 2,
+              "facebook-graph": 1,
+              "apple-privaterelay": 1,
+              "google-safebrowsing": 1
+            }
+          }
+        },
+        "aggregate_predictions": {
+          "known": 768,
+          "B_correct_accepts": 384,
+          "after_correct_accepts": 380,
+          "gained_correct_accepts": 23,
+          "outside": 768,
+          "B_outside_accepts": 226,
+          "after_outside_accepts": 223,
+          "new_outside_accepts": 25,
+          "resolved_outside_accepts": 28,
+          "lost_correct_accepts": 27,
+          "loss_argmax_changed": 15,
+          "loss_same_correct_argmax_rejected": 12
+        },
+        "outside_accepted_predictions": {
+          "spotify": 47,
+          "youtube": 44,
+          "google-ads": 33,
+          "facebook-media": 21,
+          "google-fonts": 13,
+          "google-services": 10,
+          "google-usercontent": 10,
+          "google-authentication": 10,
+          "snapchat": 8,
+          "google-www": 6,
+          "google-gstatic": 6,
+          "facebook-graph": 5,
+          "google-safebrowsing": 5,
+          "instagram": 3,
+          "tiktok": 1,
+          "apple-privaterelay": 1
+        }
+      },
+      "L": {
+        "seeds": {
+          "42": {
+            "counts": {
+              "known": 256,
+              "B_correct_accepts": 132,
+              "after_correct_accepts": 135,
+              "gained_correct_accepts": 4,
+              "outside": 256,
+              "B_outside_accepts": 69,
+              "after_outside_accepts": 73,
+              "new_outside_accepts": 10,
+              "resolved_outside_accepts": 6,
+              "lost_correct_accepts": 1,
+              "loss_argmax_changed": 1,
+              "loss_same_correct_argmax_rejected": 0
+            },
+            "outside_accepted_predictions": {
+              "spotify": 16,
+              "google-ads": 12,
+              "youtube": 8,
+              "facebook-media": 7,
+              "google-fonts": 6,
+              "google-usercontent": 5,
+              "google-services": 4,
+              "google-authentication": 4,
+              "snapchat": 3,
+              "google-safebrowsing": 3,
+              "google-www": 2,
+              "facebook-graph": 1,
+              "instagram": 1,
+              "facebook-web": 1
+            }
+          },
+          "43": {
+            "counts": {
+              "known": 256,
+              "B_correct_accepts": 122,
+              "after_correct_accepts": 126,
+              "gained_correct_accepts": 7,
+              "outside": 256,
+              "B_outside_accepts": 74,
+              "after_outside_accepts": 73,
+              "new_outside_accepts": 7,
+              "resolved_outside_accepts": 8,
+              "lost_correct_accepts": 3,
+              "loss_argmax_changed": 1,
+              "loss_same_correct_argmax_rejected": 2
+            },
+            "outside_accepted_predictions": {
+              "spotify": 18,
+              "youtube": 12,
+              "google-ads": 11,
+              "google-fonts": 8,
+              "facebook-media": 7,
+              "google-usercontent": 5,
+              "google-services": 4,
+              "snapchat": 2,
+              "facebook-graph": 2,
+              "google-authentication": 2,
+              "google-safebrowsing": 1,
+              "google-www": 1
+            }
+          },
+          "44": {
+            "counts": {
+              "known": 256,
+              "B_correct_accepts": 130,
+              "after_correct_accepts": 127,
+              "gained_correct_accepts": 4,
+              "outside": 256,
+              "B_outside_accepts": 83,
+              "after_outside_accepts": 87,
+              "new_outside_accepts": 10,
+              "resolved_outside_accepts": 6,
+              "lost_correct_accepts": 7,
+              "loss_argmax_changed": 4,
+              "loss_same_correct_argmax_rejected": 3
+            },
+            "outside_accepted_predictions": {
+              "youtube": 20,
+              "google-ads": 16,
+              "spotify": 15,
+              "facebook-media": 7,
+              "google-services": 5,
+              "google-gstatic": 5,
+              "google-fonts": 4,
+              "snapchat": 3,
+              "google-usercontent": 3,
+              "instagram": 3,
+              "google-authentication": 3,
+              "facebook-graph": 1,
+              "apple-privaterelay": 1,
+              "google-www": 1
+            }
+          }
+        },
+        "aggregate_predictions": {
+          "known": 768,
+          "B_correct_accepts": 384,
+          "after_correct_accepts": 388,
+          "gained_correct_accepts": 15,
+          "outside": 768,
+          "B_outside_accepts": 226,
+          "after_outside_accepts": 233,
+          "new_outside_accepts": 27,
+          "resolved_outside_accepts": 20,
+          "lost_correct_accepts": 11,
+          "loss_argmax_changed": 6,
+          "loss_same_correct_argmax_rejected": 5
+        },
+        "outside_accepted_predictions": {
+          "spotify": 49,
+          "youtube": 40,
+          "google-ads": 39,
+          "facebook-media": 21,
+          "google-fonts": 18,
+          "google-services": 13,
+          "google-usercontent": 13,
+          "google-authentication": 9,
+          "snapchat": 8,
+          "google-gstatic": 5,
+          "google-www": 4,
+          "facebook-graph": 4,
+          "instagram": 4,
+          "google-safebrowsing": 4,
+          "facebook-web": 1,
+          "apple-privaterelay": 1
+        }
+      },
+      "M": {
+        "seeds": {
+          "42": {
+            "counts": {
+              "known": 256,
+              "B_correct_accepts": 132,
+              "after_correct_accepts": 134,
+              "gained_correct_accepts": 5,
+              "outside": 256,
+              "B_outside_accepts": 69,
+              "after_outside_accepts": 72,
+              "new_outside_accepts": 9,
+              "resolved_outside_accepts": 6,
+              "lost_correct_accepts": 3,
+              "loss_argmax_changed": 2,
+              "loss_same_correct_argmax_rejected": 1
+            },
+            "outside_accepted_predictions": {
+              "spotify": 16,
+              "google-ads": 10,
+              "youtube": 8,
+              "google-fonts": 8,
+              "facebook-media": 7,
+              "google-services": 5,
+              "google-usercontent": 5,
+              "google-authentication": 4,
+              "snapchat": 3,
+              "google-www": 2,
+              "facebook-graph": 1,
+              "instagram": 1,
+              "facebook-web": 1,
+              "google-safebrowsing": 1
+            }
+          },
+          "43": {
+            "counts": {
+              "known": 256,
+              "B_correct_accepts": 122,
+              "after_correct_accepts": 125,
+              "gained_correct_accepts": 6,
+              "outside": 256,
+              "B_outside_accepts": 74,
+              "after_outside_accepts": 72,
+              "new_outside_accepts": 7,
+              "resolved_outside_accepts": 9,
+              "lost_correct_accepts": 3,
+              "loss_argmax_changed": 1,
+              "loss_same_correct_argmax_rejected": 2
+            },
+            "outside_accepted_predictions": {
+              "spotify": 17,
+              "youtube": 14,
+              "google-ads": 11,
+              "google-fonts": 8,
+              "facebook-media": 7,
+              "google-services": 4,
+              "google-usercontent": 3,
+              "snapchat": 2,
+              "facebook-graph": 2,
+              "google-authentication": 2,
+              "google-safebrowsing": 1,
+              "google-www": 1
+            }
+          },
+          "44": {
+            "counts": {
+              "known": 256,
+              "B_correct_accepts": 130,
+              "after_correct_accepts": 128,
+              "gained_correct_accepts": 3,
+              "outside": 256,
+              "B_outside_accepts": 83,
+              "after_outside_accepts": 86,
+              "new_outside_accepts": 7,
+              "resolved_outside_accepts": 4,
+              "lost_correct_accepts": 5,
+              "loss_argmax_changed": 3,
+              "loss_same_correct_argmax_rejected": 2
+            },
+            "outside_accepted_predictions": {
+              "youtube": 19,
+              "google-ads": 16,
+              "spotify": 15,
+              "facebook-media": 7,
+              "google-services": 4,
+              "google-gstatic": 4,
+              "google-fonts": 4,
+              "google-authentication": 4,
+              "snapchat": 3,
+              "google-usercontent": 3,
+              "facebook-graph": 2,
+              "instagram": 2,
+              "google-www": 2,
+              "apple-privaterelay": 1
+            }
+          }
+        },
+        "aggregate_predictions": {
+          "known": 768,
+          "B_correct_accepts": 384,
+          "after_correct_accepts": 387,
+          "gained_correct_accepts": 14,
+          "outside": 768,
+          "B_outside_accepts": 226,
+          "after_outside_accepts": 230,
+          "new_outside_accepts": 23,
+          "resolved_outside_accepts": 19,
+          "lost_correct_accepts": 11,
+          "loss_argmax_changed": 6,
+          "loss_same_correct_argmax_rejected": 5
+        },
+        "outside_accepted_predictions": {
+          "spotify": 48,
+          "youtube": 41,
+          "google-ads": 37,
+          "facebook-media": 21,
+          "google-fonts": 20,
+          "google-services": 13,
+          "google-usercontent": 11,
+          "google-authentication": 10,
+          "snapchat": 8,
+          "google-www": 5,
+          "facebook-graph": 5,
+          "google-gstatic": 4,
+          "instagram": 3,
+          "google-safebrowsing": 2,
+          "facebook-web": 1,
+          "apple-privaterelay": 1
+        }
+      }
+    }
+  },
+  "source_native_class_split": {
+    "same_4_native_classes": {
+      "prediction_count": 456,
+      "correct_accepts": {
+        "B": 364,
+        "K": 345,
+        "L": 349,
+        "M": 350
+      }
+    },
+    "other_16_classes": {
+      "prediction_count": 1080,
+      "correct_accepts": {
+        "B": 571,
+        "K": 570,
+        "L": 588,
+        "M": 582
+      }
+    }
+  },
+  "O_remaining_errors": {
+    "42": [],
+    "43": [
+      {
+        "capture_id": "O_development_snapchat_fullpage_1",
+        "y": 3,
+        "service": "snapchat",
+        "mode": "fullpage",
+        "predictions": {
+          "K": {
+            "argmax": "google-gstatic",
+            "prediction": "google-gstatic",
+            "entropy_score": 0.6210720357302637
+          },
+          "L": {
+            "argmax": "snapchat",
+            "prediction": "snapchat",
+            "entropy_score": 0.5430488397473233
+          },
+          "M": {
+            "argmax": "snapchat",
+            "prediction": "snapchat",
+            "entropy_score": 0.5500766110992845
+          }
+        }
+      },
+      {
+        "capture_id": "O_development_python_document_only_2",
+        "y": -1,
+        "service": "python",
+        "mode": "document_only",
+        "predictions": {
+          "K": {
+            "argmax": "google-www",
+            "prediction": "REJECT",
+            "entropy_score": 0.45328944207063326
+          },
+          "L": {
+            "argmax": "google-www",
+            "prediction": "google-www",
+            "entropy_score": 0.47483617758577257
+          },
+          "M": {
+            "argmax": "google-www",
+            "prediction": "google-www",
+            "entropy_score": 0.4723284014773008
+          }
+        }
+      },
+      {
+        "capture_id": "O_development_bing_document_only_2",
+        "y": -1,
+        "service": "bing",
+        "mode": "document_only",
+        "predictions": {
+          "K": {
+            "argmax": "google-authentication",
+            "prediction": "google-authentication",
+            "entropy_score": 0.6972873080156139
+          },
+          "L": {
+            "argmax": "google-authentication",
+            "prediction": "google-authentication",
+            "entropy_score": 0.6332148579822248
+          },
+          "M": {
+            "argmax": "google-authentication",
+            "prediction": "google-authentication",
+            "entropy_score": 0.6021277922612629
+          }
+        }
+      },
+      {
+        "capture_id": "O_development_snapchat_fullpage_3",
+        "y": 3,
+        "service": "snapchat",
+        "mode": "fullpage",
+        "predictions": {
+          "K": {
+            "argmax": "google-gstatic",
+            "prediction": "google-gstatic",
+            "entropy_score": 0.5941915896366163
+          },
+          "L": {
+            "argmax": "google-gstatic",
+            "prediction": "google-gstatic",
+            "entropy_score": 0.4978570008011829
+          },
+          "M": {
+            "argmax": "google-gstatic",
+            "prediction": "google-gstatic",
+            "entropy_score": 0.48623750148110767
+          }
+        }
+      }
+    ],
+    "44": [
+      {
+        "capture_id": "O_development_youtube_fullpage_1",
+        "y": 1,
+        "service": "youtube",
+        "mode": "fullpage",
+        "predictions": {
+          "K": {
+            "argmax": "youtube",
+            "prediction": "REJECT",
+            "entropy_score": 0.3534609707153251
+          },
+          "L": {
+            "argmax": "youtube",
+            "prediction": "REJECT",
+            "entropy_score": 0.3518624578098646
+          },
+          "M": {
+            "argmax": "youtube",
+            "prediction": "REJECT",
+            "entropy_score": 0.3617230532781893
+          }
+        }
+      },
+      {
+        "capture_id": "O_development_youtube_fullpage_2",
+        "y": 1,
+        "service": "youtube",
+        "mode": "fullpage",
+        "predictions": {
+          "K": {
+            "argmax": "youtube",
+            "prediction": "REJECT",
+            "entropy_score": 0.4480267336582914
+          },
+          "L": {
+            "argmax": "youtube",
+            "prediction": "youtube",
+            "entropy_score": 0.5406535760268791
+          },
+          "M": {
+            "argmax": "youtube",
+            "prediction": "youtube",
+            "entropy_score": 0.5747637358519417
+          }
+        }
+      },
+      {
+        "capture_id": "O_development_bing_document_only_2",
+        "y": -1,
+        "service": "bing",
+        "mode": "document_only",
+        "predictions": {
+          "K": {
+            "argmax": "google-authentication",
+            "prediction": "REJECT",
+            "entropy_score": 0.40365038588874713
+          },
+          "L": {
+            "argmax": "google-authentication",
+            "prediction": "REJECT",
+            "entropy_score": 0.4556241586876313
+          },
+          "M": {
+            "argmax": "google-authentication",
+            "prediction": "google-authentication",
+            "entropy_score": 0.5089414308580553
+          }
+        }
+      }
+    ]
+  },
+  "aggregate_unit": "Predictions across3modelseeds; does not multiply independent data or establish confidence intervals."
+}

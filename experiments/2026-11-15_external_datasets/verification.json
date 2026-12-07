@@ -1,0 +1,33 @@
+{
+  "ucd_metrics_independently_recomputed_from_5x5_confusions": [
+    {
+      "seed": 701,
+      "arm": "no_ipt",
+      "macro_f1": 0.7041284777716168,
+      "accuracy": 0.7590361445783133,
+      "n": 83
+    },
+    {
+      "seed": 702,
+      "arm": "no_ipt",
+      "macro_f1": 0.6828256704980843,
+      "accuracy": 0.7590361445783133,
+      "n": 83
+    },
+    {
+      "seed": 701,
+      "arm": "with_ipt",
+      "macro_f1": 0.707559788883391,
+      "accuracy": 0.7590361445783133,
+      "n": 83
+    },
+    {
+      "seed": 702,
+      "arm": "with_ipt",
+      "macro_f1": 0.6667266366816592,
+      "accuracy": 0.7349397590361446,
+      "n": 83
+    }
+  ],
+  "h3b_metric_is_prediction_share_not_classification_accuracy": true
+}

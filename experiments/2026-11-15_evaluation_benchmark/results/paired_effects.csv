@@ -1,0 +1,5 @@
+effect,arm,before,after,delta_pp,day_ci_low_pp,day_ci_high_pp,interpretation
+public_initialization,no_ipt,scratchcnn_medium30k_no_ipt_s815,public_trainbn_medium30k_no_ipt_s815,0.5041771053654855,0.15486359730366922,0.8497988672668625,"existing paired-day bootstrap, one training seed, descriptive"
+public_initialization,with_ipt,scratchcnn_medium30k_with_ipt_s815,public_trainbn_medium30k_with_ipt_s815,0.6530763139177651,0.35000953858757133,0.9590196619996625,"existing paired-day bootstrap, one training seed, descriptive"
+mlp_readout,no_ipt,public_trainbn_medium30k_no_ipt_s815,public_trainbn_mlp_medium30k_no_ipt_s815,0.9279340925674262,0.6239494437840136,1.2496486013922865,"existing paired-day bootstrap, one training seed, descriptive"
+mlp_readout,with_ipt,public_trainbn_medium30k_with_ipt_s815,public_trainbn_mlp_medium30k_with_ipt_s815,0.9259441209487136,0.6303700985763985,1.218174940567217,"existing paired-day bootstrap, one training seed, descriptive"

@@ -1,0 +1,94 @@
+{
+  "prior20": {
+    "baseline": {
+      "rows": 240000,
+      "macro_f1": 0.8981859407861383,
+      "accuracy": 0.93635,
+      "weak_macro_f1": 0.8017249924764247,
+      "weak_fp": 5357,
+      "weak_fn": 5361
+    },
+    "matched": {
+      "cohort": "prior20",
+      "arm": "matched",
+      "rank": 2,
+      "scale": 0.5,
+      "rows": 240000,
+      "macro_f1": 0.8985049409102367,
+      "accuracy": 0.9359416666666667,
+      "weak_macro_f1": 0.8024763678572407,
+      "weak_fp": 5487,
+      "weak_fn": 5413
+    },
+    "random": {
+      "cohort": "prior20",
+      "arm": "random",
+      "rank": 2,
+      "scale": 0.5,
+      "rows": 240000,
+      "macro_f1": 0.8990567480642522,
+      "accuracy": 0.9358291666666667,
+      "weak_macro_f1": 0.8038608997858177,
+      "weak_fp": 5485,
+      "weak_fn": 5418
+    },
+    "random_independent_validation": {
+      "cohort": "prior20",
+      "arm": "random",
+      "rank": 2,
+      "scale": 0.5,
+      "rows": 240000,
+      "macro_f1": 0.8990567480642522,
+      "accuracy": 0.9358291666666667,
+      "weak_macro_f1": 0.8038608997858177,
+      "weak_fp": 5485,
+      "weak_fn": 5418
+    }
+  },
+  "dev20": {
+    "baseline": {
+      "rows": 240000,
+      "macro_f1": 0.8981859407861383,
+      "accuracy": 0.93635,
+      "weak_macro_f1": 0.8006751667850522,
+      "weak_fp": 3204,
+      "weak_fn": 3446
+    },
+    "matched": {
+      "cohort": "dev20",
+      "arm": "matched",
+      "rank": 2,
+      "scale": 0.5,
+      "rows": 240000,
+      "macro_f1": 0.8986557126321953,
+      "accuracy": 0.9366333333333333,
+      "weak_macro_f1": 0.8018383531279868,
+      "weak_fp": 3347,
+      "weak_fn": 3291
+    },
+    "random": {
+      "cohort": "dev20",
+      "arm": "random",
+      "rank": 2,
+      "scale": 0.5,
+      "rows": 240000,
+      "macro_f1": 0.899212727116842,
+      "accuracy": 0.9366541666666667,
+      "weak_macro_f1": 0.80332148449799,
+      "weak_fp": 3353,
+      "weak_fn": 3265
+    },
+    "random_independent_validation": {
+      "cohort": "dev20",
+      "arm": "random",
+      "rank": 2,
+      "scale": 0.5,
+      "rows": 240000,
+      "macro_f1": 0.899212727116842,
+      "accuracy": 0.9366541666666667,
+      "weak_macro_f1": 0.80332148449799,
+      "weak_fp": 3353,
+      "weak_fn": 3265
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "comparisons": [
+    {
+      "runs": [
+        "public_trainbn_mlp_medium10k_no_ipt_s815",
+        "public_trainbn_mlp_medium10k_with_ipt_s815"
+      ],
+      "matching_protocol_fields": [
+        "train_indices_sha256",
+        "train_manifest_sha256",
+        "initial_state_sha256",
+        "parameters",
+        "steps",
+        "batch",
+        "seed",
+        "device",
+        "threads",
+        "initial",
+        "lr",
+        "bn_mode",
+        "readout"
+      ],
+      "matching_complete_fields": [
+        "batch_order_sha256",
+        "completed_steps"
+      ]
+    },
+    {
+      "runs": [
+        "public_trainbn_medium30k_no_ipt_s815",
+        "public_trainbn_medium30k_with_ipt_s815"
+      ],
+      "matching_protocol_fields": [
+        "train_indices_sha256",
+        "train_manifest_sha256",
+        "initial_state_sha256",
+        "parameters",
+        "steps",
+        "batch",
+        "seed",
+        "device",
+        "threads",
+        "initial",
+        "lr",
+        "bn_mode",
+        "readout"
+      ],
+      "matching_complete_fields": [
+        "batch_order_sha256",
+        "completed_steps"
+      ]
+    },
+    {
+      "runs": [
+        "public_trainbn_mlp_medium30k_no_ipt_s815",
+        "public_trainbn_mlp_medium30k_with_ipt_s815"
+      ],
+      "matching_protocol_fields": [
+        "train_indices_sha256",
+        "train_manifest_sha256",
+        "initial_state_sha256",
+        "parameters",
+        "steps",
+        "batch",
+        "seed",
+        "device",
+        "threads",
+        "initial",
+        "lr",
+        "bn_mode",
+        "readout"
+      ],
+      "matching_complete_fields": [
+        "batch_order_sha256",
+        "completed_steps"
+      ]
+    },
+    {
+      "runs": [
+        "scratchcnn_medium10k_no_ipt_s816",
+        "scratchcnn_medium10k_with_ipt_s816"
+      ],
+      "matching_protocol_fields": [
+        "train_indices_sha256",
+        "train_manifest_sha256",
+        "initial_state_sha256",
+        "parameters",
+        "steps",
+        "batch",
+        "seed",
+        "device",
+        "threads",
+        "initial",
+        "lr",
+        "bn_mode",
+        "readout"
+      ],
+      "matching_complete_fields": [
+        "batch_order_sha256",
+        "completed_steps"
+      ]
+    },
+    {
+      "runs": [
+        "scratchcnn_divrandom10k_no_ipt_s815",
+        "scratchcnn_divrandom10k_with_ipt_s815"
+      ],
+      "matching_protocol_fields": [
+        "train_indices_sha256",
+        "train_manifest_sha256",
+        "initial_state_sha256",
+        "parameters",
+        "steps",
+        "batch",
+        "seed",
+        "device",
+        "threads",
+        "initial",
+        "lr",
+        "bn_mode",
+        "readout"
+      ],
+      "matching_complete_fields": [
+        "batch_order_sha256",
+        "completed_steps"
+      ]
+    },
+    {
+      "runs": [
+        "scratchcnn_diverse10k_no_ipt_s815",
+        "scratchcnn_diverse10k_with_ipt_s815"
+      ],
+      "matching_protocol_fields": [
+        "train_indices_sha256",
+        "train_manifest_sha256",
+        "initial_state_sha256",
+        "parameters",
+        "steps",
+        "batch",
+        "seed",
+        "device",
+        "threads",
+        "initial",
+        "lr",
+        "bn_mode",
+        "readout"
+      ],
+      "matching_complete_fields": [
+        "batch_order_sha256",
+        "completed_steps"
+      ]
+    }
+  ]
+}

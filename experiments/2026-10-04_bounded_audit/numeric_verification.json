@@ -1,0 +1,56 @@
+{
+  "status": "passed",
+  "conditions": 27,
+  "independent_f1_recalculation": true,
+  "original_metric_rows_checked": 23,
+  "source_hashes_preserved": 32,
+  "prediction_order_and_ids_match": true,
+  "B_changed_predictions": [
+    {
+      "seed": 42,
+      "variant": "baseline",
+      "changed_predictions": 0
+    },
+    {
+      "seed": 42,
+      "variant": "size0.95",
+      "changed_predictions": 0
+    },
+    {
+      "seed": 42,
+      "variant": "size1.05",
+      "changed_predictions": 29
+    },
+    {
+      "seed": 43,
+      "variant": "baseline",
+      "changed_predictions": 0
+    },
+    {
+      "seed": 43,
+      "variant": "size0.95",
+      "changed_predictions": 0
+    },
+    {
+      "seed": 43,
+      "variant": "size1.05",
+      "changed_predictions": 15
+    },
+    {
+      "seed": 44,
+      "variant": "baseline",
+      "changed_predictions": 0
+    },
+    {
+      "seed": 44,
+      "variant": "size0.95",
+      "changed_predictions": 0
+    },
+    {
+      "seed": 44,
+      "variant": "size1.05",
+      "changed_predictions": 25
+    }
+  ],
+  "research_resume_authorized": false
+}

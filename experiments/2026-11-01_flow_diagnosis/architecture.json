@@ -1,0 +1,328 @@
+{
+  "M2": {
+    "parameters": 695593,
+    "repr": "Teacher(\n  (backbone): Multimodal_CESNET_Enhanced(\n    (cnn_ppi_stem): Identity()\n    (packet_size_nn_embedding): Embedding(1501, 20, padding_idx=0)\n    (packet_ipt_nn_embedding): Embedding(200, 10, padding_idx=0)\n    (cnn_ppi): Sequential(\n      (0): Bottleneck(\n        (downsample): Sequential(\n          (0): Identity()\n          (1): PadConv1d(32, 192, kernel_size=(1,), stride=(1,), bias=False)\n          (2): BatchNorm1d(192, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)\n        )\n        (conv1): PadConv1d(32, 48, kernel_size=(1,), stride=(1,), bias=False)\n        (norm1): BatchNorm1d(48, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)\n        (conv2): PadConv1d(48, 48, kernel_size=(7,), stride=(1,), padding=(3,), bias=False)\n        (norm2): BatchNorm1d(48, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)\n        (conv3): PadConv1d(48, 192, kernel_size=(1,), stride=(1,), bias=False)\n        (norm3): BatchNorm1d(192, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)\n        (act): ReLU(inplace=True)\n        (drop_path): Identity()\n      )\n      (1): Bottleneck(\n        (downsample): Sequential(\n          (0): Identity()\n          (1): PadConv1d(192, 256, kernel_size=(1,), stride=(1,), bias=False)\n          (2): BatchNorm1d(256, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)\n        )\n        (conv1): PadConv1d(192, 64, kernel_size=(1,), stride=(1,), bias=False)\n        (norm1): BatchNorm1d(64, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)\n        (conv2): PadConv1d(64, 64, kernel_size=(7,), stride=(1,), padding=(3,), bias=False)\n        (norm2): BatchNorm1d(64, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)\n        (conv3): PadConv1d(64, 256, kernel_size=(1,), stride=(1,), bias=False)\n        (norm3): BatchNorm1d(256, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)\n        (act): ReLU(inplace=True)\n        (drop_path): Dropout(p=0.10000000149011612, inplace=False)\n      )\n      (2): Bottleneck(\n        (downsample): Sequential(\n          (0): Identity()\n          (1): PadConv1d(256, 384, kernel_size=(1,), stride=(1,), bias=False)\n          (2): BatchNorm1d(384, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)\n        )\n        (conv1): PadConv1d(256, 96, kernel_size=(1,), stride=(1,), bias=False)\n        (norm1): BatchNorm1d(96, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)\n        (conv2): PadConv1d(96, 96, kernel_size=(5,), stride=(1,), padding=(2,), bias=False)\n        (norm2): BatchNorm1d(96, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)\n        (conv3): PadConv1d(96, 384, kernel_size=(1,), stride=(1,), bias=False)\n        (norm3): BatchNorm1d(384, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)\n        (act): ReLU(inplace=True)\n        (drop_path): Dropout(p=0.20000001788139343, inplace=False)\n      )\n      (3): Bottleneck(\n        (downsample): Sequential(\n          (0): Identity()\n          (1): PadConv1d(384, 448, kernel_size=(1,), stride=(1,), bias=False)\n          (2): BatchNorm1d(448, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)\n        )\n        (conv1): PadConv1d(384, 112, kernel_size=(1,), stride=(1,), bias=False)\n        (norm1): BatchNorm1d(112, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)\n        (conv2): PadConv1d(112, 112, kernel_size=(3,), stride=(1,), padding=(1,), bias=False)\n        (norm2): BatchNorm1d(112, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)\n        (conv3): PadConv1d(112, 448, kernel_size=(1,), stride=(1,), bias=False)\n        (norm3): BatchNorm1d(448, eps=1e-05, momentum=0.1, affine=True, bias=True, track_running_stats=True)\n        (act): ReLU(inplace=True)\n        (drop_path): Dropout(p=0.30000001192092896, inplace=False)\n      )\n    )\n    (cnn_ppi_global_pool): Sequential(\n      (0): AdaptiveGeM(p=6.3391, eps=1e-06)\n      (1): Flatten(start_dim=1, end_dim=-1)\n      (2): Identity()\n      (3): Identity()\n    )\n    (mlp_shared): Identity()\n    (classifier): Identity()\n  )\n  (head): Linear(in_features=448, out_features=20, bias=True)\n)",
+    "convolutions": [
+      {
+        "name": "backbone.cnn_ppi.0.downsample.1",
+        "kernel": [
+          1
+        ],
+        "stride": [
+          1
+        ],
+        "dilation": [
+          1
+        ],
+        "in_channels": 32,
+        "out_channels": 192
+      },
+      {
+        "name": "backbone.cnn_ppi.0.conv1",
+        "kernel": [
+          1
+        ],
+        "stride": [
+          1
+        ],
+        "dilation": [
+          1
+        ],
+        "in_channels": 32,
+        "out_channels": 48
+      },
+      {
+        "name": "backbone.cnn_ppi.0.conv2",
+        "kernel": [
+          7
+        ],
+        "stride": [
+          1
+        ],
+        "dilation": [
+          1
+        ],
+        "in_channels": 48,
+        "out_channels": 48
+      },
+      {
+        "name": "backbone.cnn_ppi.0.conv3",
+        "kernel": [
+          1
+        ],
+        "stride": [
+          1
+        ],
+        "dilation": [
+          1
+        ],
+        "in_channels": 48,
+        "out_channels": 192
+      },
+      {
+        "name": "backbone.cnn_ppi.1.downsample.1",
+        "kernel": [
+          1
+        ],
+        "stride": [
+          1
+        ],
+        "dilation": [
+          1
+        ],
+        "in_channels": 192,
+        "out_channels": 256
+      },
+      {
+        "name": "backbone.cnn_ppi.1.conv1",
+        "kernel": [
+          1
+        ],
+        "stride": [
+          1
+        ],
+        "dilation": [
+          1
+        ],
+        "in_channels": 192,
+        "out_channels": 64
+      },
+      {
+        "name": "backbone.cnn_ppi.1.conv2",
+        "kernel": [
+          7
+        ],
+        "stride": [
+          1
+        ],
+        "dilation": [
+          1
+        ],
+        "in_channels": 64,
+        "out_channels": 64
+      },
+      {
+        "name": "backbone.cnn_ppi.1.conv3",
+        "kernel": [
+          1
+        ],
+        "stride": [
+          1
+        ],
+        "dilation": [
+          1
+        ],
+        "in_channels": 64,
+        "out_channels": 256
+      },
+      {
+        "name": "backbone.cnn_ppi.2.downsample.1",
+        "kernel": [
+          1
+        ],
+        "stride": [
+          1
+        ],
+        "dilation": [
+          1
+        ],
+        "in_channels": 256,
+        "out_channels": 384
+      },
+      {
+        "name": "backbone.cnn_ppi.2.conv1",
+        "kernel": [
+          1
+        ],
+        "stride": [
+          1
+        ],
+        "dilation": [
+          1
+        ],
+        "in_channels": 256,
+        "out_channels": 96
+      },
+      {
+        "name": "backbone.cnn_ppi.2.conv2",
+        "kernel": [
+          5
+        ],
+        "stride": [
+          1
+        ],
+        "dilation": [
+          1
+        ],
+        "in_channels": 96,
+        "out_channels": 96
+      },
+      {
+        "name": "backbone.cnn_ppi.2.conv3",
+        "kernel": [
+          1
+        ],
+        "stride": [
+          1
+        ],
+        "dilation": [
+          1
+        ],
+        "in_channels": 96,
+        "out_channels": 384
+      },
+      {
+        "name": "backbone.cnn_ppi.3.downsample.1",
+        "kernel": [
+          1
+        ],
+        "stride": [
+          1
+        ],
+        "dilation": [
+          1
+        ],
+        "in_channels": 384,
+        "out_channels": 448
+      },
+      {
+        "name": "backbone.cnn_ppi.3.conv1",
+        "kernel": [
+          1
+        ],
+        "stride": [
+          1
+        ],
+        "dilation": [
+          1
+        ],
+        "in_channels": 384,
+        "out_channels": 112
+      },
+      {
+        "name": "backbone.cnn_ppi.3.conv2",
+        "kernel": [
+          3
+        ],
+        "stride": [
+          1
+        ],
+        "dilation": [
+          1
+        ],
+        "in_channels": 112,
+        "out_channels": 112
+      },
+      {
+        "name": "backbone.cnn_ppi.3.conv3",
+        "kernel": [
+          1
+        ],
+        "stride": [
+          1
+        ],
+        "dilation": [
+          1
+        ],
+        "in_channels": 112,
+        "out_channels": 448
+      }
+    ]
+  },
+  "M3": {
+    "parameters": 20180,
+    "repr": "Student(\n  (blocks): ModuleList(\n    (0): Conv1d(3, 32, kernel_size=(3,), stride=(1,), padding=(1,))\n    (1): Conv1d(32, 64, kernel_size=(3,), stride=(1,), padding=(1,))\n    (2): Conv1d(64, 64, kernel_size=(3,), stride=(1,), padding=(1,))\n  )\n  (head): Linear(in_features=64, out_features=20, bias=True)\n)",
+    "convolutions": [
+      {
+        "name": "blocks.0",
+        "kernel": [
+          3
+        ],
+        "stride": [
+          1
+        ],
+        "dilation": [
+          1
+        ],
+        "in_channels": 3,
+        "out_channels": 32
+      },
+      {
+        "name": "blocks.1",
+        "kernel": [
+          3
+        ],
+        "stride": [
+          1
+        ],
+        "dilation": [
+          1
+        ],
+        "in_channels": 32,
+        "out_channels": 64
+      },
+      {
+        "name": "blocks.2",
+        "kernel": [
+          3
+        ],
+        "stride": [
+          1
+        ],
+        "dilation": [
+          1
+        ],
+        "in_channels": 64,
+        "out_channels": 64
+      }
+    ]
+  },
+  "M5": {
+    "parameters": 20180,
+    "repr": "Student(\n  (blocks): ModuleList(\n    (0): Conv1d(3, 32, kernel_size=(3,), stride=(1,), padding=(1,))\n    (1): Conv1d(32, 64, kernel_size=(3,), stride=(1,), padding=(1,))\n    (2): Conv1d(64, 64, kernel_size=(3,), stride=(1,), padding=(1,))\n  )\n  (head): Linear(in_features=64, out_features=20, bias=True)\n)",
+    "convolutions": [
+      {
+        "name": "blocks.0",
+        "kernel": [
+          3
+        ],
+        "stride": [
+          1
+        ],
+        "dilation": [
+          1
+        ],
+        "in_channels": 3,
+        "out_channels": 32
+      },
+      {
+        "name": "blocks.1",
+        "kernel": [
+          3
+        ],
+        "stride": [
+          1
+        ],
+        "dilation": [
+          1
+        ],
+        "in_channels": 32,
+        "out_channels": 64
+      },
+      {
+        "name": "blocks.2",
+        "kernel": [
+          3
+        ],
+        "stride": [
+          1
+        ],
+        "dilation": [
+          1
+        ],
+        "in_channels": 64,
+        "out_channels": 64
+      }
+    ]
+  }
+}

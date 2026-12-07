@@ -1,0 +1,51 @@
+{
+  "local_torch": "2.14.0",
+  "remote_torch": "2.11.0+cu130",
+  "comparison": [
+    {
+      "name": "blocks.0.weight",
+      "hash_equal": true,
+      "first10_max_abs_error": 0.0
+    },
+    {
+      "name": "blocks.0.bias",
+      "hash_equal": true,
+      "first10_max_abs_error": 0.0
+    },
+    {
+      "name": "blocks.1.weight",
+      "hash_equal": true,
+      "first10_max_abs_error": 0.0
+    },
+    {
+      "name": "blocks.1.bias",
+      "hash_equal": true,
+      "first10_max_abs_error": 0.0
+    },
+    {
+      "name": "blocks.2.weight",
+      "hash_equal": true,
+      "first10_max_abs_error": 0.0
+    },
+    {
+      "name": "blocks.2.bias",
+      "hash_equal": true,
+      "first10_max_abs_error": 0.0
+    },
+    {
+      "name": "head.weight",
+      "hash_equal": true,
+      "first10_max_abs_error": 0.0
+    },
+    {
+      "name": "head.bias",
+      "hash_equal": true,
+      "first10_max_abs_error": 0.0
+    },
+    {
+      "name": "size_embedding.weight",
+      "hash_equal": false,
+      "first10_max_abs_error": 5.960464477539063e-08
+    }
+  ]
+}

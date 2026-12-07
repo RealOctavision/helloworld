@@ -1,0 +1,6 @@
+{
+  "graph_rows_subset_of_cnn30k": true,
+  "pure_data_effect": "Not identified: all major data expansion runs also increased total optimizer updates.",
+  "calibration": "Each model follows the same calibration/selection procedure; fitted biases can differ. Scores are whole selected pipelines.",
+  "seed": "Main comparisons use one training seed. No multi-seed causal or statistical universality claim."
+}

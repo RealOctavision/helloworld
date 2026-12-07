@@ -1,0 +1,23 @@
+{
+  "files": {
+    "experiments/2026-11-07_overnight_bridge/cross_cohort/apply.py": "b5bd7fbe7aee7c8aa252d7a5f021b45987a466adcee04ebf4c1e380a61897e3b",
+    "experiments/2026-11-07_overnight_bridge/cross_cohort/PLAN.md": "ffa5c1a5c1a0e27c56aefe64783f1660aada6ace446f07a4e05ae6330f5955f9",
+    "side_experiments/2026-11-05_temporal_robustness/protocol.json": "0a4f686045fa8723bac0effdde3ac414e60f0079f590eacdba70b78e4b116f8a",
+    "side_experiments/2026-11-05_temporal_robustness/replay_core.py": "b1c24e191fa2a7fe7d8a894d7b0b603b229b1e4fb09136ce2cee68935ede8c1a",
+    "experiments/2026-11-07_overnight_bridge/all53/decision/selection.json": "f9d8f46cd496b622604beaa016888792d9e4a9b4204f919a11a67399d5061bdb",
+    "side_experiments/2026-11-05_temporal_robustness/mixed20/teacher_selected.json": "86c7a8c2b3807b9d94206cd0ae180024523e4585ca6ebe4aa3bb60bc4be33f3f",
+    "side_experiments/2026-11-05_temporal_robustness/mixed20/prefix3_selected.json": "4b43de5823123c4e39773208e73b2ead5351322363b906e3747a80c0ce6d46cc",
+    "side_experiments/2026-11-05_temporal_robustness/mixed20/cnn33_selected.json": "121ffcc7d047cf73872225ed488601582e772e33267a6010a772237c61e35e2f",
+    "side_experiments/2026-11-05_temporal_robustness/google20/teacher_selected.json": "0863767684d3318d710aba1f9d72eb8d1b3f9c97c88b8f5e9d9333979a75b51c",
+    "side_experiments/2026-11-05_temporal_robustness/google20/prefix3_selected.json": "fdde23bbf78a7a29a1571cb2e73dfe27c1ac754bebc1bb31c2b6845c66ba9d4e",
+    "side_experiments/2026-11-05_temporal_robustness/google20/cnn33_selected.json": "a4f78d3411fb69bc98caa1d9a9778c06c2a05330898050acc200c5f47773d0df",
+    "side_experiments/2026-11-05_temporal_robustness/nongoogle13/teacher_selected.json": "6de71da7ad85cba79bef84d964dec8e22baa3c2b858a2193f824c9a669be6408",
+    "side_experiments/2026-11-05_temporal_robustness/nongoogle13/prefix3_selected.json": "b8abbd0891120c823281ab2e7e86a1fcd0263e1c48c2f83d00bbfab1fbcae8db",
+    "side_experiments/2026-11-05_temporal_robustness/nongoogle13/cnn33_selected.json": "dc661ef19243d55449e17757e4e8a7f6b3565ee1cb52acebaddd35d49128a2fe"
+  },
+  "tau": [
+    0.0,
+    0.1,
+    0.35
+  ]
+}

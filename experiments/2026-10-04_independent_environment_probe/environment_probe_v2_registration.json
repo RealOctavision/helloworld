@@ -1,0 +1,11 @@
+{
+  "status": "registered_before_cloud_execution",
+  "registered_utc": "2026-10-03T18:55:45.227766+00:00",
+  "design_sha256": "5dbe7675f79fa919ac3482b98d2464a46f39eb5d96917eabb19d5969077c7aac",
+  "previous_probe_sha256": "c1901e6b8a972b0cbe3fcb34e8b2f172b2be0b1f18b447619e062d9852a9383e",
+  "previous_outcome": "PermissionError while reading optional /proc information; first cell ran once and no capture/model launch occurred. Preserve failed cell.",
+  "amendment": "Record denied reads as unavailable and preserve other tool inventory; try protocol0 AF_PACKET socket open without binding or reading any packet. No security changes.",
+  "probe_path": "experiments/2026-10-04_independent_environment_probe/probe_environment_v2.py",
+  "probe_sha256": "9e374251c0a3c645b8d2ade30ab501fdfbc19da112c81f2660fe836c55d901c5",
+  "cloud_execution_performed": false
+}

@@ -1,0 +1,7 @@
+{
+  "pid": 1205,
+  "watching_pid": 544,
+  "dependency": "representation_summary.json",
+  "next_phase": "student_optimization_budget",
+  "worker": "optimization_campaign.py"
+}
